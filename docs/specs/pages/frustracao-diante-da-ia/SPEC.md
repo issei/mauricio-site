@@ -13,7 +13,7 @@ padrao_de_redacao: PT-BR controlado (perfil Técnico)
 - **Arquivos:** `src/frustracao-diante-da-ia.html`, `src/frustracao-diante-da-ia.css`, `src/js/frustracao-diante-da-ia.js`. Prefixo de namespace: `.fr-`.
 - **URL:** `https://mauricio.issei.com.br/frustracao-diante-da-ia`
 - **Fonte do texto:** `content/artigos/frustracao-diante-da-ia.md`, o artigo do Issei (versão final 3, novembro de 2026), já revisado e validado por ele. A página reproduz o texto sem alteração. Só a forma muda: fórmulas `$N = 210$` viram *N* = 210 e as listas viram `<ol>`/`<ul>`.
-- **Áudio:** `static/audio/o-que-a-raiva-da-ia-revela.m4a` no S3 (fora do git, como os outros áudios), 16 min 55 s, AAC mono. Envio: `docs/specs/pages/frustracao-diante-da-ia/upload-audio.sh`.
+- **Áudio:** `static/audio/o-que-a-raiva-da-ia-revela.m4a` no S3 (fora do git, como os outros áudios), 16 min 55 s, AAC mono. Envio: `docs/specs/pages/frustracao-diante-da-ia/upload-audio.sh`. Gerado por IA no NotebookLM a partir do artigo (confirmado pelo Issei em 02/12/2026); a página diz isso no bloco `#ouvir` e avisa que, se o áudio e o texto divergirem, vale o texto.
 - **Vídeo:** `pxW2t3E1Wx4` ("O que a frustração com a IA revela sobre nós? | O Espelho da Frustração", 8 min 41 s, publicado em 01/12/2026). A descrição do vídeo cita o artigo como fonte.
 - **Catálogo:** nó `frustracao-diante-da-ia` em `specs/ecosystem.nav.yaml` (2.2.0), pilar p1, `kind: "Artigo"`, `natureza: estudo`, temas `aprendizagem-e-mente` e `ferramentas-de-ia`.
 - **SEO:** entrada em `scripts/seo/pages.mjs` (`ScholarlyArticle`, `citation` com as 27 referências lidas do próprio `.md`, `AudioObject` em `extraGraph`, `hasMd: true`, OG `public/og-frustracao-diante-da-ia.png`).

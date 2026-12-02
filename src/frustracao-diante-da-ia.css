@@ -82,6 +82,7 @@ body.fr-body {
 .fr-midia { padding: 1.5rem; background: var(--fr-surface); border: 1px solid var(--fr-border); border-radius: 14px; }
 .fr-midia h3 { margin: 0 0 .25rem; color: var(--fr-heading); font-size: 1.2rem; line-height: 1.3; }
 .fr-midia__meta { margin: 0 0 1rem; font-size: .9375rem; color: var(--fr-muted); }
+.fr-midia__nota { margin: 0 0 1rem; font-size: .9375rem; line-height: 1.6; color: var(--fr-muted); }
 .fr-midia p { margin: 0; }
 .fr-midia + .fr-midia { margin-top: 0; }
 .fr-pilha { display: grid; gap: 1.5rem; }
