@@ -32,10 +32,13 @@
 # =============================================================================
 
 meta:
-  version: "2.1.0"           # semver; bump obrigatório a cada alteração de grafo
+  version: "2.2.0"           # semver; bump obrigatório a cada alteração de grafo
   canonical_base: "./"        # decisão D-05 (revisada no HITL): URL relativa atual
   author: "Maurício Yokoyama Issei"
-  updated: "2026-11-22"
+  updated: "2026-12-02"
+  # 2.2.0 — entra `frustracao-diante-da-ia` (O que a frustração diante da IA revela
+  #         sobre nós?) em p1: artigo do autor com áudio e o vídeo pxW2t3E1Wx4. Pedido
+  #         pelo autor em 2026-12-01. Spec: docs/specs/pages/frustracao-diante-da-ia/SPEC.md.
   # 2.1.0 — entra `a-quem-a-empresa-delega` (A quem a empresa delega quando delega à
   #         IA?) em p2: artigo do autor com camada didática; o vídeo udq7xxWzql0 é
   #         sobre ele. Pedido pelo autor em 2026-11-22 ("Esse artigo quero que entre
@@ -153,7 +156,7 @@ pillars:
     subtitle: "Mentalidade"
     summary: "Princípios de pensamento sistêmico e gestão do conhecimento."
     resumo: "Princípios de pensamento sistêmico e gestão do conhecimento — o ponto de partida antes de qualquer ferramenta."
-    nodes: [know, devin, formulacao-de-problemas, capacidade-antes-do-acesso, artifice, curiosidade-e-investigacao, aprendizagem-autorregulada, aprendizagem-autorregulada-artigo, da-execucao-a-orquestracao]
+    nodes: [know, devin, formulacao-de-problemas, capacidade-antes-do-acesso, artifice, curiosidade-e-investigacao, aprendizagem-autorregulada, aprendizagem-autorregulada-artigo, da-execucao-a-orquestracao, frustracao-diante-da-ia]
 
   - id: p2
     order: 2
@@ -266,6 +269,17 @@ nodes:
     temas: [aprendizagem-e-mente]
     catalogo: false
     par: aprendizagem-autorregulada
+  frustracao-diante-da-ia:
+    file: "frustracao-diante-da-ia.html"
+    title: "O que a frustração diante da IA revela sobre nós?"
+    label: "Frustração diante da IA"
+    blurb: "Nem só falha técnica, nem prova de incapacidade."
+    pillar: p1
+    kind: "Artigo"
+    natureza: estudo
+    temas: [aprendizagem-e-mente, ferramentas-de-ia]
+    assunto: "Interação humano-IA"
+    descricao: "Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências."
   da-execucao-a-orquestracao:
     file: "da-execucao-a-orquestracao.html"
     title: "Da execução à orquestração"

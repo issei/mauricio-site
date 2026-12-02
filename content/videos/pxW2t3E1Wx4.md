@@ -2,7 +2,7 @@
 id: pxW2t3E1Wx4
 slug: o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da
 status: ficha
-temas: []
+temas: [aprendizagem-e-mente]
 youtube:
   titulo: O que a frustração com a IA revela sobre nós? | O Espelho da Frustração
   publicado_em: 2026-12-01
