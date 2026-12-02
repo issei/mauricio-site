@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** em estudo. Nenhum código foi escrito. As decisões da seção 8 esperam o Issei.
+> **Status:** em estudo. Nenhum código foi escrito. D1 decidida pelo Issei em 2026-12-02; D2 a D6 esperam o Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -59,7 +59,7 @@ Conferido no repositório em 2026-12-02:
 | :--- | :--- | :--- |
 | Artigo de vídeo com `status: publicado` | Ficha de vídeo sem artigo (`ficha`, `rascunho`) | A ficha é `noindex`: não é conteúdo novo do site, e o feed do YouTube já anuncia o vídeo. |
 | Nó de `ecosystem.nav.yaml` nos pilares | `entradas` (home, carreira, catálogo, vídeos) e páginas legais | Entrada e página legal não são conteúdo publicado numa data. |
-| Nó da `trajetoria` (life, life3d, terminal-evolutivo) | — | A decidir (D1). |
+| — | Nó da `trajetoria` (life, life3d, terminal-evolutivo) | Narrativa pessoal sem data de publicação (D1). |
 | — | Páginas fora do YAML (propostas `noindex`, utilitários, lifeos) | Fora do catálogo público por decisão anterior. |
 
 ### 5.2 Campos de cada item
@@ -164,7 +164,7 @@ Uma pergunta de cada vez. A recomendação está marcada.
 
 | Id | Pergunta | Recomendação |
 | :--- | :--- | :--- |
-| D1 | O feed traz artigos de vídeo **e** páginas autorais do catálogo, ou só um dos dois? As narrativas da trajetória entram? | Os dois tipos; trajetória fora (não são conteúdo datado). |
+| D1 | O feed traz artigos de vídeo **e** páginas autorais do catálogo, ou só um dos dois? As narrativas da trajetória entram? | **Decidida (Issei, 2026-12-02):** artigos de vídeo publicados e páginas do catálogo; fichas de vídeo e trajetória fora. |
 | D2 | A data do artigo de vídeo no feed é a data em que o artigo foi ao ar no site (`revisado_em`) ou a data do vídeo no YouTube (`youtube.publicado_em`)? | Data do artigo no site. Com a data do vídeo, um artigo novo sobre um vídeo de julho entra no meio da lista e muitos leitores não o mostram como novo. |
 | D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | Campo novo no YAML, preenchido uma vez a partir do JSON-LD. O YAML já é a fonte única do catálogo, e o teste pode exigir a data em todo nó. |
 | D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | Sim (seções 4 e 5.3). |
