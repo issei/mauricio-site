@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** decisões D1 a D6 tomadas pelo Issei em 2026-12-02; D7 e D8 (seção 6.6) esperam o Issei. Nenhum código foi escrito; a implementação espera a aprovação do Issei.
+> **Status:** aceita. Decisões D1 a D8 tomadas pelo Issei em 2026-12-02. Especificação de implementação: [SDD-feed.md](SDD-feed.md). Nenhum código foi escrito; a implementação espera o pedido do Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -198,12 +198,12 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | **Decidida (Issei, 2026-12-02):** RSS 2.0 em `/feed.xml`, com título, resumo e link (seções 4 e 5.3). |
 | D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | **Decidida (Issei, 2026-12-02):** `/videos` e `/catalogo`. O catálogo tem espelho `/en/`, então o PR de implementação inclui o `i18n:sync` no notebook do Issei. |
 | D6 | Feed em inglês agora ou depois? | **Decidida (Issei, 2026-12-02):** junto. Sai também `/en/feed.xml` (seção 7, opção B). |
-| D7 | O feed declara um hub WebSub e o deploy avisa o hub a cada publicação? | Sim. É o caminho que o Google indica para feeds, e custa um passo no deploy. |
-| D8 | O deploy envia as URLs novas ao IndexNow (Bing e outros)? | Sim, depois do D7. Exige publicar uma chave em `public/` e um passo no deploy. |
+| D7 | O feed declara um hub WebSub e o deploy avisa o hub a cada publicação? | **Decidida (Issei, 2026-12-02):** sim, como recomendado. |
+| D8 | O deploy envia as URLs novas ao IndexNow (Bing e outros)? | **Decidida (Issei, 2026-12-02):** sim, como recomendado. |
 
 ## 9. Plano depois das decisões
 
-1. SDD curto em `docs/specs/feed-rss/SDD-feed.md`, com as decisões registradas.
+1. SDD em [`SDD-feed.md`](SDD-feed.md), com as decisões registradas (feito em 2026-12-02).
 2. PR de implementação: `scripts/gen-feed.mjs` (PT e EN) + teste, chamada a partir de `gen-videos`
    e `gen-catalogo`, `--check` no gate, plugin de autodescoberta, passo de Content-Type no
    deploy e script do CloudShell.
