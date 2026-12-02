@@ -61,6 +61,17 @@ Salesforce, RevOps and architectures for sales, marketing and customer relations
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/salesforce-e-vendas
 
+## Learning and mind
+
+Metacognition, learning, focus and functioning of the mind, applied to study and work.
+
+- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and governance of the AI in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
+- [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognizing is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
+- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From abstract to new question: what science proves about recovery, spacing and self-explanation, with a protocol of 45–60 minutes and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
+- [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
+
+Articles and videos of this theme: https://mauricio.issei.com.br/temas/aprendizagem-e-mente
+
 ## Cloud and reliability
 
 AWS, infrastructure as code, serverless and reliability engineering that keeps standing systems in production.
@@ -71,15 +82,14 @@ AWS, infrastructure as code, serverless and reliability engineering that keeps s
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/cloud-e-confiabilidade
 
-## Learning and mind
+## AI tools
 
-Metacognition, learning, focus and functioning of the mind, applied to study and work.
+Practical analysis of AI tools and assistants for daily work.
 
-- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and governance of the AI in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
-- [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognizing is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
-- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From abstract to new question: what science proves about recovery, spacing and self-explanation, with a protocol of 45–60 minutes and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
 
-Articles and videos of this theme: https://mauricio.issei.com.br/temas/aprendizagem-e-mente
+They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
+
+Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
 ## Technology and culture
 
@@ -100,15 +110,6 @@ Data, metrics, machine learning and models to transform information into decisio
 They also deal with this theme: [Problem Formulation](https://mauricio.issei.com.br/en/formulacao-de-problemas).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/dados-e-decisao
-
-## AI tools
-
-Practical analysis of AI tools and assistants for daily work.
-
-
-They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
-
-Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
 ## Accessibility and design
 
