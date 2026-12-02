@@ -613,6 +613,25 @@ Configure em **GitHub Settings → Secrets and variables → Actions**:
 
 ---
 
+## Feed RSS
+
+Dois feeds RSS 2.0 (PT-BR e EN) gerados por `scripts/gen-feed.mjs` (SDD-feed.md):
+
+| Arquivo | URL pública | Content-Type |
+|:--------|:------------|:-------------|
+| `public/feed.xml` | `/feed.xml` | `application/rss+xml; charset=utf-8` |
+| `public/en/feed.xml` | `/en/feed.xml` | `application/rss+xml; charset=utf-8` |
+
+**Fontes**: artigos de vídeos publicados (`content/videos/<id>.md`, campo `revisado_em`) e nós do catálogo (`specs/ecosystem.nav.yaml`), ordenados por data descendente, limitados a 50 itens.
+
+**Geração automática**: `gen-videos.mjs`, `gen-catalogo.mjs` e `sync-i18n.mjs` chamam `gen-feed.mjs` após cada escrita. `quality-gate.mjs` verifica com `--check`.
+
+**Deploy**: `deploy.yml` corrige o Content-Type após o sync, aguarda a invalidação do CloudFront e notifica o hub WebSub (`https://pubsubhubbub.appspot.com/`) e o IndexNow (`https://api.indexnow.org/IndexNow`) com os itens novos. Falhas nos avisos viram `::warning::` e não reprovam o deploy.
+
+**IndexNow**: chave em `public/<chave>.txt` (commitada; a chave é pública por design do protocolo).
+
+---
+
 ## Conformidade com SDD
 
 Este documento segue os princípios de **Specification-Driven Development**:
