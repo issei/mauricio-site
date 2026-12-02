@@ -78,7 +78,7 @@ Pontos que não foi possível conferir daqui, sem indício de erro: a menção "
 ## 7. Fora do escopo
 
 - Espelho `/en/`: sai do `npm run i18n:sync` no notebook do Issei.
-- A ficha do vídeo continua ficha (sem artigo de vídeo); a página do artigo é o destino principal.
+- Ficha do vídeo: não existe mais (Issei, 02/12/2026). O `content/videos/pxW2t3E1Wx4.md` tem `pagina: /frustracao-diante-da-ia`, e o `gen-videos` não gera `/videos/<slug>`: o catálogo de vídeos, as prateleiras e as páginas de assunto levam a esta página, com o selo "Artigo". A busca não lista o vídeo à parte, porque a página já entra no índice.
 
 ## 8. Revisão de 02/12/2026
 

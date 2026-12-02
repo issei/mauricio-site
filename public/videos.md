@@ -2,7 +2,7 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-73 de 187 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+74 de 187 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
@@ -25,7 +25,7 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 
 ## Aprendizagem e mente
 
-- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/videos/o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da) — 1 de dezembro de 2026
+- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/frustracao-diante-da-ia) — 1 de dezembro de 2026
 - [A Arte de Começar Sem Estar Pronto | Como a Ação Gera Confiança](https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera) — 19 de novembro de 2026
 - [Kant: Fundamentação da Metafísica dos Costumes](https://mauricio.issei.com.br/videos/kant-fundamentacao-da-metafisica-dos-costumes) — 14 de novembro de 2026
 - [A ARTE DO ESFORÇO: Filosofia e Superação Intelectual](https://mauricio.issei.com.br/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual) — 13 de novembro de 2026
@@ -149,7 +149,7 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 
 ## Todos os vídeos
 
-- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/videos/o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da) — 1 de dezembro de 2026
+- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/frustracao-diante-da-ia) — 1 de dezembro de 2026
 - [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
 - [txtai: O Framework Completo de IA para Busca Semântica, RAG e Agentes Autônomos](https://mauricio.issei.com.br/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e) — 21 de novembro de 2026
 - [Como as leis protegem seus dados nas compras? Entenda o PL 4530/2023 e o CPF no caixa!](https://mauricio.issei.com.br/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl) — 21 de novembro de 2026

@@ -49,6 +49,7 @@ export function montaIndice({ videos, temas }, eco, { lerEn = null } = {}) {
   const itens = [];
 
   for (const v of vivos) {
+    if (v.pagina) continue; // o vídeo vive numa página do site, que já entra no índice pelo catálogo
     const publicado = v.status === 'publicado';
     const item = {
       t: v.youtube.titulo, u: `/videos/${v.slug}`, k: 'video', a: v.temas ?? [],
