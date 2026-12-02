@@ -215,3 +215,10 @@ body.fr-body {
   font-weight: 600; text-decoration: none; border: 2px solid var(--fr-link);
 }
 .a11y-skip:focus { top: 1rem; }
+
+/* Atalho de volta ao sumário durante a leitura do artigo, com a seção atual (só com JavaScript). */
+.fr-ir-sumario { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; max-width: min(22rem, calc(100vw - 2rem)); padding: .55rem .9rem; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .875rem; font-weight: 600; color: var(--fr-text); text-decoration: none; background: var(--fr-surface); border: 1px solid var(--fr-border); border-radius: 999px; box-shadow: 0 4px 16px rgba(0, 0, 0, .45); }
+.fr-ir-sumario:hover { border-color: #007bff; box-shadow: 0 0 0 1px #007bff, 0 4px 18px rgba(0, 123, 255, .35); }
+.fr-ir-sumario:focus-visible { outline: 2px solid #8a2be2; outline-offset: 3px; }
+.fr-ir-sumario__atual { font-weight: 400; color: var(--fr-muted); }
+.fr-ir-sumario[hidden] { display: none; }

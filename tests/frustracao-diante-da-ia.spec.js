@@ -77,6 +77,20 @@ test.describe('Frustração diante da IA — página', () => {
     await expect(caixa.locator('iframe')).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/pxW2t3E1Wx4/);
   });
 
+  test('atalho de volta ao sumário aparece só durante a leitura e mostra a seção atual (RF-fr-07)', async ({ page }) => {
+    // Com o aviso de cookies aberto, o atalho fica oculto; aqui a escolha já foi feita.
+    await page.addInitScript(() => localStorage.setItem('consent_v', JSON.stringify({ v: '2.0', ts: 'x', categories: { necessary: true }, method: 'explicit' })));
+    await page.goto(PATH);
+    const atalho = page.locator('[data-ir-sumario]');
+    await expect(atalho).toBeHidden();
+    await page.locator('#art-5-o-paradoxo-da-fluencia-e-o-lugar-complementar-da-friccao-produtiva').scrollIntoViewIfNeeded();
+    await page.mouse.wheel(0, 400);
+    await expect(atalho).toBeVisible();
+    await expect(atalho).toContainText(/Sumário · 5\./);
+    await atalho.click();
+    await expect(page.locator('#fr-sumario-t')).toBeInViewport();
+  });
+
   test('sem violações sérias de acessibilidade (axe)', async ({ page }) => {
     await page.goto(PATH);
     await expectNoSeriousA11yViolations(page);

@@ -7,6 +7,8 @@
  * 2. Copiar a citação e o link; compartilhar pelo menu nativo do sistema, quando existe.
  *    Os botões só aparecem com JavaScript; os links de LinkedIn, WhatsApp e e-mail
  *    funcionam sem ele. Nada é enviado pela página.
+ * 3. Atalho "↑ Sumário" durante a leitura do artigo, com o nome da seção atual.
+ *    Sem JavaScript, o atalho fica oculto e o sumário continua no início do artigo.
  */
 const URL_ARTIGO = 'https://mauricio.issei.com.br/frustracao-diante-da-ia';
 const TITULO = 'O que a frustração diante da IA revela sobre nós?';
@@ -64,5 +66,32 @@ function iniciarCompartilhar() {
   }
 }
 
+function iniciarAtalhoSumario() {
+  const atalho = document.querySelector('[data-ir-sumario]');
+  const artigo = document.getElementById('artigo');
+  const sumario = artigo?.querySelector('.fr-sumario');
+  if (!atalho || !artigo || !sumario || !('IntersectionObserver' in window)) return;
+  const atual = atalho.querySelector('[data-secao-atual]');
+  const titulos = [...artigo.querySelectorAll('h2[id^="art-"]')];
+  let dentroDoArtigo = false;
+  let sumarioVisivel = true;
+  // O aviso de cookies ocupa o rodapé da janela: enquanto ele está aberto, o atalho não aparece.
+  const avisoAberto = () => { const b = document.querySelector('.cc-banner'); return !!b && b.offsetParent !== null; };
+  const mostrar = () => { atalho.hidden = !dentroDoArtigo || sumarioVisivel || avisoAberto(); };
+
+  new IntersectionObserver(([e]) => { dentroDoArtigo = e.isIntersecting; mostrar(); }).observe(artigo);
+  new IntersectionObserver(([e]) => { sumarioVisivel = e.isIntersecting; mostrar(); }).observe(sumario);
+
+  // A seção atual é a última cujo título já passou do topo da janela.
+  const marcar = () => {
+    let ultimo = null;
+    for (const h of titulos) if (h.getBoundingClientRect().top <= 120) ultimo = h;
+    atual.textContent = ultimo ? ` · ${ultimo.textContent.trim()}` : '';
+  };
+  addEventListener('scroll', () => { marcar(); mostrar(); }, { passive: true });
+  marcar();
+}
+
 iniciarVideo();
 iniciarCompartilhar();
+iniciarAtalhoSumario();
