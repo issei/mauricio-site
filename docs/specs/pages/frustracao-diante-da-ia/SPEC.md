@@ -13,7 +13,7 @@ padrao_de_redacao: PT-BR controlado (perfil Técnico)
 - **Arquivos:** `src/frustracao-diante-da-ia.html`, `src/frustracao-diante-da-ia.css`, `src/js/frustracao-diante-da-ia.js`. Prefixo de namespace: `.fr-`.
 - **URL:** `https://mauricio.issei.com.br/frustracao-diante-da-ia`
 - **Fonte do texto:** `content/artigos/frustracao-diante-da-ia.md`, o artigo do Issei (versão final 3, novembro de 2026), já revisado e validado por ele. A página reproduz o texto sem alteração. Só a forma muda: fórmulas `$N = 210$` viram *N* = 210 e as listas viram `<ol>`/`<ul>`.
-- **Áudio:** `static/audio/o-que-a-raiva-da-ia-revela.m4a` no S3 (fora do git, como os outros áudios), 16 min 55 s, AAC mono. Envio: `docs/specs/pages/frustracao-diante-da-ia/upload-audio.sh`.
+- **Áudio:** `static/audio/o-que-a-raiva-da-ia-revela.m4a` no S3 (fora do git, como os outros áudios), 16 min 55 s, AAC mono. Envio: `docs/specs/pages/frustracao-diante-da-ia/upload-audio.sh`. Gerado por IA no NotebookLM a partir do artigo (confirmado pelo Issei em 02/12/2026); a página diz isso no bloco `#ouvir` e avisa que, se o áudio e o texto divergirem, o texto do artigo prevalece.
 - **Vídeo:** `pxW2t3E1Wx4` ("O que a frustração com a IA revela sobre nós? | O Espelho da Frustração", 8 min 41 s, publicado em 01/12/2026). A descrição do vídeo cita o artigo como fonte.
 - **Catálogo:** nó `frustracao-diante-da-ia` em `specs/ecosystem.nav.yaml` (2.2.0), pilar p1, `kind: "Artigo"`, `natureza: estudo`, temas `aprendizagem-e-mente` e `ferramentas-de-ia`.
 - **SEO:** entrada em `scripts/seo/pages.mjs` (`ScholarlyArticle`, `citation` com as 27 referências lidas do próprio `.md`, `AudioObject` em `extraGraph`, `hasMd: true`, OG `public/og-frustracao-diante-da-ia.png`).
@@ -62,6 +62,7 @@ Fecha com a hipótese aberta da seção 7, em borda tracejada âmbar (sinal visu
 - RF-fr-03: o vídeo só carrega `youtube-nocookie.com` depois do clique; sem JavaScript vale o link "Abrir no YouTube".
 - RF-fr-04: o áudio tem controles nativos e link de download.
 - RF-fr-05: copiar e compartilhar não enviam nada; os botões que dependem de JavaScript ficam ocultos sem ele.
+- RF-fr-07: durante a leitura do artigo, depois do sumário, um atalho fixo "↑ Sumário" mostra a seção atual e leva de volta ao sumário; sem JavaScript fica oculto.
 - RF-fr-06: tema Dark Tech (fundo `#0d1117`, Inter, gradiente `#007bff` → `#8a2be2`); animações só sem `prefers-reduced-motion: reduce`; sem rolagem horizontal em 360 px.
 
 ## 5. Teste
@@ -78,3 +79,15 @@ Pontos que não foi possível conferir daqui, sem indício de erro: a menção "
 
 - Espelho `/en/`: sai do `npm run i18n:sync` no notebook do Issei.
 - A ficha do vídeo continua ficha (sem artigo de vídeo); a página do artigo é o destino principal.
+
+## 8. Revisão de 02/12/2026
+
+O Issei enviou uma revisão editorial e pediu ajustes pontuais. Aplicados:
+
+- Natureza: o catálogo do site continua "Estudo" (pesquisa e investigação), e o topo da página diz "Ensaio analítico, sem pesquisa empírica original", como a nota metodológica.
+- Síntese: o bloco de evidências passa a se chamar "Evidências empíricas selecionadas", e o rótulo de Crolic et al. (2022) diz "Artigo com cinco estudos" (eram cinco estudos num só artigo, não o total do bloco).
+- Texto do artigo, com o aval do autor: a bajulação é associada a modelos "treinados e alinhados por preferências humanas, como no RLHF", não ao RLHF sozinho; "carga germânica" vira "carga pertinente (*germane cognitive load*)"; a conclusão diz que a frustração "não deve ser tratada apenas como um defeito transitório de engenharia".
+- Navegação: atalho "↑ Sumário" com a seção atual (RF-fr-07).
+
+Ficaram para decisão do Issei: compactar a síntese com diagramas novos e publicar a transcrição do áudio.
+
