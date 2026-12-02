@@ -18,6 +18,16 @@ function artigoMdSections(slug) {
     return { h: h.replace(/^##\s+/, ''), body: resto.join('\n').replace(/\n---\s*$/m, '').trim() };
   });
 }
+/** Referências de content/artigos/<slug>.md (seção "## Referências"), para `citation` no JSON-LD. */
+function artigoCitacoes(slug) {
+  const md = readFileSync(new URL(`../../content/artigos/${slug}.md`, import.meta.url), 'utf8').replace(/\r\n/g, '\n');
+  const refs = md.slice(md.indexOf('\n## Referências') + 1).split('\n').slice(1).filter((l) => l.trim());
+  return refs.map((l) => {
+    const url = l.match(/https?:\/\/\S+$/)?.[0];
+    const name = l.replace(/\s*https?:\/\/\S+$/, '').replace(/\*/g, '').trim();
+    return { name, ...(url ? { url } : {}) };
+  });
+}
 export const PAGES = [
   // ===================================================================== TIER S
   {
@@ -526,6 +536,68 @@ export const PAGES = [
       { q: 'Quem responde quando um agente de IA causa dano?', a: 'O sistema não responde por si mesmo. A responsabilidade pode envolver camadas institucional, arquitetural, de implementação, operacional e de fornecedores, e depende do regime aplicável, da conduta, do dano e do nexo causal. No Brasil não há regime específico para agentes de IA; o PL 2.338/2023 continua em tramitação.' },
     ],
     mdSections: artigoMdSections('a-quem-a-empresa-delega'),
+  },
+
+  {
+    slug: 'frustracao-diante-da-ia', type: 'ScholarlyArticle', tier: 'S', hasMd: true,
+    title: 'O que a frustração diante da IA revela sobre nós?',
+    headline: 'O que a frustração diante da IA revela sobre nós? Expectativas, comunicação e autorregulação na interação conversacional com inteligência artificial',
+    description: 'Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade de quem usa.',
+    datePublished: '2026-12-02', dateModified: '2026-12-02',
+    section: 'Interação humano-IA · Aprendizagem e mente',
+    video: {
+      name: 'O que a frustração com a IA revela sobre nós? | O Espelho da Frustração',
+      description: 'Por que a interação com a IA provoca frustração e o que essa experiência expõe sobre expectativas, comunicação e autorregulação.',
+      thumb: 'https://i.ytimg.com/vi/pxW2t3E1Wx4/hqdefault.jpg',
+      uploadDate: '2026-12-01',
+      embed: 'https://www.youtube-nocookie.com/embed/pxW2t3E1Wx4',
+      url: 'https://www.youtube.com/watch?v=pxW2t3E1Wx4',
+    },
+    tags: ['Interação Humano-IA', 'Frustração', 'Autorregulação Emocional', 'Metacognição', 'Autonomia Intelectual'],
+    keywords: ['interação humano-IA', 'frustração com IA', 'expectativas do usuário', 'comunicação', 'autorregulação emocional', 'metacognição', 'autonomia intelectual', 'desenvolvimento humano', 'antropomorfismo', 'sycophancy', 'gulf of envisioning', 'fricção produtiva', 'preguiça metacognitiva'],
+    about: [
+      { name: 'Interação humano-IA' }, { name: 'Frustração' },
+      { name: 'Regulação emocional' }, { name: 'Metacognição' },
+      { name: 'Autonomia intelectual' },
+    ],
+    audience: 'Pessoas que usam assistentes de IA no trabalho e no estudo, Educadores, Pesquisadores de Interação Humano-Computador, Líderes',
+    citation: artigoCitacoes('frustracao-diante-da-ia'),
+    tldr: {
+      heading: 'O que a frustração diante da IA revela sobre nós',
+      lede: 'A frustração na interação conversacional com inteligência artificial **não é exclusivamente consequência de limitações tecnológicas, nem evidência isolada de inadequação do usuário**. É uma experiência situada, produzida pela combinação entre características do sistema, expectativas, contexto e repertório humano.',
+      points: [
+        '**Não é diagnóstico** — a frustração não constitui, por si só, uma medida de competência individual, maturidade emocional ou capacidade cognitiva.',
+        '**Responsabilidade proporcional** — compartilhada, estruturalmente diferenciada e proporcional entre usuários, fornecedores e organizações.',
+        '**Fluência sem competência** — a mesma fluência que torna a ferramenta eficiente no curto prazo pode, sob determinadas condições, desestimular o engajamento deliberado que sustenta a aprendizagem.',
+        '**Hipótese aberta** — a ponte com as relações interpessoais é explicitamente especulativa e ainda não foi testada empiricamente.',
+      ],
+      foot: 'Há um [vídeo sobre este artigo](/videos/o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da) no canal e uma versão em áudio nesta página.',
+    },
+    faq: [
+      { q: 'O que a frustração diante da IA revela?', a: 'Segundo o artigo, a frustração na interação conversacional com IA não é exclusivamente consequência de limitações tecnológicas, nem evidência isolada de inadequação do usuário. É uma experiência situada, produzida pela combinação entre características do sistema, expectativas, contexto e repertório humano. Ela torna visíveis expectativas implícitas, lacunas na formulação do próprio pensamento e estratégias de regulação emocional.' },
+      { q: 'Irritar-se com a IA mostra que a pessoa é incompetente?', a: 'Não. A frustração não constitui, por si só, uma medida de competência individual, maturidade emocional ou capacidade cognitiva. As estratégias cognitivas, comunicacionais e regulatórias mobilizadas diante dela oferecem apenas indicadores situacionais do repertório usado para conduzir um impasse sob condições determinadas.' },
+      { q: 'Quem é responsável pela qualidade da conversa com a IA?', a: 'A responsabilidade é compartilhada, estruturalmente diferenciada e proporcional entre usuários, tecnologia e fornecedores, e organizações. Nenhum indivíduo tem culpa pelas alucinações probabilísticas, vieses de alinhamento ou promessas mercadológicas infladas de um modelo comercial, e a autonomia intelectual não pode ser convertida em obrigação individual de corrigir todos os defeitos tecnológicos.' },
+      { q: 'O que é fricção produtiva?', a: 'É uma categoria analítica proposta pelo autor, não uma tipologia científica validada: a dificuldade calibrada aos recursos do sujeito que aciona recuperação, comparação e automonitoramento. A frustração debilitante é a experiência em que carga extrínseca, opacidade ou arbitrariedade excedem os recursos regulatórios situacionais.' },
+      { q: 'Usar IA piora as relações humanas?', a: 'Não há, até o momento, evidência longitudinal robusta que comprove erosão ou fortalecimento causal de vínculos interpessoais a partir de padrões de frustração ou fluência com LLMs. O artigo formula essa ponte como hipótese aberta e explicitamente especulativa, a ser investigada empiricamente.' },
+    ],
+    extraGraph: [{
+      '@type': 'AudioObject',
+      '@id': 'https://mauricio.issei.com.br/frustracao-diante-da-ia#audio',
+      name: 'O que a raiva da IA revela',
+      description: 'Áudio sobre o artigo "O que a frustração diante da IA revela sobre nós?".',
+      duration: 'PT16M55S',
+      contentUrl: 'https://mauricio.issei.com.br/static/audio/o-que-a-raiva-da-ia-revela.m4a',
+      encodingFormat: 'audio/mp4',
+      inLanguage: 'pt-BR',
+    }],
+    mdSections: artigoMdSections('frustracao-diante-da-ia'),
+    og: {
+      eyebrow: 'Interação humano-IA · Artigo, áudio e vídeo',
+      title: 'O que a frustração diante da IA {revela sobre nós?}',
+      subtitle: 'Expectativas, comunicação e autorregulação na interação conversacional com IA',
+      thesis: 'Nem só falha técnica, nem prova de incapacidade.',
+      chips: [{ k: '01', label: 'Expectativas' }, { k: '02', label: 'Comunicação' }, { k: '03', label: 'Autorregulação' }, { k: '04', label: 'Autonomia' }]
+    },
   },
 
   {

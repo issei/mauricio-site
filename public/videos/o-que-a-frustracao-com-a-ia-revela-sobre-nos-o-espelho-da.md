@@ -3,6 +3,8 @@
 Vídeo de Maurício Yokoyama Issei, publicado em 1 de dezembro de 2026 (8 min 41 s).
 Assistir: https://www.youtube.com/watch?v=pxW2t3E1Wx4
 
+Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
+
 ## Sobre o vídeo
 
 Quando a Inteligência Artificial "não entende", erra um comando básico ou gera uma resposta sem sentido, qual é a sua primeira reação? 

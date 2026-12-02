@@ -8,9 +8,11 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [Curiosidade e Investigação](https://mauricio.issei.com.br/curiosidade-e-investigacao.html) — Estudo · Ensaio. Informação não é conhecimento, acesso não é compreensão, reconhecer não é dominar: como transformar curiosidade em investigação usando a IA como bancada, não como oráculo.
 - [O Ciclo da Aprendizagem Autorregulada](https://mauricio.issei.com.br/aprendizagem-autorregulada.html) — Estudo · Revisão científica. Do resumo à nova pergunta: o que a ciência comprova sobre recuperação, espaçamento e autoexplicação, com protocolo de 45–60 minutos e ficha de estudo.
 - [Do resumo à nova pergunta](https://mauricio.issei.com.br/aprendizagem-autorregulada-artigo.html) — Estudo · Artigo.
+- [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia.html) — Estudo · Artigo. Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.
 
 ## Vídeos
 
+- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/videos/o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da) — 1 de dezembro de 2026
 - [A Arte de Começar Sem Estar Pronto | Como a Ação Gera Confiança](https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera) — 19 de novembro de 2026
 - [Kant: Fundamentação da Metafísica dos Costumes](https://mauricio.issei.com.br/videos/kant-fundamentacao-da-metafisica-dos-costumes) — 14 de novembro de 2026
 - [A ARTE DO ESFORÇO: Filosofia e Superação Intelectual](https://mauricio.issei.com.br/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual) — 13 de novembro de 2026

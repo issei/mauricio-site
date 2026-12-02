@@ -5,6 +5,7 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 ## Artigos e páginas
 
 - [Vibe Coding com Devin](https://mauricio.issei.com.br/devin.html) — Estudo · Apresentação. Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.
+- [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia.html) — Estudo · Artigo. Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.
 - [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart.html) — Referência · Tutorial. Passo a passo para configurar o ambiente de desenvolvimento agêntico e realizar o primeiro deploy governado em tempo recorde.
 
 ## Vídeos
