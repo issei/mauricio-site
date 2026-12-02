@@ -584,7 +584,7 @@ export const PAGES = [
       '@type': 'AudioObject',
       '@id': 'https://mauricio.issei.com.br/frustracao-diante-da-ia#audio',
       name: 'O que a raiva da IA revela',
-      description: 'Áudio gerado por IA no NotebookLM a partir do artigo "O que a frustração diante da IA revela sobre nós?". Se o áudio e o texto divergirem, vale o texto.',
+      description: 'Áudio gerado por IA no NotebookLM a partir do artigo "O que a frustração diante da IA revela sobre nós?". Se o áudio e o texto divergirem, o texto do artigo prevalece.',
       duration: 'PT16M55S',
       contentUrl: 'https://mauricio.issei.com.br/static/audio/o-que-a-raiva-da-ia-revela.m4a',
       encodingFormat: 'audio/mp4',
