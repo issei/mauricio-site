@@ -158,7 +158,9 @@ export function renderCatalogo({ eco, temas }) {
       entradaCartao(ent.videos),
     ],
   }));
+  // RF-FD-26: link de subscrição do feed RSS.
   L.push('');
+  L.push(`${I(16)}<p class="text-center text-sm text-gray-400 mt-8"><a href="/feed.xml" class="${LINK}">Assinar o feed RSS</a></p>`);
   L.push(`${I(12)}</div>`);
   return `\n${L.join('\n')}\n${I(12)}`;
 }

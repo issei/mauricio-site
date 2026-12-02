@@ -107,6 +107,7 @@ export function gerarLlms(cv) {
 - [star.json](/star.json): Dados estruturados dos projetos STAR (formato JSON)
 - [catalogo.md](/catalogo.md): Índice de todos os conteúdos, por tema, com a natureza de cada um
 - [videos.md](/videos.md): Vídeos do canal, por assunto, com descrição e transcrição
+- [feed.xml](/feed.xml): Feed RSS dos artigos e vídeos publicados (RF-FD-29)
 
 ## Conteúdos por tema
 

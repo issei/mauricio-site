@@ -119,6 +119,22 @@ const hreflangPt = () => ({
  * borda de cima da janela, para baixo do cabeçalho fixo (28 páginas têm um, de 61 a 81 px). 6rem cobre todos;
  * `:where()` deixa a página com valor próprio (develop-engineering, salesforce-agentic-*) mandar.
  */
+/*
+ * Autodescoberta do feed RSS em toda página (RF-FD-24, RF-FD-25): injeta o
+ * <link rel="alternate" type="application/rss+xml"> apontando para /feed.xml
+ * nas páginas PT-BR e para /en/feed.xml nas páginas /en/.
+ */
+const rssFeedLink = () => ({
+  name: 'rss-feed-link',
+  transformIndexHtml(html, ctx) {
+    const file = ctx.filename.replace(/\\/g, '/');
+    const isEn = file.includes('/src/en/');
+    const href = isEn ? '/en/feed.xml' : '/feed.xml';
+    if (html.includes('application/rss+xml')) return;
+    return [{ tag: 'link', attrs: { rel: 'alternate', type: 'application/rss+xml', title: 'Maurício Yokoyama Issei', href }, injectTo: 'head' }];
+  },
+});
+
 const focusBase = () => ({
   name: 'a11y-focus-base',
   transformIndexHtml: () => [
@@ -156,6 +172,7 @@ export default defineConfig({
     wellKnownJsonContentType(),
     webmcp(),
     focusBase(),
+    rssFeedLink(),
     hreflangPt(),
     transicoes(), // SDD-transicoes-entre-paginas: só a família de vídeos
     sitemap({

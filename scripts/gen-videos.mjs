@@ -844,7 +844,7 @@ ${algumArtigo ? '<label><input type="checkbox" id="filtro-artigo"> Só com artig
   const corpo = `<p class="kicker">Vídeos</p>
 <h1>Assista, leia e confira as fontes</h1>
 <p>Cada vídeo do canal ganha um artigo curto, com o minuto de cada ideia e links para as fontes e o conteúdo original.</p>
-<p class="meta">${contagem}</p>
+<p class="meta">${contagem} <a href="/feed.xml">Assinar o feed RSS</a></p>
 ${destaque ? destaqueHtml(destaque, temas) : ''}
 ${salto}
 ${prateleiras.map((p) => prateleira({ ...p, temas })).join('\n')}
