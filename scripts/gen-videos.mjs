@@ -34,6 +34,7 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { aplicar as aplicarCabecalho } from './gen-cabecalho.mjs';
 import { loadEcossistema, NATUREZAS } from './catalogo/dados.mjs';
+import { build as buildFeed } from './gen-feed.mjs';
 
 const { eco: ECO } = loadEcossistema();
 
@@ -929,6 +930,19 @@ export function run({ contentDir = join(ROOT, 'content'), outRoot = ROOT, check 
     writeFileSync(join(outRoot, p), gerados[p]);
   }
   for (const p of sobras) rmSync(join(outRoot, p));
+
+  // RF-FD-22: regenera o feed após atualizar os vídeos.
+  if (outRoot === ROOT) {
+    const feedSaida = buildFeed({ root: outRoot });
+    for (const [rel, texto] of Object.entries(feedSaida)) {
+      const p = join(outRoot, rel);
+      if (!existsSync(p) || readFileSync(p, 'utf8') !== texto) {
+        mkdirSync(dirname(join(outRoot, rel)), { recursive: true });
+        writeFileSync(p, texto, 'utf8');
+      }
+    }
+  }
+
   return { divergentes, sobras, avisos: pendencias, total: Object.keys(gerados).length };
 }
 

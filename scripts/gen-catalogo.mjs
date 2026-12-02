@@ -13,8 +13,8 @@
  * Uso: node scripts/gen-catalogo.mjs [--check]
  *   --check  não grava; sai ≠ 0 se algum arquivo divergir da fonte.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
@@ -22,6 +22,7 @@ import {
 } from './catalogo/dados.mjs';
 import { PAGES } from './seo/pages.mjs';
 import { buildMd } from './seo/lib.mjs';
+import { build as buildFeed } from './gen-feed.mjs';
 
 const START = '<!-- CATALOGO:START -->';
 const END = '<!-- CATALOGO:END -->';
@@ -206,6 +207,16 @@ function main() {
   }
   for (const [f, , depois] of divergentes) writeFileSync(f, depois, 'utf8');
   console.log(`✓ [catalogo] ${divergentes.length} arquivo(s) atualizado(s)`);
+
+  // RF-FD-22: regenera o feed após atualizar o catálogo.
+  const feedSaida = buildFeed();
+  for (const [rel, texto] of Object.entries(feedSaida)) {
+    const p = join(ROOT, rel);
+    if (!existsSync(p) || readFileSync(p, 'utf8') !== texto) {
+      mkdirSync(dirname(p), { recursive: true });
+      writeFileSync(p, texto, 'utf8');
+    }
+  }
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) main();

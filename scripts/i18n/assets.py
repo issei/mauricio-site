@@ -56,6 +56,10 @@ NAO_CONSTRUIDOS = re.compile(r"(^|[.-])(bkp|backup|template)$", re.IGNORECASE)
 #: Ativos AEO de nome fixo (não são `*.md`, mas são consumidos por agentes).
 PUBLIC_AEO_FILES = ("llms.txt", "llms-full.txt")
 
+# public/feed.xml e public/en/feed.xml são gerados pelo gen-feed.mjs (RF-FD-22).
+# Não passam pelo Argos: o gen-feed.mjs já lê os espelhos traduzidos e escreve
+# public/en/feed.xml diretamente. Não entram em PUBLIC_AEO_FILES nem PUBLIC_JSON_FILES.
+
 #: Dados estruturados espelhados. `cv.json` é o currículo; `star.json` são os
 #: casos STAR — ambos citados como fonte em `llms.txt`.
 PUBLIC_JSON_FILES = ("cv.json", "star.json")

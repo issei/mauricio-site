@@ -283,3 +283,7 @@ log(`✓ ${alvos.length} espelho(s) atualizado(s); manifesto gravado.`);
  */
 const cab = spawnSync(process.execPath, [join(ROOT, 'scripts', 'gen-cabecalho.mjs')], { stdio: 'inherit' });
 if (cab.status !== 0) process.exit(cab.status ?? 1);
+
+// RF-FD-22: regenera o feed depois de traduzir (os espelhos EN podem mudar títulos/descrições).
+const feedRes = spawnSync(process.execPath, [join(ROOT, 'scripts', 'gen-feed.mjs')], { stdio: 'inherit' });
+if (feedRes.status !== 0) process.exit(feedRes.status ?? 1);
