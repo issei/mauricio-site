@@ -1,0 +1,191 @@
+# Proposta — feed RSS do site
+
+> **Status:** em estudo. Nenhum código foi escrito. As decisões da seção 8 esperam o Issei.
+> **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
+
+## 1. Problema
+
+O Issei quer um feed RSS com os artigos, os artigos de vídeo e os outros conteúdos do site.
+O feed precisa receber cada conteúdo novo sem trabalho manual extra.
+
+Hoje o site não tem feed. Quem quer acompanhar o site precisa voltar à home, ao catálogo ou
+ao canal do YouTube. O canal já tem feed próprio, mas esse feed lista os vídeos, não os
+artigos que o site escreve sobre eles.
+
+## 2. Princípio: o feed é mais uma saída dos dados que já existem
+
+O site já gera páginas a partir de dados. O feed segue o mesmo desenho: **dado entra,
+arquivo sai**, e o quality gate confere se o arquivo está em dia.
+
+| Conteúdo | Fonte única que já existe | Gerador atual |
+| :--- | :--- | :--- |
+| Artigos de vídeo | `content/videos/<id>.md` com `status: publicado` (73 hoje) | `scripts/gen-videos.mjs` |
+| Páginas autorais (artigos, ensaios, cases, propostas) | nós de `specs/ecosystem.nav.yaml` (34 hoje) | `scripts/gen-catalogo.mjs` |
+| Índice de busca (junta os dois acima) | as duas fontes acima | `scripts/gen-busca.mjs` |
+
+O `gen-busca.mjs` já lê as duas fontes e monta uma lista única de itens com título, URL,
+resumo e temas. O gerador do feed reaproveita essa leitura. Ninguém escreve item de feed
+à mão.
+
+## 3. O que já está resolvido pela infraestrutura atual
+
+Conferido no repositório em 2026-12-02:
+
+- **Roteamento.** A CloudFront Function (`infra/cloudfront-functions/viewer-request.js`)
+  só reescreve caminhos sem extensão. `/feed.xml` passa intacto até o S3.
+- **Cache.** Todo deploy invalida `/*`. O feed novo fica visível logo após o merge.
+- **Content-Type.** O `aws s3 sync` deduz o tipo pela extensão. Para `.xml`, o tipo é
+  `application/xml`, que os leitores de feed aceitam. O tipo exato
+  (`application/rss+xml`) exige um passo de correção no deploy, como já existe para
+  `.well-known/*`, `.avif` e `.webp` (seção 6).
+- **Deploy.** O merge em `main` publica. O feed não precisa de nenhum serviço novo.
+
+## 4. Formato
+
+| Opção | Vantagem | Desvantagem |
+| :--- | :--- | :--- |
+| **A. RSS 2.0** (`/feed.xml`) | É o formato que as pessoas chamam de "RSS". Todo leitor aceita. É também o formato de podcast, previsto para os áudios na fase 3 dos vídeos. | Especificação mais solta (datas em RFC 822, sem identificador obrigatório). |
+| B. Atom 1.0 (`/feed.atom`) | Especificação mais rigorosa (identificador e data de atualização obrigatórios). | Nome menos conhecido. Podcast continua exigindo RSS 2.0. |
+| C. Os dois | Atende qualquer leitor. | Dois arquivos para manter e testar, sem ganho real: todo leitor atual lê os dois formatos. |
+
+**Recomendação:** A. Um arquivo `public/feed.xml` em RSS 2.0, com `atom:link rel="self"`
+(boa prática que os validadores pedem) e `guid` estável por item.
+
+## 5. Conteúdo do feed
+
+### 5.1 O que entra
+
+| Entra | Não entra | Motivo |
+| :--- | :--- | :--- |
+| Artigo de vídeo com `status: publicado` | Ficha de vídeo sem artigo (`ficha`, `rascunho`) | A ficha é `noindex`: não é conteúdo novo do site, e o feed do YouTube já anuncia o vídeo. |
+| Nó de `ecosystem.nav.yaml` nos pilares | `entradas` (home, carreira, catálogo, vídeos) e páginas legais | Entrada e página legal não são conteúdo publicado numa data. |
+| Nó da `trajetoria` (life, life3d, terminal-evolutivo) | — | A decidir (D1). |
+| — | Páginas fora do YAML (propostas `noindex`, utilitários, lifeos) | Fora do catálogo público por decisão anterior. |
+
+### 5.2 Campos de cada item
+
+| Campo RSS | Artigo de vídeo | Página autoral |
+| :--- | :--- | :--- |
+| `title` | `youtube.titulo` | `title` do nó |
+| `link` | `https://mauricio.issei.com.br/videos/<slug>` | `https://mauricio.issei.com.br/<arquivo sem .html>` |
+| `guid` (`isPermaLink="true"`) | igual ao `link` | igual ao `link` |
+| `pubDate` | data em que o artigo foi ao ar (D2) | data de publicação da página (D3) |
+| `description` | `resumo` | `descricao` do nó |
+| `category` | rótulos dos `temas` | rótulos dos `temas` + natureza |
+
+O `guid` é a URL. Se um slug mudar, o leitor mostra o item de novo. Os slugs já são fixos
+desde a primeira coleta, então esse risco é baixo.
+
+### 5.3 Texto completo ou resumo
+
+| Opção | Vantagem | Desvantagem |
+| :--- | :--- | :--- |
+| **A. Resumo e link** | Igual para os dois tipos de conteúdo. A pessoa lê no site, com cabeçalho, acessibilidade e áudio. | Quem lê só no leitor de feed precisa abrir o site. |
+| B. Texto completo do artigo de vídeo em `content:encoded`; resumo nas páginas autorais | O artigo de vídeo já é Markdown simples e o `gen-videos.mjs` já o converte em HTML. | Dois comportamentos no mesmo feed. As páginas autorais têm HTML interativo e não cabem num leitor de feed. |
+
+**Recomendação:** A. A opção B pode entrar depois sem mudar o endereço do feed.
+
+### 5.4 Quantidade de itens
+
+O feed traz os **50 itens mais recentes**. Leitores de feed leem o arquivo inteiro a cada
+consulta, e 50 itens cobrem vários meses de publicação. O arquivo completo continua no
+catálogo e em `/videos`.
+
+## 6. Como o feed se mantém atualizado
+
+### 6.1 Onde gerar
+
+| Opção | Como funciona | Avaliação |
+| :--- | :--- | :--- |
+| **A. Gerador versionado** | `scripts/gen-feed.mjs` grava `public/feed.xml`. O arquivo entra no commit. `--check` no quality gate. | Mesmo padrão de `gen-busca`, `gen-llms` e `gen-videos`. O diff do PR mostra o que o feed vai anunciar. |
+| B. Plugin do Vite no build | O feed só existe em `dist/`. | Ninguém vê o feed antes do deploy. Foge do padrão do repositório. |
+| C. Workflow do GitHub Actions agendado | Um job regenera o feed e abre PR. | Mais uma peça para manter. O conteúdo só muda por PR, então um agendamento não traz nada. |
+
+**Recomendação:** A.
+
+### 6.2 Regras do gerador
+
+1. O arquivo é **determinístico**: mesma fonte, mesmo arquivo. O `lastBuildDate` é a data
+   do item mais recente, não a hora da execução. Sem isso, o `--check` falharia em todo PR.
+2. O `gen-videos.mjs` e o `gen-catalogo.mjs` chamam o gerador do feed no fim, como já
+   acontece com outros geradores. Quem publica um artigo de vídeo ou acrescenta um nó ao
+   YAML já atualiza o feed sem passo extra.
+3. O quality gate roda `node scripts/gen-feed.mjs --check`. Se alguém esquecer, o gate
+   reprova o PR.
+4. O XML é validado no teste: estrutura RSS 2.0, datas válidas, `guid` único, nenhuma URL
+   para página `noindex`.
+
+### 6.3 Fluxo de publicação depois da mudança
+
+O fluxo dos artigos de vídeo e das páginas não muda:
+
+1. O PR edita a fonte (`content/videos/<id>.md` ou `ecosystem.nav.yaml`).
+2. O gerador da fonte roda e atualiza também `public/feed.xml`.
+3. O gate confere. O merge publica. O leitor de feed recebe o item na próxima consulta.
+
+### 6.4 Descoberta do feed
+
+- **Autodescoberta.** Toda página ganha
+  `<link rel="alternate" type="application/rss+xml" title="…" href="/feed.xml">` no `<head>`.
+  A injeção acontece no build, por um plugin do Vite, igual ao plugin `hreflang-pt`.
+  Assim nenhum `src/*.html` muda, e os espelhos `/en/` não ficam velhos (editar a fonte
+  PT exigiria rodar o `i18n:sync` no notebook do Issei para todas as páginas).
+- **Link visível.** A decidir (D5).
+- **Google Search Console.** O Search Console aceita feed RSS como sitemap. Enviar
+  `/feed.xml` lá ajuda o Google a ver páginas novas mais cedo. É um passo manual, de uma vez.
+
+### 6.5 Deploy e AWS
+
+Um passo novo no `deploy.yml`, depois do `sync`, corrige o tipo:
+
+```bash
+aws s3 cp dist/feed.xml "s3://$S3_BUCKET_NAME/feed.xml" \
+  --content-type "application/rss+xml; charset=utf-8" --metadata-directive REPLACE
+```
+
+Pela regra do `AGENTS.md`, o PR de implementação traz também um script `.sh` que roda no
+AWS CloudShell e faz o mesmo passo à mão, com uma lista de conferência no console.
+
+## 7. Inglês
+
+Os espelhos `/en/` são gerados pelo Argos no notebook do Issei, depois do PR em português.
+Um feed em inglês teria duas fontes de atraso: o espelho e o próprio feed.
+
+| Opção | Avaliação |
+| :--- | :--- |
+| **A. Só `/feed.xml` em português agora** | Simples. Cobre o público atual do site. |
+| B. `/en/feed.xml` junto | O `gen-busca.mjs` já monta um índice em inglês a partir dos espelhos e pode servir de base. Mas um item só entra quando o espelho existe, então o feed em inglês anuncia com atraso. |
+
+**Recomendação:** A agora, B numa segunda etapa se houver leitores em inglês.
+
+## 8. Decisões para o Issei
+
+Uma pergunta de cada vez. A recomendação está marcada.
+
+| Id | Pergunta | Recomendação |
+| :--- | :--- | :--- |
+| D1 | O feed traz artigos de vídeo **e** páginas autorais do catálogo, ou só um dos dois? As narrativas da trajetória entram? | Os dois tipos; trajetória fora (não são conteúdo datado). |
+| D2 | A data do artigo de vídeo no feed é a data em que o artigo foi ao ar no site (`revisado_em`) ou a data do vídeo no YouTube (`youtube.publicado_em`)? | Data do artigo no site. Com a data do vídeo, um artigo novo sobre um vídeo de julho entra no meio da lista e muitos leitores não o mostram como novo. |
+| D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | Campo novo no YAML, preenchido uma vez a partir do JSON-LD. O YAML já é a fonte única do catálogo, e o teste pode exigir a data em todo nó. |
+| D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | Sim (seções 4 e 5.3). |
+| D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | Só `/videos` no início: é página gerada e não tem espelho `/en/`. O catálogo tem espelho, então um link lá exige rodar o `i18n:sync` no notebook. |
+| D6 | Feed em inglês agora ou depois? | Depois (seção 7). |
+
+## 9. Plano depois das decisões
+
+1. SDD curto em `docs/specs/feed-rss/SDD-feed.md`, com as decisões registradas.
+2. PR de implementação: `scripts/gen-feed.mjs` + teste, chamada a partir de `gen-videos`
+   e `gen-catalogo`, `--check` no gate, plugin de autodescoberta, passo de Content-Type no
+   deploy e script do CloudShell.
+3. Conferência depois do deploy: validar `/feed.xml` no validador do W3C, assinar num
+   leitor de feed e conferir o Content-Type na resposta.
+4. Passo manual do Issei: enviar `/feed.xml` no Google Search Console.
+
+## 10. Riscos
+
+| Risco | Efeito | Mitigação |
+| :--- | :--- | :--- |
+| Muitos artigos publicados no mesmo dia (46 em 2026-11-19) | O leitor recebe uma rajada de itens. | Aceitável: aconteceu uma vez, no lote de estreia. Quem assina recebe os 50 itens mais recentes na primeira leitura e, depois, só os novos. |
+| Data da página errada ou ausente | Item fora de ordem. | Teste exige `publicado_em` válido em todo nó que entra no feed. |
+| Mudança de slug | Item repetido no leitor. | Slugs já são fixos; o teste pode avisar quando um `guid` some do feed. |
+| Página `noindex` anunciada | Conteúdo não revisado exposto. | Teste reprova `link` para página `noindex` ou rascunho. |
