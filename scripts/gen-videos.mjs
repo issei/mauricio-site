@@ -783,7 +783,8 @@ export const LIMITE_PRATELEIRA = 12;
 export function escolheDestaque(vivos) {
   const ordenados = vivos.slice().sort(recentes);
   return ordenados.find((v) => v.destaque === true)
-    ?? ordenados.find(temArtigo)
+    // Só artigo de vídeo (ficha publicada): o destaque e a transição de página (CA-04) supõem /videos/<slug>.
+    ?? ordenados.find((v) => v.status === 'publicado')
     ?? ordenados[0];
 }
 

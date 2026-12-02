@@ -6,7 +6,7 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 
 ## Em destaque
 
-- [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/frustracao-diante-da-ia) — 1 de dezembro de 2026
+- [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
 
 ## Engenharia agêntica
 
