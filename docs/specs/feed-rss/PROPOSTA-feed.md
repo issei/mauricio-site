@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** em estudo. Nenhum código foi escrito. D1 a D5 decididas pelo Issei em 2026-12-02; D6 espera o Issei.
+> **Status:** decisões D1 a D6 tomadas pelo Issei em 2026-12-02. Nenhum código foi escrito; a implementação espera a aprovação do Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -158,6 +158,8 @@ Um feed em inglês teria duas fontes de atraso: o espelho e o próprio feed.
 
 **Recomendação:** A agora, B numa segunda etapa se houver leitores em inglês.
 
+**Decisão (D6, Issei, 2026-12-02):** B. O `gen-feed.mjs` grava também `public/en/feed.xml`, com título e resumo lidos dos espelhos `/en/` (como o `gen-busca.mjs` faz). Item sem espelho fica fora do feed em inglês até o espelho existir. O espelho do feed **não** passa pelo Argos: é gerado a partir dos espelhos já traduzidos, então o `sync-i18n` precisa chamar o gerador do feed depois de traduzir (como já faz com o `gen-cabecalho`). A autodescoberta nas páginas `/en/` aponta para `/en/feed.xml`.
+
 ## 8. Decisões para o Issei
 
 Uma pergunta de cada vez. A recomendação está marcada.
@@ -169,12 +171,12 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | **Decidida (Issei, 2026-12-02):** ler o `datePublished` do JSON-LD de cada página. Conferido em 2026-12-02: 29 dos 31 nós dos pilares têm a data; faltam `operacao-capital-cognitivo` e `boutique-empresarial-showcase`. O teste do gerador reprova nó sem data válida. |
 | D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | **Decidida (Issei, 2026-12-02):** RSS 2.0 em `/feed.xml`, com título, resumo e link (seções 4 e 5.3). |
 | D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | **Decidida (Issei, 2026-12-02):** `/videos` e `/catalogo`. O catálogo tem espelho `/en/`, então o PR de implementação inclui o `i18n:sync` no notebook do Issei. |
-| D6 | Feed em inglês agora ou depois? | Depois (seção 7). |
+| D6 | Feed em inglês agora ou depois? | **Decidida (Issei, 2026-12-02):** junto. Sai também `/en/feed.xml` (seção 7, opção B). |
 
 ## 9. Plano depois das decisões
 
 1. SDD curto em `docs/specs/feed-rss/SDD-feed.md`, com as decisões registradas.
-2. PR de implementação: `scripts/gen-feed.mjs` + teste, chamada a partir de `gen-videos`
+2. PR de implementação: `scripts/gen-feed.mjs` (PT e EN) + teste, chamada a partir de `gen-videos`
    e `gen-catalogo`, `--check` no gate, plugin de autodescoberta, passo de Content-Type no
    deploy e script do CloudShell.
 3. Conferência depois do deploy: validar `/feed.xml` no validador do W3C, assinar num
