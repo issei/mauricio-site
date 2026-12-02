@@ -7,19 +7,23 @@ import { test, expect } from '@playwright/test';
  * Protege: RF-FD-20 (200 OK), RF-FD-21 (XML bem formado),
  * RF-FD-22 (atom:link self), RF-FD-24/25 (autodiscovery),
  * RF-FD-26 (links de subscrição em /videos e /catalogo).
+ *
+ * Nota: checagens de conteúdo XML usam `request` (APIRequestContext) em vez
+ * de `page.goto` porque o Chromium envolve o XML no seu viewer HTML próprio
+ * e `page.content()` retornaria o wrapper, não o XML cru.
  */
 
 test.describe('Feed RSS — /feed.xml', () => {
-  test('responde 200 com Content-Type XML', async ({ page }) => {
-    const res = await page.goto('/feed.xml');
-    expect(res?.status()).toBe(200);
-    const ct = res?.headers()['content-type'] ?? '';
+  test('responde 200 com Content-Type XML', async ({ request }) => {
+    const res = await request.get('/feed.xml');
+    expect(res.status()).toBe(200);
+    const ct = res.headers()['content-type'] ?? '';
     expect(ct).toMatch(/xml/);
   });
 
-  test('XML tem elementos obrigatórios do RSS 2.0', async ({ page }) => {
-    await page.goto('/feed.xml');
-    const body = await page.content();
+  test('XML tem elementos obrigatórios do RSS 2.0', async ({ request }) => {
+    const res = await request.get('/feed.xml');
+    const body = await res.text();
     expect(body).toContain('<rss version="2.0"');
     expect(body).toContain('<channel>');
     expect(body).toContain('<title>');
@@ -28,24 +32,24 @@ test.describe('Feed RSS — /feed.xml', () => {
     expect(body).toContain('atom:link');
   });
 
-  test('contém pelo menos um <item>', async ({ page }) => {
-    await page.goto('/feed.xml');
-    const body = await page.content();
+  test('contém pelo menos um <item>', async ({ request }) => {
+    const res = await request.get('/feed.xml');
+    const body = await res.text();
     expect(body).toContain('<item>');
   });
 });
 
 test.describe('Feed RSS — /en/feed.xml', () => {
-  test('responde 200 com Content-Type XML', async ({ page }) => {
-    const res = await page.goto('/en/feed.xml');
-    expect(res?.status()).toBe(200);
-    const ct = res?.headers()['content-type'] ?? '';
+  test('responde 200 com Content-Type XML', async ({ request }) => {
+    const res = await request.get('/en/feed.xml');
+    expect(res.status()).toBe(200);
+    const ct = res.headers()['content-type'] ?? '';
     expect(ct).toMatch(/xml/);
   });
 
-  test('XML tem elementos obrigatórios do RSS 2.0', async ({ page }) => {
-    await page.goto('/en/feed.xml');
-    const body = await page.content();
+  test('XML tem elementos obrigatórios do RSS 2.0', async ({ request }) => {
+    const res = await request.get('/en/feed.xml');
+    const body = await res.text();
     expect(body).toContain('<rss version="2.0"');
     expect(body).toContain('<channel>');
     expect(body).toContain('atom:link');
