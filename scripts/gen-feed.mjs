@@ -70,7 +70,10 @@ function extrairDatePublished(html) {
     let obj;
     try { obj = JSON.parse(bloco); } catch { continue; }
     if (Array.isArray(obj['@graph'])) {
-      const wp = obj['@graph'].find((n) => n['@type'] === 'WebPage');
+      const wp = obj['@graph'].find((n) => {
+        const t = n['@type'];
+        return t === 'WebPage' || (Array.isArray(t) && t.includes('WebPage'));
+      });
       if (wp?.datePublished) return String(wp.datePublished).slice(0, 10);
     }
     if (obj.datePublished) return String(obj.datePublished).slice(0, 10);
