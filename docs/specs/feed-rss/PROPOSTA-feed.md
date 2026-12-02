@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** em estudo. Nenhum código foi escrito. D1 e D2 decididas pelo Issei em 2026-12-02; D3 a D6 esperam o Issei.
+> **Status:** em estudo. Nenhum código foi escrito. D1, D2 e D3 decididas pelo Issei em 2026-12-02; D4 a D6 esperam o Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -20,7 +20,7 @@ arquivo sai**, e o quality gate confere se o arquivo está em dia.
 | Conteúdo | Fonte única que já existe | Gerador atual |
 | :--- | :--- | :--- |
 | Artigos de vídeo | `content/videos/<id>.md` com `status: publicado` (73 hoje) | `scripts/gen-videos.mjs` |
-| Páginas autorais (artigos, ensaios, cases, propostas) | nós de `specs/ecosystem.nav.yaml` (34 hoje) | `scripts/gen-catalogo.mjs` |
+| Páginas autorais (artigos, ensaios, cases, propostas) | nós dos pilares de `specs/ecosystem.nav.yaml` (31 hoje) | `scripts/gen-catalogo.mjs` |
 | Índice de busca (junta os dois acima) | as duas fontes acima | `scripts/gen-busca.mjs` |
 
 O `gen-busca.mjs` já lê as duas fontes e monta uma lista única de itens com título, URL,
@@ -166,7 +166,7 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | :--- | :--- | :--- |
 | D1 | O feed traz artigos de vídeo **e** páginas autorais do catálogo, ou só um dos dois? As narrativas da trajetória entram? | **Decidida (Issei, 2026-12-02):** artigos de vídeo publicados e páginas do catálogo; fichas de vídeo e trajetória fora. |
 | D2 | A data do artigo de vídeo no feed é a data em que o artigo foi ao ar no site (`revisado_em`) ou a data do vídeo no YouTube (`youtube.publicado_em`)? | **Decidida (Issei, 2026-12-02):** data em que o artigo foi ao ar no site (`revisado_em`). A data do vídeo aparece no texto do item. |
-| D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | Campo novo no YAML, preenchido uma vez a partir do JSON-LD. O YAML já é a fonte única do catálogo, e o teste pode exigir a data em todo nó. |
+| D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | **Decidida (Issei, 2026-12-02):** ler o `datePublished` do JSON-LD de cada página. Conferido em 2026-12-02: 29 dos 31 nós dos pilares têm a data; faltam `operacao-capital-cognitivo` e `boutique-empresarial-showcase`. O teste do gerador reprova nó sem data válida. |
 | D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | Sim (seções 4 e 5.3). |
 | D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | Só `/videos` no início: é página gerada e não tem espelho `/en/`. O catálogo tem espelho, então um link lá exige rodar o `i18n:sync` no notebook. |
 | D6 | Feed em inglês agora ou depois? | Depois (seção 7). |
@@ -186,6 +186,6 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | Risco | Efeito | Mitigação |
 | :--- | :--- | :--- |
 | Muitos artigos publicados no mesmo dia (46 em 2026-11-19) | O leitor recebe uma rajada de itens. | Aceitável: aconteceu uma vez, no lote de estreia. Quem assina recebe os 50 itens mais recentes na primeira leitura e, depois, só os novos. |
-| Data da página errada ou ausente | Item fora de ordem. | Teste exige `publicado_em` válido em todo nó que entra no feed. |
+| Data da página errada ou ausente | Item fora de ordem. | Teste exige `datePublished` válido no JSON-LD de todo nó que entra no feed. O PR de implementação acrescenta a data nas duas páginas que não a têm. |
 | Mudança de slug | Item repetido no leitor. | Slugs já são fixos; o teste pode avisar quando um `guid` some do feed. |
 | Página `noindex` anunciada | Conteúdo não revisado exposto. | Teste reprova `link` para página `noindex` ou rascunho. |
