@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** em estudo. Nenhum código foi escrito. D1, D2 e D3 decididas pelo Issei em 2026-12-02; D4 a D6 esperam o Issei.
+> **Status:** em estudo. Nenhum código foi escrito. D1 a D4 decididas pelo Issei em 2026-12-02; D5 e D6 esperam o Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -167,7 +167,7 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | D1 | O feed traz artigos de vídeo **e** páginas autorais do catálogo, ou só um dos dois? As narrativas da trajetória entram? | **Decidida (Issei, 2026-12-02):** artigos de vídeo publicados e páginas do catálogo; fichas de vídeo e trajetória fora. |
 | D2 | A data do artigo de vídeo no feed é a data em que o artigo foi ao ar no site (`revisado_em`) ou a data do vídeo no YouTube (`youtube.publicado_em`)? | **Decidida (Issei, 2026-12-02):** data em que o artigo foi ao ar no site (`revisado_em`). A data do vídeo aparece no texto do item. |
 | D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | **Decidida (Issei, 2026-12-02):** ler o `datePublished` do JSON-LD de cada página. Conferido em 2026-12-02: 29 dos 31 nós dos pilares têm a data; faltam `operacao-capital-cognitivo` e `boutique-empresarial-showcase`. O teste do gerador reprova nó sem data válida. |
-| D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | Sim (seções 4 e 5.3). |
+| D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | **Decidida (Issei, 2026-12-02):** RSS 2.0 em `/feed.xml`, com título, resumo e link (seções 4 e 5.3). |
 | D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | Só `/videos` no início: é página gerada e não tem espelho `/en/`. O catálogo tem espelho, então um link lá exige rodar o `i18n:sync` no notebook. |
 | D6 | Feed em inglês agora ou depois? | Depois (seção 7). |
 
