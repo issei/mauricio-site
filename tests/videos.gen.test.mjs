@@ -321,3 +321,25 @@ test('o repositório está em dia com content/', () => {
   const r = run({ check: true });
   assert.deepEqual([...r.divergentes, ...r.sobras], []);
 });
+
+// ── Vídeo com página própria no site (`pagina:`, Issei 02/12/2026) ─────────
+
+test('pagina: rota do site válida; não combina com status publicado', () => {
+  assert.deepEqual(erros([video({ pagina: '/frustracao-diante-da-ia' })]), []);
+  assert.match(erros([video({ pagina: 'https://outro.site/x' })]).join(), /rota do site/);
+  assert.match(erros([video({ pagina: '/Com Espaco' })]).join(), /rota do site/);
+  assert.match(validate({ videos: [artigo({ pagina: '/x' })], temas: TEMAS }).join(), /se excluem/);
+});
+
+test('pagina: sem ficha, fora do noindex, e o catálogo leva à página com selo Artigo', () => {
+  const v = video({ pagina: '/pagina-do-artigo', temas: ['ia'] });
+  const out = build({ videos: [v], temas: TEMAS });
+  assert.ok(!('src/videos/um-video.html' in out), 'não gera ficha');
+  assert.ok(!('public/videos/um-video.md' in out), 'não gera gêmeo .md da ficha');
+  assert.deepEqual(JSON.parse(Object.entries(out).find(([p]) => p.endsWith('sitemap-exclude.json'))[1]), []);
+  const indice = out['src/videos.html'];
+  assert.match(indice, /class="card-link" href="\/pagina-do-artigo"/);
+  assert.match(indice, /<span class="selo">Artigo<\/span>/);
+  assert.doesNotMatch(indice, /\/videos\/um-video/);
+  assert.match(out['src/temas/ia.html'], /href="\/pagina-do-artigo"/);
+});

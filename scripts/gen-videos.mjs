@@ -107,6 +107,8 @@ export function validate({ videos, temas }, { statusPermitidos = STATUS } = {}) 
     if (!v.youtube?.titulo) erros.push(`${onde}: youtube.titulo ausente`);
     if (!v.youtube?.publicado_em) erros.push(`${onde}: youtube.publicado_em ausente`);
     if (v.status === 'publicado') erros.push(...problemasDoArtigo(v).map((p) => `${onde}: ${p}`));
+    if (v.pagina !== undefined && !PAGINA.test(String(v.pagina))) erros.push(`${onde}: pagina "${v.pagina}" deve ser uma rota do site, como /frustracao-diante-da-ia`);
+    if (v.pagina !== undefined && v.status === 'publicado') erros.push(`${onde}: pagina e status publicado se excluem (o artigo já está na página indicada)`);
   }
   return erros;
 }
@@ -289,7 +291,14 @@ export function artigoHtml(body, id) {
   return { html: html.join('\n'), secoes, faq: faq.map((f) => ({ p: f.p, r: f.r.join(' ') })) };
 }
 
-const rotaVideo = (v) => `/videos/${v.slug}`;
+/**
+ * `pagina:` no frontmatter: o vídeo já tem uma página própria no site (por exemplo, a página de um
+ * artigo que traz o vídeo). Então não há ficha em /videos/<slug>: o catálogo, as prateleiras e a
+ * busca levam direto para essa página, e o cartão ganha o selo "Artigo" (Issei, 02/12/2026).
+ */
+const PAGINA = /^\/[a-z0-9-]+(\/[a-z0-9-]+)*$/;
+const rotaVideo = (v) => v.pagina ?? `/videos/${v.slug}`;
+const temArtigo = (v) => v.status === 'publicado' || !!v.pagina;
 const rotaTema = (t) => `/temas/${t}`;
 const recentes = (a, b) => isoDate(b.youtube.publicado_em).localeCompare(isoDate(a.youtube.publicado_em));
 const resumo = (texto, max = 155) => {
@@ -573,7 +582,7 @@ export function duracaoRelogio(iso) {
 export function cartao(v, temas) {
   const y = v.youtube;
   const dur = duracaoRelogio(y.duracao);
-  const artigo = v.status === 'publicado';
+  const artigo = temArtigo(v);
   return `<li data-temas="${esc((v.temas ?? []).join(' '))}" data-artigo="${artigo ? 1 : 0}" data-data="${isoDate(y.publicado_em)}" data-vistos="${Number(y.visualizacoes) || 0}"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180">${artigo ? '<span class="selo">Artigo</span>' : ''}${dur ? `<span class="dur"><span class="sr">Duração </span>${dur}</span>` : ''}</div>
 <div class="card-corpo"><h3><a class="card-link" href="${rotaVideo(v)}">${esc(y.titulo)}</a></h3></div>
@@ -774,7 +783,7 @@ export const LIMITE_PRATELEIRA = 12;
 export function escolheDestaque(vivos) {
   const ordenados = vivos.slice().sort(recentes);
   return ordenados.find((v) => v.destaque === true)
-    ?? ordenados.find((v) => v.status === 'publicado')
+    ?? ordenados.find(temArtigo)
     ?? ordenados[0];
 }
 
@@ -793,7 +802,7 @@ export function prateleirasDoIndice(vivos, temas, temasUsados) {
 
 function destaqueHtml(v, temas) {
   const y = v.youtube;
-  const artigo = v.status === 'publicado';
+  const artigo = temArtigo(v);
   const texto = (artigo && v.resumo) ? v.resumo : resumo(y.descricao, 220);
   const dur = duracaoPt(y.duracao);
   return `<section class="hero" aria-labelledby="h-destaque">
@@ -802,7 +811,7 @@ function destaqueHtml(v, temas) {
 <h2 id="h-destaque">${esc(y.titulo)}</h2>
 ${texto ? `<p class="resumo">${esc(texto)}</p>` : ''}
 <p class="meta">${dataPt(y.publicado_em)}${dur ? ` · ${dur}` : ''}${v.temas?.length ? ` · ${v.temas.map((t) => esc(temas[t].nome)).join(', ')}` : ''}</p>
-<div class="botoes"><a class="botao botao-primario" href="${rotaVideo(v)}">Assistir</a>${artigo ? `<a class="botao" href="${rotaVideo(v)}#artigo">Ler o artigo</a>` : ''}</div></div>
+<div class="botoes"><a class="botao botao-primario" href="${v.pagina ? `${v.pagina}#assistir` : rotaVideo(v)}">Assistir</a>${artigo ? `<a class="botao" href="${rotaVideo(v)}#artigo">Ler o artigo</a>` : ''}</div></div>
 </section>`;
 }
 
@@ -815,18 +824,18 @@ export function renderIndice(lista, temas, temasUsados) {
   };
   const destaque = escolheDestaque(lista);
   const prateleiras = prateleirasDoIndice(lista, temas, temasUsados);
-  const temArtigo = lista.some((v) => v.status === 'publicado');
+  const algumArtigo = lista.some(temArtigo);
   const salto = prateleiras.length
     ? `<nav class="salto" aria-label="Ir para uma prateleira"><ul class="chips">${prateleiras.map((p) => `<li><a href="#${p.id}">${esc(p.titulo)}</a></li>`).join('')}<li><a href="#todos">Todos os vídeos</a></li></ul></nav>`
     : '';
   const filtro = `<div id="filtro" class="filtro" hidden>
 <label for="filtro-tema">Filtrar por assunto</label>
 <select id="filtro-tema"><option value="">Todos os assuntos</option>${temasUsados.map((t) => `<option value="${t}">${esc(temas[t].nome)}</option>`).join('')}</select>
-${temArtigo ? '<label><input type="checkbox" id="filtro-artigo"> Só com artigo</label>' : '<input type="checkbox" id="filtro-artigo" hidden>'}
+${algumArtigo ? '<label><input type="checkbox" id="filtro-artigo"> Só com artigo</label>' : '<input type="checkbox" id="filtro-artigo" hidden>'}
 <label for="filtro-ordem">Ordem</label>
 <select id="filtro-ordem"><option value="recentes">Mais recentes</option><option value="vistos">Mais vistos</option></select>
 <span id="filtro-status" role="status" aria-live="polite"></span></div>`;
-  const nArtigos = lista.filter((v) => v.status === 'publicado').length;
+  const nArtigos = lista.filter(temArtigo).length;
   const contagem = nArtigos === lista.length
     ? `${nArtigos === 1 ? 'O vídeo tem' : `Os ${nArtigos} vídeos têm`} artigo.`
     : `${nArtigos} de ${lista.length} vídeos já ${nArtigos === 1 ? 'tem' : 'têm'} artigo. Os outros têm, por enquanto, a descrição e a transcrição.`;
@@ -865,6 +874,7 @@ export function build(content, opcoes = {}) {
   const vivos = content.videos.filter((v) => v.status !== 'removido').sort(recentes);
   const out = {};
   for (const v of vivos) {
+    if (v.pagina) continue; // a página indicada substitui a ficha
     const primeiro = v.temas?.[0];
     const relacionados = primeiro
       ? vivos.filter((o) => o.id !== v.id && o.temas?.includes(primeiro)).slice(0, LIMITE_PRATELEIRA)
@@ -885,7 +895,7 @@ export function build(content, opcoes = {}) {
     out['src/videos.html'] = html;
     out['public/videos.md'] = md;
   }
-  const noindex = vivos.filter((v) => v.status !== 'publicado').map(rotaVideo).sort();
+  const noindex = vivos.filter((v) => v.status !== 'publicado' && !v.pagina).map(rotaVideo).sort();
   out[EXCLUDE_JSON] = `${JSON.stringify(noindex, null, 2)}\n`;
   return out;
 }

@@ -571,7 +571,7 @@ export const PAGES = [
         '**Fluência sem competência** — a mesma fluência que torna a ferramenta eficiente no curto prazo pode, sob determinadas condições, desestimular o engajamento deliberado que sustenta a aprendizagem.',
         '**Hipótese aberta** — a ponte com as relações interpessoais é explicitamente especulativa e ainda não foi testada empiricamente.',
       ],
-      foot: 'Há um [vídeo sobre este artigo](/videos/o-que-a-frustracao-com-a-ia-revela-sobre-nos-o-espelho-da) no canal e uma versão em áudio nesta página.',
+      foot: 'O [vídeo sobre este artigo](#assistir) e uma versão em áudio estão nesta página.',
     },
     faq: [
       { q: 'O que a frustração diante da IA revela?', a: 'Segundo o artigo, a frustração na interação conversacional com IA não é exclusivamente consequência de limitações tecnológicas, nem evidência isolada de inadequação do usuário. É uma experiência situada, produzida pela combinação entre características do sistema, expectativas, contexto e repertório humano. Ela torna visíveis expectativas implícitas, lacunas na formulação do próprio pensamento e estratégias de regulação emocional.' },
