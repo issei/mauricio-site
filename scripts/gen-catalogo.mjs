@@ -13,8 +13,8 @@
  * Uso: node scripts/gen-catalogo.mjs [--check]
  *   --check  não grava; sai ≠ 0 se algum arquivo divergir da fonte.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
@@ -22,6 +22,7 @@ import {
 } from './catalogo/dados.mjs';
 import { PAGES } from './seo/pages.mjs';
 import { buildMd } from './seo/lib.mjs';
+import { build as buildFeed } from './gen-feed.mjs';
 
 const START = '<!-- CATALOGO:START -->';
 const END = '<!-- CATALOGO:END -->';
@@ -157,7 +158,9 @@ export function renderCatalogo({ eco, temas }) {
       entradaCartao(ent.videos),
     ],
   }));
+  // RF-FD-26: link de subscrição do feed RSS.
   L.push('');
+  L.push(`${I(16)}<p class="text-center text-sm text-gray-400 mt-8"><a href="/feed.xml" class="${LINK}">Assinar o feed RSS</a></p>`);
   L.push(`${I(12)}</div>`);
   return `\n${L.join('\n')}\n${I(12)}`;
 }
@@ -206,6 +209,16 @@ function main() {
   }
   for (const [f, , depois] of divergentes) writeFileSync(f, depois, 'utf8');
   console.log(`✓ [catalogo] ${divergentes.length} arquivo(s) atualizado(s)`);
+
+  // RF-FD-22: regenera o feed após atualizar o catálogo.
+  const feedSaida = buildFeed();
+  for (const [rel, texto] of Object.entries(feedSaida)) {
+    const p = join(ROOT, rel);
+    if (!existsSync(p) || readFileSync(p, 'utf8') !== texto) {
+      mkdirSync(dirname(p), { recursive: true });
+      writeFileSync(p, texto, 'utf8');
+    }
+  }
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) main();

@@ -105,9 +105,52 @@ jobs:
           [ "$STATUS" != "UNASSOCIATED" ] \
             || echo "::warning::$FN publicada, mas não associada a nenhuma distribution — o site não a executa."
 
+      - name: Fix Content-Type dos feeds RSS
+        # aws s3 sync deduz o Content-Type pela extensão; .xml pode cair em
+        # application/xml, mas leitores de feed exigem application/rss+xml.
+        # SDD-feed.md §7.2 (RF-FD-30).
+        run: |
+          for f in feed.xml en/feed.xml; do
+            aws s3 cp "dist/$f" "s3://${{ secrets.S3_BUCKET_NAME }}/$f" \
+              --content-type "application/rss+xml; charset=utf-8" --metadata-directive REPLACE
+          done
+
+      - name: Baixar feeds antes da invalidação (snapshot para avisos)
+        # Captura as versões em cache ANTES de invalidar, para comparar com as
+        # novas e identificar itens realmente novos (RF-FD-30).
+        run: |
+          curl -sf https://mauricio.issei.com.br/feed.xml \
+            -o scripts/videos/feed-antes.xml || true
+          curl -sf https://mauricio.issei.com.br/en/feed.xml \
+            -o scripts/videos/feed-antes-en.xml || true
+
       - name: Invalidate CloudFront Cache
         # Limpa o cache para que as alterações reflitam imediatamente no domínio
+        id: invalidation
         run: |
-          aws cloudfront create-invalidation \
+          INV_ID=$(aws cloudfront create-invalidation \
             --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
-            --paths "/*"
+            --paths "/*" --query Invalidation.Id --output text)
+          echo "invalidation_id=$INV_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Aguardar invalidação do CloudFront
+        # Espera a invalidação terminar antes de avisar WebSub e IndexNow:
+        # sem essa espera, os serviços podem buscar a versão antiga em cache
+        # (SDD-feed.md §7, RF-FD-33).
+        run: |
+          aws cloudfront wait invalidation-completed \
+            --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
+            --id ${{ steps.invalidation.outputs.invalidation_id }}
+
+      - name: Avisar WebSub e IndexNow
+        # RF-FD-31/33: notifica hub e IndexNow com os itens novos dos dois feeds.
+        # RF-FD-34: falhas viram ::warning:: e não reprovam o deploy.
+        # RF-FD-35: a chave do IndexNow não aparece no log além do nome do arquivo.
+        run: |
+          node scripts/feed-avisos.mjs \
+            --antes    scripts/videos/feed-antes.xml \
+            --depois   public/feed.xml \
+            --antes-en scripts/videos/feed-antes-en.xml \
+            --depois-en public/en/feed.xml \
+            --chave-arquivo "public/$(ls public/[0-9a-f]*.txt 2>/dev/null | head -1 | xargs basename)" \
+            --host mauricio.issei.com.br

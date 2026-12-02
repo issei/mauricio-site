@@ -17,6 +17,8 @@ Disallow: *.ai
 
 # Indicação do Mapa do Site (Essencial para indexação rápida)
 Sitemap: https://mauricio.issei.com.br/sitemap.xml
+Sitemap: https://mauricio.issei.com.br/feed.xml
+Sitemap: https://mauricio.issei.com.br/en/feed.xml
 Agentmap: https://mauricio.issei.com.br/.well-known/ai-catalog.json
 
 # Recursos machine-readable para agentes de IA (llms.txt standard + RFC 8288)

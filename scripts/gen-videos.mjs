@@ -34,6 +34,7 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { aplicar as aplicarCabecalho } from './gen-cabecalho.mjs';
 import { loadEcossistema, NATUREZAS } from './catalogo/dados.mjs';
+import { build as buildFeed } from './gen-feed.mjs';
 
 const { eco: ECO } = loadEcossistema();
 
@@ -843,7 +844,7 @@ ${algumArtigo ? '<label><input type="checkbox" id="filtro-artigo"> Só com artig
   const corpo = `<p class="kicker">Vídeos</p>
 <h1>Assista, leia e confira as fontes</h1>
 <p>Cada vídeo do canal ganha um artigo curto, com o minuto de cada ideia e links para as fontes e o conteúdo original.</p>
-<p class="meta">${contagem}</p>
+<p class="meta">${contagem} <a href="/feed.xml">Assinar o feed RSS</a></p>
 ${destaque ? destaqueHtml(destaque, temas) : ''}
 ${salto}
 ${prateleiras.map((p) => prateleira({ ...p, temas })).join('\n')}
@@ -929,6 +930,19 @@ export function run({ contentDir = join(ROOT, 'content'), outRoot = ROOT, check 
     writeFileSync(join(outRoot, p), gerados[p]);
   }
   for (const p of sobras) rmSync(join(outRoot, p));
+
+  // RF-FD-22: regenera o feed após atualizar os vídeos.
+  if (outRoot === ROOT) {
+    const feedSaida = buildFeed({ root: outRoot });
+    for (const [rel, texto] of Object.entries(feedSaida)) {
+      const p = join(outRoot, rel);
+      if (!existsSync(p) || readFileSync(p, 'utf8') !== texto) {
+        mkdirSync(dirname(join(outRoot, rel)), { recursive: true });
+        writeFileSync(p, texto, 'utf8');
+      }
+    }
+  }
+
   return { divergentes, sobras, avisos: pendencias, total: Object.keys(gerados).length };
 }
 
