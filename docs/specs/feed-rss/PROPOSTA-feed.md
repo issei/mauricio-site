@@ -1,6 +1,6 @@
 # Proposta — feed RSS do site
 
-> **Status:** em estudo. Nenhum código foi escrito. D1 a D4 decididas pelo Issei em 2026-12-02; D5 e D6 esperam o Issei.
+> **Status:** em estudo. Nenhum código foi escrito. D1 a D5 decididas pelo Issei em 2026-12-02; D6 espera o Issei.
 > **Data:** 2026-12-02 · **Pedido de:** Issei · **Escopo:** repositório `issei/mauricio-site`.
 
 ## 1. Problema
@@ -130,7 +130,7 @@ O fluxo dos artigos de vídeo e das páginas não muda:
   A injeção acontece no build, por um plugin do Vite, igual ao plugin `hreflang-pt`.
   Assim nenhum `src/*.html` muda, e os espelhos `/en/` não ficam velhos (editar a fonte
   PT exigiria rodar o `i18n:sync` no notebook do Issei para todas as páginas).
-- **Link visível.** A decidir (D5).
+- **Link visível.** Em `/videos` e `/catalogo` (D5). O link no catálogo entra pelo `gen-catalogo.mjs`.
 - **Google Search Console.** O Search Console aceita feed RSS como sitemap. Enviar
   `/feed.xml` lá ajuda o Google a ver páginas novas mais cedo. É um passo manual, de uma vez.
 
@@ -168,7 +168,7 @@ Uma pergunta de cada vez. A recomendação está marcada.
 | D2 | A data do artigo de vídeo no feed é a data em que o artigo foi ao ar no site (`revisado_em`) ou a data do vídeo no YouTube (`youtube.publicado_em`)? | **Decidida (Issei, 2026-12-02):** data em que o artigo foi ao ar no site (`revisado_em`). A data do vídeo aparece no texto do item. |
 | D3 | A data da página autoral vem de um campo novo `publicado_em` no `ecosystem.nav.yaml` ou do `datePublished` que já está no JSON-LD de cada página? | **Decidida (Issei, 2026-12-02):** ler o `datePublished` do JSON-LD de cada página. Conferido em 2026-12-02: 29 dos 31 nós dos pilares têm a data; faltam `operacao-capital-cognitivo` e `boutique-empresarial-showcase`. O teste do gerador reprova nó sem data válida. |
 | D4 | Formato e conteúdo: RSS 2.0 com resumo e link? | **Decidida (Issei, 2026-12-02):** RSS 2.0 em `/feed.xml`, com título, resumo e link (seções 4 e 5.3). |
-| D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | Só `/videos` no início: é página gerada e não tem espelho `/en/`. O catálogo tem espelho, então um link lá exige rodar o `i18n:sync` no notebook. |
+| D5 | Onde aparece o link visível para o feed: cabeçalho comum, catálogo, `/videos`, ou nenhum? | **Decidida (Issei, 2026-12-02):** `/videos` e `/catalogo`. O catálogo tem espelho `/en/`, então o PR de implementação inclui o `i18n:sync` no notebook do Issei. |
 | D6 | Feed em inglês agora ou depois? | Depois (seção 7). |
 
 ## 9. Plano depois das decisões
