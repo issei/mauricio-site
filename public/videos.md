@@ -2,11 +2,11 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-74 de 188 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+75 de 188 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
-- [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
+- [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
 
 ## Engenharia agêntica
 

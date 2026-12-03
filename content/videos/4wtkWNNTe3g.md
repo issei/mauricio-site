@@ -1,7 +1,7 @@
 ---
 id: 4wtkWNNTe3g
 slug: conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo
-status: rascunho
+status: publicado
 temas:
   - especificacao-e-desenvolvimento
   - ferramentas-de-ia
@@ -10,19 +10,21 @@ fontes:
   - url: https://likec4.dev/
     titulo: "LikeC4 | Architecture as Code"
     sustenta: "Documentação oficial. Sustenta a definição de arquitetura como código no LikeC4, a integração por plugin do Vite, React e Web Components, o servidor MCP e a licença MIT."
-    verificada: false
+    verificada: true
   - url: https://github.com/likec4/likec4
     titulo: "likec4/likec4: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code"
     sustenta: "Repositório oficial. Sustenta o LikeC4 como linguagem de modelagem inspirada no C4 Model e no Structurizr DSL, a licença MIT, o comando npx likec4 start e a extensão do VS Code."
-    verificada: false
+    verificada: true
   - url: https://www.npmjs.com/package/likec4
     titulo: likec4
     sustenta: "Pacote npm (versão 1.61.1). Sustenta os comandos likec4 start, likec4 build, likec4 validate (com --max-warnings), likec4 gen react e likec4 gen webcomponent, o subcaminho likec4/react, a API LikeC4.fromWorkspace e a exigência de Node.js 20 ou superior."
-    verificada: false
+    verificada: true
   - url: https://www.npmjs.com/package/@likec4/mcp
     titulo: "@likec4/mcp"
     sustenta: "Pacote npm do servidor MCP. Sustenta a configuração por npx -y @likec4/mcp e a lista de ferramentas, que só leem e consultam o modelo (search-element, removal-impact, preview-view e outras)."
-    verificada: false
+    verificada: true
+revisado_por: Maurício Yokoyama Issei
+revisado_em: 2026-12-03
 youtube:
   titulo: Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)
   publicado_em: 2026-12-03
