@@ -3,6 +3,8 @@
 Vídeo de Maurício Yokoyama Issei, publicado em 3 de dezembro de 2026 (5 min 12 s).
 Assistir: https://www.youtube.com/watch?v=4wtkWNNTe3g
 
+Assuntos: [Especificação e desenvolvimento](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento), [Ferramentas de IA](https://mauricio.issei.com.br/temas/ferramentas-de-ia)
+
 ## Sobre o vídeo
 
 Cansado de atualizar diagramas no Miro ou Draw.io que ficam obsoletos no dia seguinte? Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)! 🚀
