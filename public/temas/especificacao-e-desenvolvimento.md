@@ -13,6 +13,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 
 ## Vídeos
 
+- [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
 - [Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion](https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso) — 19 de outubro de 2026
 - [Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?](https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de) — 17 de outubro de 2026
 - [A Intenção do Negócio: Especificação Conversacional Estruturada com IA](https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional) — 12 de outubro de 2026

@@ -5,9 +5,18 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</title>
+      <link>https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o LikeC4 e a arquitetura como código: a arquitetura descrita em texto, num modelo único versionado no Git, com visões geradas por predicados. Mostra a DSL em três blocos (specification, model e views), as vantagens para o time (revisão em pull request, diagramas interativos, validação na CI e servidor MCP para agentes de IA) e os comandos para começar. Vídeo publicado no YouTube em 3 de dezembro de 2026.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Ferramentas de IA</category>
+    </item>
     <item>
       <title>O que a frustração diante da IA revela sobre nós?</title>
       <link>https://mauricio.issei.com.br/frustracao-diante-da-ia</link>
@@ -439,14 +448,6 @@
       <description>O vídeo mostra como a IA muda o desenvolvimento guiado por especificação (SDD): a especificação deixa de ser um contrato rígido e vira um diálogo vivo. Apresenta três níveis de especificação, o ciclo de colaboração com a IA, o uso em código legado e as novas habilidades de quem desenvolve. Vídeo publicado no YouTube em 3 de dezembro de 2025.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Taxonomia de Bloom  Como Dominar Qualquer Assunto</title>
-      <link>https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a Taxonomia de Bloom com o exemplo de aprender a fazer pão artesanal. Sobe pelos seis níveis, de lembrar a criar, e mostra que só decorar e seguir receitas não é domínio real. Vídeo publicado no YouTube em 3 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
     </item>
   </channel>
 </rss>
