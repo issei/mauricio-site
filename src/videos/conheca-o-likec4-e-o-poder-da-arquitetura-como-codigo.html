@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- GERADO por scripts/gen-videos.mjs a partir de content/ — não edite à mão. -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code) | Maurício Yokoyama Issei</title>
+<meta name="description" content="Cansado de atualizar diagramas no Miro ou Draw.io que ficam obsoletos no dia seguinte? Conheça o LikeC4 e o poder da Arquitetura como Código…">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)">
+<meta property="og:description" content="Cansado de atualizar diagramas no Miro ou Draw.io que ficam obsoletos no dia seguinte? Conheça o LikeC4 e o poder da Arquitetura como Código…">
+<meta property="og:url" content="https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" data-async-css media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<style>:root{--bg:#0d1117;--bg-2:#161b22;--border:#30363d;--text:#c9d1d9;--muted:#8b949e;--accent:#58a6ff;--accent-purple:#8a2be2;--brand:#007bff}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}a:hover{color:#79b8ff}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:99;background:var(--bg-2);padding:8px 12px;border-radius:8px}
+.wrap{max-width:880px;margin:0 auto;padding:14px 24px}
+.wrap-larga{max-width:1080px}
+.wrap-total{max-width:none;padding-left:clamp(16px,3vw,56px);padding-right:clamp(16px,3vw,56px)}
+.crumb{font-size:.9rem;color:var(--muted)}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.25;color:#fff;margin:.6em 0 .3em}
+h2{font-size:1.3rem;color:#fff;margin:2em 0 .6em}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 1.4em}
+.chips{list-style:none;padding:0;margin:0 0 1.6em;display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-block;padding:4px 12px;border:1px solid var(--border);border-radius:999px;text-decoration:none;font-size:.9rem}
+.chips a:hover{border-color:var(--accent);box-shadow:0 0 12px rgba(0,123,255,.35)}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-play{position:absolute;inset:auto 0 0 0;margin:auto;top:0;width:max-content;height:max-content;padding:14px 24px;border:0;border-radius:999px;font:600 1rem 'Inter',sans-serif;color:#fff;background:linear-gradient(90deg,#007bff,#8a2be2);cursor:pointer;box-shadow:0 0 24px rgba(138,43,226,.45)}
+.yt-play:hover{transform:translateY(-2px)}
+.yt-link{margin:.6em 0 0;font-size:.95rem}
+.box{background:var(--bg-2);border:1px solid var(--border);border-radius:12px;padding:4px 20px}
+details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
+.aviso{color:var(--muted);font-size:.9rem;margin:.2em 0 1em}
+.ts{font-variant-numeric:tabular-nums;color:var(--muted);margin-right:.6em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lista{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;height:100%;background:var(--bg-2);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-within{transform:translateY(-2px);box-shadow:0 0 18px rgba(0,123,255,.25)}
+.card-thumb{position:relative;aspect-ratio:16/9;background:#000}
+.card-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.dur{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:6px;background:#0d1117;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
+.card-corpo{padding:10px 12px 14px}
+.card h3{font-size:1rem;line-height:1.35;margin:0 0 4px}.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.card-link::after{content:"";position:absolute;inset:0}
+.card-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.selo{position:absolute;left:8px;top:8px;padding:1px 9px;border:1px solid var(--accent);border-radius:999px;background:#0d1117;color:var(--accent);font-size:.78rem;font-weight:600}
+.filtro{margin:0 0 1.2em;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.filtro select{font:inherit;color:var(--text);background:var(--bg-2);border:1px solid var(--border);border-radius:8px;padding:6px 10px}
+.filtro label{font-size:.95rem}
+.hero{max-width:1200px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;margin:0 0 1.6em;padding:16px;background:var(--bg-2);border:1px solid var(--border);border-radius:16px}
+.hero-img{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.hero-img img{display:block;width:100%;height:100%;object-fit:cover}
+.kicker{margin:0;color:var(--accent);font-size:.85rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.hero h2{margin:.2em 0 .4em;font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.25}
+.hero .resumo{font-size:1rem;margin:0 0 1em}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin:1em 0 0}
+.botao{display:inline-block;padding:10px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--border);color:#fff}
+.botao-primario{border-color:transparent;background:linear-gradient(90deg,#007bff,#8a2be2)}
+.botao:hover{box-shadow:0 0 18px rgba(138,43,226,.45);color:#fff}
+.botao:focus-visible,.trilho-botao:focus-visible,.chips a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.prateleira{margin:0 0 1.8em}
+.prateleira-cab{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.prateleira-cab h2{margin:1em 0 .5em;flex:1 1 auto}
+.prateleira-cab .todos{font-size:.92rem;margin-right:4px}
+.trilho-wrap{position:relative}
+.trilho-botoes{display:none;position:absolute;left:0;right:0;top:3.2rem;justify-content:space-between;padding:0 8px;pointer-events:none;z-index:2}
+.js .trilho-botoes{display:flex}
+.trilho-botao{pointer-events:auto;min-width:44px;min-height:44px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(13,17,23,.88);color:#fff;font:inherit;font-size:1.4rem;line-height:1;cursor:pointer;opacity:0;transition:opacity .15s,box-shadow .15s}
+.prateleira:hover .trilho-botao:not(:disabled),.prateleira:focus-within .trilho-botao:not(:disabled){opacity:1}
+.trilho-botao:hover:not(:disabled){border-color:var(--accent);box-shadow:0 0 14px rgba(0,123,255,.45)}
+.trilho-botao:disabled{opacity:0;pointer-events:none}
+@media (hover:none){.trilho-botao:not(:disabled){opacity:1}}
+.trilho{list-style:none;margin:0;padding:6px 2px 10px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho>li{flex:0 0 clamp(220px,18vw,300px);scroll-snap-align:start}
+.trilho:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.foot{border-top:1px solid var(--border);margin-top:4em}.foot .wrap{font-size:.9rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:16px}
+.resumo{font-size:1.1rem;color:#e6edf3;margin:0 0 1.4em}
+.artigo h2{scroll-margin-top:80px}.artigo h3{font-size:1.08rem;color:#fff;margin:1.6em 0 .4em;scroll-margin-top:80px}
+.artigo code{background:var(--bg-2);border:1px solid var(--border);border-radius:4px;padding:0 4px;font-size:.92em}
+.ancora{font-variant-numeric:tabular-nums;font-size:.85em;white-space:nowrap;padding:0 4px;border:1px solid var(--border);border-radius:6px;text-decoration:none}
+.ancora:hover{border-color:var(--accent)}
+.indice{margin:0 0 1.6em}.indice ol{margin:.3em 0 0;padding-left:1.4em}
+.fontes li{margin:0 0 .8em}.fontes .sustenta{display:block;color:var(--muted);font-size:.92rem}
+.revisao{color:var(--muted);font-size:.9rem;margin:1.6em 0 0}
+@media (max-width:760px){.hero{grid-template-columns:1fr}}
+@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.yt-play:hover,.card:hover,.card:focus-within{transform:none}}</style>
+<!-- SITE-HEADER-CSS:START -->
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<!-- SITE-HEADER-CSS:END -->
+<!-- consent-default-inline: Consent Mode v2 com tudo negado ANTES do gtag.js.
+     Repete o mapeamento de cookie-consent.js (CONSENT_VERSION 2.0) para reaplicar a escolha já gravada. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+window.__consentDefault = true;
+try {
+  var cc = JSON.parse(localStorage.getItem('consent_v') || 'null');
+  if (cc && cc.v === '2.0' && cc.categories) {
+    var mk = cc.categories.marketing ? 'granted' : 'denied';
+    gtag('consent', 'update', { ad_storage: mk, ad_user_data: mk, ad_personalization: cc.categories.personalization ? 'granted' : 'denied', analytics_storage: cc.categories.analytics ? 'granted' : 'denied' });
+  }
+} catch (e) { }
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GEKLHZYVYX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)","description":"Cansado de atualizar diagramas no Miro ou Draw.io que ficam obsoletos no dia seguinte? Conheça o LikeC4 e o poder da Arquitetura como Código…","thumbnailUrl":"https://i.ytimg.com/vi/4wtkWNNTe3g/maxresdefault.jpg","uploadDate":"2026-12-03","duration":"PT5M12S","embedUrl":"https://www.youtube-nocookie.com/embed/4wtkWNNTe3g","url":"https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo","inLanguage":"pt-BR","author":{"@type":"Person","name":"Maurício Yokoyama Issei","url":"https://mauricio.issei.com.br"},"transcript":"Bora direto ao ponto. Bem-vindos a esse Expliner rápido, onde a gente vai unificar de uma vez por todas o seu código com a sua arquitetura de software. Prepare-se porque isso muda totalmente o jogo. O pesadelo dos diagramas. Sabe quando você perde horas arrastando caixinha e tentando alinhar as setinhas no Miro ou no dryo só para deixar tudo esteticamente aceitável? A verdade brutal é a seguinte. Esses diagramas estáticos viram lixo e ficam completamente obsoletos no exato segundo em que são publicados em produção. O seu código evolui, mas o diagrama acaba virando só uma mentira muito bem desenhada. Mas e se a arquitetura nascesse direto do código fonte e vivesse lá dentro do Git com o resto do projeto? É exatamente aqui que entra a arquitetura como código. E hoje o nosso foco é apresentar a solução definitiva para acabar com esse abismo, o Like C4. Conheça o Like C4. Basicamente, o Like C4 joga fora aquele processo de desenho manual e troca tudo por uma linguagem baseada 100% em texto. O fluxo de trabalho é ridículo de simples. Primeiro, você escreve o modelo em código. Segundo, você vê a renderização gráfica gerada na mesma hora. E terceiro, você compartilha essa documentação interativa com o resto da equipe. O grande pulo do gato aqui é que ao invés de usar ferramentas tradicionais cheias de telas, você define um único modelo central. Tudo vive em arquivos unificados com extensão ponto C4 ou ponto like C4. É uma sintaxe super limpa, bem expressiva e que qualquer pessoa que programa consegue ler de cara. Dando uma olhada nessa sintaxe, tudo começa pelo bloco de especificação. É aqui que a gente define o vocabulário da nossa arquitetura. Você simplesmente declara que existem atores, sistemas, componentes. É literalmente o dicionário da base do seu projeto. Logo depois vem o bloco do modelo. Aqui os elementos ganham vida. Você cria a hierarquia e conecta as partes do sistema. Imagina só digitar UI setinha back end em uma linha e bum, a relação tá criada direto no mapa rápido e zero fricção. Por fim, a gente tem as visões, as views, elas não passam de projeções visuais que filtram aquele nosso modelo principal usando predicados. Isso quer dizer que se você mudar o nome de um microsserviço lá no código, todos os diagramas que usam esse serviço vão atualizar sozinhos de uma vez. Fim daquela inconsistência chata. Parte três, as grandes vantagens. Mas por que adotar o like se for no dia a dia? Cara, os benefícios operacionais são absurdos. Para começar, você passa a ter um versionamento real no Git. Suas mudanças arquiteturais sofrem code review através de pool requests. E tem mais, os diagramas deixam de ser imagens mortas e viram mapas interativos que você pode embutir tranquilamente usando React ou web components. Agora, o recurso mais matador de todos, com certeza, é a detecção de desvios. A validação contínua na sua esteira de CD elimina de vez aquele distanciamento entre o código real e o que tá desenhado. Se alguém tentar introduzir uma dependência que não tá mapeada no modelo, o pipeline quebra na hora antes de ir pra produção. É a única fonte de verdade sendo imposta na marra. E claro que não podia faltar o suporte nativo à inteligência artificial. O likes for suporta o moral context protocol, o famoso MCP. Isso permite que agentes como o Claud e o Curser consultem a sua arquitetura direto da fonte. Eles entendem como o sistema funciona e escrevem códigos sem ficar alucinando com dependências que nem existem. Como usar na prática colocando a mão na massa, a experiência de desenvolvimento é fluída demais. É só você instalar a extensão oficial no VS Code e pronto, você já ganha um preview visual totalmente interativo, rodando ali em tempo real, lado a lado, com seu código. Aí você abre o terminal e digita o comando mágico. NPX like C4 Start. Isso sobe em um servidor local com hot reload. Você altera um texto no código e na mesma fração de segundo o diagrama no navegador pisca e já aparece atualizado. Precisa compartilhar o projeto inteiro com a empresa? Fácil. O comando for Build pega toda a sua arquitetura e exporta de forma silenciosa para um site estático maravilhoso e navegável, prontinho para você hospedar em qualquer plataforma. E para fechar o combo de automação com IA, rodando um simples comando de adicionar skills, você ensina as validações e a sintaxe pro seu assistente de programação instantaneamente, integrando ele ao seu fluxo. Código e arquitetura unificados. Para amarrar toda essa imersão, a proposta de valor no fim do dia é clara como água. O like C4 faz com que a sua base de código e os seus diagramas sejam exatamente a mesma entidade. O que você escreve é o que você vê e é exatamente o que tá rodando em produção. Sem surpresas. Chega de perder tempo com caixas desalinhadas e lendo documentação morta, né? Compartilhe esse explainer com a sua liderança técnica e com o pessoal do seu time para colocar todo mundo na mesma página. E eu deixo a seguinte reflexão. Se a nossa infraestrutura já virou código faz anos, por que diabos a arquitetura do nosso software ainda é mantida como um mero desenhozinho obsoleto? Pensa nisso. Um abraço e até a próxima."}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<!-- SITE-HEADER:START -->
+<header class="sh" translate="no"><div class="sh-in">
+<a class="sh-marca" href="/">Maurício Yokoyama Issei</a>
+<a class="sh-busca" href="/busca">Buscar</a>
+<button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>
+<nav class="sh-nav" aria-label="Navegação do site"><ul id="sh-lista" class="sh-lista"><li><a href="/">Início</a></li><li><a href="/curriculo.html">Carreira</a></li><li><a href="/catalogo.html">Conteúdos</a></li><li><a href="/videos.html" aria-current="true">Vídeos</a></li></ul></nav>
+</div></header>
+<script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
+<!-- SITE-HEADER:END -->
+<main id="conteudo" class="wrap">
+<p class="crumb"><a href="/videos">Vídeos</a></p>
+<h1>Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</h1>
+<p class="meta">Publicado em <time datetime="2026-12-03">3 de dezembro de 2026</time> · 5 min 12 s</p>
+
+<div class="yt" data-id="4wtkWNNTe3g" data-title="Vídeo: Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)">
+<img src="https://i.ytimg.com/vi/4wtkWNNTe3g/maxresdefault.jpg" alt="" width="1280" height="720">
+<button type="button" class="yt-play" hidden aria-label="Assistir aqui: Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)">▶ Assistir aqui</button>
+</div>
+<p class="yt-link"><a href="https://www.youtube.com/watch?v=4wtkWNNTe3g" rel="noopener">Abrir no YouTube</a></p>
+<section aria-labelledby="h-descricao"><h2 id="h-descricao">Sobre o vídeo</h2>
+<p>Cansado de atualizar diagramas no Miro ou Draw.io que ficam obsoletos no dia seguinte? Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)! 🚀</p>
+<p>Neste vídeo rápido e direto ao ponto de 5 minutos, você vai entender como transformar a documentação da sua arquitetura de software em código versionável no Git, com diagramas interativos, validação em CI/CD e suporte nativo a ferramentas de IA e servidores MCP.</p>
+<p>---</p>
+<p>📌 O que você vai ver neste vídeo:<br>• O fim dos diagramas mortos e o conceito de Arquitetura como Código<br>• Como funciona a DSL do LikeC4 (Specification, Model e Views)<br>• Por que um modelo único e unificado elimina inconsistências<br>• Integração com IA: Model Context Protocol (MCP) e Agent Skills<br>• Demonstração prática no VS Code com Live Preview e CLI</p>
+<p>---</p>
+<p>⏱️ Capítulos / Timestamps:<br>0:00 - O pesadelo dos diagramas estáticos desatualizados<br>0:45 - O que é o LikeC4 e como funciona a DSL<br>2:00 - As 4 grandes vantagens: Git, CI/CD, Embed e IA<br>3:15 - Na prática: VS Code, Live Preview e comandos CLI<br>4:30 - Conclusão e próximos passos</p>
+<p>---</p>
+<p>💻 Comandos e Links Úteis:<br>• Repositório no GitHub: <a href="https://github.com/likec4/likec4" rel="noopener">https://github.com/likec4/likec4</a><br>• Documentação oficial: <a href="https://likec4.dev/" rel="noopener">https://likec4.dev/</a><br>• Playground interativo: <a href="https://playground.likec4.dev/" rel="noopener">https://playground.likec4.dev/</a><br>• Rodar localmente: npx likec4 start<br>• Build estático: npx likec4 build<br>• Adicionar Skills de IA: npx skills add <a href="https://likec4.dev/" rel="noopener">https://likec4.dev/</a></p>
+<p>---</p>
+<p>👍 Se este conteúdo te ajudou, não esqueça de compartilhar com aquele colega desenvolvedor ou arquiteto!</p>
+<p>#SoftwareArchitecture #LikeC4 #ArchitectureAsCode #DevOps #Programacao #EngenhariaDeSoftware #VSCode #ModelContextProtocol</p></section>
+<section aria-labelledby="h-transcricao"><h2 id="h-transcricao">Transcrição</h2>
+<div class="box"><details><summary>Mostrar a transcrição completa</summary>
+<p class="aviso">Transcrição automática, não revisada. Pode conter erros de palavras, nomes e pontuação.</p>
+<p><span class="ts">[0:00]</span>Bora direto ao ponto. Bem-vindos a esse Expliner rápido, onde a gente vai unificar de uma vez por todas o seu código com a sua arquitetura de software. Prepare-se porque isso muda totalmente o jogo. O pesadelo dos diagramas. Sabe quando você perde horas arrastando caixinha e tentando alinhar as setinhas no Miro ou no dryo só para deixar tudo esteticamente aceitável? A verdade brutal é a seguinte. Esses diagramas estáticos viram lixo e ficam completamente obsoletos no exato segundo em que são publicados em produção. O seu código evolui, mas o diagrama acaba virando só uma mentira muito bem desenhada. Mas e se a arquitetura nascesse direto do código fonte e vivesse lá dentro do Git com o resto do projeto? É exatamente aqui que entra a arquitetura como código. E hoje o nosso foco é apresentar a solução definitiva para acabar com esse abismo, o Like C4. Conheça o Like C4. Basicamente, o Like C4 joga fora aquele processo de desenho manual e troca tudo por uma linguagem baseada 100% em texto.</p>
+<p><span class="ts">[1:02]</span>O fluxo de trabalho é ridículo de simples. Primeiro, você escreve o modelo em código. Segundo, você vê a renderização gráfica gerada na mesma hora. E terceiro, você compartilha essa documentação interativa com o resto da equipe. O grande pulo do gato aqui é que ao invés de usar ferramentas tradicionais cheias de telas, você define um único modelo central. Tudo vive em arquivos unificados com extensão ponto C4 ou ponto like C4. É uma sintaxe super limpa, bem expressiva e que qualquer pessoa que programa consegue ler de cara. Dando uma olhada nessa sintaxe, tudo começa pelo bloco de especificação. É aqui que a gente define o vocabulário da nossa arquitetura. Você simplesmente declara que existem atores, sistemas, componentes. É literalmente o dicionário da base do seu projeto. Logo depois vem o bloco do modelo. Aqui os elementos ganham vida. Você cria a hierarquia e conecta as partes do sistema. Imagina só digitar UI setinha back end em uma linha e bum, a relação tá criada direto no mapa rápido e zero</p>
+<p><span class="ts">[2:03]</span>fricção. Por fim, a gente tem as visões, as views, elas não passam de projeções visuais que filtram aquele nosso modelo principal usando predicados. Isso quer dizer que se você mudar o nome de um microsserviço lá no código, todos os diagramas que usam esse serviço vão atualizar sozinhos de uma vez. Fim daquela inconsistência chata. Parte três, as grandes vantagens. Mas por que adotar o like se for no dia a dia? Cara, os benefícios operacionais são absurdos. Para começar, você passa a ter um versionamento real no Git. Suas mudanças arquiteturais sofrem code review através de pool requests. E tem mais, os diagramas deixam de ser imagens mortas e viram mapas interativos que você pode embutir tranquilamente usando React ou web components. Agora, o recurso mais matador de todos, com certeza, é a detecção de desvios. A validação contínua na sua esteira de CD elimina de vez aquele distanciamento entre o código real e o que tá desenhado. Se alguém tentar introduzir uma dependência que não tá mapeada no modelo, o pipeline quebra na hora antes</p>
+<p><span class="ts">[3:05]</span>de ir pra produção. É a única fonte de verdade sendo imposta na marra. E claro que não podia faltar o suporte nativo à inteligência artificial. O likes for suporta o moral context protocol, o famoso MCP. Isso permite que agentes como o Claud e o Curser consultem a sua arquitetura direto da fonte. Eles entendem como o sistema funciona e escrevem códigos sem ficar alucinando com dependências que nem existem. Como usar na prática colocando a mão na massa, a experiência de desenvolvimento é fluída demais. É só você instalar a extensão oficial no VS Code e pronto, você já ganha um preview visual totalmente interativo, rodando ali em tempo real, lado a lado, com seu código. Aí você abre o terminal e digita o comando mágico. NPX like C4 Start. Isso sobe em um servidor local com hot reload. Você altera um texto no código e na mesma fração de segundo o diagrama no navegador pisca e já aparece atualizado. Precisa compartilhar o projeto inteiro com a empresa? Fácil. O comando for Build pega toda a sua arquitetura e</p>
+<p><span class="ts">[4:06]</span>exporta de forma silenciosa para um site estático maravilhoso e navegável, prontinho para você hospedar em qualquer plataforma. E para fechar o combo de automação com IA, rodando um simples comando de adicionar skills, você ensina as validações e a sintaxe pro seu assistente de programação instantaneamente, integrando ele ao seu fluxo. Código e arquitetura unificados. Para amarrar toda essa imersão, a proposta de valor no fim do dia é clara como água. O like C4 faz com que a sua base de código e os seus diagramas sejam exatamente a mesma entidade. O que você escreve é o que você vê e é exatamente o que tá rodando em produção. Sem surpresas. Chega de perder tempo com caixas desalinhadas e lendo documentação morta, né? Compartilhe esse explainer com a sua liderança técnica e com o pessoal do seu time para colocar todo mundo na mesma página. E eu deixo a seguinte reflexão. Se a nossa infraestrutura já virou código faz anos, por que diabos a arquitetura do nosso software ainda é mantida como um mero desenhozinho obsoleto? Pensa nisso. Um</p>
+<p><span class="ts">[5:06]</span>abraço e até a próxima.</p>
+</details></div></section>
+
+</main>
+<footer class="foot"><div class="wrap"><a href="/privacidade">Privacidade</a><a href="/cookies">Cookies</a><a href="/termos">Termos</a><a href="https://www.youtube.com/channel/UC551iKrIXGmAB9UcBzHtLhw" rel="noopener">Canal no YouTube</a></div></footer>
+<script>
+(function () {
+  var box = document.querySelector('.yt[data-id]');
+  if (!box) return;
+  function tocar(inicio) {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.id + '?autoplay=1&rel=0' + (inicio ? '&start=' + inicio : '');
+    f.title = box.dataset.title;
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    box.replaceChildren(f);
+    box.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    f.focus();
+  }
+  var b = box.querySelector('.yt-play');
+  b.hidden = false;
+  b.addEventListener('click', function () { tocar(0); });
+  // Âncora de minuto do artigo: sem JS vai ao YouTube no minuto; com JS toca aqui (SDD-fase-2 §4).
+  document.querySelectorAll('a.ancora[data-t]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); tocar(Number(a.dataset.t)); });
+  });
+})();
+</script>
+<script type="module" src="/js/cookie-consent.js"></script>
+</body>
+</html>
