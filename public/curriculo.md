@@ -1,12 +1,12 @@
 # Maurício Yokoyama Issei
 
-**Tech Lead | Especialista em Análise de Sistemas**
+**Tech Lead | Arquitetura de Soluções, Engenharia de Software e IA**
 
 > Currículo completo, gerado de public/cv.json. HTML: https://mauricio.issei.com.br/curriculo
 
 ## Resumo
 
-Sou especialista em Análise de Sistemas com mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e resolução de problemas.
+Atuo em arquitetura de soluções, engenharia de software e liderança técnica, com mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e resolução de problemas. Desde 2024, aplico essa base à IA e à engenharia de agentes.
 
 Minha expertise inclui habilidades de observabilidade e sustentação, AWS, APIs REST/SOAP, Salesforce e Desenvolvimento de Sistemas (Java, Node.js, Python, Go e .NET).
 

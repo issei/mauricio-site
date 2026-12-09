@@ -996,9 +996,9 @@ export const PAGES = [
     // Home "O pensamento em prática" (docs/specs/pages/portfolio/SDD-nova-home.md, §14.6). O conteúdo
     // do <body> vem de scripts/home/gen-home.mjs.
     slug: 'index', type: 'ProfilePage', tier: 'B', hasMd: false, ogType: 'profile',
-    title: 'Maurício Yokoyama Issei — Tech Lead | Salesforce, AWS, APIs',
+    title: 'Maurício Yokoyama Issei — Arquitetura de soluções, engenharia e IA',
     description: 'Maurício Yokoyama Issei: engenharia de software, arquitetura em produção e agentes de IA. Trajetória, ideias e projetos.',
-    datePublished: '2026-01-10', dateModified: '2026-11-26',
+    datePublished: '2026-01-10', dateModified: '2026-12-09',
     keywords: ['Maurício Yokoyama Issei', 'engenharia de software', 'arquitetura em produção', 'agentes de IA', 'Tech Lead', 'Salesforce', 'AWS', 'APIs', 'SRE'],
     extraGraph: [CERTIFICATIONS],
     og: { eyebrow: 'Engenharia de software · Arquitetura em produção · Agentes de IA', title: 'Maurício {Yokoyama Issei}', subtitle: 'Da incerteza à especificação. Da especificação à produção.' },
@@ -1008,8 +1008,8 @@ export const PAGES = [
     // gravado no HTML por scripts/gen-portfolio.mjs, sem fetch.
     slug: 'curriculo', type: 'ProfilePage', tier: 'B', hasMd: false, ogType: 'profile',
     title: 'Carreira — Maurício Yokoyama Issei',
-    description: 'Currículo completo de Maurício Yokoyama Issei: mais de 20 anos em desenvolvimento de software e liderança técnica, com foco em Salesforce, AWS e APIs.',
-    datePublished: '2026-09-22', dateModified: '2026-09-22',
+    description: 'Currículo completo de Maurício Yokoyama Issei: mais de 20 anos em desenvolvimento de software, liderança técnica e arquitetura de soluções, com foco em Salesforce, AWS, APIs e IA.',
+    datePublished: '2026-09-22', dateModified: '2026-12-09',
     keywords: ['Maurício Yokoyama Issei', 'currículo', 'Tech Lead', 'Salesforce', 'AWS', 'APIs'],
     extraGraph: [CERTIFICATIONS],
     og: { eyebrow: 'Carreira', title: 'Maurício {Yokoyama Issei}', subtitle: 'Experiência, projetos, formação e recomendações' },
