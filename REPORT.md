@@ -327,4 +327,5 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
 - **Nota 35 — Posicionamento em arquitetura de soluções (09/12/2026).** Só texto: título e resumo do `cv.json` (propagam ao `jobTitle` do JSON-LD e ao hero da Carreira), `<title>` e metadados da home e da Carreira, e o rodapé de `/apresentacao`. Spec: `docs/specs/posicionamento/ANALISE-arquitetura-de-solucoes.md`.
   - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Os textos novos ficam nos mesmos elementos.
+  - **Espelhos /en/:** regenerados pelo Argos (`i18n:check`: 234 em dia). Mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
