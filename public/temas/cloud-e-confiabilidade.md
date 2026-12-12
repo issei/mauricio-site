@@ -10,6 +10,7 @@ AWS, infraestrutura como código, serverless e a engenharia de confiabilidade qu
 
 ## Vídeos
 
+- [Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps](https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a) — 12 de dezembro de 2026
 - [O Papel do Amazon Nova Act: Automação Web com Agentes de IA na AWS](https://mauricio.issei.com.br/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia) — 18 de outubro de 2026
 - [A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho](https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google) — 10 de outubro de 2026
 - [OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes](https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de) — 7 de outubro de 2026

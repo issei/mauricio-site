@@ -1,0 +1,103 @@
+name: i18n - espelhos /en/ (Argos)
+
+# Gera o gêmeo /en/ na nuvem, sem a máquina do Issei.
+# Spec: docs/specs/pages/SDD-i18n-en.md §7.6.
+#
+# Por que existe: o modelo pt→en do Argos só é baixado de argos-net.com, e o
+# ambiente de nuvem dos agentes bloqueia esse host. O runner do GitHub alcança o
+# host, então a tradução roda aqui, com o MESMO motor local (Argos Translate).
+# Nenhuma API de LLM participa.
+#
+# Gatilhos:
+#   - push num branch `claude/**` cujo commit mais recente tem `[i18n-sync]` na mensagem;
+#   - manual (workflow_dispatch), com o nome do branch (precisa estar na main).
+# Nunca roda na main: o resultado é um commit no próprio branch, revisado no PR.
+#
+# O commit feito com o GITHUB_TOKEN não dispara outro workflow. Abra o PR (ou
+# empurre um commit seu) DEPOIS deste job terminar, para o gate rodar sobre os espelhos.
+on:
+  push:
+    branches: ['claude/**']
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Branch a sincronizar (não use main)'
+        required: true
+
+concurrency:
+  group: i18n-sync-${{ github.event.inputs.branch || github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.event.inputs.branch != 'main') ||
+      (github.event_name == 'push' && contains(github.event.head_commit.message, '[i18n-sync]'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      BRANCH: ${{ github.event.inputs.branch || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BRANCH }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --ignore-scripts
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: scripts/i18n/requirements.txt
+
+      # torch só para CPU: evita baixar as rodas CUDA (vários GB) que o stanza puxaria.
+      - name: Instala o Argos Translate
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r scripts/i18n/requirements.txt
+
+      - name: Cache do modelo e dos segmentos traduzidos
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            scripts/i18n/.cache
+          key: argos-pt-en-${{ hashFiles('scripts/i18n/requirements.txt') }}-${{ github.run_id }}
+          restore-keys: |
+            argos-pt-en-${{ hashFiles('scripts/i18n/requirements.txt') }}-
+
+      - name: Instala o modelo pt→en
+        run: npm run i18n:install
+
+      # sync-i18n já roda gen-cabecalho e gen-feed depois de traduzir.
+      - name: Traduz o que está velho
+        run: npm run i18n:sync
+
+      - name: Índice da busca (lê os espelhos /en/)
+        run: node scripts/gen-busca.mjs
+
+      - name: Confere
+        run: |
+          npm run i18n:check
+          node scripts/gen-cabecalho.mjs --check
+          node scripts/gen-busca.mjs --check
+
+      - name: Commit no branch
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Espelhos já em dia; nada a commitar."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m "chore(i18n): espelhos /en/ gerados pelo Argos no GitHub Actions"
+          git push origin "HEAD:${BRANCH}"
