@@ -75,8 +75,11 @@ npm run i18n:install
 
 Se a rede bloquear `data.argosopentech.com`, **não invente uma tradução à mão e
 não use um LLM para traduzir** — o gêmeo passaria a ter duas procedências
-diferentes e ninguém saberia qual página veio de onde. Registre o bloqueio no
-resumo e siga com o resto do trabalho.
+diferentes e ninguém saberia qual página veio de onde. Na nuvem, use o
+workflow `i18n-sync.yml`: faça commit com `[i18n-sync]` na mensagem num branch
+`claude/**`, espere o job do Actions fazer commit dos espelhos, dê `git pull` e
+só então abra o PR (SDD-i18n-en §7.6). Se nem isso for possível, registre o
+bloqueio no resumo e siga com o resto do trabalho.
 
 ### 3. Validar que o espelho existe e está em dia
 

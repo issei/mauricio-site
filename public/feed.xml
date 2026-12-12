@@ -5,9 +5,18 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</title>
+      <link>https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica as métricas DORA, criadas a partir da pesquisa de Nicole Forsgren, Jez Humble e Gene Kim para medir a entrega de software com dados. Mostra as métricas de velocidade e de estabilidade, o efeito da IA no relatório de 2024, o uso em dados e segurança, e as armadilhas da medição, como a lei de Goodhart e o ranking de pessoas. Vídeo publicado no YouTube em 12 de dezembro de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+      <category>Gestão e estratégia</category>
+    </item>
     <item>
       <title>Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</title>
       <link>https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
@@ -439,15 +448,6 @@
       <description>O vídeo apresenta o Repowise, uma ferramenta de código aberto que indexa o repositório na máquina local e entrega esse contexto a agentes de IA por MCP. Mostra as cinco camadas do índice, o robô de revisão de pull requests, a análise de saúde do código e o espaço de trabalho com vários repositórios. Vídeo publicado no YouTube em 20 de setembro de 2026.</description>
       <category>Engenharia agêntica</category>
       <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>SPECS &amp; IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)</title>
-      <link>https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra como a IA muda o desenvolvimento guiado por especificação (SDD): a especificação deixa de ser um contrato rígido e vira um diálogo vivo. Apresenta três níveis de especificação, o ciclo de colaboração com a IA, o uso em código legado e as novas habilidades de quem desenvolve. Vídeo publicado no YouTube em 3 de dezembro de 2025.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Engenharia agêntica</category>
     </item>
   </channel>
 </rss>

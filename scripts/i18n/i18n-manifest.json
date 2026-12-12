@@ -1094,10 +1094,10 @@
       "at": "2026-11-19T17:15:39.070Z"
     },
     "src/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.html": {
-      "sha": "ddba7e37ecffb11be91d81088d0c741f16a00c48baa5739870d87a231d025b5a",
+      "sha": "e330137b03e4bd870da7943c7c38cd2d6ceb29f8544acef250a737b8eb87135e",
       "target": "src/en/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.html",
       "engine": "argos",
-      "at": "2026-11-19T20:28:06.165Z"
+      "at": "2026-12-12T13:25:11.898Z"
     },
     "public/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.md": {
       "sha": "5d28565866152f5c090ecef8de1a870df135bec1424fc21f49b99b01eed777ec",
@@ -1130,10 +1130,10 @@
       "at": "2026-11-19T17:15:39.071Z"
     },
     "src/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.html": {
-      "sha": "239399aaa9cf2a2ad8beefa1aadda96812739a82d6d7ffd2d1845cf7fbbd9ee7",
+      "sha": "eabd55e00919cc4c7ee25b040fb380ffd8802f1a00539e3cb93612c62e8385a0",
       "target": "src/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.html",
       "engine": "argos",
-      "at": "2026-11-19T20:28:06.166Z"
+      "at": "2026-12-12T13:25:11.898Z"
     },
     "public/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.md": {
       "sha": "9269810eb6fe875a9e49b8bcce77a970b370b395c4b38f2fab76e16584f82d85",
@@ -1238,10 +1238,10 @@
       "at": "2026-11-19T20:28:06.160Z"
     },
     "src/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.html": {
-      "sha": "cb0e206a28016fc2e97121daafa18976a6931b104fe65038d84697ff63362234",
+      "sha": "342dda0d316e2e57b48ccd07ba8cc49b30691f3b296371e1229bb5ec1691ac5f",
       "target": "src/en/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.html",
       "engine": "argos",
-      "at": "2026-11-19T20:28:06.161Z"
+      "at": "2026-12-12T13:25:11.898Z"
     },
     "public/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.md": {
       "sha": "76bf68ad4ec76dafb1a2159076eb96e04720adc4119125831c4e4cec85674393",
@@ -1404,6 +1404,18 @@
       "target": "public/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo.md",
       "engine": "argos",
       "at": "2026-12-03T16:11:55.583Z"
+    },
+    "src/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.html": {
+      "sha": "7e22ca187c31d60692fb3d1455acd8bc796aadc40411e3884a5e4aade25f55ec",
+      "target": "src/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.html",
+      "engine": "argos",
+      "at": "2026-12-12T13:25:11.897Z"
+    },
+    "public/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.md": {
+      "sha": "facdc6538c2e2b8486e40b34e0c3c2203b3e3a541137b955f271ec89f89a7c91",
+      "target": "public/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.md",
+      "engine": "argos",
+      "at": "2026-12-12T13:25:11.897Z"
     }
   }
 }

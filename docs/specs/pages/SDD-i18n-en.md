@@ -370,6 +370,32 @@ versão em inglês) só é cobrado depois que o gêmeo foi implantado, ou sob
 | Quality gate | `node --test tests/*.test.mjs` | Invariantes de `lang`, `canonical`, `hreflang`, `inLanguage`, preservação de código e forma do `cv.json`. |
 | Build | `vite.config.js` | `src/en/*.html` entram como pontos de entrada próprios e as rotas `/en/` no `sitemap.xml`. |
 
+### 7.6. Sincronização no GitHub Actions (sem máquina local)
+
+O modelo pt→en do Argos só é baixado de `argos-net.com`. O ambiente de nuvem
+dos agentes bloqueia esse host, e até 2026-12 a tradução dependia da máquina do
+Issei. O workflow `.github/workflows/i18n-sync.yml` roda o **mesmo motor** no
+runner do GitHub, que alcança o host. Nenhuma API de LLM participa.
+
+| Item | Regra |
+|---|---|
+| Gatilho automático | `push` num branch `claude/**` cujo commit mais recente tem `[i18n-sync]` na mensagem. |
+| Gatilho manual | `workflow_dispatch` com o nome do branch (só depois que o arquivo estiver na `main`). |
+| Nunca | Na `main`. O resultado é um commit no próprio branch, revisado no PR. |
+| Passos | Instala o Argos (torch só CPU), instala o modelo, `npm run i18n:sync` (que já roda `gen-cabecalho` e `gen-feed`), `gen-busca`, confere com `--check` e faz commit no branch. |
+| Cache | Modelo (`~/.local/share/argos-translate`) e segmentos (`scripts/i18n/.cache`) ficam no cache do Actions. |
+
+Ordem de trabalho para um agente na nuvem:
+
+1. Editar o PT-BR e rodar os geradores locais (por exemplo, `gen-videos`).
+2. Fazer commit com `[i18n-sync]` na mensagem e push.
+3. Esperar o job terminar e trazer o commit dele (`git pull`).
+4. Abrir o PR só depois. O commit feito com o `GITHUB_TOKEN` não dispara o gate;
+   o gate roda quando o PR abre.
+
+A sincronização na máquina local continua válida. Não rode as duas ao mesmo
+tempo no mesmo branch.
+
 ### 7.5. Etapas ainda pendentes
 
 1. Instalar o modelo (`npm run i18n:install`) e gerar os espelhos com tradução

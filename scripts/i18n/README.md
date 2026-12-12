@@ -24,6 +24,10 @@ offline. O ambiente pesa ~6 GB por causa do `torch` que o `stanza` puxa —
 > de egresso bloquear esse host, `--install-model` falha com 403 e o tradutor
 > fica indisponível (saída 2). Libere o host ou rode a sincronização numa
 > máquina que o alcance — o resultado é commitado, então basta uma.
+>
+> **Nuvem:** sem acesso ao host, faça commit com `[i18n-sync]` na mensagem num
+> branch `claude/**`. O workflow `i18n-sync.yml` roda o Argos no GitHub Actions
+> e faz commit dos espelhos no branch (SDD-i18n-en §7.6).
 
 ## Uso
 
