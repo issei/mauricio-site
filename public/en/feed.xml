@@ -5,9 +5,16 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>DORA metrics: What they are, what they are and how to measure engineering performance and DevOps Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains DORA metrics, created from the research of Nicole Forsgren, Jez Humble and Gene Kim to measure software delivery with data....</description>
+    </item>
     <item>
       <title>Discover LikeC4 and the power of Architecture as Code (Architecture-as-Code)  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
@@ -132,7 +139,7 @@
       <link>https://mauricio.issei.com.br/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>Video is a guide for those who start on AWS Glue: When choosing Glue instead of Amazon EMR, how to configure the job (worker type and execution class),...</description>
+      <description>The video is a guide for those who start on AWS Glue: When choosing Glue instead of Amazon EMR, how to configure the job (worker type and execution class),...</description>
     </item>
     <item>
       <title>CODE WIKI: The End of Unupdated Documentation? The AI that Writes its Docs Maurício Yokoyama Issei</title>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>The video features Repowise, an open source tool that indexes the repository to the local machine and delivers this context to AI agents by MCP....</description>
-    </item>
-    <item>
-      <title>SPECS &amp; IA: The New Software Development Cycle (Specification as Dialogue) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video shows how AI changes specification-guided development (SDD): the specification ceases to be a rigid contract and becomes a live dialogue....</description>
     </item>
   </channel>
 </rss>
