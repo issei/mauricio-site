@@ -5,27 +5,27 @@ status: publicado
 temas:
   - cloud-e-confiabilidade
   - gestao-e-estrategia
-resumo: "O vídeo explica as métricas DORA, criadas a partir da pesquisa de Nicole Forsgren, Jez Humble e Gene Kim para medir a entrega de software com dados. Mostra as métricas de velocidade e de estabilidade, o efeito da IA no relatório de 2024, o uso em dados e segurança, e as armadilhas da medição, como a lei de Goodhart e o ranking de pessoas."
+resumo: O vídeo explica as métricas DORA, criadas a partir da pesquisa de Nicole Forsgren, Jez Humble e Gene Kim para medir a entrega de software com dados. Mostra as métricas de velocidade e de estabilidade, o efeito da IA no relatório de 2024, o uso em dados e segurança, e as armadilhas da medição, como a lei de Goodhart e o ranking de pessoas.
 fontes:
   - url: https://dora.dev/guides/dora-metrics/
-    titulo: "DORA's software delivery performance metrics"
-    sustenta: "Guia oficial do DORA. Sustenta o modelo atual de cinco métricas (change lead time, deployment frequency, failed deployment recovery time, change fail rate e deployment rework rate), a divisão entre vazão (throughput) e instabilidade, o alerta da lei de Goodhart, a orientação de não competir com outros times e de começar por uma linha de base."
+    titulo: DORA's software delivery performance metrics
+    sustenta: Guia oficial do DORA. Sustenta o modelo atual de cinco métricas (change lead time, deployment frequency, failed deployment recovery time, change fail rate e deployment rework rate), a divisão entre vazão (throughput) e instabilidade, o alerta da lei de Goodhart, a orientação de não competir com outros times e de começar por uma linha de base.
     verificada: true
   - url: https://cloud.google.com/blog/products/devops-sre/announcing-dora-2021-accelerate-state-of-devops-report
-    titulo: "Announcing DORA 2021 Accelerate State of DevOps report"
-    sustenta: "Anúncio do relatório de 2021 no blog do Google Cloud. Sustenta a quinta métrica, a confiabilidade, que amplia a antiga medida de disponibilidade, e a queda do tempo de ciclo das equipes de elite de menos de um dia para menos de uma hora."
+    titulo: Announcing DORA 2021 Accelerate State of DevOps report
+    sustenta: Anúncio do relatório de 2021 no blog do Google Cloud. Sustenta a quinta métrica, a confiabilidade, que amplia a antiga medida de disponibilidade, e a queda do tempo de ciclo das equipes de elite de menos de um dia para menos de uma hora.
     verificada: true
   - url: https://dora.dev/publications/pdf/state-of-devops-2021.pdf
-    titulo: "Accelerate State of DevOps 2021"
+    titulo: Accelerate State of DevOps 2021
     sustenta: "Relatório de 2021. Sustenta os valores das equipes de elite: implantação sob demanda (várias por dia), tempo de ciclo menor que uma hora, tempo para restaurar menor que uma hora e taxa de falha de mudança entre 0% e 15%."
     verificada: true
   - url: https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report
-    titulo: "Announcing the 2024 DORA report"
-    sustenta: "Anúncio do relatório de 2024 no blog do Google Cloud. Sustenta que mais de 75% das pessoas pesquisadas usam IA em ao menos uma tarefa diária, as melhoras associadas a 25% a mais de adoção (documentação +7,5%, revisão de código +3,1%) e as quedas estimadas de 1,5% na vazão e de 7,2% na estabilidade das entregas."
+    titulo: Announcing the 2024 DORA report
+    sustenta: Anúncio do relatório de 2024 no blog do Google Cloud. Sustenta que mais de 75% das pessoas pesquisadas usam IA em ao menos uma tarefa diária, as melhoras associadas a 25% a mais de adoção (documentação +7,5%, revisão de código +3,1%) e as quedas estimadas de 1,5% na vazão e de 7,2% na estabilidade das entregas.
     verificada: true
   - url: https://en.wikipedia.org/wiki/DevOps_Research_and_Assessment
-    titulo: "DevOps Research and Assessment"
-    sustenta: "Sustenta que o DORA foi fundado por Nicole Forsgren, Jez Humble e Gene Kim, hoje é parte do Google Cloud, e que o livro Accelerate é de 2018."
+    titulo: DevOps Research and Assessment
+    sustenta: Sustenta que o DORA foi fundado por Nicole Forsgren, Jez Humble e Gene Kim, hoje é parte do Google Cloud, e que o livro Accelerate é de 2018.
     verificada: true
   - url: https://www.atlassian.com/br/devops/frameworks/dora-metrics
     titulo: "Métricas DORA: como medir o sucesso do Open DevOps"
@@ -37,18 +37,18 @@ fontes:
     verificada: true
   - url: https://talent500.com/blog/dora-metrics-devops-guide/
     titulo: "DORA Metrics: DevOps Performance, Implementation & Benefits"
-    sustenta: "Sustenta o exemplo de SQL que calcula a mediana do tempo de ciclo pela diferença entre o horário do commit e o da implantação."
+    sustenta: Sustenta o exemplo de SQL que calcula a mediana do tempo de ciclo pela diferença entre o horário do commit e o da implantação.
     verificada: true
   - url: https://thomasnys.com/posts/dora-metrics-for-data-pipelines/
-    titulo: "DORA Metrics For Data Pipelines"
+    titulo: DORA Metrics For Data Pipelines
     sustenta: "Sustenta a adaptação para engenharia de dados: mudança de pipeline é implantação, envio de modelo quebrado é falha de mudança e a execução noturna quebrada mede o tempo de recuperação."
     verificada: true
   - url: https://jacobian.org/2022/jun/17/dora-metrics/
     titulo: "DORA Metrics: the Right Answer to measuring engineering team performance"
-    sustenta: "Texto de Jacob Kaplan-Moss. Sustenta que as métricas DORA medem o time, que definir meta cedo demais atrapalha (lei de Goodhart) e que vale medir por um tempo antes de decidir o que é bom."
+    sustenta: Texto de Jacob Kaplan-Moss. Sustenta que as métricas DORA medem o time, que definir meta cedo demais atrapalha (lei de Goodhart) e que vale medir por um tempo antes de decidir o que é bom.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Goodhart%27s_law
-    titulo: "Goodhart's law"
+    titulo: Goodhart's law
     sustenta: "Sustenta a origem da lei em Charles Goodhart (1975) e a formulação popular de Marilyn Strathern (1997): quando uma medida vira meta, deixa de ser uma boa medida."
     verificada: true
 revisado_por: Maurício Yokoyama Issei
