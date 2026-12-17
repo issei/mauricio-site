@@ -5,9 +5,18 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</title>
+      <link>https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Archify, uma skill de código aberto para agentes de IA que transforma um pedido em linguagem natural, ou a leitura de um repositório, em diagramas HTML interativos e validados. Mostra o processo de geração e entrega atômica, os 10 tipos de diagrama, o diagnóstico de arquitetura por análise estática e o efeito disso na documentação. Vídeo publicado no YouTube em 17 de dezembro de 2026.</description>
+      <category>Ferramentas de IA</category>
+      <category>Especificação e desenvolvimento</category>
+    </item>
     <item>
       <title>Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</title>
       <link>https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
@@ -439,15 +448,6 @@
       <description>O vídeo discute se agentes de IA conseguem achar e corrigir bugs sozinhos em bases de código grandes. Apresenta o SWE-sweep, em que o agente recebe repositórios inteiros sem nenhuma dica, as técnicas de localização de falhas e fuzzing, o custo alto e a taxa baixa de acerto, e o risco de uso duplo na cibersegurança. Vídeo publicado no YouTube em 17 de outubro de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Repowise: Motor de Inteligência de Código Local e Contexto para Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Repowise, uma ferramenta de código aberto que indexa o repositório na máquina local e entrega esse contexto a agentes de IA por MCP. Mostra as cinco camadas do índice, o robô de revisão de pull requests, a análise de saúde do código e o espaço de trabalho com vários repositórios. Vídeo publicado no YouTube em 20 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 ---
 id: Q42oAVE1LZw
 slug: archify-diagramas-interativos-diagnostico-de-codigo-e
-status: rascunho
+status: publicado
 temas:
   - ferramentas-de-ia
   - especificacao-e-desenvolvimento
@@ -10,19 +10,21 @@ fontes:
   - url: https://archify.si/
     titulo: "Archify — Interactive Maps and One-Page Answers from Plain Words"
     sustenta: "Site oficial. Sustenta os 10 tipos de diagrama, os agentes compatíveis (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot e Devin), a licença Apache-2.0, os formatos de exportação, o vídeo de Story em 1080p a 60 fps e a frase 'Ask in plain words. Get answers you can trust.'"
-    verificada: false
+    verificada: true
   - url: https://github.com/tt-a1i/archify
     titulo: "tt-a1i/archify"
     sustenta: "Repositório oficial (versão estável 3.3.5). Sustenta que não é preciso um repositório para começar, a entrada por descrição ou Mermaid, a entrega em um só arquivo HTML, as one-page answers em 4 estilos, o Story mode, o walkthrough de PR/MR com a skill archify-pr, o JSON tipado, a pré-visualização opcional e a validação antes da entrega."
-    verificada: false
+    verificada: true
   - url: https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md
     titulo: "archify/SKILL.md"
     sustenta: "Contrato da skill. Sustenta que o comando finalize roda as verificações validate, deliver, check e browser-check (navegador real) antes de entregar, e que o agente lê o Mermaid para entender a topologia e escreve uma fonte nova."
-    verificada: false
+    verificada: true
   - url: https://github.com/tt-a1i/archify/blob/main/archify/modules/code-analysis/docs/USAGE.md
     titulo: "Code Analysis — USAGE.md"
     sustenta: "Guia do diagnóstico. Sustenta as linguagens (JavaScript, TypeScript, Python, Java, Go, Rust, C e C++), um adaptador por execução, e os requisitos de ferramenta de Go (1.18+), Rust (Cargo 1.71+) e C/C++ (compile_commands.json e libclang)."
-    verificada: false
+    verificada: true
+revisado_por: Maurício Yokoyama Issei
+revisado_em: 2026-12-17
 youtube:
   titulo: "Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA"
   publicado_em: 2026-12-17

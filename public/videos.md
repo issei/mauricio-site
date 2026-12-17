@@ -2,11 +2,11 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-76 de 190 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+77 de 190 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
-- [Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps](https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a) — 12 de dezembro de 2026
+- [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
 
 ## Engenharia agêntica
 
