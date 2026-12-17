@@ -23,6 +23,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 
 ## Vídeos
 
+- [O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle](https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem) — 17 de dezembro de 2026
 - [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
 - [txtai: O Framework Completo de IA para Busca Semântica, RAG e Agentes Autônomos](https://mauricio.issei.com.br/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e) — 21 de novembro de 2026
 - [A quem a empresa delega quando delega à IA? | O Guia de Sobrevivência para Agentes Autônomos](https://mauricio.issei.com.br/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de) — 21 de novembro de 2026

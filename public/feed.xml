@@ -18,6 +18,15 @@
       <category>Especificação e desenvolvimento</category>
     </item>
     <item>
+      <title>O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle</title>
+      <link>https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o BMad Method V7, uma abordagem de desenvolvimento ágil guiado por IA que troca o prompt solto por agentes especialistas coordenados pelo agente bmad. Explica a degradação do contexto, a divulgação progressiva, as trilhas rápida e completa, o ciclo do bmad-build e os módulos além do software. Vídeo publicado no YouTube em 17 de dezembro de 2026.</description>
+      <category>Engenharia agêntica</category>
+      <category>Especificação e desenvolvimento</category>
+    </item>
+    <item>
       <title>Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</title>
       <link>https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</guid>
@@ -438,15 +447,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o PaperBanana, um sistema de agentes de IA do Google com a Universidade de Pequim que gera ilustrações para artigos científicos a partir do texto da metodologia. Explica o gargalo das figuras, a equipe de cinco agentes (Retriever, Planner, Stylist, Visualizer e Critic), o benchmark PaperBananaBench e o que essa automação muda no trabalho científico. Vídeo publicado no YouTube em 3 de fevereiro de 2026.</description>
       <category>Ferramentas de IA</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?</title>
-      <link>https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo discute se agentes de IA conseguem achar e corrigir bugs sozinhos em bases de código grandes. Apresenta o SWE-sweep, em que o agente recebe repositórios inteiros sem nenhuma dica, as técnicas de localização de falhas e fuzzing, o custo alto e a taxa baixa de acerto, e o risco de uso duplo na cibersegurança. Vídeo publicado no YouTube em 17 de outubro de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
     </item>
   </channel>
