@@ -10,6 +10,7 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 
 ## Vídeos
 
+- [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
 - [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
 - [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
 - [txtai: O Framework Completo de IA para Busca Semântica, RAG e Agentes Autônomos](https://mauricio.issei.com.br/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e) — 21 de novembro de 2026

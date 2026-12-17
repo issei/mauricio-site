@@ -3,6 +3,8 @@
 Vídeo de Maurício Yokoyama Issei, publicado em 17 de dezembro de 2026 (6 min 8 s).
 Assistir: https://www.youtube.com/watch?v=Q42oAVE1LZw
 
+Assuntos: [Ferramentas de IA](https://mauricio.issei.com.br/temas/ferramentas-de-ia), [Especificação e desenvolvimento](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento)
+
 ## Sobre o vídeo
 
 Descubra como o **Archify** transforma ideias, planos ou repositórios de código inteiros em diagramas interativos e páginas explicativas (*one-page answers*) sem que você precise aprender nenhuma sintaxe de diagramação.
