@@ -9,6 +9,15 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</title>
+      <link>https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Archify, uma skill de código aberto para agentes de IA que transforma um pedido em linguagem natural, ou a leitura de um repositório, em diagramas HTML interativos e validados. Mostra o processo de geração e entrega atômica, os 10 tipos de diagrama, o diagnóstico de arquitetura por análise estática e o efeito disso na documentação. Vídeo publicado no YouTube em 17 de dezembro de 2026.</description>
+      <category>Ferramentas de IA</category>
+      <category>Especificação e desenvolvimento</category>
+    </item>
+    <item>
       <title>O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle</title>
       <link>https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</guid>
@@ -438,15 +447,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o PaperBanana, um sistema de agentes de IA do Google com a Universidade de Pequim que gera ilustrações para artigos científicos a partir do texto da metodologia. Explica o gargalo das figuras, a equipe de cinco agentes (Retriever, Planner, Stylist, Visualizer e Critic), o benchmark PaperBananaBench e o que essa automação muda no trabalho científico. Vídeo publicado no YouTube em 3 de fevereiro de 2026.</description>
       <category>Ferramentas de IA</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?</title>
-      <link>https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo discute se agentes de IA conseguem achar e corrigir bugs sozinhos em bases de código grandes. Apresenta o SWE-sweep, em que o agente recebe repositórios inteiros sem nenhuma dica, as técnicas de localização de falhas e fuzzing, o custo alto e a taxa baixa de acerto, e o risco de uso duplo na cibersegurança. Vídeo publicado no YouTube em 17 de outubro de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
     </item>
   </channel>
