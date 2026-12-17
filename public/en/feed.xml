@@ -5,9 +5,16 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Archify: Interactive Diagrams, Code Diagnosis and Living Documentation with AI  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features Archify, an open source skill for AI agents that transforms a request into natural language, or reading a repository,...</description>
+    </item>
     <item>
       <title>DORA metrics: What they are, what they are and how to measure engineering performance and DevOps Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
@@ -146,14 +153,14 @@
       <link>https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: at each change, scans the code, remakes...</description>
+      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: every change, scans the code, remakes...</description>
     </item>
     <item>
-      <title>How to Map Any Legacy Code Base in Seconds! (Understand Anything)  Maurício Yokoyama Issei</title>
+      <title>How to Map Any Legacy Code Base in Seconds! Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features Understand Anything, an open source plugin that combines language models and static analysis to mount an interactive map of...</description>
+      <description>The video features Understand Anything, an open source plugin that combines language models and static analysis to assemble an interactive map of...</description>
     </item>
     <item>
       <title>Like the AI agents. They broke Git in Anthropic  Maurício Yokoyama Issei</title>
@@ -335,14 +342,14 @@
       <link>https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains two patterns to keep data consistent between microservices. Saga standard breaks an operation in local transactions, with...</description>
+      <description>The video explains two patterns to keep data consistent between microservices. Saga standard breaks an operation in local transactions with...</description>
     </item>
     <item>
       <title>PaperBanana: AI for Analysis and Review of Scientific Articles  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features PaperBanana, a system of Google AI agents with the University of Beijing that generates illustrations for scientific articles to...</description>
+      <description>The video features PaperBanana, a system of Google&apos;s AI agents with the University of Beijing that generates illustrations for scientific articles...</description>
     </item>
     <item>
       <title>Can Artificial Intelligence maintain and debug complex code bases autonomously?  Maurício Yokoyama Issei</title>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>The video discusses whether AI agents can find and fix bugs alone on large code bases. Introduce the SWE-sweep, where the agent receives...</description>
-    </item>
-    <item>
-      <title>Repowise: Local Code and Context Intelligence Engine for AI Agents  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features Repowise, an open source tool that indexes the repository to the local machine and delivers this context to AI agents by MCP....</description>
     </item>
   </channel>
 </rss>
