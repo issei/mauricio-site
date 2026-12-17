@@ -1,7 +1,7 @@
 ---
 id: M51Ij1ntOUI
 slug: o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem
-status: rascunho
+status: publicado
 temas:
   - engenharia-agentica
   - especificacao-e-desenvolvimento
@@ -10,23 +10,25 @@ fontes:
   - url: https://github.com/bmad-code-org/BMAD-METHOD
     titulo: "bmad-code-org/BMAD-METHOD"
     sustenta: "Repositório oficial (versão 7.2.1, de 06/12/2026; V7 lançada em 29/11/2026). Sustenta a licença MIT, o formato aberto Agent Skills, o 'zero skill bloat', as trilhas Fast Lane e Full Depth, o pré-requisito de Node.js 22+ e uv, o comando npx bmad-method e a lista de módulos opcionais (Toolsmith, Founder, Creative, TEA, BMad Loop e Game Dev Studio, este ainda na V6.12)."
-    verificada: false
+    verificada: true
   - url: https://docs.bmad-method.org/start/the-bmad-agent/
     titulo: "The BMad Agent"
     sustenta: "Sustenta que o agente bmad é o Chief of Staff instalado com o Core Tools, que lê os módulos instalados e a pasta do projeto antes de responder, mantém a instalação atualizada e não apaga arquivos nem roda migrações sem aprovação."
-    verificada: false
+    verificada: true
   - url: https://docs.bmad-method.org/reference/skills-and-agents/
     titulo: "Skills and Agents"
     sustenta: "Catálogo das skills e agentes. Sustenta os papéis de Mary (analista), John (PM), Sally (UX), Winston (arquiteto), Sofia (PO) e Amelia (desenvolvedora)."
-    verificada: false
+    verificada: true
   - url: https://docs.bmad-method.org/build/build-a-change/
     titulo: "Build a Change"
     sustenta: "Sustenta o ciclo do bmad-build: investigação silenciosa, risco, rota one-shot até cerca de 100 linhas, Checkpoint 1 de aprovação do plano na rota completa, implementação em subagente limpo e revisão independente."
-    verificada: false
+    verificada: true
   - url: https://docs.bmad-method.org/build/review-a-change/
     titulo: "Review a Change"
     sustenta: "Sustenta os modos quick (1 revisor) e thorough (4 lentes em paralelo: Blind Hunter, Edge Case Hunter, Verification Gap Reviewer e Intent Alignment Auditor) e a triagem em patch, defer e decision needed."
-    verificada: false
+    verificada: true
+revisado_por: Maurício Yokoyama Issei
+revisado_em: 2026-12-17
 youtube:
   titulo: "O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle"
   publicado_em: 2026-12-17
