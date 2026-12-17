@@ -5,26 +5,26 @@ status: publicado
 temas:
   - engenharia-agentica
   - especificacao-e-desenvolvimento
-resumo: "O vídeo apresenta o BMad Method V7, uma abordagem de desenvolvimento ágil guiado por IA que troca o prompt solto por agentes especialistas coordenados pelo agente bmad. Explica a degradação do contexto, a divulgação progressiva, as trilhas rápida e completa, o ciclo do bmad-build e os módulos além do software."
+resumo: O vídeo apresenta o BMad Method V7, uma abordagem de desenvolvimento ágil guiado por IA que troca o prompt solto por agentes especialistas coordenados pelo agente bmad. Explica a degradação do contexto, a divulgação progressiva, as trilhas rápida e completa, o ciclo do bmad-build e os módulos além do software.
 fontes:
   - url: https://github.com/bmad-code-org/BMAD-METHOD
-    titulo: "bmad-code-org/BMAD-METHOD"
-    sustenta: "Repositório oficial (versão 7.2.1, de 06/12/2026; V7 lançada em 29/11/2026). Sustenta a licença MIT, o formato aberto Agent Skills, o 'zero skill bloat', as trilhas Fast Lane e Full Depth, o pré-requisito de Node.js 22+ e uv, o comando npx bmad-method e a lista de módulos opcionais (Toolsmith, Founder, Creative, TEA, BMad Loop e Game Dev Studio, este ainda na V6.12)."
+    titulo: bmad-code-org/BMAD-METHOD
+    sustenta: Repositório oficial (versão 7.2.1, de 06/12/2026; V7 lançada em 29/11/2026). Sustenta a licença MIT, o formato aberto Agent Skills, o 'zero skill bloat', as trilhas Fast Lane e Full Depth, o pré-requisito de Node.js 22+ e uv, o comando npx bmad-method e a lista de módulos opcionais (Toolsmith, Founder, Creative, TEA, BMad Loop e Game Dev Studio, este ainda na V6.12).
     verificada: true
   - url: https://docs.bmad-method.org/start/the-bmad-agent/
-    titulo: "The BMad Agent"
-    sustenta: "Sustenta que o agente bmad é o Chief of Staff instalado com o Core Tools, que lê os módulos instalados e a pasta do projeto antes de responder, mantém a instalação atualizada e não apaga arquivos nem roda migrações sem aprovação."
+    titulo: The BMad Agent
+    sustenta: Sustenta que o agente bmad é o Chief of Staff instalado com o Core Tools, que lê os módulos instalados e a pasta do projeto antes de responder, mantém a instalação atualizada e não apaga arquivos nem roda migrações sem aprovação.
     verificada: true
   - url: https://docs.bmad-method.org/reference/skills-and-agents/
-    titulo: "Skills and Agents"
-    sustenta: "Catálogo das skills e agentes. Sustenta os papéis de Mary (analista), John (PM), Sally (UX), Winston (arquiteto), Sofia (PO) e Amelia (desenvolvedora)."
+    titulo: Skills and Agents
+    sustenta: Catálogo das skills e agentes. Sustenta os papéis de Mary (analista), John (PM), Sally (UX), Winston (arquiteto), Sofia (PO) e Amelia (desenvolvedora).
     verificada: true
   - url: https://docs.bmad-method.org/build/build-a-change/
-    titulo: "Build a Change"
+    titulo: Build a Change
     sustenta: "Sustenta o ciclo do bmad-build: investigação silenciosa, risco, rota one-shot até cerca de 100 linhas, Checkpoint 1 de aprovação do plano na rota completa, implementação em subagente limpo e revisão independente."
     verificada: true
   - url: https://docs.bmad-method.org/build/review-a-change/
-    titulo: "Review a Change"
+    titulo: Review a Change
     sustenta: "Sustenta os modos quick (1 revisor) e thorough (4 lentes em paralelo: Blind Hunter, Edge Case Hunter, Verification Gap Reviewer e Intent Alignment Auditor) e a triagem em patch, defer e decision needed."
     verificada: true
 revisado_por: Maurício Yokoyama Issei

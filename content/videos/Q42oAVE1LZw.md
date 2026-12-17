@@ -5,23 +5,23 @@ status: publicado
 temas:
   - ferramentas-de-ia
   - especificacao-e-desenvolvimento
-resumo: "O vídeo apresenta o Archify, uma skill de código aberto para agentes de IA que transforma um pedido em linguagem natural, ou a leitura de um repositório, em diagramas HTML interativos e validados. Mostra o processo de geração e entrega atômica, os 10 tipos de diagrama, o diagnóstico de arquitetura por análise estática e o efeito disso na documentação."
+resumo: O vídeo apresenta o Archify, uma skill de código aberto para agentes de IA que transforma um pedido em linguagem natural, ou a leitura de um repositório, em diagramas HTML interativos e validados. Mostra o processo de geração e entrega atômica, os 10 tipos de diagrama, o diagnóstico de arquitetura por análise estática e o efeito disso na documentação.
 fontes:
   - url: https://archify.si/
-    titulo: "Archify — Interactive Maps and One-Page Answers from Plain Words"
-    sustenta: "Site oficial. Sustenta os 10 tipos de diagrama, os agentes compatíveis (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot e Devin), a licença Apache-2.0, os formatos de exportação, o vídeo de Story em 1080p a 60 fps e a frase 'Ask in plain words. Get answers you can trust.'"
+    titulo: Archify — Interactive Maps and One-Page Answers from Plain Words
+    sustenta: Site oficial. Sustenta os 10 tipos de diagrama, os agentes compatíveis (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot e Devin), a licença Apache-2.0, os formatos de exportação, o vídeo de Story em 1080p a 60 fps e a frase 'Ask in plain words. Get answers you can trust.'
     verificada: true
   - url: https://github.com/tt-a1i/archify
-    titulo: "tt-a1i/archify"
-    sustenta: "Repositório oficial (versão estável 3.3.5). Sustenta que não é preciso um repositório para começar, a entrada por descrição ou Mermaid, a entrega em um só arquivo HTML, as one-page answers em 4 estilos, o Story mode, o walkthrough de PR/MR com a skill archify-pr, o JSON tipado, a pré-visualização opcional e a validação antes da entrega."
+    titulo: tt-a1i/archify
+    sustenta: Repositório oficial (versão estável 3.3.5). Sustenta que não é preciso um repositório para começar, a entrada por descrição ou Mermaid, a entrega em um só arquivo HTML, as one-page answers em 4 estilos, o Story mode, o walkthrough de PR/MR com a skill archify-pr, o JSON tipado, a pré-visualização opcional e a validação antes da entrega.
     verificada: true
   - url: https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md
-    titulo: "archify/SKILL.md"
-    sustenta: "Contrato da skill. Sustenta que o comando finalize roda as verificações validate, deliver, check e browser-check (navegador real) antes de entregar, e que o agente lê o Mermaid para entender a topologia e escreve uma fonte nova."
+    titulo: archify/SKILL.md
+    sustenta: Contrato da skill. Sustenta que o comando finalize roda as verificações validate, deliver, check e browser-check (navegador real) antes de entregar, e que o agente lê o Mermaid para entender a topologia e escreve uma fonte nova.
     verificada: true
   - url: https://github.com/tt-a1i/archify/blob/main/archify/modules/code-analysis/docs/USAGE.md
-    titulo: "Code Analysis — USAGE.md"
-    sustenta: "Guia do diagnóstico. Sustenta as linguagens (JavaScript, TypeScript, Python, Java, Go, Rust, C e C++), um adaptador por execução, e os requisitos de ferramenta de Go (1.18+), Rust (Cargo 1.71+) e C/C++ (compile_commands.json e libclang)."
+    titulo: Code Analysis — USAGE.md
+    sustenta: Guia do diagnóstico. Sustenta as linguagens (JavaScript, TypeScript, Python, Java, Go, Rust, C e C++), um adaptador por execução, e os requisitos de ferramenta de Go (1.18+), Rust (Cargo 1.71+) e C/C++ (compile_commands.json e libclang).
     verificada: true
 revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-17
