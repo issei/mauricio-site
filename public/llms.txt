@@ -42,6 +42,7 @@ Ensaios, estudos e propostas técnicas, na mesma ordem e com o mesmo texto do [c
 
 ### Especificação e desenvolvimento
 
+- [Rattle e verificação formal](/rattle-verificacao-formal.md): *Estudo.* A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.
 - [Especificação Conversacional Estruturada](/especificacao-conversacional.md): *Proposta.* Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.
 - [Boutique Empresarial](/boutique-empresarial-showcase.md): *Experiência.* Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.
 - Artigos e vídeos do tema: [/temas/especificacao-e-desenvolvimento.md](/temas/especificacao-e-desenvolvimento.md)

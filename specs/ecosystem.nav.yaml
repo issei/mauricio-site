@@ -32,10 +32,14 @@
 # =============================================================================
 
 meta:
-  version: "2.2.0"           # semver; bump obrigatório a cada alteração de grafo
+  version: "2.3.0"           # semver; bump obrigatório a cada alteração de grafo
   canonical_base: "./"        # decisão D-05 (revisada no HITL): URL relativa atual
   author: "Maurício Yokoyama Issei"
-  updated: "2026-12-02"
+  updated: "2026-12-19"
+  # 2.3.0 — entra `rattle-verificacao-formal` (Rattle: da especificação formal aos
+  #         bytes de um executável) em p2: artigo com áudio e o vídeo SX_bgp6Dpxw.
+  #         Pedido pelo autor em 2026-12-19 ("implementa", depois do plano no PR
+  #         #257). Spec: docs/specs/pages/rattle-verificacao-formal/SPEC.md.
   # 2.2.0 — entra `frustracao-diante-da-ia` (O que a frustração diante da IA revela
   #         sobre nós?) em p1: artigo do autor com áudio e o vídeo pxW2t3E1Wx4. Pedido
   #         pelo autor em 2026-12-01. Spec: docs/specs/pages/frustracao-diante-da-ia/SPEC.md.
@@ -165,7 +169,7 @@ pillars:
     summary: "Da intenção à execução agêntica confiável."
     resumo: "Da intenção à execução agêntica confiável — a disciplina-ponte que transforma mentalidade em método."
     conector: "herda o pensamento sistêmico"
-    nodes: [apresentacao, engenharia-confianca, engenharia-agentes-ia, develop-engineering, operacao-capital-cognitivo, agent-ready, case-agents, knowledge-os-presentation, digital-workplace-agentico, a-quem-a-empresa-delega, acessibilidade, especificacao-conversacional, boutique-empresarial-showcase]
+    nodes: [apresentacao, engenharia-confianca, engenharia-agentes-ia, develop-engineering, operacao-capital-cognitivo, agent-ready, case-agents, knowledge-os-presentation, digital-workplace-agentico, a-quem-a-empresa-delega, rattle-verificacao-formal, acessibilidade, especificacao-conversacional, boutique-empresarial-showcase]
 
   - id: p3
     order: 3
@@ -280,6 +284,17 @@ nodes:
     temas: [aprendizagem-e-mente, ferramentas-de-ia]
     assunto: "Interação humano-IA"
     descricao: "Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências."
+  rattle-verificacao-formal:
+    file: "rattle-verificacao-formal.html"
+    title: "Rattle: da especificação formal aos bytes de um executável"
+    label: "Rattle e verificação formal"
+    blurb: "O que a verificação prova e o que ela assume."
+    pillar: p2
+    kind: "Artigo"
+    natureza: estudo
+    temas: [especificacao-e-desenvolvimento, ferramentas-de-ia]
+    assunto: "Verificação formal"
+    descricao: "A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais."
   da-execucao-a-orquestracao:
     file: "da-execucao-a-orquestracao.html"
     title: "Da execução à orquestração"

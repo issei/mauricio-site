@@ -5,9 +5,16 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Rattle: what formal verification proves and what it does not prove</title>
+      <link>https://mauricio.issei.com.br/en/rattle-verificacao-formal</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/rattle-verificacao-formal</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Rattle and AnTT carry contracts up to the bytes of an executable x86-64. What the chain of verification proves, what it assumes, and where the limits are.</description>
+    </item>
     <item>
       <title>Archify: Interactive Diagrams, Code Diagnosis and Living Documentation with AI  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
@@ -30,7 +37,7 @@
       <description>The video explains DORA metrics, created from the research of Nicole Forsgren, Jez Humble and Gene Kim to measure software delivery with data....</description>
     </item>
     <item>
-      <title>Discover LikeC4 and the power of Architecture as Code (Architecture-as-Code)  Maurício Yokoyama Issei</title>
+      <title>Know LikeC4 and the power of Architecture as Code (Architecture-as-Code)  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 -0300</pubDate>
@@ -160,14 +167,14 @@
       <link>https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: every change, scans the code, remakes...</description>
+      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: each change scans the code, remakes...</description>
     </item>
     <item>
-      <title>How to Map Any Legacy Code Base in Seconds! Maurício Yokoyama Issei</title>
+      <title>How to Map Any Legacy Code Base in Seconds! (Understand Anything)  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features Understand Anything, an open source plugin that combines language models and static analysis to assemble an interactive map of...</description>
+      <description>The video features the Understand Anything, an open source plugin that combines language models and static analysis to mount an interactive map of...</description>
     </item>
     <item>
       <title>Like the AI agents. They broke Git in Anthropic  Maurício Yokoyama Issei</title>
@@ -349,14 +356,7 @@
       <link>https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains two patterns to keep data consistent between microservices. Saga standard breaks an operation in local transactions with...</description>
-    </item>
-    <item>
-      <title>PaperBanana: AI for Analysis and Review of Scientific Articles  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features PaperBanana, a system of Google&apos;s AI agents with the University of Beijing that generates illustrations for scientific articles...</description>
+      <description>The video explains two patterns to keep data consistent between microservices. Saga standard breaks an operation in local transactions, with...</description>
     </item>
   </channel>
 </rss>

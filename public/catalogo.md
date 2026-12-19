@@ -41,6 +41,7 @@ Artigos e vídeos deste tema: https://mauricio.issei.com.br/temas/gestao-e-estra
 
 Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.
 
+- [Rattle e verificação formal](https://mauricio.issei.com.br/rattle-verificacao-formal) — *Estudo.* A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.
 - [Especificação Conversacional Estruturada](https://mauricio.issei.com.br/especificacao-conversacional) — *Proposta.* Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.
 - [Boutique Empresarial](https://mauricio.issei.com.br/boutique-empresarial-showcase) — *Experiência.* Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.
 
@@ -59,6 +60,15 @@ Salesforce, RevOps e arquiteturas para vendas, marketing e relacionamento com o 
 - [SocialSelling](https://mauricio.issei.com.br/socialselling) — *Experimento.* Overview do projeto e modelo de boas práticas para vendas sociais potencializadas por agentes de IA.
 
 Artigos e vídeos deste tema: https://mauricio.issei.com.br/temas/salesforce-e-vendas
+
+## Ferramentas de IA
+
+Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
+
+
+Também tratam deste tema: [Vibe Coding com Devin](https://mauricio.issei.com.br/devin), [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia), [Rattle e verificação formal](https://mauricio.issei.com.br/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart).
+
+Artigos e vídeos deste tema: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
 ## Aprendizagem e mente
 
@@ -80,15 +90,6 @@ AWS, infraestrutura como código, serverless e a engenharia de confiabilidade qu
 - [Observabilidade SRE para Mobilidade](https://mauricio.issei.com.br/proposta-observabilidade-mobile) — *Proposta.* Correlação inteligente entre dispositivos, rede e aplicações usando Datadog e Azure.
 
 Artigos e vídeos deste tema: https://mauricio.issei.com.br/temas/cloud-e-confiabilidade
-
-## Ferramentas de IA
-
-Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
-
-
-Também tratam deste tema: [Vibe Coding com Devin](https://mauricio.issei.com.br/devin), [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart).
-
-Artigos e vídeos deste tema: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
 ## Tecnologia e cultura
 

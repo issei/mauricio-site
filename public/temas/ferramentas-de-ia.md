@@ -6,10 +6,12 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 
 - [Vibe Coding com Devin](https://mauricio.issei.com.br/devin.html) — Estudo · Apresentação. Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.
 - [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia.html) — Estudo · Artigo. Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.
+- [Rattle e verificação formal](https://mauricio.issei.com.br/rattle-verificacao-formal.html) — Estudo · Artigo. A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.
 - [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart.html) — Referência · Tutorial. Passo a passo para configurar o ambiente de desenvolvimento agêntico e realizar o primeiro deploy governado em tempo recorde.
 
 ## Vídeos
 
+- [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
 - [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
 - [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
 - [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
