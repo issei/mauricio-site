@@ -108,6 +108,16 @@ TERMOS: dict[str, str] = {
     "jornada agêntica": "agentic journey",
     "execução agêntica": "agentic execution",
     "governança agêntica": "agentic governance",
+    # Verificação formal (página rattle-verificacao-formal, medido em 2026-12-19):
+    # "crate" saía "crane", "obrigações de prova" saía "test obligations" e
+    # "base confiável" saía "reliable base".
+    "base computacional confiável": "trusted computing base",
+    "base confiável": "trusted base",
+    "obrigações de prova": "proof obligations",
+    "obrigação de prova": "proof obligation",
+    "um crate": "a crate",
+    "crates": "crates",
+    "crate": "crate",
     # Vocabulário jurídico das políticas. Medido errado em 2026-11-13: "violação"
     # saía "rape", "vedada" saía "sealed", "foro" saía "forum", "irrenunciáveis"
     # saía "irrefutable", "titular" saía "holder", "Encarregado" saía "Charged".
