@@ -4,12 +4,12 @@ titulo: Página "Rattle: da especificação formal aos bytes de um executável"
 data: 2026-12-19
 leitor: quem implementa ou revisa a página
 padrao_de_redacao: PT-BR controlado (perfil Técnico)
-status: plano — aguarda o aval do Issei antes da implementação
+status: implementado (pedido do Issei em 19/12/2026: "implementa")
 ---
 
 # Página "Rattle: da especificação formal aos bytes de um executável"
 
-Este documento planeja a página. Nada foi implementado. A estrutura segue a página
+A estrutura segue a página
 [`frustracao-diante-da-ia`](../frustracao-diante-da-ia/SPEC.md), que já tem artigo, áudio e vídeo
 numa só página.
 
@@ -21,10 +21,10 @@ numa só página.
 | URL | `https://mauricio.issei.com.br/rattle-verificacao-formal` (D-ra-1) |
 | Fonte do texto | `content/artigos/rattle-verificacao-formal.md`, cópia do artigo enviado pelo Issei em 19/12/2026 (`artigo-tecnico-rattle.md`, ~5.000 palavras, 7 fontes oficiais, data da consulta 19/12/2026). |
 | Áudio | `O_que_o_compilador_Rattle_realmente_prova.m4a`, 5 min 47 s, AAC (codificador "Google"). Vai para o S3 em `static/audio/o-que-o-compilador-rattle-realmente-prova.m4a`, fora do git, como os outros áudios. |
-| Vídeo | `SX_bgp6Dpxw` (https://youtu.be/SX_bgp6Dpxw). Ainda não foi coletado: não está em `content/videos/` na `main` nem na branch `videos/coleta` em 19/12/2026. |
+| Vídeo | `SX_bgp6Dpxw`, "Rattle, uma linguagem de programação experimental da Anthropic", 9 min 25 s, publicado em 19/12/2026. Coletado em 19/12/2026; `content/videos/SX_bgp6Dpxw.md` tem `pagina: /rattle-verificacao-formal`, sem ficha própria. |
 | Apresentação | `Rattle_e_a_Arquitetura_da_Confiança.pdf`, 15 slides em imagem (sem camada de texto), gerados no Gemini Notebook. Fonte de **ideias visuais**, não de conteúdo (seção 4). |
 | Catálogo | Nó `rattle-verificacao-formal` em `specs/ecosystem.nav.yaml` (2.3.0), pilar **p2 "Engenharia de Confiança"**, `kind: "Artigo"`, `natureza: estudo`, temas `especificacao-e-desenvolvimento` e `ferramentas-de-ia`. |
-| SEO | Entrada em `scripts/seo/pages.mjs`: `TechArticle`, `citation` com as 7 fontes, `AudioObject` e `VideoObject` em `extraGraph`, `hasMd: true`, imagem OG própria `public/og-rattle-verificacao-formal.png`. |
+| SEO | Entrada em `scripts/seo/pages.mjs`: `TechArticle`, `citation` com as 7 fontes, `video` e `AudioObject` em `extraGraph`, `hasMd: true`, imagem OG `public/og-rattle-verificacao-formal.png` (cartão padrão do `gen-og.mjs`). |
 
 Os arquivos originais estão na pasta do projeto `artigos/rattle/` (fora do repositório público).
 
@@ -84,24 +84,25 @@ o **conteúdo** vem só do artigo. Afirmação do slide que o artigo não susten
 | 5 | Anatomia de um contrato (`at` com quatro chamadas) | **Reaproveitar** (V3) | É o melhor slide. Corrigir: "garantia absoluta" → "sob as hipóteses do modelo"; "biblioteca fantasma" → "vocabulário de `specs/`"; o item 01 é `#[total]` e inclui a hipótese de escalonamento sem inanição. |
 | 6 | Linearidade em três trilhas | **Reaproveitar** (V6) | Bate com a tabela da seção 3.5: linear, `Drop`, `Copy`. Acrescentar o limite do artigo: linearidade não prova ausência de vazamento. |
 | 7 | Pipeline em quatro caixas | **Adaptar**, junto com V1 | O slide põe "Validação AnTT" no meio de um fluxo linear. O artigo diz que o diagrama representa relações, não a ordem do build. O pipeline vira uma das leituras da V1. |
-| 8 | AnTT: cubo isométrico, "1,4 GB", "230 mil teoremas", "tradução da Mathlib" | **Descartar os números**; o cubo pode ir para a seção 4.1 só como ornamento | Nenhum desses números está no artigo nem nas 7 fontes citadas por ele. |
+| 8 | AnTT: cubo isométrico, "1,4 GB", "230 mil teoremas", "tradução da Mathlib" | **Descartar os números** | Os números não estão no artigo. Correção de 19/12/2026: eles estão no README (Mathlib traduzida, mais de 230 mil teoremas; 1,4 GB de termos de prova de uma prova da Hipótese de Riemann Generalizada, ainda sem revisão por pares). O slide os mistura: "1,4 GB de provas simultâneas" não é o que o README diz. |
 | 9 | Caixa de táticas (omega, grind, simp/rw, search) | **Reaproveitar** (V9) | Bate com a tabela da seção 4.3. Usar as 8 táticas do artigo, com os papéis do artigo. Tirar "profundidade 5 por padrão": não está no artigo. |
 | 10 | Realidade física: 50 milhões de passos, recursão, chamadas presas | **Descartar** | O artigo não fala de limite de passos nem de "bypass". Só "invariantes de laço e medidas decrescentes" (seção 4.3) aparecem, e já cabem na V9. |
 | 11 | Descendo ao metal: três camadas e x86-TSO | **Adaptar** (V10) | Usar só o que o artigo diz: x86-64-v3, Linux 6.18, versão Lean testada e versão AnTT assumida, correspondência testada e não provada. |
-| 12 | Demonstrações: zlib 1,5x, ray tracer, compilador 100% verificado | **Descartar** | Números e alegações fora do artigo. O artigo só diz que Linux, GCC, Python, Java com JIT, nginx, Doom e Lean rodaram **no modelo** (seção 2.3), e que isso não prova equivalência com a máquina real. |
+| 12 | Demonstrações: zlib 1,5x, ray tracer, compilador 100% verificado | **Descartar** | Fora do artigo. Correção de 19/12/2026: o README cita uma zlib verificada "cerca de 1,5x" mais rápida que a libdeflate num benchmark preliminar, e um ray tracer competitivo, também preliminar. O "compilador 100% verificado, auto-hospedado, com paridade LLVM O3" não está no README: o compilador verificado das demos é de uma pequena linguagem de expressões. |
 | 13 | Matriz de ameaças: zona garantida × zona assumida | **Reaproveitar** (V7) | Bate com as seções 5.1 a 5.3. Corrigir "absoluta ausência" → "ausência de UB da MIR, sob as hipóteses"; "cumprimento exato e inquebrável" → "conformidade com o contrato de `main`". |
 | 14 | "Cadeia de confiança inquebrável" com cadeados iguais | **Inverter** (V1) | A ideia de cadeia fica, mas com **elos de tipos diferentes**: provado (traço cheio), verificado pelo AnTT, confiado (traço tracejado) e testado (pontilhado). É a figura central da página. O "Insight central" do slide contradiz o artigo e fica fora. |
 | 15 | Selo "Anthropic Research Labs / Verified Foundation" e "visão inevitável" | **Descartar** | O selo imita uma marca e um certificado que não existem. A "visão inevitável" é previsão, não fato. A página fecha com a Conclusão e as questões em aberto (V11). |
 
-## 5. Catálogo de figuras em SVG
+## 5. Catálogo de figuras
+
+Mudança na implementação: o texto das figuras é **HTML**, e o SVG fica só nos ícones e conectores, com `aria-hidden="true"`. Motivo: o tradutor do espelho `/en/` (`scripts/i18n/html_tx.py`) não traduz texto dentro de `<svg>`. Com texto em SVG, o espelho em inglês sairia com as figuras em português, e o leitor de tela leria menos.
 
 Todas as figuras:
 
-- são SVG **inline** escrito à mão no HTML, sem imagem rasterizada e sem biblioteca;
+- são HTML e CSS, com ícones SVG inline decorativos, sem imagem rasterizada e sem biblioteca;
 - usam só os tokens de cor do `:root` de `src/rattle-verificacao-formal.css` (Dark Tech: fundo
   `#0d1117`, acentos `#007bff` e `#8a2be2`, um âmbar para "assumido" e um verde para "provado");
-- têm `role="img"`, `<title>` e `<desc>`, e um equivalente em texto (a tabela ou a lista do artigo)
-  na mesma página;
+- são `<figure>` com `<figcaption>`; o texto da figura é lido pelo leitor de tela como texto comum;
 - não dependem só da cor: o tipo de garantia também aparece no traço (cheio, tracejado, pontilhado)
   e num rótulo de texto;
 - cabem em 360 px sem rolagem horizontal (versão vertical no celular quando preciso);
@@ -123,7 +124,9 @@ Todas as figuras:
 | V11 | Mapa das questões em aberto | slide 15 (substituído) | As dez questões da seção 7, como lacunas | Seção 7 |
 
 A V1 é a figura mais importante. Ela resume o artigo inteiro: **cada elo tem uma natureza
-diferente de garantia**. Se o prazo apertar, entram primeiro V1, V3, V7 e V8.
+diferente de garantia**.
+
+Implementadas: V1, V2, V3, V5, V6, V7 e V8 na síntese; a Figura 1 (o fluxo do Mermaid) na seção 2.1 e a V10 na seção 5.3. Ficaram fora V0, V4, V9 e V11: repetiriam a tabela do artigo que fica logo ao lado.
 
 ## 6. Requisitos
 
@@ -131,7 +134,7 @@ diferente de garantia**. Se o prazo apertar, entram primeiro V1, V3, V7 e V8.
 - RF-ra-02: as 7 referências numeradas batem nos dois sentidos: todo `[n]` do texto aponta para uma referência que existe, e toda referência é citada.
 - RF-ra-03: o vídeo só carrega `youtube-nocookie.com` depois do clique; sem JavaScript vale o link "Abrir no YouTube".
 - RF-ra-04: o áudio tem controles nativos, link de download e o aviso de que foi gerado por IA no NotebookLM, com a regra "se o áudio e o texto divergirem, o texto prevalece".
-- RF-ra-05: toda figura SVG tem `role="img"`, `<title>`, `<desc>` e equivalente em texto na página.
+- RF-ra-05: toda figura tem `<figcaption>` e texto em HTML; todo SVG da página é decorativo (`aria-hidden="true"`).
 - RF-ra-06: nenhuma afirmação descartada na seção 4 aparece na página (teste procura "inquebrável", "elimina completamente", "1,4 GB", "230", "1,5x", "100% verificado").
 - RF-ra-07: blocos de código com `lang` correto, rolagem horizontal própria e botão copiar (oculto sem JavaScript).
 - RF-ra-08: atalho fixo "↑ Sumário" durante a leitura, como em RF-fr-07.
@@ -140,7 +143,7 @@ diferente de garantia**. Se o prazo apertar, entram primeiro V1, V3, V7 e V8.
 ## 7. Teste
 
 `tests/rattle-verificacao-formal.spec.js`: carrega; um H1; canonical, descrição e OG; seções do
-artigo; texto igual ao da fonte; referências nos dois sentidos; 12 figuras com `<title>` e `<desc>`;
+artigo; texto igual ao da fonte; referências nos dois sentidos; 9 figuras com legenda e SVG decorativo;
 termos proibidos ausentes (RF-ra-06); áudio; fachada do vídeo; 360 px sem rolagem horizontal;
 varredura axe. Mais o `npm run gate` (catraca de acessibilidade e espelhos `/en/`).
 
@@ -175,20 +178,24 @@ Cada decisão tem um padrão. Sem resposta, a implementação segue o padrão.
 
 | Id | Pergunta | Padrão proposto |
 | :-- | :-- | :-- |
-| D-ra-1 | URL da página | `/rattle-verificacao-formal` |
-| D-ra-2 | O texto do artigo entra como está? | Sim, palavra por palavra. Só muda se a conferência das fontes (etapa 1) achar erro, e com o aval do Issei. |
+| D-ra-1 | URL da página | `/rattle-verificacao-formal` (padrão aplicado) |
+| D-ra-2 | O texto do artigo entra como está? | Sim, palavra por palavra (padrão aplicado). A conferência das fontes não achou erro. |
 | D-ra-3 | As afirmações dos slides que o artigo não sustenta ficam fora (seção 4)? | **Decidido pelo Issei em 19/12/2026:** sim. A página usa a forma dos slides e o conteúdo do artigo. |
-| D-ra-4 | Autoria e natureza | Autor Maurício Issei; natureza "Revisão documental, não auditoria independente", como diz a nota metodológica. |
+| D-ra-4 | Autoria e natureza | Autor Maurício Issei; natureza "Revisão documental, não auditoria independente", como diz a nota metodológica (padrão aplicado). |
 | D-ra-5 | Origem do áudio | **Confirmado pelo Issei em 19/12/2026:** gerado no NotebookLM. A página avisa isso. |
-| D-ra-6 | O vídeo ganha ficha própria em `/videos/`? | Não: `pagina:` aponta para esta página, como no vídeo `pxW2t3E1Wx4`. |
+| D-ra-6 | O vídeo ganha ficha própria em `/videos/`? | Não: `pagina:` aponta para esta página, como no vídeo `pxW2t3E1Wx4` (padrão aplicado). |
 
 ## 10. Riscos e limites conhecidos
 
-- **Fontes não conferidas ainda.** O artigo é datado de 19/12/2026 e diz que os exemplos não foram
-  recompilados. A etapa 1 confere as 7 URLs antes de publicar.
+- **Conferência das fontes (19/12/2026).** As 7 URLs abrem (HTTP 200) na branch `main` de
+  `anthropics/rattle`. Conferidos nelas: o exemplo `at` (idêntico ao README), o exemplo `max` (o guia
+  usa `x` e `y`; o artigo avisa que renomeou para `a` e `b`), `IsBuiltFrom`, x86-64-v3, Linux 6.18,
+  versão Lean testada e AnTT assumida, axiomas `lem` e `ac` com consistência esperada e não provada,
+  falhas do cache do AnTT, `grind_qf`, `default_tactic`, `prove!`/`known.prove`, `MaybeNan`,
+  `wrapping_add`, `proved = False`, SHA-256, musl e as obras de `RELATED_WORK.md` e `sources.md`
+  citadas no artigo. Nenhum erro encontrado; o texto não mudou. Os exemplos não foram compilados.
 - **Áudio sem transcrição.** Ninguém na sessão de planejamento ouviu o áudio. A página não cita o
   conteúdo dele; só o apresenta como versão em áudio do artigo, com o aviso de RF-ra-04.
-- **Vídeo não coletado.** Título, duração e descrição saem da coleta (etapa 2).
 - **Termos técnicos no espelho `/en/`.** O Argos pode traduzir nomes como `requires`, `ensures`,
   `Drop` e `Copy`. Os nomes ficam em `<code>`, que o pipeline de tradução preserva; conferir no
   espelho antes do PR.

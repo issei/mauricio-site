@@ -5,9 +5,19 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Rattle: da especificação formal aos bytes de um executável</title>
+      <link>https://mauricio.issei.com.br/rattle-verificacao-formal</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/rattle-verificacao-formal</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
+      <description>A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Ferramentas de IA</category>
+      <category>Estudo</category>
+    </item>
     <item>
       <title>Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</title>
       <link>https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
@@ -439,15 +449,6 @@
       <description>O vídeo explica dois padrões para manter os dados consistentes entre microsserviços. O padrão Saga quebra uma operação em transações locais, com compensação em caso de falha. O Transactional Outbox resolve o problema da escrita dupla. Juntos, dão consistência eventual confiável. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>PaperBanana: IA para Análise e Revisão de Artigos Científicos</title>
-      <link>https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o PaperBanana, um sistema de agentes de IA do Google com a Universidade de Pequim que gera ilustrações para artigos científicos a partir do texto da metodologia. Explica o gargalo das figuras, a equipe de cinco agentes (Retriever, Planner, Stylist, Visualizer e Critic), o benchmark PaperBananaBench e o que essa automação muda no trabalho científico. Vídeo publicado no YouTube em 3 de fevereiro de 2026.</description>
-      <category>Ferramentas de IA</category>
-      <category>Engenharia agêntica</category>
     </item>
   </channel>
 </rss>

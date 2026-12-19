@@ -4,6 +4,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 
 ## Artigos e páginas
 
+- [Rattle e verificação formal](https://mauricio.issei.com.br/rattle-verificacao-formal.html) — Estudo · Artigo. A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.
 - [Arquitetura de IA auditável](https://mauricio.issei.com.br/apresentacao.html) — Referência · Apresentação. GraphRAG, Spec-Driven Development e DevOps Salesforce em duas leituras da mesma verdade: a executiva, medida em risco e retorno; a de engenharia, em cobertura e latência.
 - [Deterministic Grounding](https://mauricio.issei.com.br/develop-engineering.html) — Estudo · Artigo. Como ancorar contexto, restringir ações e validar mudanças de agentes em software sem confundir um resultado verde com correção global.
 - [Agent Ready](https://mauricio.issei.com.br/agent-ready.html) — Experiência · Tutorial. Como tornar um site legível, descobrível e utilizável por agentes de IA: Link headers, Markdown negociado, Content Signals, API Catalog, MCP e Agent Skills — com o código real deste domínio.
@@ -13,6 +14,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 
 ## Vídeos
 
+- [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
 - [O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle](https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem) — 17 de dezembro de 2026
 - [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
 - [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026

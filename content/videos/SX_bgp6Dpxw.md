@@ -2,7 +2,10 @@
 id: SX_bgp6Dpxw
 slug: rattle-uma-linguagem-de-programacao-experimental-da
 status: ficha
-temas: []
+temas:
+  - especificacao-e-desenvolvimento
+  - ferramentas-de-ia
+pagina: /rattle-verificacao-formal
 youtube:
   titulo: Rattle, uma linguagem de programação experimental da Anthropic
   publicado_em: 2026-12-19
