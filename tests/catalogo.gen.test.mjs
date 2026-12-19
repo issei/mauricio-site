@@ -29,11 +29,11 @@ test('o catalogo.md é igual à saída do gerador', () => {
 const cartoes = [...bloco.matchAll(/<a href="([^"]+)" class="card-glass[^"]*">([\s\S]*?)<\/a>/g)]
   .map((m) => ({ href: m[1], body: m[2] }));
 
-test('CA-F1-02 · 30 cartões nos temas e 5 na carreira', () => {
+test('CA-F1-02 · 31 cartões nos temas e 5 na carreira', () => {
   const nosTemas = bloco.slice(0, bloco.indexOf('id="trajetoria"'));
   const nTemas = [...nosTemas.matchAll(/class="card-glass/g)].length;
-  assert.equal(nTemas, 30);
-  assert.equal(cartoes.length, 35);
+  assert.equal(nTemas, 31);
+  assert.equal(cartoes.length, 36);
   for (const href of ['./curriculo.html', './life.html', './life3d.html', './terminal-evolutivo.html', '/videos.html']) {
     assert.ok(cartoes.some((c) => c.href === href), `falta ${href} na trajetória`);
   }
