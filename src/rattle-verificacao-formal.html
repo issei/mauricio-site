@@ -178,37 +178,37 @@
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. Rattle — README.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/README.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. A guide to Rattle — rattle/docs/GUIDE.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. AnTT: a primer for an agent that writes proofs — antt/docs/primer.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL_DETAILS.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL_DETAILS.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. Related work — rattle/RELATED_WORK.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md"
         },
         {
           "@type": "CreativeWork",
           "name": "ANTHROPIC. Sources — antt/docs/sources.md.",
-          "url": "https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md"
+          "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md"
         }
       ]
     },
@@ -280,6 +280,27 @@
           }
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://mauricio.issei.com.br/rattle-verificacao-formal#video",
+      "name": "Rattle, uma linguagem de programação experimental da Anthropic",
+      "description": "Como funciona a Rattle, linguagem experimental da Anthropic com sintaxe semelhante à do Rust e tipagem dependente, projetada para verificação formal ponta a ponta até os bytes executáveis em processadores x86.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/SX_bgp6Dpxw/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/SX_bgp6Dpxw/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-19",
+      "duration": "PT9M25S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SX_bgp6Dpxw",
+      "url": "https://www.youtube.com/watch?v=SX_bgp6Dpxw",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@id": "https://mauricio.issei.com.br/#author"
+      },
+      "isPartOf": {
+        "@id": "https://mauricio.issei.com.br/rattle-verificacao-formal#webpage"
+      }
     },
     {
       "@type": "AudioObject",
@@ -383,28 +404,33 @@
           <p class="ra-tese__fonte">Da <a href="#art-conclusao">Conclusão</a> do artigo.</p>
         </div>
         <figure class="ra-fig" id="fig-cadeia" aria-labelledby="fig-cadeia-t">
-          <figcaption id="fig-cadeia-t" class="ra-fig__t"><strong>A cadeia tem elos de tipos diferentes.</strong> As quatro transições da <a href="#art-2-3-as-duas-fronteiras-sem-prova-de-equivalencia">seção 2.3</a>, do código ao processador.</figcaption>
+          <figcaption id="fig-cadeia-t" class="ra-fig__t"><strong>A cadeia tem elos de tipos diferentes.</strong> As transições da <a href="#art-2-3-as-duas-fronteiras-sem-prova-de-equivalencia">seção 2.3</a>, do código ao processador.</figcaption>
           <div data-fig-conteudo>
             <ol class="ra-cadeia">
               <li class="ra-elo ra-elo--confiado">
                 <p class="ra-elo__passo"><span>Fonte Rattle</span> <span class="ra-seta" aria-hidden="true">→</span> <span>MIR</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><path d="M12 7v6M12 16v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Confiado</p>
-                <p>O frontend é confiado: ainda não há semântica formal da linguagem de superfície que permita provar essa tradução.</p>
+                <p>Tradução feita pelo frontend, sem prova.</p>
+              </li>
+              <li class="ra-elo ra-elo--confiado">
+                <p class="ra-elo__passo"><span>Contratos</span> <span class="ra-seta" aria-hidden="true">→</span> <span>obrigações na MIR</span></p>
+                <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><path d="M12 7v6M12 16v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Confiado</p>
+                <p>O frontend lê o contrato. Se ler errado, prova-se a afirmação errada.</p>
               </li>
               <li class="ra-elo ra-elo--verificado">
-                <p class="ra-elo__passo"><span>Contratos</span> <span class="ra-seta" aria-hidden="true">→</span> <span>obrigações na MIR</span></p>
+                <p class="ra-elo__passo"><span>Obrigações</span> <span class="ra-seta" aria-hidden="true">→</span> <span>provas</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Verificado pelo AnTT</p>
-                <p>As provas são examinadas por AnTT. A geração das obrigações depende de definições e componentes confiados.</p>
+                <p>O AnTT confere cada prova. Prova inválida é recusada.</p>
               </li>
               <li class="ra-elo ra-elo--provado">
                 <p class="ra-elo__passo"><span>MIR</span> <span class="ra-seta" aria-hidden="true">→</span> <span>executável x86-64</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Provado</p>
-                <p>Preservação semântica demonstrada pelo teorema do backend, em builds cobertos e sob suas hipóteses.</p>
+                <p>Teorema do backend, nos builds cobertos.</p>
               </li>
               <li class="ra-elo ra-elo--testado">
                 <p class="ra-elo__passo"><span>Modelo x86/Linux</span> <span class="ra-seta" aria-hidden="true">→</span> <span>máquina real</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 15h9" stroke="currentColor" stroke-width="2"/></svg>Testado</p>
-                <p>Correspondência submetida a testes, não demonstrada formalmente.</p>
+                <p>Comparado por testes, sem prova.</p>
               </li>
             </ol>
             <p class="ra-fig__nota">Uma prova aceita vale para a cadeia inteira só se os elos confiados e testados também estiverem certos.</p>
@@ -415,9 +441,9 @@
         <figure class="ra-fig" id="fig-diretorios" aria-labelledby="fig-diretorios-t">
           <figcaption id="fig-diretorios-t" class="ra-fig__t"><strong>Três diretórios, três responsabilidades.</strong> A organização do repositório (<a href="#art-1-introducao-e-motivacao">seção 1</a>).</figcaption>
           <ul class="ra-pilares" data-fig-conteudo>
-            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 14l8 10-8 10M22 34h18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><code translate="no">rattle/</code><p>Linguagem, compilador, lógica de programas, biblioteca padrão e exemplos.</p></li>
-            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 38V10h28v28zM10 24h28M24 10v28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 17l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><code translate="no">antt/</code><p>Teoria de tipos dependentes e assistente de provas, no qual se formulam contratos e provas.</p></li>
-            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="13" y="13" width="22" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 7v6M29 7v6M19 35v6M29 35v6M7 19h6M7 29h6M35 19h6M35 29h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><code translate="no">x86-model/</code><p>Formalização de processadores x86 e processos Linux, em Lean e AnTT.</p></li>
+            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M8 14l8 10-8 10M22 34h18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><code translate="no">rattle/</code><p>Linguagem e compilador</p></li>
+            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 38V10h28v28zM10 24h28M24 10v28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 17l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><code translate="no">antt/</code><p>Assistente de provas</p></li>
+            <li class="ra-pilar"><svg class="ra-pilar__ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="13" y="13" width="22" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 7v6M29 7v6M19 35v6M29 35v6M7 19h6M7 29h6M35 19h6M35 29h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><code translate="no">x86-model/</code><p>Modelo da máquina</p></li>
           </ul>
         </figure>
         </div>
@@ -434,11 +460,11 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <span class="ra-marca" aria-hidden="true">4</span>    unsafe { &amp;*self.buffer.as_ptr().add(index) }
 }</code></pre>
             <ol class="ra-anatomia__notas">
-              <li><span><code translate="no">#[total]</code>: exclui panic e estabelece terminação, condicionada à ausência de inanição de threads.</span></li>
-              <li><span><code translate="no">requires</code>: o chamador verificado precisa demonstrar que o índice está dentro dos limites. Não há checagem em tempo de execução.</span></li>
-              <li><span><code translate="no">ensures</code>: relaciona a referência retornada ao elemento correspondente na visão matemática do vetor.</span></li>
-              <li><span><code translate="no">unsafe</code>: o uso de <code translate="no">unsafe</code> não equivale a liberar a função da prova.</span></li>
-              <li><span><code translate="no">specs.IsAt</code>: vocabulário matemático usado nos contratos, definido no diretório <code translate="no">specs/</code>.</span></li>
+              <li><span><code translate="no">#[total]</code>: sem panic e com terminação. Terminar inclui abortar; não é o mesmo que concluir com sucesso.</span></li>
+              <li><span><code translate="no">requires</code>: o chamador prova o limite do índice; nada é checado em execução.</span></li>
+              <li><span><code translate="no">ensures</code>: o resultado é o elemento na posição pedida.</span></li>
+              <li><span><code translate="no">unsafe</code>: continua sujeito à prova.</span></li>
+              <li><span><code translate="no">specs.IsAt</code>: vocabulário de <code translate="no">specs/</code>.</span></li>
             </ol>
           </div>
         </figure>
@@ -475,19 +501,19 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
             <section class="ra-zona ra-zona--garantida" aria-labelledby="zona-g">
               <h4 id="zona-g"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Garantido, sob as hipóteses do modelo</h4>
               <ul>
-                <li>Ausência de comportamento indefinido da MIR, para todas as entradas e ordens de execução das threads previstas pelo modelo.</li>
-                <li>Conformidade com o contrato de <code translate="no">main</code>, inclusive ausência de panic se o contrato a exigir.</li>
-                <li>Terminação, se <code translate="no">main</code> for total, com escalonamento sem inanição e resposta do Linux às chamadas do runtime.</li>
+                <li>Sem comportamento indefinido, para qualquer entrada e ordem de threads.</li>
+                <li>O contrato de <code translate="no">main</code> é cumprido.</li>
+                <li>Terminação, se <code translate="no">main</code> for total.</li>
               </ul>
             </section>
             <section class="ra-zona ra-zona--fora" aria-labelledby="zona-f">
               <h4 id="zona-f"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Não garantido</h4>
               <ul>
                 <li>Disponibilidade de stack, heap e threads.</li>
-                <li>Progresso útil: um aborto imediato por stack overflow satisfaz o teorema.</li>
+                <li>Conclusão com sucesso: terminar pode ser abortar, e um aborto por stack overflow satisfaz o teorema.</li>
                 <li>Limites de tempo e de memória.</li>
-                <li>Segurança de canais laterais, como tempo constante.</li>
-                <li>Persistência real do que se grava em arquivos.</li>
+                <li>Canais laterais.</li>
+                <li>O que de fato fica gravado em disco.</li>
                 <li>Qualquer garantia num build não verificado.</li>
               </ul>
             </section>
@@ -504,7 +530,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
             <li><strong>Binário <code translate="no">rattle</code> e bootstrap</strong> <span>o compilador executado é o código analisado</span></li>
             <li><strong>Build</strong> <span>Bazel, regras, caches e SHA-256</span></li>
           </ol>
-          <p class="ra-fig__nota">O verificador de empréstimos e o gerador de provas ficam fora da lista: as provas que eles produzem são examinadas por AnTT.</p>
+          <p class="ra-fig__nota">O verificador de empréstimos e o gerador de provas ficam fora da lista, porque o AnTT confere o que eles produzem. Os axiomas declarados também precisam ser verdadeiros: um axioma falso compromete todas as garantias do veredito.</p>
         </figure>
         </div>
       </div>
@@ -519,7 +545,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
           <p><strong>Data da consulta documental:</strong> 19 de dezembro de 2026</p>
           <p><strong>Escopo:</strong> documentação oficial do repositório público <code translate="no">anthropics/rattle</code>, na branch <code translate="no">main</code>.</p>
         </header>
-<nav class="ra-sumario" aria-labelledby="ra-sumario-t"><h2 id="ra-sumario-t" class="ra-sumario__t">Sumário do artigo</h2><ol><li><a href="#art-resumo">Resumo</a></li><li><a href="#art-1-introducao-e-motivacao">1. Introdução e motivação</a></li><li><a href="#art-2-arquitetura-de-verificacao-ponta-a-ponta">2. Arquitetura de verificação ponta a ponta</a></li><li><a href="#art-3-a-linguagem-rattle-na-pratica">3. A linguagem Rattle na prática</a></li><li><a href="#art-4-antt-a-linguagem-das-provas">4. AnTT: a linguagem das provas</a></li><li><a href="#art-5-modelo-de-ameacas-base-confiavel-e-limitacoes">5. Modelo de ameaças, base confiável e limitações</a></li><li><a href="#art-6-fundamentos-teoricos-e-trabalhos-relacionados">6. Fundamentos teóricos e trabalhos relacionados</a></li><li><a href="#art-7-questoes-em-aberto-e-futuro-do-projeto">7. Questões em aberto e futuro do projeto</a></li><li><a href="#art-conclusao">Conclusão</a></li><li><a href="#art-referencias-oficiais">Referências oficiais</a></li></ol></nav>
+<nav class="ra-sumario" aria-labelledby="ra-sumario-t"><h2 id="ra-sumario-t" class="ra-sumario__t">Sumário do artigo</h2><ul role="list"><li><a href="#art-resumo">Resumo</a></li><li><a href="#art-1-introducao-e-motivacao">1. Introdução e motivação</a></li><li><a href="#art-2-arquitetura-de-verificacao-ponta-a-ponta">2. Arquitetura de verificação ponta a ponta</a></li><li><a href="#art-3-a-linguagem-rattle-na-pratica">3. A linguagem Rattle na prática</a></li><li><a href="#art-4-antt-a-linguagem-das-provas">4. AnTT: a linguagem das provas</a></li><li><a href="#art-5-modelo-de-ameacas-base-confiavel-e-limitacoes">5. Modelo de ameaças, base confiável e limitações</a></li><li><a href="#art-6-fundamentos-teoricos-e-trabalhos-relacionados">6. Fundamentos teóricos e trabalhos relacionados</a></li><li><a href="#art-7-questoes-em-aberto-e-futuro-do-projeto">7. Questões em aberto e futuro do projeto</a></li><li><a href="#art-conclusao">Conclusão</a></li><li><a href="#art-referencias-oficiais">Referências oficiais</a></li></ul></nav>
 <h2 id="art-resumo">Resumo</h2>
 <p>Rattle aproxima programação de sistemas e verificação formal: expressa propriedades de funções em contratos, transforma esses contratos em obrigações matemáticas e emprega um assistente de provas para verificá-las. Seu desenho procura prolongar essa cadeia de garantias até o executável x86-64 Linux, apoiando-se em backends de compilação verificados e em um modelo formal da máquina. A cadeia, porém, não elimina a confiança em componentes de software, nem demonstra a adequação das especificações à intenção humana. Este artigo examina a arquitetura, a experiência de programação, a teoria de tipos do AnTT e os limites da garantia, distinguindo sistematicamente teoremas, pressupostos e evidências experimentais. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-2" aria-label="Fonte 2">[2]</a> <a class="ra-cit" href="#ref-3" aria-label="Fonte 3">[3]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h2 id="art-1-introducao-e-motivacao">1. Introdução e motivação</h2>
@@ -562,7 +588,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <p>A MIR possui semântica formalizada. Para os executáveis cobertos pelo veredito completo, o backend demonstra uma relação entre essa semântica e os bytes resultantes da compilação. Os detalhes do teorema utilizam a propriedade denominada <code>IsBuiltFrom</code>. A garantia é relativa ao modelo de máquina e admite os comportamentos excepcionais previstos nesse modelo, inclusive abortos por recursos. Não é uma promessa de que todo build terminará, terá sucesso ou produzirá uma otimização específica. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <p>Há uma distinção adicional: o teorema sobre o código-fonte do backend não equivale à certificação integral do binário do compilador que o desenvolvedor executa. O processo de bootstrap e as dependências incorporadas ao executável <code>rattle</code> permanecem na base confiável. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h3 id="art-2-3-as-duas-fronteiras-sem-prova-de-equivalencia">2.3. As duas fronteiras sem prova de equivalência</h3>
-<div class="ra-tabela" role="region" tabindex="0" aria-label="Tabela 2: Transição, Natureza da garantia"><table><thead><tr><th scope="col">Transição</th><th scope="col">Natureza da garantia</th></tr></thead><tbody><tr><th scope="row">Fonte Rattle → MIR</th><td>Frontend confiado; não há ainda semântica formal da linguagem de superfície que permita provar essa tradução.</td></tr><tr><th scope="row">Contratos → obrigações na MIR</th><td>Geração e interpretação sujeitas às definições e aos componentes confiados; provas examinadas por AnTT.</td></tr><tr><th scope="row">MIR → executável x86-64</th><td>Preservação semântica demonstrada segundo o teorema do backend, em builds cobertos e sob suas hipóteses.</td></tr><tr><th scope="row">Modelo x86/Linux → máquina real</th><td>Correspondência submetida a testes, não demonstrada formalmente.</td></tr></tbody></table></div>
+<div class="ra-tabela" role="region" tabindex="0" aria-label="Tabela 2: Transição, Natureza da garantia"><table><thead><tr><th scope="col">Transição</th><th scope="col">Natureza da garantia</th></tr></thead><tbody><tr><th scope="row">Fonte Rattle → MIR</th><td>Frontend confiado; não há ainda semântica formal da linguagem de superfície que permita provar essa tradução.</td></tr><tr><th scope="row">Contratos → obrigações na MIR</th><td>Tradução confiada: o frontend lê os contratos, e um erro nessa leitura faz verificar a afirmação errada. Só as provas das obrigações resultantes são verificadas por AnTT.</td></tr><tr><th scope="row">MIR → executável x86-64</th><td>Preservação semântica demonstrada segundo o teorema do backend, em builds cobertos e sob suas hipóteses.</td></tr><tr><th scope="row">Modelo x86/Linux → máquina real</th><td>Correspondência submetida a testes, não demonstrada formalmente.</td></tr></tbody></table></div>
 <p>Fontes: <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a>.</p>
 <p>O modelo não é apenas uma descrição abstrata de instruções: o README relata a execução de Linux e de aplicações como GCC, Python, Java com JIT, nginx, Doom e Lean no modelo. Isso constitui evidência de sua capacidade executável, mas não demonstra equivalência com todas as execuções possíveis do processador físico e do kernel real. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
 <h2 id="art-3-a-linguagem-rattle-na-pratica">3. A linguagem Rattle na prática</h2>
@@ -633,12 +659,13 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <p>Quando várias obrigações dependem da mesma propriedade, <code>prove!</code> possibilita acrescentar uma meta intermediária. O exemplo do guia utiliza duas metades cuja soma deve caber em um byte; a asserção intermediária é <code>prove! { left + right &lt; 256 };</code>. Esse fato fica disponível às metas seguintes como <code>known.prove</code> e não vira instrução executável. Invariantes de laços e medidas decrescentes para terminação são outros mecanismos usados na construção das provas. <a class="ra-cit" href="#ref-2" aria-label="Fonte 2">[2]</a></p>
 <h3 id="art-4-4-axiomas-e-hipoteses-declaradas">4.4. Axiomas e hipóteses declaradas</h3>
 <p>Uma prova pode depender de afirmações tomadas como verdadeiras sem demonstração dentro do sistema: os axiomas. O AnTT genérico permite axiomas declarados com autorização explícita. No Rattle, um crate não introduz arbitrariamente axiomas próprios; pode declarar dependências de axiomas fornecidos por bibliotecas AnTT. <a class="ra-cit" href="#ref-2" aria-label="Fonte 2">[2]</a> <a class="ra-cit" href="#ref-3" aria-label="Fonte 3">[3]</a></p>
-<p>Entre os exemplos oficiais estão o terceiro excluído, <code>Prim.Axiom.lem</code>, e o axioma da escolha, <code>Prim.Axiom.ac</code>. Sua autorização aparece no atributo <code>axioms</code> da regra Bazel. Dependentes devem reproduzir as autorizações necessárias. O veredito informa os axiomas empregados, permitindo identificar hipóteses adicionais das quais depende a demonstração. A documentação registra que a consistência de AnTT com esses dois axiomas é esperada, mas não demonstrada; a lógica, a biblioteca padrão e o compilador de Rattle não os habilitam. <a class="ra-cit" href="#ref-2" aria-label="Fonte 2">[2]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p>Entre os exemplos oficiais estão o terceiro excluído, <code>Prim.Axiom.lem</code>, e o axioma da escolha, <code>Prim.Axiom.ac</code>. Sua autorização aparece no atributo <code>axioms</code> da regra Bazel. Dependentes devem reproduzir as autorizações necessárias. O veredito informa os axiomas empregados, permitindo identificar hipóteses adicionais das quais depende a demonstração. Essa lista importa porque um axioma falso compromete todas as garantias do veredito, não só a afirmação em que aparece (seção 5.5). A documentação registra que a consistência de AnTT com esses dois axiomas é esperada, mas não demonstrada; a lógica, a biblioteca padrão e o compilador de Rattle não os habilitam. <a class="ra-cit" href="#ref-2" aria-label="Fonte 2">[2]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
 <h2 id="art-5-modelo-de-ameacas-base-confiavel-e-limitacoes">5. Modelo de ameaças, base confiável e limitações</h2>
 <p>O modelo de ameaças explicita uma separação essencial: uma prova incorreta deveria ser recusada sob uma base confiável correta, mas a aceitação de uma prova não protege contra uma especificação inadequada, componentes confiados defeituosos ou interferência hostil no ambiente de build. A documentação alerta particularmente contra confiar em código, dependências e arquivos de build maliciosos. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h3 id="art-5-1-garantias-de-um-programa-verificado">5.1. Garantias de um programa verificado</h3>
 <p>Para um executável com veredito completo, sem hipóteses adicionais inválidas e respeitando o modelo de ambiente, o projeto estabelece:</p>
 <ol><li>Ausência de comportamento indefinido (<em>undefined behavior</em>, UB) da MIR, para todas as entradas e ordens possíveis de execução das threads previstas pelo modelo.</li><li>Conformidade com o contrato de <code>main</code>, inclusive ausência de panic caso o contrato a exija.</li><li>Terminação no caso de <code>main</code> total, considerando escalonamento sem inanição e resposta do Linux às chamadas necessárias ao runtime.</li></ol>
+<p>Terminar não significa concluir com sucesso. Abortar também encerra a execução, e qualquer execução pode abortar por falta de memória, de pilha ou de threads (seção 5.2). A garantia de terminação diz que a execução para, não que ela chega ao resultado esperado. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <p>Há uma precisão importante sobre memória: a MIR não impõe, por si só, todas as regras de aliasing e de alocação. Propriedades como não acessar além de uma alocação do heap, não usar memória liberada e não liberá-la duas vezes dependem dos contratos da biblioteca padrão, que integram a base confiável. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h3 id="art-5-2-o-que-nao-esta-garantido">5.2. O que não está garantido</h3>
 <div class="ra-tabela" role="region" tabindex="0" aria-label="Tabela 10: Propriedade, Limite documentado"><table><thead><tr><th scope="col">Propriedade</th><th scope="col">Limite documentado</th></tr></thead><tbody><tr><th scope="row">Disponibilidade de recursos</th><td>Stack, heap, threads e estruturas de execução podem se esgotar.</td></tr><tr><th scope="row">Progresso útil</th><td>O teorema admite aborto imediato por stack overflow; um resultado de prova não demonstra que o programa realizou trabalho útil.</td></tr><tr><th scope="row">Tempo e memória</th><td>Não há limite geral demonstrado para essas grandezas.</td></tr><tr><th scope="row">Segurança de canais laterais</th><td>Não se provam propriedades temporais como execução em tempo constante.</td></tr><tr><th scope="row">Persistência de arquivos</th><td>Contratos sobre IO descrevem chamadas ao sistema, não necessariamente o conteúdo efetivamente persistido.</td></tr><tr><th scope="row">Build não verificado</th><td>Não há garantias de segurança, inclusive para código que aparenta ser seguro.</td></tr></tbody></table></div>
@@ -663,7 +690,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <p>Ao revisar uma especificação, não se deve projetar automaticamente sobre o texto em AnTT as convenções de precedência, ligação de nomes e operadores de Rust. O documento detalhado destaca, por exemplo, que um nome aparentemente constante em um padrão pode introduzir uma variável, ampliando inadvertidamente o conjunto de resultados aceitos. O significado de operadores e suas importações precisa ser considerado. <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <p>Outra distinção crucial é a diferença entre um programa verificado, uma biblioteca que apenas compila e um build apoiado em axiomas. A documentação recomenda examinar os contratos, suas definições, os axiomas efetivamente declarados e o veredito do programa completo, bem como reconstruir caches após alterações que possam comprometer a validade dos resultados. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h3 id="art-5-5-a-fronteira-ffi">5.5. A fronteira FFI</h3>
-<p>A <em>Foreign Function Interface</em> (FFI) permite chamadas a código externo, como funções de C. Nessa situação, o contrato declarado de cada função externa é uma hipótese axiomática. Uma declaração falsa invalida as conclusões que dela dependem, inclusive as garantias de memória. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
+<p>A <em>Foreign Function Interface</em> (FFI) permite chamadas a código externo, como funções de C. Nessa situação, o contrato declarado de cada função externa é uma hipótese axiomática. Um único axioma falso anula todas as garantias do veredito, inclusive a segurança de memória. Por isso, verificar o programa imprime esses axiomas e os grava em <code>NOME.verdict.axioms</code>, onde devem ser revisados. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <p>Mais importante: para um programa com esse tipo de código externo, o veredito se limita à MIR. Não há um teorema que cubra o executável final integrado com o código estrangeiro. Logo, a presença de um backend verificado não deve ser confundida com a composição automática de provas entre linguagens. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h2 id="art-6-fundamentos-teoricos-e-trabalhos-relacionados">6. Fundamentos teóricos e trabalhos relacionados</h2>
 <p>As listas bibliográficas oficiais ajudam a situar Rattle e AnTT na tradição de linguagens, compiladores e métodos formais. Elas identificam ideias aproveitadas pelo projeto e, no caso de AnTT, distinguem material efetivamente lido, consultado parcialmente ou apenas coletado. Não se deve tratá-las como uma prova publicada da correção integral do sistema. <a class="ra-cit" href="#ref-6" aria-label="Fonte 6">[6]</a> <a class="ra-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
@@ -684,8 +711,8 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <p>No desenvolvimento assistido por IA, o valor da proposta está na possibilidade de separar a produção de código e provas da sua checagem mecanizada. Essa separação não substitui a revisão da especificação, a validação operacional nem a avaliação da base confiável. Rattle deve ser estudado como experimento de engenharia de alta garantia, e não adotado hoje como solução certificada para cargas de produção. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h2 id="art-referencias-oficiais">Referências oficiais</h2>
 <p>As sete fontes abaixo são os documentos consultados para a elaboração do artigo. As referências numeradas no texto apontam diretamente para eles.</p>
-<ol class="ra-refs"><li id="ref-1">ANTHROPIC. <strong>Rattle — README.md</strong>. Visão geral, arquitetura, demonstrações, considerações de segurança e questões em aberto. <a href="https://github.com/anthropics/rattle/blob/main/README.md" rel="noopener">GitHub</a>.</li><li id="ref-2">ANTHROPIC. <strong>A guide to Rattle — rattle/docs/GUIDE.md</strong>. Guia de linguagem, contratos, crates, provas, operadores e tipos lineares. <a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md" rel="noopener">GitHub</a>.</li><li id="ref-3">ANTHROPIC. <strong>AnTT: a primer for an agent that writes proofs — antt/docs/primer.md</strong>. Teoria de tipos, comandos, termos de prova e táticas. <a href="https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md" rel="noopener">GitHub</a>.</li><li id="ref-4">ANTHROPIC. <strong>Threat model — rattle/docs/THREAT_MODEL.md</strong>. Resumo das garantias, pressupostos, base confiável e problemas conhecidos. <a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md" rel="noopener">GitHub</a>.</li><li id="ref-5">ANTHROPIC. <strong>Threat model — rattle/docs/THREAT_MODEL_DETAILS.md</strong>. Detalhamento das garantias, teoremas, FFI, componentes confiados e limitações. <a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md" rel="noopener">GitHub</a>.</li><li id="ref-6">ANTHROPIC. <strong>Related work — rattle/RELATED_WORK.md</strong>. Referências e influências na implementação de Rattle. <a href="https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md" rel="noopener">GitHub</a>.</li><li id="ref-7">ANTHROPIC. <strong>Sources — antt/docs/sources.md</strong>. Referências teóricas e de implementação do AnTT. <a href="https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md" rel="noopener">GitHub</a>.</li></ol>
-<p><strong>Nota metodológica:</strong> artigo de revisão documental, não uma auditoria independente. As referências apontam para a branch <code>main</code> consultada na data indicada, e podem sofrer alterações. Os exemplos foram extraídos ou adaptados dos documentos e não foram recompilados neste trabalho. Os trabalhos acadêmicos foram contextualizados conforme os catálogos oficiais; não houve revisão independente dos artigos primários.</p>
+<ol class="ra-refs"><li id="ref-1">ANTHROPIC. <strong>Rattle — README.md</strong>. Visão geral, arquitetura, demonstrações, considerações de segurança e questões em aberto. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md" rel="noopener">GitHub</a>.</li><li id="ref-2">ANTHROPIC. <strong>A guide to Rattle — rattle/docs/GUIDE.md</strong>. Guia de linguagem, contratos, crates, provas, operadores e tipos lineares. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md" rel="noopener">GitHub</a>.</li><li id="ref-3">ANTHROPIC. <strong>AnTT: a primer for an agent that writes proofs — antt/docs/primer.md</strong>. Teoria de tipos, comandos, termos de prova e táticas. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md" rel="noopener">GitHub</a>.</li><li id="ref-4">ANTHROPIC. <strong>Threat model — rattle/docs/THREAT_MODEL.md</strong>. Resumo das garantias, pressupostos, base confiável e problemas conhecidos. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md" rel="noopener">GitHub</a>.</li><li id="ref-5">ANTHROPIC. <strong>Threat model — rattle/docs/THREAT_MODEL_DETAILS.md</strong>. Detalhamento das garantias, teoremas, FFI, componentes confiados e limitações. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL_DETAILS.md" rel="noopener">GitHub</a>.</li><li id="ref-6">ANTHROPIC. <strong>Related work — rattle/RELATED_WORK.md</strong>. Referências e influências na implementação de Rattle. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md" rel="noopener">GitHub</a>.</li><li id="ref-7">ANTHROPIC. <strong>Sources — antt/docs/sources.md</strong>. Referências teóricas e de implementação do AnTT. <a href="https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md" rel="noopener">GitHub</a>.</li></ol>
+<p><strong>Nota metodológica:</strong> artigo de revisão documental, não uma auditoria independente. As referências apontam para o commit <code>3237c14</code> do repositório (17 de dezembro de 2026), o mesmo conteúdo da branch <code>main</code> consultada na data indicada; assim, os links não mudam se o repositório mudar. Os exemplos foram extraídos ou adaptados dos documentos e não foram recompilados neste trabalho. Os trabalhos acadêmicos foram contextualizados conforme os catálogos oficiais; não houve revisão independente dos artigos primários.</p>
         <section class="ra-citar" id="citar" aria-labelledby="citar-titulo" data-compartilhar>
           <h2 id="citar-titulo">Como citar e compartilhar</h2>
           <p id="citacao-apa">Issei, M. Y. (2026). <em>Rattle: da especificação formal aos bytes de um executável</em>. https://mauricio.issei.com.br/rattle-verificacao-formal</p>
@@ -714,7 +741,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
     <h2 class="aeo-tldr__title">Rattle: o que a verificação formal prova</h2>
     <p class="aeo-tldr__lede">Rattle aproxima programação de sistemas e verificação formal: expressa propriedades de funções em contratos, transforma esses contratos em obrigações matemáticas e emprega um assistente de provas para verificá-las. <strong>A cadeia, porém, não elimina a confiança em componentes de software, nem demonstra a adequação das especificações à intenção humana.</strong></p>
     <ul class="aeo-tldr__points">
-      <li><strong>Duas fronteiras sem prova</strong> — a tradução da fonte para a MIR é confiada, e a correspondência do modelo x86/Linux com a máquina real é testada, não demonstrada.</li>
+      <li><strong>Elos sem prova</strong> — a tradução da fonte para a MIR e a leitura dos contratos são confiadas; o AnTT verifica só as provas. A correspondência do modelo x86/Linux com a máquina real é testada, não demonstrada.</li>
       <li><strong>Backend provado</strong> — para os executáveis cobertos pelo veredito completo, o backend demonstra uma relação entre a semântica da MIR e os bytes resultantes da compilação.</li>
       <li><strong>Limites declarados</strong> — disponibilidade de recursos, tempo, memória e canais laterais não estão garantidos.</li>
       <li><strong>Estágio experimental</strong> — preview de pesquisa, sem manutenção e não auditado para segurança.</li>

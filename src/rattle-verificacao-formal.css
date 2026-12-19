@@ -118,14 +118,14 @@ body.ra-body {
 
 /* V1: a cadeia */
 .ra-cadeia { display: grid; gap: 1.5rem; counter-reset: elo; }
-@media (min-width: 900px) { .ra-cadeia { grid-template-columns: repeat(4, 1fr); gap: 1.25rem; } }
+@media (min-width: 1100px) { .ra-cadeia { grid-template-columns: repeat(5, 1fr); gap: 1.25rem; } }
 .ra-elo { position: relative; padding: 1.1rem 1.1rem 1.25rem; border: 3px var(--ra-traco) var(--ra-tipo); border-radius: 22px; background: var(--ra-bg); }
 .ra-elo p { margin: 0; font-size: .9375rem; }
 .ra-elo + .ra-elo::before {
   content: ""; position: absolute; left: 50%; top: -1.6rem; height: 1.6rem;
   border-left: 3px var(--ra-traco) var(--ra-tipo);
 }
-@media (min-width: 900px) {
+@media (min-width: 1100px) {
   .ra-elo + .ra-elo::before { left: -1.4rem; top: 50%; width: 1.4rem; height: 0; border-left: 0; border-top: 3px var(--ra-traco) var(--ra-tipo); }
 }
 .ra-elo__passo span { white-space: nowrap; }
@@ -236,7 +236,7 @@ body.ra-body {
 .ra-body .ra-codigo__copiar { position: absolute; top: 0; right: 0; min-height: 2rem; padding: .2rem .7rem; border: 1px solid var(--ra-border); border-radius: 8px; background: var(--ra-surface-2); color: var(--ra-text); font: 600 .8125rem 'Inter', sans-serif; cursor: pointer; }
 .ra-sumario { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: var(--ra-surface); border: 1px solid var(--ra-border); border-radius: 14px; }
 .ra-artigo .ra-sumario .ra-sumario__t { margin: 0 0 .5rem; font-size: 1.1rem; }
-.ra-sumario ol { margin: 0; padding-left: 1.2rem; columns: 2 16rem; }
+.ra-sumario ul { margin: 0; padding-left: 0; list-style: none; columns: 2 16rem; }
 .ra-sumario li + li { margin-top: .25rem; }
 .ra-refs { margin: 0; padding-left: 1.5rem; }
 .ra-refs li { margin: 0 0 1rem; font-size: .9375rem; }
