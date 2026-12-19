@@ -124,6 +124,7 @@ TERMOS: dict[str, str] = {
     "prova formal": "formal proof",
     "segurança de memória": "memory safety",
     "garantias do veredito": "verdict guarantees",
+    "axioma falso": "false axiom",
     # Vocabulário jurídico das políticas. Medido errado em 2026-11-13: "violação"
     # saía "rape", "vedada" saía "sealed", "foro" saía "forum", "irrenunciáveis"
     # saía "irrefutable", "titular" saía "holder", "Encarregado" saía "Charged".
