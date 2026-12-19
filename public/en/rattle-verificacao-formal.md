@@ -20,7 +20,7 @@ Rattle approaches system programming and formal verification: expresses function
 
 The correction of a program involves different problems: the safety of the operations it performs, the conformity of the result with the specified behavior and the correspondence between the analyzed program and the one that is actually executed. Rattle is an experimental attempt to address these problems together, without abandoning the desired expressiveness and performance in the programming of general purpose systems.
 
-In README, Anthropic explicitly links the project to a development scenario in which language models produce much of the code. In this hypothesis, more capable models would also help build formal evidence for progressively complex implementations. The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. This is a research motivation; not a demonstration that the AI can already verify any system. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md)
+In README, Anthropic explicitly links the project to a development scenario in which language models produce much of the code. In this hypothesis, more capable models would also help build formal proofs for progressively complex implementations. The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. This is a research motivation; not a demonstration that the AI can already verify any system. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md)
 
 The organisation of the repository reflects the separation of responsibilities:
 
@@ -71,7 +71,7 @@ There is an additional distinction: the backend source code theorem is not equiv
 | Transition | Nature of the guarantee |
 |---|---|
 | Rattle Source → MIR | Frontend trusted; there is still no formal semantics of surface language that allows to prove this translation. |
-| Contracts → obligations in MIR | Trusted translation: the frontend reads the contracts, and a mistake in that reading makes it clear the wrong statement. Only evidence of the resulting obligations is verified by AnTT. |
+| Contracts → obligations in MIR | Trusted translation: the frontend reads the contracts, and an error in this reading generates proof obligations for another statement. AnTT only checks the formal proofs of these proof obligations. |
 | MIR → executable x86-64 | Semantic preservation demonstrated according to the backend theorem, in covered builds and under their hypotheses. |
 | Model x86/Linux → real machine | Correspondence submitted to tests, not formally demonstrated. |
 
@@ -89,11 +89,11 @@ There are two ways to write programs:
 
 | Feature | Rust dialect — `.rs` or `#![dialect(Rust)]` | Default Rattle — `.rt` |
 |---|---|---|
-| Memory security | Evidence generated without contracts or manual evidence for safe code examples | Proof obligations when needed |
+| Memory safety | Evidence generated without contracts or manual evidence for safe code examples | Proof obligations when needed |
 | Invalid overflow and indexing | They can cause panic. | Requires demonstration of validity in common operations |
 | Floating point | NaN allowed | Operators require proof that the result is not NaN |
 | Discard values | Declared types admit disposal | Linearity by default |
-| Functional correction | Not only does it result from memory security | It can be established by contracts |
+| Functional correction | Not only does it run from memory safety | It can be established by contracts |
 
 The dialect is a gradual adoption path, not an affirmation of integral compatibility with the Rust ecosystem. Two-dialect code can interact, according to the guide. The guarantees remain conditional on a verified build. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
@@ -255,7 +255,7 @@ When several obligations depend on the same property, `prove!` makes it possible
 
 A proof can depend on statements taken as true without demonstration within the system: the axioms. Generic AnTT allows declared axioms with explicit authorization. In Rattle, a crate does not arbitrarily introduce own axioms; it may declare axiom dependencies provided by AnTT libraries. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md)
 
-Among the official examples are the third excluded, `Prim.Axiom.lem`, and the axiom of choice, `Prim.Axiom.ac`. Your authorization appears in the Bu`axioms` attribute of the Bazel rule. Dependents shall reproduce the necessary authorisations. The verdict informs the employed axioms, allowing to identify additional hypotheses on which the demonstration depends. This list matters because a false axiom compromises all the assurances of the verdict, not only the statement in which it appears (section 5.5). The documentation records that the consistency of AnTT with these two axioms is expected but not demonstrated; the logic, the default library and Rattle compiler do not enable them. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
+Among the official examples are the third excluded, `Prim.Axiom.lem`, and the axiom of choice, `Prim.Axiom.ac`. Your authorization appears in the Bu`axioms` attribute of the Bazel rule. Dependents shall reproduce the necessary authorisations. The verdict informs the employed axioms, allowing to identify additional hypotheses on which the demonstration depends. This list matters because a false axiom compromises all verdict guarantees, not only the statement in which it appears (section 5.5). The documentation records that the consistency of AnTT with these two axioms is expected but not demonstrated; the logic, the default library and Rattle compiler do not enable them. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
 ## 5. Threat model, trusted base and limitations
 
@@ -316,7 +316,7 @@ Another crucial distinction is the difference between a verified program, a libr
 
 ### 5.5. The FFI border
 
-A *Foreign Function Interface* (FFI) allows calls to external code such as C functions. In this situation, the declared contract of each external function is an axiomatic hypothesis. A single false axiom annuls all verdict warranties, including memory security. Therefore, checking the program prints these axioms and records them in `NOME.verdict.axioms`, where they should be reviewed. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
+A *Foreign Function Interface* (FFI) allows calls to external code such as C functions. In this situation, the declared contract of each external function is an axiomatic hypothesis. A single fake axiom cancels all verdict guarantees, including memory safety. Therefore, checking the program prints these axioms and records them in `NOME.verdict.axioms`, where they should be reviewed. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 Most importantly, for a program with this type of external code, the verdict is limited to MIR. There is no theorem covering the final executable integrated with the foreign code. Therefore, the presence of a verified backend should not be confused with the automatic composition of evidence between languages. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
