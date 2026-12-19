@@ -415,12 +415,12 @@
               <li class="ra-elo ra-elo--confiado">
                 <p class="ra-elo__passo"><span>Contratos</span> <span class="ra-seta" aria-hidden="true">→</span> <span>obrigações na MIR</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><path d="M12 7v6M12 16v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Confiado</p>
-                <p>O frontend lê o contrato. Se ler errado, prova-se a afirmação errada.</p>
+                <p>O frontend lê o contrato. Um erro nessa leitura gera obrigações de prova para outra afirmação.</p>
               </li>
               <li class="ra-elo ra-elo--verificado">
                 <p class="ra-elo__passo"><span>Obrigações</span> <span class="ra-seta" aria-hidden="true">→</span> <span>provas</span></p>
                 <p class="ra-selo"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Verificado pelo AnTT</p>
-                <p>O AnTT confere cada prova. Prova inválida é recusada.</p>
+                <p>O AnTT confere cada prova formal e recusa a que for inválida.</p>
               </li>
               <li class="ra-elo ra-elo--provado">
                 <p class="ra-elo__passo"><span>MIR</span> <span class="ra-seta" aria-hidden="true">→</span> <span>executável x86-64</span></p>
@@ -461,7 +461,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 }</code></pre>
             <ol class="ra-anatomia__notas">
               <li><span><code translate="no">#[total]</code>: sem panic e com terminação. Terminar inclui abortar; não é o mesmo que concluir com sucesso.</span></li>
-              <li><span><code translate="no">requires</code>: o chamador prova o limite do índice; nada é checado em execução.</span></li>
+              <li><span><code translate="no">requires</code>: o chamador prova o limite do índice; nada é checado durante a execução.</span></li>
               <li><span><code translate="no">ensures</code>: o resultado é o elemento na posição pedida.</span></li>
               <li><span><code translate="no">unsafe</code>: continua sujeito à prova.</span></li>
               <li><span><code translate="no">specs.IsAt</code>: vocabulário de <code translate="no">specs/</code>.</span></li>
@@ -510,10 +510,10 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
               <h4 id="zona-f"><svg class="ra-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Não garantido</h4>
               <ul>
                 <li>Disponibilidade de stack, heap e threads.</li>
-                <li>Conclusão com sucesso: terminar pode ser abortar, e um aborto por stack overflow satisfaz o teorema.</li>
+                <li>Conclusão com sucesso: terminar pode ser abortar, e abortar por stack overflow satisfaz o teorema.</li>
                 <li>Limites de tempo e de memória.</li>
                 <li>Canais laterais.</li>
-                <li>O que de fato fica gravado em disco.</li>
+                <li>O conteúdo que de fato fica gravado em disco.</li>
                 <li>Qualquer garantia num build não verificado.</li>
               </ul>
             </section>
@@ -588,7 +588,7 @@ pub fn at(&amp;self, index: usize) -&gt; &amp;T
 <p>A MIR possui semântica formalizada. Para os executáveis cobertos pelo veredito completo, o backend demonstra uma relação entre essa semântica e os bytes resultantes da compilação. Os detalhes do teorema utilizam a propriedade denominada <code>IsBuiltFrom</code>. A garantia é relativa ao modelo de máquina e admite os comportamentos excepcionais previstos nesse modelo, inclusive abortos por recursos. Não é uma promessa de que todo build terminará, terá sucesso ou produzirá uma otimização específica. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <p>Há uma distinção adicional: o teorema sobre o código-fonte do backend não equivale à certificação integral do binário do compilador que o desenvolvedor executa. O processo de bootstrap e as dependências incorporadas ao executável <code>rattle</code> permanecem na base confiável. <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
 <h3 id="art-2-3-as-duas-fronteiras-sem-prova-de-equivalencia">2.3. As duas fronteiras sem prova de equivalência</h3>
-<div class="ra-tabela" role="region" tabindex="0" aria-label="Tabela 2: Transição, Natureza da garantia"><table><thead><tr><th scope="col">Transição</th><th scope="col">Natureza da garantia</th></tr></thead><tbody><tr><th scope="row">Fonte Rattle → MIR</th><td>Frontend confiado; não há ainda semântica formal da linguagem de superfície que permita provar essa tradução.</td></tr><tr><th scope="row">Contratos → obrigações na MIR</th><td>Tradução confiada: o frontend lê os contratos, e um erro nessa leitura faz verificar a afirmação errada. Só as provas das obrigações resultantes são verificadas por AnTT.</td></tr><tr><th scope="row">MIR → executável x86-64</th><td>Preservação semântica demonstrada segundo o teorema do backend, em builds cobertos e sob suas hipóteses.</td></tr><tr><th scope="row">Modelo x86/Linux → máquina real</th><td>Correspondência submetida a testes, não demonstrada formalmente.</td></tr></tbody></table></div>
+<div class="ra-tabela" role="region" tabindex="0" aria-label="Tabela 2: Transição, Natureza da garantia"><table><thead><tr><th scope="col">Transição</th><th scope="col">Natureza da garantia</th></tr></thead><tbody><tr><th scope="row">Fonte Rattle → MIR</th><td>Frontend confiado; não há ainda semântica formal da linguagem de superfície que permita provar essa tradução.</td></tr><tr><th scope="row">Contratos → obrigações na MIR</th><td>Tradução confiada: o frontend lê os contratos, e um erro nessa leitura gera obrigações de prova para outra afirmação. O AnTT verifica só as provas formais dessas obrigações de prova.</td></tr><tr><th scope="row">MIR → executável x86-64</th><td>Preservação semântica demonstrada segundo o teorema do backend, em builds cobertos e sob suas hipóteses.</td></tr><tr><th scope="row">Modelo x86/Linux → máquina real</th><td>Correspondência submetida a testes, não demonstrada formalmente.</td></tr></tbody></table></div>
 <p>Fontes: <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a> <a class="ra-cit" href="#ref-5" aria-label="Fonte 5">[5]</a>.</p>
 <p>O modelo não é apenas uma descrição abstrata de instruções: o README relata a execução de Linux e de aplicações como GCC, Python, Java com JIT, nginx, Doom e Lean no modelo. Isso constitui evidência de sua capacidade executável, mas não demonstra equivalência com todas as execuções possíveis do processador físico e do kernel real. <a class="ra-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="ra-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
 <h2 id="art-3-a-linguagem-rattle-na-pratica">3. A linguagem Rattle na prática</h2>

@@ -66,7 +66,7 @@ Há uma distinção adicional: o teorema sobre o código-fonte do backend não e
 | Transição | Natureza da garantia |
 |---|---|
 | Fonte Rattle → MIR | Frontend confiado; não há ainda semântica formal da linguagem de superfície que permita provar essa tradução. |
-| Contratos → obrigações na MIR | Tradução confiada: o frontend lê os contratos, e um erro nessa leitura faz verificar a afirmação errada. Só as provas das obrigações resultantes são verificadas por AnTT. |
+| Contratos → obrigações na MIR | Tradução confiada: o frontend lê os contratos, e um erro nessa leitura gera obrigações de prova para outra afirmação. O AnTT verifica só as provas formais dessas obrigações de prova. |
 | MIR → executável x86-64 | Preservação semântica demonstrada segundo o teorema do backend, em builds cobertos e sob suas hipóteses. |
 | Modelo x86/Linux → máquina real | Correspondência submetida a testes, não demonstrada formalmente. |
 
