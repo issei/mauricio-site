@@ -130,7 +130,7 @@ diferente de garantia**. Se o prazo apertar, entram primeiro V1, V3, V7 e V8.
 - RF-ra-01: o texto do artigo na página é o da fonte, palavra por palavra (teste compara as palavras), exceto o diagrama Mermaid, que vira a V1.
 - RF-ra-02: as 7 referências numeradas batem nos dois sentidos: todo `[n]` do texto aponta para uma referência que existe, e toda referência é citada.
 - RF-ra-03: o vídeo só carrega `youtube-nocookie.com` depois do clique; sem JavaScript vale o link "Abrir no YouTube".
-- RF-ra-04: o áudio tem controles nativos, link de download e o aviso de que foi gerado por IA (se o Issei confirmar a origem), com a regra "se o áudio e o texto divergirem, o texto prevalece".
+- RF-ra-04: o áudio tem controles nativos, link de download e o aviso de que foi gerado por IA no NotebookLM, com a regra "se o áudio e o texto divergirem, o texto prevalece".
 - RF-ra-05: toda figura SVG tem `role="img"`, `<title>`, `<desc>` e equivalente em texto na página.
 - RF-ra-06: nenhuma afirmação descartada na seção 4 aparece na página (teste procura "inquebrável", "elimina completamente", "1,4 GB", "230", "1,5x", "100% verificado").
 - RF-ra-07: blocos de código com `lang` correto, rolagem horizontal própria e botão copiar (oculto sem JavaScript).
@@ -179,7 +179,7 @@ Cada decisão tem um padrão. Sem resposta, a implementação segue o padrão.
 | D-ra-2 | O texto do artigo entra como está? | Sim, palavra por palavra. Só muda se a conferência das fontes (etapa 1) achar erro, e com o aval do Issei. |
 | D-ra-3 | As afirmações dos slides que o artigo não sustenta ficam fora (seção 4)? | **Decidido pelo Issei em 19/12/2026:** sim. A página usa a forma dos slides e o conteúdo do artigo. |
 | D-ra-4 | Autoria e natureza | Autor Maurício Issei; natureza "Revisão documental, não auditoria independente", como diz a nota metodológica. |
-| D-ra-5 | Origem do áudio | Gerado por IA no NotebookLM a partir do artigo (o arquivo traz o codificador "Google"); a página avisa isso. Falta a confirmação do Issei. |
+| D-ra-5 | Origem do áudio | **Confirmado pelo Issei em 19/12/2026:** gerado no NotebookLM. A página avisa isso. |
 | D-ra-6 | O vídeo ganha ficha própria em `/videos/`? | Não: `pagina:` aponta para esta página, como no vídeo `pxW2t3E1Wx4`. |
 
 ## 10. Riscos e limites conhecidos
