@@ -177,7 +177,7 @@ Cada decisão tem um padrão. Sem resposta, a implementação segue o padrão.
 | :-- | :-- | :-- |
 | D-ra-1 | URL da página | `/rattle-verificacao-formal` |
 | D-ra-2 | O texto do artigo entra como está? | Sim, palavra por palavra. Só muda se a conferência das fontes (etapa 1) achar erro, e com o aval do Issei. |
-| D-ra-3 | As afirmações dos slides que o artigo não sustenta ficam fora (seção 4)? | Sim. A página usa a forma dos slides e o conteúdo do artigo. |
+| D-ra-3 | As afirmações dos slides que o artigo não sustenta ficam fora (seção 4)? | **Decidido pelo Issei em 19/12/2026:** sim. A página usa a forma dos slides e o conteúdo do artigo. |
 | D-ra-4 | Autoria e natureza | Autor Maurício Issei; natureza "Revisão documental, não auditoria independente", como diz a nota metodológica. |
 | D-ra-5 | Origem do áudio | Gerado por IA no NotebookLM a partir do artigo (o arquivo traz o codificador "Google"); a página avisa isso. Falta a confirmação do Issei. |
 | D-ra-6 | O vídeo ganha ficha própria em `/videos/`? | Não: `pagina:` aponta para esta página, como no vídeo `pxW2t3E1Wx4`. |
