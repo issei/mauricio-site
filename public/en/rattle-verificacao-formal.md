@@ -7,20 +7,20 @@
 
 Rattle approaches system programming and formal verification: expresses function properties in contracts, transforms these contracts into mathematical obligations and employs an evidence assistant to verify them. **However, the chain does not eliminate trust in software components, nor does it demonstrate the adequacy of specifications to human intent.**
 
-- **Two borders without proof** — the translation of the source to MIR is entrusted, and the correspondence of the x86/Linux model with the actual machine is tested, not demonstrated.
+- **Links without proof** — the translation of the source to MIR and the reading of contracts are entrusted; AnTT verifies only the evidence. Matching the x86/Linux model with the actual machine is tested, not demonstrated.
 - **Proven Backend** — for executables covered by the full verdict, the backend demonstrates a relationship between MIR semantics and the bytes resulting from the compilation.
 - **Declared limits** — availability of resources, time, memory and side channels are not guaranteed.
 - **Experimental stage** — search preview, without maintenance and not audited for safety.
 
 ## Summary
 
-Rattle approaches system programming and formal verification: expresses function properties in contracts, transforms these contracts into mathematical obligations and employs an evidence assistant to verify them. Its design seeks to extend this warranty chain to the executable x86-64 Linux, relying on verified build backends and a formal machine model. However, the chain does not eliminate trust in software components, nor does it demonstrate the adequacy of specifications to human intent. This article examines architecture, programming experience, AnTT type theory and warranty limits, systematically distinguishing theorems, assumptions and experimental evidence. [1](https://github.com/anthropics/rattle/blob/main/README.md) [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+Rattle approaches system programming and formal verification: expresses function properties in contracts, transforms these contracts into mathematical obligations and employs an evidence assistant to verify them. Its design seeks to extend this warranty chain to the executable x86-64 Linux, relying on verified build backends and a formal machine model. However, the chain does not eliminate trust in software components, nor does it demonstrate the adequacy of specifications to human intent. This article examines architecture, programming experience, AnTT type theory and warranty limits, systematically distinguishing theorems, assumptions and experimental evidence. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ## 1. Introduction and motivation
 
 The correction of a program involves different problems: the safety of the operations it performs, the conformity of the result with the specified behavior and the correspondence between the analyzed program and the one that is actually executed. Rattle is an experimental attempt to address these problems together, without abandoning the desired expressiveness and performance in the programming of general purpose systems.
 
-In README, Anthropic explicitly links the project to a development scenario in which language models produce much of the code. In this hypothesis, more capable models would also help build formal evidence for progressively complex implementations. The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. This is a research motivation; not a demonstration that the AI can already verify any system. [1](https://github.com/anthropics/rattle/blob/main/README.md)
+In README, Anthropic explicitly links the project to a development scenario in which language models produce much of the code. In this hypothesis, more capable models would also help build formal proofs for progressively complex implementations. The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. This is a research motivation; not a demonstration that the AI can already verify any system. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md)
 
 The organisation of the repository reflects the separation of responsibilities:
 
@@ -30,7 +30,7 @@ The organisation of the repository reflects the separation of responsibilities:
 | `antt/` | Theory of dependent types and evidence assistant AnTT, in which contracts and evidence are formulated. |
 | `x86-model/` | Formalization of x86 processors and Linux processes, developed in Lean and AnTT. |
 
-Source: Lead [1](https://github.com/anthropics/rattle/blob/main/README.md).
+Source: Lead [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md).
 
 The starting point is the distinction between writing an implementation and presenting verifiable evidence that it respects a specification. The quality of this evidence depends both on what has been proven and on the hypotheses under which the evidence was accepted.
 
@@ -38,7 +38,7 @@ The starting point is the distinction between writing an implementation and pres
 
 ### 2.1. From source code to intermediate representation
 
-The functions of Rattle may declare preconditions (`requires`) and post-conditions (`ensures`) in AnTT. The compiler represents the MIR code (*Mid-level Intermediate Representation*) and generates the obligations to prove the formal semantics of this representation. The proof does not consist in performing the function with test inputs: it needs to establish the contract on modeled behavior. [1](https://github.com/anthropics/rattle/blob/main/README.md) [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+The functions of Rattle may declare preconditions (`requires`) and post-conditions (`ensures`) in AnTT. The compiler represents the MIR code (*Mid-level Intermediate Representation*) and generates the proof obligations referring to the formal semantics of this representation. The proof does not consist in performing the function with test entries: it needs to establish the contract on modeled behavior. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 The end-to-end verification statement shall be interpreted in the light of the following architecture.
 
@@ -58,62 +58,62 @@ flowchart TD
     E --> R
 ```
 
-*Figure 1 — Conceptual synthesis of architecture, elaborated from the README and the threat model. The diagram represents relations between artifacts and warranties, not the exact order of the phases of a build.* [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+*Figure 1 — Conceptual synthesis of architecture, elaborated from the README and the threat model. The diagram represents relations between artifacts and warranties, not the exact order of the phases of a build.* [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 2.2. What the backend proves
 
-MIR has formalized semantics. For executables covered by the full verdict, the backend demonstrates a relationship between this semantics and the bytes resulting from the compilation. The details of the theorem use the property called `IsBuiltFrom`. The guarantee relates to the machine model and admits the exceptional behaviour provided for in that model, including resource abortions. It is not a promise that every build will end, succeed or produce a specific optimization. [1](https://github.com/anthropics/rattle/blob/main/README.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md)
+MIR has formalized semantics. For executables covered by the full verdict, the backend demonstrates a relationship between this semantics and the bytes resulting from the compilation. The details of the theorem use the property called `IsBuiltFrom`. The guarantee relates to the machine model and admits the exceptional behaviour provided for in that model, including resource abortions. It is not a promise that every build will end, succeed or produce a specific optimization. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL_DETAILS.md)
 
-There is an additional distinction: the backend source code theorem is not equivalent to the integral binary certification of the compiler that the developer executes. The bootstrap process and dependencies embedded in the `rattle` executable remain on the reliable basis. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+There is an additional distinction: the backend source code theorem is not equivalent to the integral binary certification of the compiler that the developer executes. The bootstrap process and dependencies embedded in the `rattle` executable remain in trusted base. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 2.3. The two borders without proof of equivalence
 
 | Transition | Nature of the guarantee |
 |---|---|
 | Rattle Source → MIR | Frontend trusted; there is still no formal semantics of surface language that allows to prove this translation. |
-| Contracts → obligations in MIR | Generation and interpretation subject to the definitions and components entrusted; evidence examined by AnTT. |
+| Contracts → obligations in MIR | Trusted translation: the frontend reads the contracts, and an error in this reading generates proof obligations for another statement. AnTT only checks the formal proofs of these proof obligations. |
 | MIR → executable x86-64 | Semantic preservation demonstrated according to the backend theorem, in covered builds and under their hypotheses. |
 | Model x86/Linux → real machine | Correspondence submitted to tests, not formally demonstrated. |
 
-Sources: [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md).
+Sources: [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md).
 
-The template is not just an abstract description of instructions: README reports the execution of Linux and applications such as GCC, Python, Java with JIT, nginx, Doom and Lean in the model. This constitutes evidence of their executable capacity, but does not demonstrate equivalence with all possible physical processor and actual kernel executions. [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+The template is not just an abstract description of instructions: README reports the execution of Linux and applications such as GCC, Python, Java with JIT, nginx, Doom and Lean in the model. This constitutes evidence of their executable capacity, but does not demonstrate equivalence with all possible physical processor and actual kernel executions. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
 ## 3. The Rattle language in practice
 
 ### 3.1. Familiarity with Rust and progressive adoption
 
-The Rattle Guide describes a syntax language and property model close to Rust's. Each value has a owner (*ownership*); Shared references `&` allow reading, and `&mut` expresses exclusive loan for writing. Language includes structures, enumerations, pattern marriage (*pattern matching*), generic parameters, traits, closures and asynchronous functions. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+The Rattle Guide describes a syntax language and property model close to Rust's. Each value has a owner (*ownership*); Shared references `&` allow reading, and `&mut` expresses exclusive loan for writing. Language includes structures, enumerations, pattern marriage (*pattern matching*), generic parameters, traits, closures and asynchronous functions. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 There are two ways to write programs:
 
 | Feature | Rust dialect — `.rs` or `#![dialect(Rust)]` | Default Rattle — `.rt` |
 |---|---|---|
-| Memory security | Evidence generated without contracts or manual evidence for safe code examples | Evidence obligations where necessary |
+| Memory safety | Evidence generated without contracts or manual evidence for safe code examples | Proof obligations when needed |
 | Invalid overflow and indexing | They can cause panic. | Requires demonstration of validity in common operations |
 | Floating point | NaN allowed | Operators require proof that the result is not NaN |
 | Discard values | Declared types admit disposal | Linearity by default |
-| Functional correction | Not only does it result from memory security | It can be established by contracts |
+| Functional correction | Not only does it run from memory safety | It can be established by contracts |
 
-The dialect is a gradual adoption path, not an affirmation of integral compatibility with the Rust ecosystem. Two-dialect code can interact, according to the guide. The guarantees remain conditional on a verified build. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+The dialect is a gradual adoption path, not an affirmation of integral compatibility with the Rust ecosystem. Two-dialect code can interact, according to the guide. The guarantees remain conditional on a verified build. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
-### 3.2. Organization of a crane
+### 3.2. a crate organization
 
-One *crane*, the unit of organization and compilation, separates implementation, specification and demonstration:
+One *Crate*, the unit of organization and compilation, separates implementation, specification and demonstration:
 
 | Path | Content |
 |---|---|
 | `src/` | Implementations and contracts. |
 | `specs/` | Mathematical vocabulary used in contracts. |
 | `proofs/` | Demonstrations of the obligations generated. |
-| `lemmas/` | Lemas that can be imported by other cranes. |
+| `lemmas/` | Lemas that can be imported by other crates. |
 | `BUILD.bazel` | Build declaration through `rattle_library` or `rattle_binary`, dependencies and options. |
 
-The regular build checks the evidence. There are also incremental verification mechanisms for development. A library that compiles on its own, however, does not in itself constitute a fully verified program; some conditions are established only in the final composition. Disable proof, for example with `proved = False`, removes project guarantees. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+The regular build checks the evidence. There are also incremental verification mechanisms for development. A library that compiles on its own, however, does not in itself constitute a fully verified program; some conditions are established only in the final composition. Disable proof, for example with `proved = False`, removes project guarantees. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 3.3. Contracts: the commitment between caller and implementation
 
-A precondition determines what the caller must establish before invoking the function. Post-condition limits admissible results when function returns. They are not dynamic checks: they are propositions examined in the test process. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+A precondition determines what the caller must establish before invoking the function. Post-condition limits admissible results when function returns. They are not dynamic checks: they are propositions examined in the test process. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 | Clause or attribute | Meaning |
 |---|---|
@@ -123,11 +123,11 @@ A precondition determines what the caller must establish before invoking the fun
 | `#[total]` | It excludes panic and establishes termination, conditioned by the absence of threads starvation; it does not perform IO of the program itself; the response to runtime calls is a hypothesis. |
 | `#[unconfined]` | Allows IO effects and closing by `exit`, including calls like `println!`. |
 
-The last two modalities should not be confused: a `main` that uses `println!` needs to be not confined in the example described by the guide and cannot receive `#[total]` or `ensures`. Resource limitations remain applicable including to total functions. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+The last two modalities should not be confused: a `main` that uses `println!` needs to be not confined in the example described by the guide and cannot receive `#[total]` or `ensures`. Resource limitations remain applicable including to total functions. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 #### Example: specifying maximum function
 
-The guide's `max` function uses integers with no eight-bit signal and establishes that the returned value corresponds to the mathematical definition of maximum. The excerpt below adapts the official example, renaming the arguments and formatting the body in various lines. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+The guide's `max` function uses integers with no eight-bit signal and establishes that the returned value corresponds to the mathematical definition of maximum. The excerpt below adapts the official example, renaming the arguments and formatting the body in various lines. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 ```rust
 #[total]
@@ -149,11 +149,11 @@ abbrev pub larger : ℕ → ℕ → ℕ
 larger a b = cond (ltb a b) b a
 ```
 
-The implementation function works with `u8` machine values; the specification operates on natural, abstracting its representation. The `result` identifier designates the return. The word `abbrev` allows the definition of `larger` to be expanded during the reasoning. In the original example, the generated obligation has a field for return and the proof treats the two conditional alternatives using `grind_qf`. The reader can consult the complete code and your proof in the guide. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+The implementation function works with `u8` machine values; the specification operates on natural, abstracting its representation. The `result` identifier designates the return. The word `abbrev` allows the definition of `larger` to be expanded during the reasoning. In the original example, the generated obligation has a field for return and the proof treats the two conditional alternatives using `grind_qf`. The reader can consult the complete code and your proof in the guide. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 #### Example: access to a vector without dynamic border check
 
-README presents this `Vec` accessor (excerpt; compressed formatting): [1](https://github.com/anthropics/rattle/blob/main/README.md)
+README presents this `Vec` accessor (excerpt; compressed formatting): [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md)
 
 ```rust
 #[total]
@@ -165,11 +165,11 @@ pub fn at(&self, index: usize) -> &T
 }
 ```
 
-Precondition shifts the validity obligation of the index to the verified caller; post-condition relates the reference returned to the corresponding element in the mathematical view of the vector. The use of `unsafe` is not equivalent to releasing the test function. The example illustrates how a low-level operation can be encapsulated by a demonstrable contract without checking limits for each access. [1](https://github.com/anthropics/rattle/blob/main/README.md) [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+Precondition shifts the validity obligation of the index to the verified caller; post-condition relates the reference returned to the corresponding element in the mathematical view of the vector. The use of `unsafe` is not equivalent to releasing the test function. The example illustrates how a low-level operation can be encapsulated by a demonstrable contract without checking limits for each access. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
-The guide also differentiates the reference model: `x.now` observes a shared reference; a changeable reference admits the description of its previous value by projection `x.old` and its value at the end of the loan by `x.new`. This allows for formulating properties on state transformations. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+The guide also differentiates the reference model: `x.now` observes a shared reference; a changeable reference admits the description of its previous value by projection `x.old` and its value at the end of the loan by `x.new`. This allows for formulating properties on state transformations. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
-### 3.4. Operators and test obligations
+### 3.4. Operators and proof obligations
 
 Arithmetics and memory access offer local examples of replacing certain dynamic checks with static requirements.
 
@@ -183,9 +183,9 @@ Arithmetics and memory access offer local examples of replacing certain dynamic 
 | `n as u8` | The value fits the type of destination. |
 | Arithmetic operations on `f32` and `f64` | Different result from NaN. |
 
-Source: Operators section of the [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) Guide.
+Source: Operators section of the [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) Guide.
 
-When you deliberately want modular arithmetic, the guide indicates methods like `wrapping_add`. For NaNs, there is `std::num::MaybeNan<f64>`. The condition about NaN does not automatically extend to the entire floating point library: the guide points out that methods such as `mul_add` and `hypot` can still produce NaN. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+When you deliberately want modular arithmetic, the guide indicates methods like `wrapping_add`. For NaNs, there is `std::num::MaybeNan<f64>`. The condition about NaN does not automatically extend to the entire floating point library: the guide points out that methods such as `mul_add` and `hypot` can still produce NaN. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 ### 3.5. Linearity: consume, discard or duplicate
 
@@ -197,13 +197,13 @@ The *linear types* (linear types) are the pattern of language. The difference be
 | `Drop` | In order: admits automatic disposal, eventually with destroyer | Not free |
 | `Copy` | Admit discard; no destroyer | Free by copy of representation |
 
-Own types can declare `#[derive(Drop)]` to recover the common disposal behavior in Rust. A generic algorithm that needs to discard a `T` parameter should require `T: Drop`. Linearity is not a general proof of absence of leaks: for example, the guide points to static storages and cycles of numbered references. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+Own types can declare `#[derive(Drop)]` to recover the common disposal behavior in Rust. A generic algorithm that needs to discard a `T` parameter should require `T: Drop`. Linearity is not a general proof of absence of leaks: for example, the guide points to static storages and cycles of numbered references. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 ## 4. AnTT: the language of proof
 
 ### 4.1. Theory of dependent types and cubic nucleus
 
-AnTT is both a theory of dependent types and a verifier of evidence. Its syntax approaches Agda and its formal basis uses Cartesian cubic type theory (*Cartesian cubic type theory*). A demonstration shall be represented by a term whose suitability for the expected type shall be verified. [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) [7](https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md)
+AnTT is both a theory of dependent types and a verifier of evidence. Its syntax approaches Agda and its formal basis uses Cartesian cubic type theory (*Cartesian cubic type theory*). A demonstration shall be represented by a term whose suitability for the expected type shall be verified. [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md) [7](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md)
 
 The primer introduces the following concepts:
 
@@ -214,11 +214,11 @@ The primer introduces the following concepts:
 - **Sum —** `A ⊎ B`: brings one of the alternatives identified by its builder. This sum should not be confused with a truncated propositional disjunction.
 - **Function —** `A → B`: when used in logical interpretation, it represents implication.
 
-In evidence code, pattern marriage is compiled into eliminaters, and recursion is structural. Thus, the demonstration language is organized by construction and transformation of typed terms, rather than relying only on imperative scripts of tactics. [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md)
+In evidence code, pattern marriage is compiled into eliminaters, and recursion is structural. Thus, the demonstration language is organized by construction and transformation of typed terms, rather than relying only on imperative scripts of tactics. [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md)
 
 ### 4.2. Interactive construction with goals and holes
 
-The mechanism of *holes* (holes, `?` writings) allows you to work incrementally. An incomplete evidence reveals which type is missing to build and which hypotheses are available at that point. This is not acceptance of a theorem without demonstration: it is a mode of provisional work. [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md)
+The mechanism of *holes* (holes, `?` writings) allows you to work incrementally. An incomplete evidence reveals which type is missing to build and which hypotheses are available at that point. This is not acceptance of a theorem without demonstration: it is a mode of provisional work. [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md)
 
 | Command | Purpose |
 |---|---|
@@ -228,13 +228,13 @@ The mechanism of *holes* (holes, `?` writings) allows you to work incrementally.
 | `antt type FILE NAME` | See the declared type of a name. |
 | `antt report FILE` | Generate structured report in JSON. |
 
-Source: Initial section of Primer [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md).
+Source: Initial section of Primer [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md).
 
-In Rattle, the form of proof derives from the needs generated for a function. The guide shows, for `max`, a record of obligations in which each field needs to be filled with a proof. The known context records facts of the run path, allowing each branch to be analyzed separately. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+In Rattle, the form of proof derives from the needs generated for a function. The guide shows, for `max`, a record of obligations in which each field needs to be filled with a proof. The known context records facts of the run path, allowing each branch to be analyzed separately. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 ### 4.3. Tactics and automation
 
-AnTT offers calls that produce proof terms, including: [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md)
+AnTT offers calls that produce proof terms, including: [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md)
 
 | Tactical | Paper |
 |---|---|
@@ -247,19 +247,19 @@ AnTT offers calls that produce proof terms, including: [3](https://github.com/an
 | `hlevel` | Demo of properties such as `IsProp` and `IsSet`. |
 | `search`, `assumption`, `first_of` | Search for mottos, taking advantage of hypotheses and trying alternatives. |
 
-In a Rattle script, you can set `default_tactic` to `proofs/Lib.antt` to try to solve the goals not fulfilled manually. This does not require that the result be accepted by the verifier. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+In a crate Rattle, you can configure `default_tactic` in `proofs/Lib.antt` to try to resolve the goals not fulfilled manually. This does not require that the result be accepted by the verifier. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
-When several obligations depend on the same property, `prove!` makes it possible to add an intermediate goal. The example of the guide uses two halves whose sum should fit in a byte; the intermediate assertion is `prove! { left + right < 256 };`. This fact is available to the following goals as `known.prove` and does not become executable instruction. Invariant ties and decreasing measures for termination are other mechanisms used in the construction of evidence. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+When several obligations depend on the same property, `prove!` makes it possible to add an intermediate goal. The example of the guide uses two halves whose sum should fit in a byte; the intermediate assertion is `prove! { left + right < 256 };`. This fact is available to the following goals as `known.prove` and does not become executable instruction. Invariant ties and decreasing measures for termination are other mechanisms used in the construction of evidence. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md)
 
 ### 4.4. Axioms and hypotheses declared
 
-A proof may depend on statements taken as true without demonstration within the system: the axioms. Generic AnTT allows declared axioms with explicit authorization. In Rattle, a script does not arbitrarily introduce own axioms; it can declare axiom dependencies provided by AnTT libraries. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [3](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md)
+A proof can depend on statements taken as true without demonstration within the system: the axioms. Generic AnTT allows declared axioms with explicit authorization. In Rattle, a crate does not arbitrarily introduce own axioms; it may declare axiom dependencies provided by AnTT libraries. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [3](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md)
 
-Among the official examples are the third excluded, `Prim.Axiom.lem`, and the axiom of choice, `Prim.Axiom.ac`. Your authorization appears in the`axioms` attribute of the Bazel rule. Dependents shall reproduce the necessary authorisations. The verdict informs the employed axioms, allowing to identify additional hypotheses on which the demonstration depends. The documentation records that the consistency of AnTT with these two axioms is expected but not demonstrated; the logic, the default library and Rattle compiler do not enable them. [2](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+Among the official examples are the third excluded, `Prim.Axiom.lem`, and the axiom of choice, `Prim.Axiom.ac`. Your authorization appears in the Bu`axioms` attribute of the Bazel rule. Dependents shall reproduce the necessary authorisations. The verdict informs the employed axioms, allowing to identify additional hypotheses on which the demonstration depends. This list matters because a false axiom compromises all verdict guarantees, not only the statement in which it appears (section 5.5). The documentation records that the consistency of AnTT with these two axioms is expected but not demonstrated; the logic, the default library and Rattle compiler do not enable them. [2](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
-## 5. Threat model, reliable base and limitations
+## 5. Threat model, trusted base and limitations
 
-The threat model explains an essential separation: an incorrect evidence should be refused on a reliable basis, but the acceptance of evidence does not protect against an inadequate specification, faulty trusted components or hostile interference in the build environment. Documentation particularly warns against relying on malicious build code, dependencies, and files. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+The threat model explains an essential separation: an incorrect proof should be refused under a correct trusted base, but the acceptance of a proof does not protect against an inadequate specification, defective trusted components or hostile interference in the build environment. Documentation particularly warns against relying on malicious build code, dependencies and files. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 5.1. Guarantees of a verified program
 
@@ -269,7 +269,9 @@ For an executable with full verdict, without invalid additional hypotheses and r
 2. Compliance with the `main` contract, including absence of panic if the contract requires it.
 3. Termination in the case of total `main`, considering uninhibited schedule and Linux response to calls required for runtime.
 
-There is an important precision about memory: MIR alone does not impose all the rules of aliasing and allocation. Properties like not accessing beyond a heap allocation, do not use released memory and do not release it twice depend on the standard library contracts, which integrate the trusted base. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+Finishing doesn't mean concluding successfully. Aborting also ends execution, and any execution can abort due to lack of memory, stack or threads (section 5.2). The termination guarantee says the execution stops, not that it reaches the expected result. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
+
+There is an important precision about memory: MIR alone does not impose all the rules of aliasing and allocation. Properties like not accessing beyond a heap allocation, not using released memory and not releasing it twice depend on the standard library contracts, which integrate the trusted base. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 5.2. What's not guaranteed
 
@@ -282,13 +284,13 @@ There is an important precision about memory: MIR alone does not impose all the 
 | File persistence | IO contracts describe calls to the system, not necessarily the content actually persisted. |
 | Build not verified | There are no security guarantees, including for code that appears to be safe. |
 
-An additional caveat: Certain limits on `main` may exclude abortion due to lack of memory and describe calls from the program code, but do not constitute a general mechanism for proof of stack requirements nor cover all internal operations of runtime. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+An additional caveat: Certain limits on `main` may exclude abortion due to lack of memory and describe calls from the program code, but do not constitute a general mechanism for proof of stack requirements nor cover all internal operations of runtime. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 The stack overflow case deserves to be highlighted. In the semantics itself contemplated by the theorem, it is permissible for a call to result in battery abortion. Therefore, a program that immediately aborted for this reason could satisfy any contract in this formal sense. The approval of a proof does not eliminate the need for execution and measurement of operational behaviour.
 
-### 5.3. The reliable computer base (TCB)
+### 5.3. The trusted computing base (TCB)
 
-A *trusted computing base* (TCB) is the set of components, definitions and hypotheses whose correction is necessary to interpret the acceptance of the program as valid evidence. Its reduced size is a project goal, not a safety certification of all its elements. [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+A *trusted computing base* (TCB) is the set of components, definitions and hypotheses whose correction is necessary to interpret the acceptance of the program as valid evidence. Its reduced size is a project goal, not a safety certification of all its elements. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
 | Component | What is assumed |
 |---|---|
@@ -300,27 +302,27 @@ A *trusted computing base* (TCB) is the set of components, definitions and hypot
 | Binary `rattle` and bootstrap | The compiler performed behaves as its code analyzed; it is assumed the correction of bootstrap and AnTT and musl dependencies, among others. |
 | Build | Bazel, project rules, caches, pre-checked results eventually reused and collision resistance of SHA-256 are trusted. |
 
-The loan verifier (*borrow checker*) and the evidence generator do not need to receive the same trust in their correction, as the resulting evidence is examined by AnTT. This does not make all input interpretation or the entire driver reliable. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+The loan verifier (*borrow checker*) and the evidence generator do not need to receive the same trust in their correction, as the resulting evidence is examined by AnTT. This does not make all input interpretation or the entire driver reliable. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
-The modeled environment has concrete boundaries: the summary specifies an x86-64-v3 processor covered by the model and a Linux whose behavior corresponds to the intended version 6.18. Among the assumptions are the absence of external change of registers or process memory, the non-interference of a debugger, boot conditions and restrictions to certain special files. Such assumptions are not dynamically imposed by the enforceable. The project tests the Lean version of the model and assumes its correspondence with the AnTT version. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+The modeled environment has concrete boundaries: the summary specifies an x86-64-v3 processor covered by the model and a Linux whose behavior corresponds to the intended version 6.18. Among the assumptions are the absence of external change of registers or process memory, the non-interference of a debugger, boot conditions and restrictions to certain special files. Such assumptions are not dynamically imposed by the enforceable. The project tests the Lean version of the model and assumes its correspondence with the AnTT version. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md)
 
 ### 5.4. Known failures and interpretation of contracts
 
-The threat model records problems in the AnTT cache, including cases in which outdated artifacts led to the acceptance of false claims. The writer also has limitations: operators and names can be interpreted differently from what a reader expects. These questions reach the border of trust, because the verifier of types examines the elaborated utterance, not the original intention of who wrote the text. There are also known frontend translation errors. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+The threat model records problems in the AnTT cache, including cases in which outdated artifacts led to the acceptance of false claims. The writer also has limitations: operators and names can be interpreted differently from what a reader expects. These questions reach the border of trust, because the verifier of types examines the elaborated utterance, not the original intention of who wrote the text. There are also known frontend translation errors. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
-When reviewing a specification, you should not automatically project over the text in AnTT the conventions of precedence, connection of names and Rust operators. The detailed document highlights, for example, that an apparently constant name in a pattern can introduce a variable, inadvertently expanding the set of accepted results. The meaning of operators and their imports must be considered. [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md)
+When reviewing a specification, you should not automatically project over the text in AnTT the conventions of precedence, connection of names and Rust operators. The detailed document highlights, for example, that an apparently constant name in a pattern can introduce a variable, inadvertently expanding the set of accepted results. The meaning of operators and their imports must be considered. [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL_DETAILS.md)
 
-Another crucial distinction is the difference between a verified program, a library that only compiles and a build supported by axioms. The documentation recommends examining the contracts, their definitions, the effectively declared axioms and the full program verdict, as well as rebuilding caches after changes that may compromise the validity of the results. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+Another crucial distinction is the difference between a verified program, a library that only compiles and a build supported by axioms. The documentation recommends examining the contracts, their definitions, the effectively declared axioms and the full program verdict, as well as rebuilding caches after changes that may compromise the validity of the results. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ### 5.5. The FFI border
 
-A *Foreign Function Interface* (FFI) allows calls to external code, such as C functions. In this situation, the declared contract of each external function is an axiomatic hypothesis. A false statement invalidates the conclusions that depend on it, including the guarantees of memory. [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+A *Foreign Function Interface* (FFI) allows calls to external code such as C functions. In this situation, the declared contract of each external function is an axiomatic hypothesis. A single fake axiom cancels all verdict guarantees, including memory safety. Therefore, checking the program prints these axioms and records them in `NOME.verdict.axioms`, where they should be reviewed. [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
-Most importantly, for a program with this type of external code, the verdict is limited to MIR. There is no theorem covering the final executable integrated with the foreign code. Therefore, the presence of a verified backend should not be confused with the automatic composition of evidence between languages. [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+Most importantly, for a program with this type of external code, the verdict is limited to MIR. There is no theorem covering the final executable integrated with the foreign code. Therefore, the presence of a verified backend should not be confused with the automatic composition of evidence between languages. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ## 6. Theoretical foundations and related works
 
-Official bibliographic lists help situate Rattle and AnTT in the tradition of languages, compilers and formal methods. They identify ideas used by the project and, in the case of AnTT, distinguish material effectively read, consulted partially or only collected. They should not be treated as published proof of the integral correction of the system. [6](https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md) [7](https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md)
+Official bibliographic lists help situate Rattle and AnTT in the tradition of languages, compilers and formal methods. They identify ideas used by the project and, in the case of AnTT, distinguish material effectively read, consulted partially or only collected. They should not be treated as published proof of the integral correction of the system. [6](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md) [7](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md)
 
 ### 6.1. Rattle: semantics, program logic and compilation
 
@@ -333,7 +335,7 @@ Official bibliographic lists help situate Rattle and AnTT in the tradition of la
 | Competition and termination | Jacobs et al. (ECOOP 2015); Reinhard and Jacobs (CAV 2021); Sewell et al. (CACM 2010) | Measures of termination, fair scheduling and x86-TSO model. |
 | Memory and algorithms | Hoard (ASPLOS 2000); Mimalloc (APLAS 2019, quoted in thanks); Bagwell, Ideal Hash Trees (2001) | References for structures and resource management. |
 
-Sources: `rattle/RELATED_WORK.md` [6](https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md) and thanks from README [1](https://github.com/anthropics/rattle/blob/main/README.md).
+Sources: `rattle/RELATED_WORK.md` [6](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md) and thanks from README [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md).
 
 ### 6.2. AnTT: proof types and mechanisms theory
 
@@ -345,7 +347,7 @@ AnTT bibliography associates different components to works in computer theory an
 - **Implementations and makers:** cooltt, redtt, cctt, smalltt, Kado and term writing literature.
 - **Resolvers and tactics:** works on congruence closure, union-find structures, combination of decision procedures, exploration of alternatives and learning from conflicts.
 
-The official source `antt/docs/sources.md` also records differences between implemented rules and theoretical references, and distinguishes results supported by published theorems from only expected properties. [7](https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md)
+The official source `antt/docs/sources.md` also records differences between implemented rules and theoretical references, and distinguishes results supported by published theorems from only expected properties. [7](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md)
 
 ## 7. Open and future issues of the project
 
@@ -361,10 +363,10 @@ The README lists research issues, not delivery commitments. Whereas the reposito
 | Kernels and freestanding environments | Enable targets without conventional user space environment, hardware modeling and specific stubs. |
 | New Targets | Expand beyond currently supported target, x86-64 Linux without glibc. |
 | Distributed systems | Generalize guarantees of a Linux process for systems with multiple processes and distributed components. |
-| Incremental adoption | Integrate language with existing Rust crane graphs and other ecosystems. |
+| Incremental adoption | Integrate language with existing crates Rust graphs and other ecosystems. |
 | Toolchain and packages | Overcoming the dependence of the arrangement similar to monorepo with Bazel; the project does not offer package registration. |
 
-Source: section *Open questions* from README [1](https://github.com/anthropics/rattle/blob/main/README.md).
+Source: section *Open questions* from README [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md).
 
 ## Conclusion
 
@@ -372,21 +374,21 @@ Rattle's conceptual contribution is to bring a language from familiar systems to
 
 The decisive distinction is between **verify a statement** and **ensure the adequacy of everything that participates in its formulation and implementation**. The project demonstrates the semantic preservation of compilation steps under well-defined hypotheses, but still relies on the translation of the surface language, parts of the AnTT, definitions, the tool executed and the correspondence of the model with the real environment. It does not ensure availability of resources, temporal properties or verified integration with all external code.
 
-In AI-assisted development, the value of the proposal lies in the possibility of separating code production and evidence from its mechanised verification. This separation does not replace the review of the specification, operational validation or evaluation of the reliable basis. Rattle must be studied as a high-guaranteed engineering experiment, and not adopted today as a certified solution for production loads. [1](https://github.com/anthropics/rattle/blob/main/README.md) [4](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) [5](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md)
+In AI-assisted development, the value of the proposal lies in the possibility of separating the production of code and evidence from its mechanised verification. This separation does not replace the revision of the specification, operational validation or evaluation of trusted base. Rattle should be studied as a high-guarantee engineering experiment, and not adopted today as a certified solution for production loads. [1](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) [4](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL.md) [5](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md)
 
 ## Official references
 
 The seven sources below are the documents consulted for the preparation of the article. The references numbered in the text point directly to them.
 
-1. ANTHropic. **Rattle — README.md**. Overview, architecture, demonstrations, security considerations and open questions. [GitHub](https://github.com/anthropics/rattle/blob/main/README.md).
-2. ANTHropic. **A guide to Rattle — rattle/docs/GUIDE.md**. Language guide, contracts, cranes, evidence, operators and linear types. [GitHub](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md).
-3. ANTHropic. **AnTT: a primer for an agent that writes proofs — antt/docs/primer.md**. Type theory, commands, evidence terms and tactics. [GitHub](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md).
-4. ANTHropic. **Threat model — rattle/docs/THREAT_MODEL.md**. Summary of warranties, assumptions, reliable basis and known problems. [GitHub](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md).
-5. ANTHropic. **Threat model — rattle/docs/THREAT_MODEL_DETAILS.md**. Details of warranties, theorems, FFI, trusted components and limitations. [GitHub] (https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT)_MODEL_DETAILS.md).
-6. ANTHropic. **Related work — rattle/RELATED_WORK.md**. References and influences in the implementation of Rattle. [GitHub](https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md).
-7. ANTHropic. **Sources — antt/docs/sources.md**. Theoretical references and implementation of the AnTT. [GitHub](https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md).
+1. ANTHropic. **Rattle — README.md**. Overview, architecture, demonstrations, security considerations and open questions. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md).
+2. ANTHropic. **A guide to Rattle — rattle/docs/GUIDE.md**. Language guide, contracts, crates, proofs, operators and linear types. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md).
+3. ANTHropic. **AnTT: a primer for an agent that writes proofs — antt/docs/primer.md**. Type theory, commands, evidence terms and tactics. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md).
+4. ANTHropic. **Threat model — rattle/docs/THREAT_MODEL.md**. Summary of warranties, assumptions, trusted base and known problems. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md).
+5. ANTHropic. **Threat model — rattle/docs/THREAT_MODEL_DETAILS.md**. Details of warranties, theorems, FFI, trusted components and limitations. [GitHub] (https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT)_MODEL_DETAILS.md).
+6. ANTHropic. **Related work — rattle/RELATED_WORK.md**. References and influences in the implementation of Rattle. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md).
+7. ANTHropic. **Sources — antt/docs/sources.md**. Theoretical references and implementation of the AnTT. [GitHub](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md).
 
-**Methodological note:** document review article, not an independent audit. The references point to the `main` branch consulted on the given date, and may change. The examples were extracted or adapted from the documents and were not recompiled in this work. The academic papers were contextualized according to the official catalogues; there was no independent review of the primary articles.
+**Methodological note:** document review article, not an independent audit. References point to the repository's commit `3237c14` (17 December 2026), the same content as the `main` branch consulted on the given date; thus, links do not change if the repository changes. The examples were extracted or adapted from the documents and were not recompiled in this work. The academic papers were contextualized according to the official catalogues; there was no independent review of the primary articles.
 
 ## Frequently Asked Questions
 
@@ -398,7 +400,7 @@ It is an experimental system programming language, with syntax and property mode
 
 Not at all. Acceptance of evidence does not protect against inadequate specification, faulty trusted components or hostile interference in build environment. The project still relies on the translation of the surface language, parts of the AnTT, the definitions, the tool executed and the model's correspondence with the real environment.
 
-**What is Rattle's reliable computer base (TCB)?**
+**What is Rattle's trusted computing base (TCB)?**
 
 It is the set of components, definitions and hypotheses whose correction is necessary to interpret the acceptance of the program as valid evidence: the AnTT, the frontend, the definitions and the default library, the x86/Linux model, the driver, the ratty binary and its bootstrap, and the build.
 
@@ -408,6 +410,6 @@ Nope. Rattle is presented by Anthropic as a research preview, without maintenanc
 
 **What's Rattle's relationship to AI-generated code?**
 
-The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. The separation between producing code and testing and checking them does not replace the revision of the specification, operational validation or evaluation of the reliable basis.
+The goal is not to make the output of an LLM intrinsically reliable, but to submit it to a mechanized verification, with a relatively small trust base. The separation between producing code and testing and checking them does not replace the revision of the specification, operational validation or evaluation of trusted base.
 
 *© 2026 Maurício Yokoyama Issei. Citable content with assignment (fair use educational).*

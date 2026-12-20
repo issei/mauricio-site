@@ -625,19 +625,19 @@ export const PAGES = [
     ],
     audience: 'Engenheiros de software, Arquitetos de soluções, Pesquisadores de métodos formais, Líderes técnicos que avaliam código gerado por IA',
     citation: [
-      { name: 'ANTHROPIC. Rattle — README.md.', url: 'https://github.com/anthropics/rattle/blob/main/README.md' },
-      { name: 'ANTHROPIC. A guide to Rattle — rattle/docs/GUIDE.md.', url: 'https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md' },
-      { name: 'ANTHROPIC. AnTT: a primer for an agent that writes proofs — antt/docs/primer.md.', url: 'https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md' },
-      { name: 'ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL.md.', url: 'https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md' },
-      { name: 'ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL_DETAILS.md.', url: 'https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md' },
-      { name: 'ANTHROPIC. Related work — rattle/RELATED_WORK.md.', url: 'https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md' },
-      { name: 'ANTHROPIC. Sources — antt/docs/sources.md.', url: 'https://github.com/anthropics/rattle/blob/main/antt/docs/sources.md' },
+      { name: 'ANTHROPIC. Rattle — README.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md' },
+      { name: 'ANTHROPIC. A guide to Rattle — rattle/docs/GUIDE.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md' },
+      { name: 'ANTHROPIC. AnTT: a primer for an agent that writes proofs — antt/docs/primer.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md' },
+      { name: 'ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md' },
+      { name: 'ANTHROPIC. Threat model — rattle/docs/THREAT_MODEL_DETAILS.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL_DETAILS.md' },
+      { name: 'ANTHROPIC. Related work — rattle/RELATED_WORK.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/RELATED_WORK.md' },
+      { name: 'ANTHROPIC. Sources — antt/docs/sources.md.', url: 'https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/sources.md' },
     ],
     tldr: {
       heading: 'Rattle: o que a verificação formal prova',
       lede: 'Rattle aproxima programação de sistemas e verificação formal: expressa propriedades de funções em contratos, transforma esses contratos em obrigações matemáticas e emprega um assistente de provas para verificá-las. **A cadeia, porém, não elimina a confiança em componentes de software, nem demonstra a adequação das especificações à intenção humana.**',
       points: [
-        '**Duas fronteiras sem prova** — a tradução da fonte para a MIR é confiada, e a correspondência do modelo x86/Linux com a máquina real é testada, não demonstrada.',
+        '**Elos sem prova** — a tradução da fonte para a MIR e a leitura dos contratos são confiadas; o AnTT verifica só as provas. A correspondência do modelo x86/Linux com a máquina real é testada, não demonstrada.',
         '**Backend provado** — para os executáveis cobertos pelo veredito completo, o backend demonstra uma relação entre a semântica da MIR e os bytes resultantes da compilação.',
         '**Limites declarados** — disponibilidade de recursos, tempo, memória e canais laterais não estão garantidos.',
         '**Estágio experimental** — preview de pesquisa, sem manutenção e não auditado para segurança.',
@@ -652,6 +652,22 @@ export const PAGES = [
       { q: 'Qual a relação do Rattle com código gerado por IA?', a: 'O objetivo não é tornar a saída de um LLM intrinsecamente confiável, mas submetê-la a uma verificação mecanizada, com uma base de confiança relativamente pequena. A separação entre produzir código e provas e checá-los não substitui a revisão da especificação, a validação operacional nem a avaliação da base confiável.' },
     ],
     extraGraph: [{
+      // VideoObject desta página: ela substitui a ficha do vídeo (campo `pagina:` em
+      // content/videos/SX_bgp6Dpxw.md), então é a página de exibição dele.
+      // Metadados da coleta do YouTube (Data API) gravada nesse arquivo.
+      '@type': 'VideoObject',
+      '@id': 'https://mauricio.issei.com.br/rattle-verificacao-formal#video',
+      name: 'Rattle, uma linguagem de programação experimental da Anthropic',
+      description: 'Como funciona a Rattle, linguagem experimental da Anthropic com sintaxe semelhante à do Rust e tipagem dependente, projetada para verificação formal ponta a ponta até os bytes executáveis em processadores x86.',
+      thumbnailUrl: ['https://i.ytimg.com/vi/SX_bgp6Dpxw/maxresdefault.jpg', 'https://i.ytimg.com/vi/SX_bgp6Dpxw/hqdefault.jpg'],
+      uploadDate: '2026-12-19',
+      duration: 'PT9M25S',
+      embedUrl: 'https://www.youtube-nocookie.com/embed/SX_bgp6Dpxw',
+      url: 'https://www.youtube.com/watch?v=SX_bgp6Dpxw',
+      inLanguage: 'pt-BR',
+      author: { '@id': 'https://mauricio.issei.com.br/#author' },
+      isPartOf: { '@id': 'https://mauricio.issei.com.br/rattle-verificacao-formal#webpage' },
+    }, {
       '@type': 'AudioObject',
       '@id': 'https://mauricio.issei.com.br/rattle-verificacao-formal#audio',
       name: 'O que o compilador Rattle realmente prova',

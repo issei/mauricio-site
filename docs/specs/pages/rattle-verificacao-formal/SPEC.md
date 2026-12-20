@@ -201,3 +201,22 @@ Cada decisão tem um padrão. Sem resposta, a implementação segue o padrão.
   espelho antes do PR.
 - **Tamanho.** Doze figuras e ~5.000 palavras. As figuras ficam no HTML (sem pedido de rede), mas
   cada uma precisa de no máximo ~4 KB de SVG para a página não pesar.
+
+## 11. Revisão de 19/12/2026 (pedido do Issei)
+
+Ajustes pedidos, sem reconstruir a página. Fontes conferidas no commit
+`3237c1496bb7566637d2bacf51c67d8c984d4e56` de `anthropics/rattle` (único commit, "Initial release",
+17/12/2026; igual à `main` em 19/12/2026; o commit não tem assinatura GPG).
+
+| Ajuste | O que mudou | Fonte |
+| :-- | :-- | :-- |
+| AnTT × tradução confiada | Tabela da seção 2.3 e figura V1: a leitura do contrato pelo frontend é confiada; o AnTT verifica só as provas. V1 passa de 4 para 5 elos. | THREAT_MODEL.md, "What is trusted" (front end; borrow checker e gerador de provas não confiados) |
+| Terminação | Parágrafo novo depois da lista da seção 5.1; notas em V3 e V7. Terminar inclui abortar. | THREAT_MODEL.md, "What a verified build guarantees"; THREAT_MODEL_DETAILS.md (abortos por recurso) |
+| Axiomas falsos | Seções 4.4 e 5.5 e nota de V8: um axioma falso anula todas as garantias do veredito; os axiomas ficam em `NOME.verdict.axioms`. | THREAT_MODEL.md, "With foreign code" |
+| Sumário | `<ul>` sem marcador; os títulos já têm número. | — |
+| Redundâncias | Os textos das figuras da síntese repetiam frases das tabelas do artigo; viraram rótulos curtos. O artigo mantém o texto completo. | — |
+| Referências | Links do GitHub fixados no commit acima (artigo, página, JSON-LD). | — |
+| VideoObject | Nó `#video` no JSON-LD, com os metadados da coleta do YouTube (`content/videos/SX_bgp6Dpxw.md`). Esta página substitui a ficha do vídeo, então é a página de exibição dele. | — |
+| Áudio | O arquivo não estava no S3 (404 `NoSuchKey`). Enviado em 19/12/2026 com `audio/mp4`; URL pública responde 206 e o SHA-256 confere. | — |
+
+O texto do artigo mudou nos pontos acima, a pedido do autor; `content/artigos/rattle-verificacao-formal.md` acompanha a página.

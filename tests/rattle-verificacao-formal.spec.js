@@ -68,7 +68,7 @@ test.describe('Rattle — página do artigo', () => {
     for (const alvo of alvos) expect(refs, `citação sem fonte: ${alvo}`).toContain(alvo);
     for (const ref of refs) expect(alvos, `fonte nunca citada: ${ref}`).toContain(ref);
     const links = await page.locator('#artigo .ra-refs a').evaluateAll((a) => a.map((x) => x.href));
-    for (const l of links) expect(l).toMatch(/^https:\/\/github\.com\/anthropics\/rattle\/blob\/main\//);
+    for (const l of links) expect(l).toMatch(/^https:\/\/github\.com\/anthropics\/rattle\/blob\/3237c1496bb7566637d2bacf51c67d8c984d4e56\//);
   });
 
   test('figuras: título, texto real e SVG só decorativo (RF-ra-05)', async ({ page }) => {
@@ -82,7 +82,11 @@ test.describe('Rattle — página do artigo', () => {
     const svgs = await page.locator('main svg').evaluateAll((s) => s.map((x) => x.getAttribute('aria-hidden')));
     expect(svgs.length).toBeGreaterThan(0);
     for (const a of svgs) expect(a).toBe('true');
-    await expect(page.locator('#fig-cadeia .ra-elo')).toHaveCount(4);
+    await expect(page.locator('#fig-cadeia .ra-elo')).toHaveCount(5);
+    // A leitura do contrato é confiada; só as provas são verificadas pelo AnTT.
+    const contrato = page.locator('#fig-cadeia .ra-elo', { hasText: 'Contratos' });
+    await expect(contrato).toHaveClass(/ra-elo--confiado/);
+    await expect(page.locator('#fig-cadeia .ra-elo--verificado')).toContainText('provas');
     await expect(page.locator('#fig-tcb li')).toHaveCount(7);
   });
 
@@ -120,6 +124,25 @@ test.describe('Rattle — página do artigo', () => {
     await expect(atalho).toContainText(/Sumário · 5\./);
     await atalho.click();
     await expect(page.locator('#ra-sumario-t')).toBeInViewport();
+  });
+
+  test('revisão 2026-12-19: terminação, axiomas, sumário, fontes fixadas e VideoObject', async ({ page }) => {
+    await page.goto(PATH);
+    const artigo = page.locator('#artigo');
+    await expect(artigo).toContainText('Terminar não significa concluir com sucesso');
+    await expect(artigo).toContainText('Um único axioma falso anula todas as garantias do veredito');
+    // Sumário sem numeração automática: os títulos já trazem o número.
+    const lista = page.locator('.ra-sumario > ul');
+    await expect(lista).toHaveCount(1);
+    expect(await lista.evaluate((el) => getComputedStyle(el).listStyleType)).toBe('none');
+    // Toda referência ao GitHub do Rattle aponta para um commit, nunca para main.
+    const hrefs = await page.locator('a[href*="github.com/anthropics/rattle"]').evaluateAll((as) => as.map((a) => a.href));
+    expect(hrefs.length).toBeGreaterThan(0);
+    for (const h of hrefs) expect(h).toMatch(/\/blob\/3237c1496bb7566637d2bacf51c67d8c984d4e56\//);
+    const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
+    const video = ld['@graph'].find((n) => n['@type'] === 'VideoObject');
+    expect(video).toMatchObject({ uploadDate: '2026-12-19', duration: 'PT9M25S', embedUrl: 'https://www.youtube-nocookie.com/embed/SX_bgp6Dpxw' });
+    expect(video.thumbnailUrl.length).toBeGreaterThan(0);
   });
 
   test('sem rolagem horizontal em 360 px (RF-ra-09)', async ({ page }) => {
