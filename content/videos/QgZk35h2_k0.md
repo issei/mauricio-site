@@ -6,7 +6,7 @@ temas:
   - tecnologia-e-cultura
   - aprendizagem-e-mente
 resumo: "O vídeo lê a série alemã Dark como um quebra-cabeça filosófico: os símbolos alquímicos e o hermetismo por trás do lema Sic Mundus Creatus Est, o princípio do macrocosmo e do microcosmo, o herói que aprende a lição na tradição da ficção científica e o paralelo com o transumanismo, que busca superar os limites humanos pela tecnologia."
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: "O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo"
@@ -25,6 +25,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma série que é uma porta
 
 A série alemã Dark ficou conhecida pelas linhas do tempo complicadas. O vídeo propõe que ela seja, na verdade, uma porta para uma história humana muito mais antiga [00:00].

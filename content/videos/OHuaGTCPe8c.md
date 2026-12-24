@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código."
 fontes:
   - url: https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/
-    titulo: "Why Go is an Ideal Language for AI-Assisted Software Engineering"
-    sustenta: "Post do Google Developers Blog (11/8/2026), de Cameron Balahan e Richard Seroter. Sustenta a mudança de escrever para revisar, a origem do Go com Rob Pike, Robert Griesemer e Ken Thompson, a diferença entre engenharia de software e programação, o formatador, os testes e o gerenciador de dependências nativos, o govulncheck, o sistema de tipos estático como rede de segurança com ciclo de autocorreção, a promessa de compatibilidade (não haverá Go 2.0), o go fix com modernizadores, a cultura que prefere simplicidade a esperteza e a citação de um repositório comunitário de skills."
+    titulo: Why Go is an Ideal Language for AI-Assisted Software Engineering
+    sustenta: Post do Google Developers Blog (11/8/2026), de Cameron Balahan e Richard Seroter. Sustenta a mudança de escrever para revisar, a origem do Go com Rob Pike, Robert Griesemer e Ken Thompson, a diferença entre engenharia de software e programação, o formatador, os testes e o gerenciador de dependências nativos, o govulncheck, o sistema de tipos estático como rede de segurança com ciclo de autocorreção, a promessa de compatibilidade (não haverá Go 2.0), o go fix com modernizadores, a cultura que prefere simplicidade a esperteza e a citação de um repositório comunitário de skills.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: Por que Go é a linguagem ideal para a era da IA? (Visão do Google)
@@ -37,6 +37,7 @@ youtube:
     - https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## De escrever para revisar
 
 O vídeo apresenta a visão oficial do Google sobre por que Go é tão recomendada no desenvolvimento com IA [00:00]. Com o código gerado por IA virando padrão, o que se espera das ferramentas mudou [00:00].

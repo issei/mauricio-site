@@ -6,7 +6,7 @@ temas:
   - gestao-e-estrategia
   - engenharia-agentica
 resumo: "O vídeo analisa por que a cobrança por hora e por usuário entra em crise com a IA agêntica: os modelos time and material, escopo fechado e SaaS por assento, o paradoxo de cobrar por humano numa ferramenta que tira o humano do processo, o risco moral entre cliente e fornecedor, os contratos por resultado e os números de unit economics que pressionam a mudança."
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: Colapso do Preço na Era da IA
@@ -20,6 +20,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Um ponto de virada na forma de vender software
 
 O vídeo trata de um ponto de virada estrutural na economia digital. Segundo o vídeo, esse mercado deve passar de 5,43 trilhões de dólares até 2026 [00:00]. No centro da mudança está o colapso da precificação tradicional de tecnologia na era da IA [00:21].

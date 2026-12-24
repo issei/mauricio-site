@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo propõe três pilares para uma IA confiável: a arquitetura FTI, que separa os pipelines de atributos, treinamento e inferência; uma taxonomia de transformações de dados contra a diferença entre treino e produção; e a correção por construção, com verificação formal antes do código."
 fontes:
   - url: https://hopsworks.ai/post/mlops-to-ml-systems-with-fti-pipelines
-    titulo: "From MLOps to ML Systems with Feature/Training/Inference Pipelines"
-    sustenta: "Post de Jim Dowling (Hopsworks, 13/9/2023). Sustenta a definição da arquitetura FTI como três pipelines desenvolvidos e operados de forma independente (atributos, treinamento e inferência), a camada compartilhada formada pelo feature store e pelo registro de modelos, e o risco de perder a consistência dos atributos entre treino e produção quando o sistema deixa de ser um programa único. A taxonomia MIT, MDT e ODT não está nesta página."
+    titulo: From MLOps to ML Systems with Feature/Training/Inference Pipelines
+    sustenta: Post de Jim Dowling (Hopsworks, 13/9/2023). Sustenta a definição da arquitetura FTI como três pipelines desenvolvidos e operados de forma independente (atributos, treinamento e inferência), a camada compartilhada formada pelo feature store e pelo registro de modelos, e o risco de perder a consistência dos atributos entre treino e produção quando o sistema deixa de ser um programa único. A taxonomia MIT, MDT e ODT não está nesta página.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: O Blueprint para IA Confiável
@@ -43,6 +43,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O sistema que falha em silêncio
 
 Um sistema de IA pode parecer perfeito no laboratório e falhar no mundo real, quase sem deixar sinal [00:00]. Segundo o vídeo, a causa está na forma de construir esses sistemas, e o tema é um roteiro para uma IA confiável [00:00].
