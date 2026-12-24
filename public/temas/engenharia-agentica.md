@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 65 vídeos, 48 com artigo.
+16 páginas · 65 vídeos, 51 com artigo.
 
 ## Comece por aqui
 
@@ -45,6 +45,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho](https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google) — 10 de outubro de 2026
 - [ECC: Ferramentas Agênticas — Como Otimizar Agentes de IA para Engenharia de Software](https://mauricio.issei.com.br/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para) — 9 de outubro de 2026
 - [OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes](https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de) — 7 de outubro de 2026
+- [NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!](https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra) — 7 de outubro de 2026
 - [Digital Workplace Agêntico: Como Evoluir do Portal Corporativo ao Agente de IA](https://mauricio.issei.com.br/videos/digital-workplace-agentico-como-evoluir-do-portal) — 3 de outubro de 2026
 - [Como conectar Agentes de IA ao Frontend (sem gambiarras): Conheça o Protocolo AG-UI](https://mauricio.issei.com.br/videos/como-conectar-agentes-de-ia-ao-frontend-sem-gambiarras) — 2 de outubro de 2026
 - [Jev — O Fuzzy If para Decisões Tipadas e Rápidas em Software e Agentes de IA](https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software) — 27 de setembro de 2026
@@ -53,6 +54,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico](https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura) — 21 de setembro de 2026
 - [Repowise: Motor de Inteligência de Código Local e Contexto para Agentes de IA](https://mauricio.issei.com.br/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto) — 20 de setembro de 2026
 - [O Ciclo ReAct em Agentes de IA: Como os Agentes Pensam, Agem e Observam](https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem) — 11 de setembro de 2026
+- [Como o Reef Treina Agentes de IA Autônomos em Tempo Real!](https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real) — 11 de setembro de 2026
 - [Google OKF na Prática: Memória Persistente e Padrões de Conhecimento para Agentes de IA](https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de) — 11 de setembro de 2026
 - [CodeGraph: Inteligência Semântica Local para Agentes de IA de Código](https://mauricio.issei.com.br/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia) — 26 de agosto de 2026
 - [O Guia do Agentic RAG: O que é, Como Funciona e a Evolução do RAG Tradicional](https://mauricio.issei.com.br/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do) — 26 de agosto de 2026
@@ -77,12 +79,11 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)](https://mauricio.issei.com.br/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven) — 3 de dezembro de 2025
 - [GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA](https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da) — 19 de novembro de 2025
 - [VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)](https://mauricio.issei.com.br/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que) — 12 de novembro de 2025
+- [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 
 ## Vídeos sem artigo
 
-- [NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!](https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra) — 7 de outubro de 2026
 - [Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web](https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem) — 23 de setembro de 2026
-- [Como o Reef Treina Agentes de IA Autônomos em Tempo Real!](https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real) — 11 de setembro de 2026
 - [A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário](https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento) — 10 de setembro de 2026
 - [8 de setembro de 2026](https://mauricio.issei.com.br/videos/8-de-setembro-de-2026) — 8 de setembro de 2026
 - [O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding](https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — 18 de maio de 2026
@@ -93,7 +94,6 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA](https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de) — 26 de fevereiro de 2026
 - [Construindo seu Agente de IA](https://mauricio.issei.com.br/videos/construindo-seu-agente-de-ia) — 8 de novembro de 2025
 - [IA  de Copiloto a Visão Futura](https://mauricio.issei.com.br/videos/ia-de-copiloto-a-visao-futura) — 8 de novembro de 2025
-- [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 - [A Equipe de IA  Sonho e Ruína](https://mauricio.issei.com.br/videos/a-equipe-de-ia-sonho-e-ruina) — 27 de outubro de 2025
 - [Kit do Arquiteto de IA](https://mauricio.issei.com.br/videos/kit-do-arquiteto-de-ia) — 23 de outubro de 2025
 - [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025

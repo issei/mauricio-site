@@ -1046,10 +1046,10 @@
       "at": "2026-12-24T15:22:32.786Z"
     },
     "src/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel.html": {
-      "sha": "c3604030d81d5e9fdc4381025e4c8f4a1b83b861b400edd5fdafbaa222073fbf",
+      "sha": "7b8ca26572431c2dc991a5273bf8f2e57a8d7044a96ebecb7015ab928f7a495a",
       "target": "src/en/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel.html",
       "engine": "argos",
-      "at": "2026-12-24T17:51:18.241Z"
+      "at": "2026-12-24T18:59:44.756Z"
     },
     "public/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel.md": {
       "sha": "df4a6551ea36614a8558ec57f82b451afbd7ca88929dc3a3d1db3ba1cfc98f79",
@@ -1364,10 +1364,10 @@
       "at": "2026-12-24T17:51:18.245Z"
     },
     "src/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical.html": {
-      "sha": "338b9d420fa21ff6d6abe6f8ddb9a6d6ba4b4b12b29bf37462a13a567d70494b",
+      "sha": "d70fd02413b4a200a4d6aa3fe35c168ac587dcf4cc2705340223384c867dfdde",
       "target": "src/en/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical.html",
       "engine": "argos",
-      "at": "2026-12-24T17:51:18.245Z"
+      "at": "2026-12-24T18:59:44.756Z"
     },
     "src/videos/inferencia-causal.html": {
       "sha": "6cb08318854d6043b7d447e72cfca261e963a71afb1c9d848e73fbd4fd309373",
@@ -1616,10 +1616,10 @@
       "at": "2026-12-24T17:51:18.254Z"
     },
     "src/catalogo.html": {
-      "sha": "95e120c7ee9abb98b594c06e4322cf9c360b6e5c9a711afc08749b528e8c7475",
+      "sha": "6e94a473d5cdc51da9bc3379fc673dfddb34a834cbfa15d5ed64a32466ce815c",
       "target": "src/en/catalogo.html",
       "engine": "argos",
-      "at": "2026-12-24T18:09:34.770Z"
+      "at": "2026-12-24T18:59:44.756Z"
     },
     "public/catalogo.md": {
       "sha": "51fbe06edd25521c2124b54b06103d2983edcb1444c12aeae7486886d6e6d0fc",
@@ -1632,6 +1632,66 @@
       "target": "public/en/llms-full.txt",
       "engine": "argos",
       "at": "2026-12-24T18:09:34.770Z"
+    },
+    "src/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real.html": {
+      "sha": "23b7dcc2fe5af29b59072cfd2cacadd65d4b76dd76cfd466d5135eb3eac11d44",
+      "target": "src/en/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.754Z"
+    },
+    "public/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real.md": {
+      "sha": "fade7660d9616df9d375598299b3db13a48495004cae78674d1edcc2999161ea",
+      "target": "public/en/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.754Z"
+    },
+    "src/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com.html": {
+      "sha": "120f5d666b95ac24c33b4cd6f76e6ef34ca6f48662c1f4cb871b3aa745cf554d",
+      "target": "src/en/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.754Z"
+    },
+    "public/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com.md": {
+      "sha": "660f56ae66436b3ea03623d16d0bda36815942ab67af2fe628e7afbbe44e1f8a",
+      "target": "public/en/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.754Z"
+    },
+    "src/videos/desbloqueando-a-ia-com-mcp.html": {
+      "sha": "7d48b67091d21dab72829a6f3b6ae98eb993cba902e74f3ebc3d60bcde3ac3d8",
+      "target": "src/en/videos/desbloqueando-a-ia-com-mcp.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.755Z"
+    },
+    "public/videos/desbloqueando-a-ia-com-mcp.md": {
+      "sha": "7ed85942e3b0b48c0cf942aa4ced6a77652b80b903c814fd3a50af239a252b57",
+      "target": "public/en/videos/desbloqueando-a-ia-com-mcp.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.755Z"
+    },
+    "src/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre.html": {
+      "sha": "ba2ade35070a125452f6484c6d7fa921698f6b44a2155872aef906fbeae45d3a",
+      "target": "src/en/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.755Z"
+    },
+    "public/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre.md": {
+      "sha": "66df1948c8af938fbdd4eb0e265b6bfa01abb2bb42082cec7cfa86ca41b11ddb",
+      "target": "public/en/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.755Z"
+    },
+    "src/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra.html": {
+      "sha": "a6c2ecb968cc4eaad4052827b49d02256e8157066cd6e6cb00630993090c2342",
+      "target": "src/en/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.756Z"
+    },
+    "public/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra.md": {
+      "sha": "727b605c7b71a1d8d2db99498a9413c05177030f047515f70c860625acfb840a",
+      "target": "public/en/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:59:44.756Z"
     }
   }
 }

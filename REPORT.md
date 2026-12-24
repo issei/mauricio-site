@@ -367,3 +367,7 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Limite:** em `life` e `life3d`, que não rolam, o botão continua fixo no canto e encosta na barra de progresso a 320 px.
   - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 47 — Artigos de vídeo, lote 3M (24/12/2026).** Só conteúdo gerado: 5 fichas de `content/videos/` passam a artigo publicado. `npm run gen` regenera as páginas em `src/videos/`, as páginas de tema, `src/videos.html` e o bloco de temas de `src/catalogo.html`.
+  - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Em `src/catalogo.html` só muda o texto da contagem de cada tema ("65 vídeos, 51 com artigo").
+  - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório: `src/catalogo.html` não está na lista de gerados de `scripts/gate/a11y-atualidade.mjs`, porque só o bloco de temas é gerado. Testes `videos.*` (45) e `node scripts/gerar.mjs --check` passam. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
+  - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
