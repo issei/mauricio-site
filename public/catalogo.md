@@ -9,10 +9,10 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 ## Recentes
 
 - [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
+- [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
 - [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
+- [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
 - [Colapso do Preço na Era da IA](https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
-- [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
-- [Por que Go é a linguagem ideal para a era da IA? (Visão do Google)](https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
 
 ## Engenharia agêntica
 
