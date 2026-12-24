@@ -229,6 +229,7 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
 - **Nota 42 — Datas, tempo de leitura e recentes (24/12/2026).** Evolução v2.0, lote 4. Os cartões do catálogo, dos temas e dos vídeos ganham uma linha com data (`<time>`) e leitura estimada. O catálogo ganha a seção "Recentes", com `h2` e lista. Os recentes da home saem por data. A continuação distribui melhor os destinos.
   - **Padrões:** a data é texto, com `datetime` em ISO. No cartão de vídeo, "Publicado em" existe só para leitor de tela. Nenhuma cor nova: a linha usa o cinza da etiqueta que já existia.
   - **Testes:** `tests/metadados.test.mjs`. Layout conferido no Chromium a 390 px e a 1280 px.
+  - **Espelhos `/en/`:** regenerados pelo Argos (272 em dia). As datas numéricas saem por extenso em inglês ("7 May 2026"), porque 07/05 se lê como 5 de julho nos EUA. Mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
 - **Nota 41 — Regeneração dos metadados (24/12/2026).** Evolução v2.0, lote 3. Em `src/`, só o `title` de um `<link rel="alternate">` no `<head>` de `src/catalogo.html` mudou.
   - **Interface:** nenhuma mudança visível, de estrutura, cor, foco ou componente. Os gêmeos `.md` de cinco páginas receberam o texto que as páginas já tinham.
