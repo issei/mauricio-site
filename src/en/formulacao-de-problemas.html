@@ -208,7 +208,7 @@
           "name": "What is problem formulation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the process of building a sufficiently explicit representation of a situation to support reasoning, comparison, investigation or action — objectives, alternatives, restrictions, evidence, values, uncertainties and actors. It is not a preliminary step to the analysis: it is the subject of engineering by its own right, with versioned artifacts, traceability and quality criteria."
+            "text": "It is the process of building a sufficiently explicit representation of a situation to support reasoning, comparison, investigation or action — objectives, alternatives, restrictions, evidence, values, uncertainties and actors. It is not a preliminary step to the analysis: it is the object of engineering by its own right, with versioned artifacts, traceability and quality criteria."
           }
         },
         {
@@ -240,7 +240,7 @@
           "name": "What is the penalty for hyperresolution (λ)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a proposed construct to penalize disproportionate confidence growth to accuracy growth. When adding variables elevates the decision maker's conviction without raising the correctness — an effect documented by Slovic (1974) — λ increases and makes negative the usefulness of the next investigation. The article is explicit: λ should start as an experimental variable calibrated in a controlled study, not be embedded in high-risk decision-making systems."
+            "text": "It is a proposed construct to penalize disproportionate confidence growth to accuracy growth. When adding variables elevates the decision maker's conviction without raising the correctness — an effect documented by Slovic (1974) — λ increases and renders negative the usefulness of the next investigation. The article is explicit: λ should start as an experimental variable calibrated in a controlled study, not be embedded in high-risk decision-making systems."
           }
         },
         {
@@ -299,7 +299,7 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/formulacao-de-problemas#g-incerteza-de-fronteira",
           "name": "Border uncertainty",
-          "description": "Uncertainty about the adequacy of the identified scope and stakeholders; measured by omissions discovered after the decision."
+          "description": "Uncertainty about the adequacy of the scope and the stakeholders identified; measured by omissions discovered after the decision."
         },
         {
           "@type": "DefinedTerm",
@@ -376,7 +376,7 @@ Unwarranted confirmation and trust.
           <p class="fp-eyebrow">Figure 1 · The arc of refinement</p>
           <div class="fp-figure__scroll">
             <svg viewBox="0 0 1120 260" width="1120" height="260" role="img"
-              aria-label="Curve of uncertainty that falls fast at the beginning, flat in the middle and goes almost flat; a vertical line marks the stop point, separating the useful refinement zone from the degradation zone.">
+              aria-label="Curve of uncertainty that falls fast at the beginning, flat in the middle and follows almost flat; a vertical line marks the stop point, separating the useful refinement zone from the degradation zone.">
               <rect x="60" y="26" width="620" height="174" class="fp-area--util" />
               <rect x="680" y="26" width="380" height="174" class="fp-area--degrada" />
               <line x1="60" y1="200" x2="1060" y2="200" class="fp-axis" />
@@ -413,7 +413,7 @@ refining does not buy better decision — it buys higher conviction about the sa
             <span class="fp-paincard__go">Go to Stop Rule →</span>
           </a>
           <a href="#incertezas" class="fp-card fp-card--humano">
-            <span class="fp-paincard__q">"Every area describes a different problem."</span>
+            <span class="fp-paincard__q">"Each area describes a different problem."</span>
             <p class="fp-muted">Uncertainty is not one thing: it is six, and four of them no probability solves.</p>
             <span class="fp-paincard__go">See the six uncertainties →</span>
           </a>
@@ -489,7 +489,7 @@ has been empirically validated appear separately, never shuffled.
               <li>How to represent states of knowledge throughout the formulation?</li>
               <li>How to measure uncertainties of different natures?</li>
               <li>How to assess the sufficiency of a formulation for a specific decision?</li>
-              <li>How to detect the point where refining ceases to reduce relevant uncertainty and becomes a
+              <li>How to detect the point where refining ceases to reduce relevant uncertainty and passes to
 produce complexity, bias or unjustified trust?</li>
             </ol>
           </div>
@@ -613,7 +613,7 @@ and its limitation.
               <div class="fp-dimpanel" id="dim-valores" data-solo-painel aria-label="Uncertainty of values">
                 <p class="fp-eyebrow">Dimension 6 <span class="fp-selo fp-selo--naovalidado">Promising</span></p>
                 <h3>Of values</h3>
-                <p>What goals, preferences and criteria should govern the decision?</p>
+                <p>What objectives, preferences and criteria should govern the decision?</p>
                 <dl>
                   <dt>Candidate metric</dt><dd>Distance between <i>rankings</i> preferences (<a href="#g-kendall">Kendall correlation</a>).</dd>
                   <dt>Limitation</dt><dd>It does not solve genuine incommensurability between values.</dd>
@@ -659,9 +659,9 @@ in the same movement, expose a conflict of values that was hidden.
 
         <div class="fp-formula" role="group" aria-label="State of knowledge and its transformation">
           <p class="fp-formula__eq" aria-hidden="true">K<sub>t</sub> = <sub>t</sub>
-            &nbsp;&nbsp;→&nbsp;&nbsp; K<sub>t+1</sub> = T(K)<sub>t</sub>, a<sub>t</sub>, y<sub>t</sub> )</p>
+            &nbsp;&nbsp;→&nbsp;&nbsp; K<sub>t+1</sub> = T(K)<sub>t</sub>,<sub>t</sub>, y<sub>t</sub> )</p>
           <p class="fp-vh">
-            Reading of the formula: the K state of knowledge in the instant t is the tuple of twelve
+            Reading of the formula: the state of knowledge K in the instant t is the tuple of twelve
 components — frames, objectives, values, alternatives, restrictions, evidence,
 hypotheses, models, uncertainties, traceability, legitimacy and provenance. The State
 next, K in t plus one, is the result of applying the processing operator T to
@@ -688,7 +688,7 @@ nonmonotonic: can reduce uncertainty in one dimension and increase it in another
           <p class="fp-gate">
             <strong>Minimum gate before deriving any solution (between S3 and S4):</strong>
             explicit framework · identified objectives · classified restrictions · recorded uncertainties ·
-evidences cited · visible disagreements · explicit decision about what remained outside the scope.
+evidences cited · visible disagreements · explicit decision about what was out of scope.
           </p>
 
           <div class="fp-dimpanel" id="estado-s0" data-solo-painel aria-label="Status S zero">
@@ -731,7 +731,7 @@ achieved, additional research cost already higher than expected benefit.</p>
             <h3>S5 · Decision and learning</h3>
             <p>Registered decision, preserved premises, <i>outputs</i> monitored, discrepancies
 Re-feeding the model.</p>
-            <dl><dt>The Return</dt><dd>From here comes the regression of the formulation: the world changes, the representation ages and the cycle begins in S0 or S1 — legitimate change and genuine degradation must be distinguished.</dd></dl>
+            <dl><dt>The Return</dt><dd>From here comes the regression of the formulation: the world changes, the representation ages and the cycle resumes in S0 or S1 — legitimate change and genuine degradation need to be distinguished.</dd></dl>
           </div>
 
           <figcaption id="v3-cap">
@@ -746,18 +746,18 @@ against real decision-making outcomes.
           <div class="fp-card">
             <h3>Combination</h3>
             <p class="fp-muted">It merges new evidence to the previous base. When the result is a contradiction
-irreconcilable, this is a sign of explicit review — not silent disposal.</p>
+irreconcilable, this is a sign of explicit revision — not silent disposal.</p>
           </div>
           <div class="fp-card">
             <h3>Focus (↓)</h3>
-            <p class="fp-muted">Extracts knowledge relevant to the decision-making field and discards the
+            <p class="fp-muted">Extracts knowledge relevant to the decision-making field and discards
 marginal. formalizes the closing of attention borders: always a choice, with cost,
 Never a neutral discovery.</p>
           </div>
         </div>
 
         <p class="fp-small" style="margin-top:1.2rem">
-          The movement S0 → S2 is the same of making explicit a legacy system that no one has documented —
+          The S0 → S2 movement is the same as making explicit a legacy system that no one has documented —
 see <a href="./proposta-engenharia-reversa.html">Engineering AI assisted reverse</a>.
         </p>
       </div>
@@ -772,8 +772,8 @@ see <a href="./proposta-engenharia-reversa.html">Engineering AI assisted reverse
         </h2>
         <div class="fp-prose">
           <p>
-            So far uncertainty has been treated as an object of theory: six dimensions, six states, one
-Stop rule. Running it in a real system is another problem. It requires translating rigor
+            So far uncertainty has been treated as the object of theory: six dimensions, six states, one
+Stop rule. Running this into a real system is another problem. It requires translating rigor
 conceptual for engineering — contracts, schemes, auditable decision points — without
 the translation dissolves precisely what made the formulation defensible.
           </p>
@@ -834,7 +834,7 @@ parametric, but they discover an entirely new framework.
           <p class="fp-vh">
             Reading the formula: stop investigating when the sum of three expected gains from the next
 round — the value of the information sample (EVSI), decision-making utility gain (DUG) and
-the value of discovering a new framework — is lower than the sum of three costs:
+the value of discovering a new framework — is lower than the sum of three costs: the cost
 direct to the next investigation, the cost of delaying the decision and the cost of overload
 cognitive.
           </p>
@@ -855,7 +855,7 @@ late and cognitive cost of additional complexity.
               figura é esta; com JavaScript, os sliders a recalculam.
             -->
             <svg viewBox="0 0 1120 420" width="1120" height="420" role="img" data-parada-svg
-              aria-label="Graph of the decreasing marginal benefit of research against the increasing marginal cost. The curves intersect at the stop point, marked by a vertical line.">
+              aria-label="Graph of the decreasing marginal benefit of research against the increasing marginal cost. The curves cross at the stopping point, marked by a vertical line.">
               <defs>
                 <clipPath id="fp-parada-clip"><rect x="70" y="30" width="1010" height="320" /></clipPath>
               </defs>
@@ -939,15 +939,15 @@ marginal benefit starts at 130 units in round zero and falls continuously: 55 on
 Round 2, 27 in round 4, 15 in round 6 and 8 in round 10. The direct marginal cost more
 Delay starts at 16 and climbs straight up to 36 in round 10. The total cost, adding to
 cognitive load governed by lambda, starts at 16 and reaches 53 in round 10, with
-accelerated growth. The curves cross in round 4, which is the stop point of the
+accelerated growth. The curves intersect in round 4, which is the stop point of the
 Standard scenario: before she investigates pays off, after she doesn't.
           </p>
           <figcaption id="v4-cap">
-            <strong>illustrative curves with parameters chosen for exposure.</strong> Article
+            <strong>Illustrative curves with parameters chosen for exposure.</strong> Article
 proposes λ as an experimental variable to be calibrated in controlled study — not as
-known constant. What the figure shows is not a value, it is a form: the stopping point
+known constant. What the figure shows is not a value, it is a form: the stop point
 it moves with urgency and cognitive load, so it cannot be universal.
-The controls require JavaScript; without JavaScript, the figure shows the default scenario and table below
+Controls require JavaScript; without JavaScript, the figure shows the default scenario and table below
 Bring the numbers.
           </figcaption>
 
@@ -955,7 +955,7 @@ Bring the numbers.
             <summary>See standard scenario numbers (λ = 0.4 · delay cost = 2)</summary>
             <div class="fp-tabela-wrap">
               <table class="fp-tabela">
-                <caption>Marginal value per round of investigation, in teaching units.</caption>
+                <caption>Marginal value per round of research, in teaching units.</caption>
                 <thead>
                   <tr><th scope="col">Round</th><th scope="col">Benefit</th><th scope="col">Total cost</th><th scope="col">Liquid</th></tr>
                 </thead>
@@ -977,7 +977,7 @@ Bring the numbers.
           <div class="fp-card fp-card--ok">
             <h3>Decisional sufficient</h3>
             <p class="fp-muted">Seven conditions: explicit critical objectives; key alternatives
-identifiable; relevant restrictions represented; treated high impact uncertainties;
+identifiable; relevant restrictions represented; high impact uncertainties addressed;
 robust decision to plausible variations; relevant perspectives considered; and gain
 expected to investigate further no longer compensating for the cost.</p>
           </div>
@@ -985,7 +985,7 @@ expected to investigate further no longer compensating for the cost.</p>
             <h3>Negotiated efficiency <span class="fp-selo fp-selo--proposta">Proposal</span></h3>
             <p class="fp-muted">When there is no purely mathematical stop rule: participants
 recognize their perspectives on representation, the main differences are explicit,
-the consequences are understandable and further investigation is no longer justified. It's not
+the consequences are understandable and continuing to investigate is no longer justified. It's not
 I would like to thank the rapporteur for his report.
 will be reviewed.</p>
           </div>
@@ -1046,7 +1046,7 @@ decision, less attention per item and signs of regret.
           </ul>
           <figcaption id="v5-cap">
             Schematic reproduction of the finding of Slovic (1974); the curves illustrate the form of the effect, not
-the original values. The red area is what the article calls hyper-resolution: growth
+the original values. The red area is what the article calls hyperresolution: growth
 confidence without corresponding growth of accuracy.
           </figcaption>
         </figure>
@@ -1063,7 +1063,7 @@ Third, the lambda coefficient two multiplied by marginal complexity X.
 lambda coefficient three multiplied by bias indicators B.
           </p>
           <p class="fp-formula__leg">
-            When trust grows faster than accuracy above acceptable reason <var>ρ</var>, a
+            When confidence grows faster than accuracy above acceptable reason <var>ρ</var>,
 penalty rises; <var>X</var> is the marginal complexity introduced and <var>B</var> are
 bias indicators detected. The usefulness of the next investigation becomes
 EVSI(<var>a</var>) − C(<var>a</var>) − λ<sub>t</sub> · ΔX(<var>a</var>).
@@ -1071,7 +1071,7 @@ EVSI(<var>a</var>) − C(<var>a</var>) − λ<sub>t</sub> · ΔX(<var>a</var>).
         </div>
 
         <p class="fp-small">
-          Formalization does not prove that trust and accuracy have a linear relationship, that trust can be
+          The formalization does not prove that trust and accuracy have a linear relationship, that trust can be
 be measured without bias, or that λ is transferable between domains. The article is explicit: λ must
 start as experimental variable and not be incorporated into high decision support systems
 risk before validation. It's the same discipline
@@ -1151,7 +1151,7 @@ diagnostic summary, never as decision cutting</span>
         </div>
 
         <p class="fp-small" style="margin-top:1.2rem">
-          The minimum gate suggested does not aggregate: requires integral logical consistency and coverage of
+          The suggested minimum gate does not aggregate: requires integral logical consistency and coverage of
 stakeholders above a threshold, leaving the other dimensions visible side by side. All
 metric here is subject to Goodhart's risk — target, stop measuring — and so the
 article requires adverse indicators with each.
@@ -1237,7 +1237,7 @@ about the model itself remains the most expensive frontier.</dd>
 Stopping is necessary — and warns that the modeler is never a neutral observer.</dd>
           <dt>Requirements and Systems Engineering</dt>
           <dd>Completeness, consistency, verifiability, traceability (ISO/IEC/IEEE 29148); processes
-mission, architecture and validation. Receives the problem already defined: document quality does not
+mission, architecture and validation. Receives the problem already delimited: document quality does not
 equals decision-making quality.</dd>
           <dt>Knowledge Engineering</dt>
           <dd>Ontologies and graphs make the formulation auditable, with an open world assumption — absence
@@ -1257,7 +1257,7 @@ No decision-making authority.</dd>
                 <tr><th scope="row">Montibeller &amp; Franco (2010)</th><td>Iteration, dialogue and risks of premature structuring</td><td>Single case study; no metric validation nor causal effect</td></tr>
                 <tr><th scope="row">Cinelli et al. (2020)</th><td>Taxonomy of the MCDA process</td><td>Taxonomy, not epistemic state theory</td></tr>
                 <tr><th scope="row">Rothery et al. (2020); Keisler et al. (2014)</th><td>Good practices of EVPI/EVPPI/EVSI/ENBS</td><td>Conditional to model specification, priors and alternatives</td></tr>
-                <tr><th scope="row">Montgomery et al. (2022)</th><td>Systematic mapping of requirements quality attributes</td><td>Quality of the requirement does not equal the decision-making quality</td></tr>
+                <tr><th scope="row">Montgomery et al. (2022)</th><td>Systematic mapping of requirements quality attributes</td><td>Quality of the requirement does not equal decision-making quality</td></tr>
                 <tr><th scope="row">Russell &amp; Wefald (1991)</th><td>Metaracinium: computing value and optimal stop</td><td>Depends on a priori calculable marginal utility</td></tr>
                 <tr><th scope="row">Gettinger et al.</th><td>Effect of representation on the decision-making process</td><td>Limited to visual representation</td></tr>
                 <tr><th scope="row">Peng et al.</th><td>Information overload reduces attention and raises regret</td><td>Transactional area; measures process, not normative</td></tr>
@@ -1298,7 +1298,7 @@ objectivity to a choice that is normative. The defensible formulation needs to n
 
         <p class="fp-eyebrow" style="margin-top:2rem">Four unneutralized philosophical criticisms</p>
         <div class="fp-grid fp-grid--2">
-          <div class="fp-card fp-card--degrada"><h3>Reification</h3><p class="fp-muted">Calling it "engineering" suggests an object ready, separable from the actors and institutions that constitute it. Vocabulary pushes in this direction; using it requires awareness of it.</p></div>
+          <div class="fp-card fp-card--degrada"><h3>Reification</h3><p class="fp-muted">Calling it "engineering" suggests an object ready, separable from the actors and institutions that constitute it. Vocabulary pushes in that direction; using it requires awareness of it.</p></div>
           <div class="fp-card fp-card--degrada"><h3>Goodhart Risk</h3><p class="fp-muted">Metric adopted as target ceases to measure: completeness becomes irrelevant items; consensus becomes silencing; trust becomes persuasion; stability becomes rigidity.</p></div>
           <div class="fp-card fp-card--degrada"><h3>Incommensurability</h3><p class="fp-muted">Security against autonomy, efficiency against equity: divergences that may not allow legitimate numerical aggregation.</p></div>
           <div class="fp-card fp-card--degrada"><h3>Viés in the Elicitation</h3><p class="fp-muted">The order of questions and the choice of who is interviewed first shape the result. The modeler is never a neutral observer.</p></div>
@@ -1320,9 +1320,9 @@ pre-registered, any of the eight results below is observed.
         </div>
 
         <div class="fp-grid fp-grid--2" style="margin-top:1.5rem">
-          <div class="fp-kill"><span class="fp-kill__n">01</span><p>Structured formulation only equals methods <i>ad hoc</i> in decision quality, after equalizing time and training.</p></div>
+          <div class="fp-kill"><span class="fp-kill__n">01</span><p>Structured formulation only equals methods <i>ad hoc</i> in decision-making quality, after equalizing time and training.</p></div>
           <div class="fp-kill"><span class="fp-kill__n">02</span><p>The process increase cost and time without compensatory decision-making improvement.</p></div>
-          <div class="fp-kill"><span class="fp-kill__n">03</span><p>Gain in subjective confidence does not come accompanied by gain in calibration or real performance.</p></div>
+          <div class="fp-kill"><span class="fp-kill__n">03</span><p>A subjective confidence gain is not accompanied by a gain in calibration or real performance.</p></div>
           <div class="fp-kill"><span class="fp-kill__n">04</span><p>The effects disappear under replication in multiple heterogeneous domains.</p></div>
           <div class="fp-kill"><span class="fp-kill__n">05</span><p>The intervention increase exclusion of stakeholders, premature closure of the frame or cognitive overload.</p></div>
           <div class="fp-kill"><span class="fp-kill__n">06</span><p>A minimum protocol, without the formal apparatus, produces statistically indistinguishable results.</p></div>
@@ -1332,7 +1332,7 @@ pre-registered, any of the eight results below is observed.
 
         <p class="fp-small" style="margin-top:1.2rem">
           Strong support would require the opposite: replicated effect, with relevant size and range of
-informed confidence, in at least three heterogeneous domains, against active and practical control
+informed trust, in at least three heterogeneous domains, against active and practical control
 — and with the planned mediator explaining part of the gain without the effect being reduced
 the longer contact with the problem or the more unjustified trust.
         </p>
@@ -1341,7 +1341,7 @@ the longer contact with the problem or the more unjustified trust.
           <summary>See the proposed benchmark (ten parameterized cases)</summary>
           <div class="fp-tabela-wrap">
             <table class="fp-tabela">
-              <caption>Cases parameterized by causal complexity, number of stakeholders, urgency and availability of data.</caption>
+              <caption>Cases parameterized by causal complexity, number of stakeholders, urgency and data availability.</caption>
               <thead><tr><th scope="col">Case</th><th scope="col">Domain</th><th scope="col">Complexity</th><th scope="col">Stakeholders</th><th scope="col">Urgency</th><th scope="col">Data</th></tr></thead>
               <tbody>
                 <tr><th scope="row">B1</th><td>Server capacity allocation</td><td>Low</td><td>Low</td><td>High</td><td>High</td></tr>
@@ -1379,8 +1379,8 @@ asymmetries under appearance of methodological neutrality.
           </p>
         </div>
         <div class="fp-grid fp-grid--3" style="margin-top:1.5rem">
-          <div class="fp-card fp-card--humano"><h3>Liability</h3><p class="fp-muted">Register authors, stakeholders consulted, consciously excluded groups and justification for exclusion. In irreversible decision, the cost of delay must be compared to the cost of error — never assumed as dominant.</p></div>
-          <div class="fp-card fp-card--humano"><h3>Transparency</h3><p class="fp-muted">It is not to reveal the mathematical apparatus: it is to allow those affected to understand how the problem was framed and <strong>how to contest</strong>. Auditable system without a challenge mechanism is not transparent — it is only documented.</p></div>
+          <div class="fp-card fp-card--humano"><h3>Liability</h3><p class="fp-muted">Register authors, stakeholders consulted, consciously excluded groups and justification for exclusion. In irreversible decision, the cost of delay must be compared to the cost of error — never assumed to be dominant.</p></div>
+          <div class="fp-card fp-card--humano"><h3>Transparency</h3><p class="fp-muted">It is not to reveal the mathematical apparatus: it is to allow those affected to understand how the problem was framed and <strong>how to contest</strong>. Auditable system without challenge mechanism is not transparent — it is only documented.</p></div>
           <div class="fp-card fp-card--humano"><h3>Learning</h3><p class="fp-muted">The formulation is organizational memory. Without preserving state, rejected alternatives and reason for stopping, the organisation cannot distinguish execution error, model error, framework error or legitimate context change.</p></div>
         </div>
       </div>
@@ -1393,7 +1393,7 @@ asymmetries under appearance of methodological neutrality.
         <h2 id="veredito-titulo" class="fp-title fp-title--underline">Verdict: partial support</h2>
         <div class="fp-prose">
           <p>
-            The formulation of problems <strong>may</strong> be modeled as a process of reducing the
+            The formulation of problems <strong>may</strong> be modeled as a process of reduction of
 uncertainties relevant to the decision. But this reduction is not monotonic, it is not universal and it is not
 It's enough on its own. It must be stopped before cost, bias and complexity overcome
 the expected informational benefit — and needs to accommodate situations where the central problem
@@ -1412,12 +1412,12 @@ degrade the quality of the decision-making process.
           <div class="fp-card fp-card--ok">
             <h3>What Synthesis Is <span class="fp-selo fp-selo--sintese">Summary</span></h3>
             <p class="fp-muted">The bridge between PSM and Decision Analysis; the use of EVSI to reason on
-additional research; quality attributes of Requirements Engineering; limits
-documented cognitive; the separation between parametric and structural uncertainty; ontologies and
+additional research; Quality attributes of Requirements Engineering; limits
+documented cognitives; the separation between parametric and structural uncertainty; ontologies and
 causal models as representation.</p>
           </div>
           <div class="fp-card fp-card--humano">
-            <h3>What is proposed unvalidated <span class="fp-selo fp-selo--naovalidado">Not validated</span></h3>
+            <h3>What is proposed not validated <span class="fp-selo fp-selo--naovalidado">Not validated</span></h3>
             <p class="fp-muted">The ontology of formulation states; border uncertainty as
 first class dimension; ecological validity and decisional sufficiency in the same vector;
 the formulation regression model; the penalty λ; the negotiated sufficiency;
@@ -1442,7 +1442,7 @@ take your superiority a priori.
         <h2 id="glossario-titulo" class="fp-title fp-title--underline">Glossary</h2>
         <dl class="fp-glossario fp-prose">
           <dt id="g-formulacao">Formulation</dt>
-          <dd>The process of building a representation sufficiently explicit to support reasoning,
+          <dd>The process of building a sufficiently explicit representation to support reasoning,
 comparison, investigation or action. It's transformation, not preliminary stage.</dd>
           <dt id="g-engenharia-interrompida">Engineering aborted</dt>
           <dd>Engineering of the formulation deliberately subject to stopping rules, so that refinement
@@ -1456,10 +1456,10 @@ considered and gain from investigating no longer compensating the cost.</dd>
 on what will be decided, what differences remain open and when there will be a review.</dd>
           <dt id="g-evsi">EVSI</dt>
           <dd><i>Expected Value of Sample Information</i> — expected value of a specific investigation
-and partial. Supposing alternatives, states and already specified utility; EVPI is the case
-perfect information limit, and ENBS takes the cost of its own investigation.</dd>
+and partial. It presupposes alternatives, states and already specified utility; EVPI is the case
+perfect information limit, and ENBS discountes the cost of its own investigation.</dd>
           <dt id="g-hiper-resolucao">Overresolution penalty (λ)</dt>
-          <dd>Proposed penalty that grows when trust rises faster than accuracy, when the
+          <dd>Proposed penalty that grows when trust rises faster than accuracy when the
 marginal complexity increases and when there are bias indicators. Experimental variable, no
 known constant.</dd>
           <dt id="g-belief-plausibility">Belief-plausibility</dt>
@@ -1472,7 +1472,7 @@ Single probability.</dd>
 The evidence is not enough to elect one. They represent epistemic uncertainty without pretending
 There's no such thing as precision.</dd>
           <dt id="g-model-averaging">Model browsing</dt>
-          <dd>Instead of choosing a single causal model, it considers the forecasts of competing models
+          <dd>Instead of electing a single causal model, it considers the forecasts of competing models
 for each other's credibility. That's how you estimate uncertainty. <strong>structural</strong>
             — and the computational cost is the price of that honesty.</dd>
           <dt id="g-kendall">Kendall Correlation (τ)</dt>
@@ -1480,7 +1480,7 @@ for each other's credibility. That's how you estimate uncertainty. <strong>struc
 Order in both. Here is to measure the distance between the <i>rankings</i> preferences
 of different stakeholders — uncertainty of values.</dd>
           <dt id="g-incerteza-fronteira">Border uncertainty</dt>
-          <dd>Uncertainty about the adequacy of the scope of the system and the identified stakeholders. Measure
+          <dd>Uncertainty about the adequacy of the system scope and the stakeholders identified. Measure
 by omissions discovered after the decision.</dd>
           <dt id="g-validade-ecologica">Ecological validity</dt>
           <dd>The degree to which the formulation corresponds to the relevant functioning of the real domain — distinct
@@ -1492,7 +1492,7 @@ S3 and S4 exist to make this movement visible.</dd>
       </div>
     </section>
 
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./operacao-capital-cognitivo.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Operation Cognitive Capital</a> <span style="display:block;font-size:.88rem">Also in Data and decision and management and strategy.</span></li><li><a href="./know.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Navigating in Complexity</a> <span style="display:block;font-size:.88rem">Also in Management and Strategy.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./operacao-capital-cognitivo.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Operation Cognitive Capital</a> <span style="display:block;font-size:.88rem">Also in Data and decision and management and strategy.</span></li><li><a href="./da-execucao-a-orquestracao.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">From execution to orchestration of work</a> <span style="display:block;font-size:.88rem">Also in Management and Strategy.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 
 
@@ -1504,7 +1504,7 @@ S3 and S4 exist to make this movement visible.</dd>
     <p class="aeo-tldr__lede">Formulating a complex problem is <strong>Decision-oriented uncertainty reduction engineering</strong> — and this engineering needs to be <strong>aborted</strong>. Without explicit stopping rule, continuous refinement ceases to reduce relevant uncertainty and proceeds to produce cost, confirmation bias and unjustified trust. The hypothesis is sustained <strong>partially</strong>: the reduction of uncertainty is not monotonic, it is not universal and it is not enough alone.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Six uncertainties, not one</strong> — random, epistemic, structural, semantic, frontier and values; four of them no probability distribution solves.</li>
-      <li><strong>Six states of knowledge (S0–S5)</strong> — the situation disaggregated to decision-making and learning, with a quality gate before any solution can be derived.</li>
+      <li><strong>Six states of knowledge (S0–S5)</strong> — the situation unbundled by decision and learning, with a quality gate before any solution can be derived.</li>
       <li><strong>Stop rule</strong> — stop when EVSI + decision-making gain + new frame value are below cost + delay cost + cognitive cost.</li>
       <li><strong>Overresolution penalty (λ)</strong> — when confidence grows faster than accuracy, refining worsens decision; λ is an experimental variable, not a known constant.</li>
     </ul>
@@ -1515,7 +1515,7 @@ S3 and S4 exist to make this movement visible.</dd>
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">What is problem formulation?</summary>
-      <div class="aeo-faq__a"><p>It is the process of building a sufficiently explicit representation of a situation to support reasoning, comparison, investigation or action — objectives, alternatives, restrictions, evidence, values, uncertainties and actors. It is not a preliminary step to the analysis: it is the subject of engineering by its own right, with versioned artifacts, traceability and quality criteria.</p></div>
+      <div class="aeo-faq__a"><p>It is the process of building a sufficiently explicit representation of a situation to support reasoning, comparison, investigation or action — objectives, alternatives, restrictions, evidence, values, uncertainties and actors. It is not a preliminary step to the analysis: it is the object of engineering by its own right, with versioned artifacts, traceability and quality criteria.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What does &quot;engenharia interrupt&quot; of uncertainty mean?</summary>
@@ -1531,7 +1531,7 @@ S3 and S4 exist to make this movement visible.</dd>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the penalty for hyperresolution (λ)?</summary>
-      <div class="aeo-faq__a"><p>It is a proposed construct to penalize disproportionate confidence growth to accuracy growth. When adding variables elevates the decision maker's conviction without raising the correctness — an effect documented by Slovic (1974) — λ increases and makes negative the usefulness of the next investigation. The article is explicit: λ should start as an experimental variable calibrated in a controlled study, not be embedded in high-risk decision-making systems.</p></div>
+      <div class="aeo-faq__a"><p>It is a proposed construct to penalize disproportionate confidence growth to accuracy growth. When adding variables elevates the decision maker's conviction without raising the correctness — an effect documented by Slovic (1974) — λ increases and renders negative the usefulness of the next investigation. The article is explicit: λ should start as an experimental variable calibrated in a controlled study, not be embedded in high-risk decision-making systems.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">When does this framework not apply?</summary>
@@ -1543,7 +1543,7 @@ S3 and S4 exist to make this movement visible.</dd>
 
 <footer class="fp-footer">
     <div class="fp-container">
-      <p class="fp-footer__brand">Formulation of Problems like Uncertainty Interrupted Engineering</p>
+      <p class="fp-footer__brand">Problem formulation such as Uncertainty Interrupted Engineering</p>
       <p class="fp-footer__meta">
         Multidisciplinary foundation, integrated framework and empirical validation program ·
 Maurício Yokoyama Issei

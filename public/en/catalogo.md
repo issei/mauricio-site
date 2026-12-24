@@ -7,16 +7,24 @@
 
 By theme, the theme with more content for the less. Each content appears once, in its main theme, with nature (Experience, Study, Proposal, Experiment or Reference). In the end, the author's career and the channel videos.
 
+## Recent
+
+- [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 24/12/2026 · estimated reading: 5 min
+- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 24/12/2026 · estimated reading: 4 min
+- [LEARNING TO LEARN: The Definitive Guide to Metacognition and Computational Thinking](https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Video with article · published on 24/12/2026 · estimated reading: 4 min
+- [Blue Lock: The Philosophy of Success and How to Apply It in Your Career](https://mauricio.issei.com.br/en/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — Video with article · published on 24/12/2026 · estimated reading: 4 min
+- [Price Collapse in the Age of AI](https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia) — Video with article · published on 24/12/2026 · estimated reading: 5 min
+
 ## Agentic engineering
 
-How to design, orchestrate and bring to production AI agents: protocols, memory, tools and the engineer's work alongside them.
+How to design, orchestrate and take to production AI agents: protocols, memory, tools and the engineer's work next to them.
 
 - [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin) — *Study.* Agentic engineering in practice: Devin as an executor of engineering tasks, from intention to code.
 - [Auditable AI architecture](https://mauricio.issei.com.br/en/apresentacao) — *Reference.* GraphRAG, Spec-Driven Development and DevOps Salesforce in two readings of the same truth: the executive, measured at risk and return; the engineering, in coverage and latency.
 - [Trust Engineering](https://mauricio.issei.com.br/en/engenharia-confianca) — *Study.* From Intention to Agentic execution: four modules that connect Reverse Engineering, Agent Engineering and Vibe Coding — from the chaos of AI-as-magic to the governance of AI-as-engineering.
 - [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia) — *Study.* The ten principles that make AI systems reliable: little AI on the critical path, contracts, FinOps and Agent-Driven governance.
 - [Deterministic Grounding](https://mauricio.issei.com.br/en/develop-engineering) — *Study.* How to anchor context, restrict actions and validate agent changes in software without confusing a green result with global correction.
-- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, discoverable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
+- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, findable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
 - [Case Agents](https://mauricio.issei.com.br/en/case-agents) — *Experience.* Queries routing and secure selection of tools in a banking agent: 4-layer pre-execution barrier and Silent Crash control.
 - [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation) — *Proposal.* The knowledge system that gives AI traceability and security: faster decisions without losing control.
 - [Agentic Digital Workplace](https://mauricio.issei.com.br/en/digital-workplace-agentico) — *Study.* As a corporate portal evolves from a list of links to a platform that solves intentions: five stages of maturity, layered architecture, AG-UI, delegated identity, governed knowledge and roadmap.
@@ -31,8 +39,8 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/engenhari
 Management, strategy and career: what works in companies and what changes with AI.
 
 - [Navigating in Complexity](https://mauricio.issei.com.br/en/know) — *Study.* The Cynefin Framework and the end of best practices: how to lead innovation and emerging processes in complex environments.
-- [Problem Formulation](https://mauricio.issei.com.br/en/formulacao-de-problemas) — *Study.* Formular is uncertainty reduction engineering — and it needs to stop: six uncertainties, six states of knowledge, stop rule and the hyper-resolution penaltyr.
-- [From execution to orchestration of work](https://mauricio.issei.com.br/en/da-execucao-a-orquestracao) — *Study.* An audio about AI and work, with a review of 56 statements: what evidence sustains, what to correct while listening and three scenarios.
+- [Problem Formulation](https://mauricio.issei.com.br/en/formulacao-de-problemas) — *Study.* To form is uncertainty reduction engineering — and it needs to stop: six uncertainties, six states of knowledge, stop rule and the hyper-resolution penaltyr.
+- [From execution to orchestration of work](https://mauricio.issei.com.br/en/da-execucao-a-orquestracao) — *Study.* An audio about AI and work, with review of 56 statements: what evidence sustains, what to correct while listening and three scenarios.
 
 They also address this theme: [The Invisible Artificer](https://mauricio.issei.com.br/en/artifice), [Operation Cognitive Capital](https://mauricio.issei.com.br/en/operacao-capital-cognitivo), [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation), [Agentic Digital Workplace](https://mauricio.issei.com.br/en/digital-workplace-agentico), [Delegate to AI](https://mauricio.issei.com.br/en/a-quem-a-empresa-delega), [Service Operations 2.0](https://mauricio.issei.com.br/en/service-operations-2-0).
 
@@ -40,9 +48,9 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/gestao-e-
 
 ## Specification and development
 
-Specification-guided development, software architecture patterns, and documentation that people and AI can use.
+Specification-driven development, software architecture patterns, and documentation that people and AI can use.
 
-- [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal) — *Study.* The Rattle language and the AnTT test assistant carry contracts up to the bytes of an x86-64 executable: what the chain proves, what it takes and where the limits are, with audio, video and 7 official sources.
+- [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal) — *Study.* The Rattle language and the AnTT test wizard carry contracts up to the bytes of an x86-64 executable: what the chain proves, what it takes and where the limits are, with audio, video and 7 official sources.
 - [Structured Conversational Specification](https://mauricio.issei.com.br/en/especificacao-conversacional) — *Proposal.* A workflow proposed to use AI in eliciting requirements under human authority, with traceable divergences between documentation, testing and code — and what has not yet been evaluated.
 - [Boutique Empresarial](https://mauricio.issei.com.br/boutique-empresarial-showcase) — *Experience.* Showcase of static architecture MPA, SDD methodology, multi-model agentic pipeline and deterministic Quality Gate behind a real project.
 
@@ -55,10 +63,10 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/especific
 Salesforce, RevOps and architectures for sales, marketing and customer relationship.
 
 - [DevOps Salesforce](https://mauricio.issei.com.br/en/devops-salesforce) — *Reference.* Agentic continuous delivery: Hybrid architecture uniting Flosum governance, GitHub flexibility and AI speed in the Salesforce ecosystem.
-- [Reverse Engineering Assisted by AI](https://mauricio.issei.com.br/en/proposta-engenharia-reversa) — *Proposal.* System transformation Salesforce legacy via AI: from inherited code to live specification without manual refactor.
+- [Reverse Engineering Assisted by AI](https://mauricio.issei.com.br/en/proposta-engenharia-reversa) — *Proposal.* System Transformation Salesforce legacy via AI: from inherited code to live specification without manual refactor.
 - [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart) — *Reference.* Step by step to set up the agentic development environment and perform the first deploy governed in record time.
 - [Agent DevOps for Salesforce](https://mauricio.issei.com.br/en/salesforce-agentic-dev) — *Reference.* Spec-Driven Development training portal and autonomous agents for efficient and non-technical development.
-- [SocialSelling](https://mauricio.issei.com.br/en/socialselling) — *Experiment.* Project overview and best practice model for social sales enhanced by AI agents.
+- [SocialSelling](https://mauricio.issei.com.br/en/socialselling) — *Experiment.* Project overview and good practice model for social sales enhanced by AI agents.
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/salesforce-e-vendas
 
@@ -67,7 +75,7 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/salesforc
 Practical analysis of AI tools and assistants for daily work.
 
 
-They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
+They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
@@ -75,16 +83,16 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferrament
 
 Metacognition, learning, focus and functioning of the mind, applied to study and work.
 
-- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and AI governance in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
-- [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognition is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
-- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From abstract to new question: what science proves about recovery, spacing and self-explanation, with a protocol of 45–60 minutes and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
-- [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with the AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
+- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and governance of the AI in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
+- [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognizing is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
+- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From the summary to the new question: what science proves about recovery, spacing and self-explanation, with a 45–60 minute protocol and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
+- [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/aprendizagem-e-mente
 
 ## Cloud and reliability
 
-AWS, infrastructure as code, serverless and reliability engineering that keeps standing systems in production.
+AWS, infrastructure such as code, serverless and reliability engineering that keeps standing systems in production.
 
 - [From Chaos to Resilience](https://mauricio.issei.com.br/en/sustentacao) — *Reference.* Supporting production systems: critical incident management, reliability (SRE) and effective communication in crisis.
 - [Service Operations 2.0](https://mauricio.issei.com.br/en/service-operations-2-0) — *Proposal.* Executive vision of the Manchester Protocol applied to IT, for systemic resilience and protection of commercial billing.
@@ -94,11 +102,11 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/cloud-e-c
 
 ## Technology and culture
 
-Science, AI history, quantum computing and the ideas behind technology.
+Science, AI history, quantum computing, and the ideas behind technology.
 
 - [The Invisible Artificer](https://mauricio.issei.com.br/en/artifice) — *Study.* The paradox of technical mastery: why sophistication becomes invisible burden — and how to regain the sovereignty of its office.
 
-They also address this theme: [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso), [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life).
+They also deal with this theme: [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso), [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/tecnologia-e-cultura
 
@@ -106,9 +114,9 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/tecnologi
 
 Data, metrics, machine learning and models to transform information into decision.
 
-- [Operation Cognitive Capital](https://mauricio.issei.com.br/en/operacao-capital-cognitivo) — *Experiment.* AI FinOps executive simulator: investigate the hidden invoice and deduct the Userful Intelligence per Dollar framework (UI/$) defending decisions before a dynamic Council.
+- [Operation Cognitive Capital](https://mauricio.issei.com.br/en/operacao-capital-cognitivo) — *Experiment.* IA FinOps Executive Simulator: investigate the hidden invoice and deduct the Userful Intelligence per Dollar framework (UI/$) defending decisions before a dynamic Council.
 
-They also deal with this theme: [Problem Formulation](https://mauricio.issei.com.br/en/formulacao-de-problemas).
+They also address this theme: [Problem Formulation](https://mauricio.issei.com.br/en/formulacao-de-problemas).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/dados-e-decisao
 

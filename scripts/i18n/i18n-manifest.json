@@ -2,10 +2,10 @@
   "versao": 1,
   "ativos": {
     "src/case-agents.html": {
-      "sha": "ad68ea817aa4df3470a72a5e198c9ffe55faadcc378f5b4c11d7cc7710b74e62",
+      "sha": "d3d3ec3951738f65b44b7b79fd3d3a00320272613be29c32b0d7839bfd212228",
       "target": "src/en/case-agents.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.773Z"
+      "at": "2026-12-24T16:34:33.232Z"
     },
     "public/case-agents.md": {
       "sha": "3aef86664f601f9987d1e8d06c630e7f7db6d6bd58ef10da44aedc54d09b55fe",
@@ -14,10 +14,10 @@
       "at": "2026-11-13T12:28:58.566Z"
     },
     "src/agent-ready.html": {
-      "sha": "500cb1b670f279bb6e2748eb8a1e811d28e7d03fbfa5e0be99277fc5d2e75481",
+      "sha": "3191018711f214684a29100825a098247f9f08a7f60afb2264b1d37db9bba9b7",
       "target": "src/en/agent-ready.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.749Z"
+      "at": "2026-12-24T16:34:33.230Z"
     },
     "src/apresentacao.html": {
       "sha": "f3bba99e0df4e52eeb2a5d4b0548fb05845df8034dfc1ba2e2c0c54299495678",
@@ -32,16 +32,16 @@
       "at": "2026-12-10T09:36:04.763Z"
     },
     "src/capacidade-antes-do-acesso.html": {
-      "sha": "ae288db20966c2d28113b44295431b0578cdf56a52bd108adbd8f2fc006851fc",
+      "sha": "f88325621ae543d44c662eac6bb67db7df3f1dccfa1641ef34fa4bc156a2b80c",
       "target": "src/en/capacidade-antes-do-acesso.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.767Z"
+      "at": "2026-12-24T16:34:33.231Z"
     },
     "src/catalogo.html": {
-      "sha": "99866a5bf61c8890c3d8c9467c0513302683a3da0140d58b79fdbcecf41442c3",
+      "sha": "167b89d82c5abd10d540a103af512a9b3c7eb2c3dc40d9b220562e10aeef75eb",
       "target": "src/en/catalogo.html",
       "engine": "argos",
-      "at": "2026-12-24T13:52:31.325Z"
+      "at": "2026-12-24T16:34:33.232Z"
     },
     "src/cookies.html": {
       "sha": "faef70625606f781fb15f713667d22bbd486708cafc21fe4123ca0587e925158",
@@ -50,10 +50,10 @@
       "at": "2026-11-14T12:50:50.127Z"
     },
     "src/devin.html": {
-      "sha": "cf6ddb3c7417bd2bb42b23c4e4f982ebd453817f1635c52dd502c12f850ad675",
+      "sha": "5154228cd346905444cf27300a3d7d2fe4e4f0a953f3ea87316ed09c936599a3",
       "target": "src/en/devin.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.792Z"
+      "at": "2026-12-24T16:34:33.234Z"
     },
     "src/devops-salesforce.html": {
       "sha": "37b559ef3e09a9891e6f3f19f4c9d9922ceadad734f3f9323bd7c92f244d7365",
@@ -62,28 +62,28 @@
       "at": "2026-12-10T09:36:04.794Z"
     },
     "src/engenharia-agentes-ia.html": {
-      "sha": "b52f1c2a2f4ee5d1b5ac29ea255451883ecb5a67939b8066196cae34669dc2e9",
+      "sha": "fd6deff48b4fd205e9e6f81a3a720674f51be773aeca6213dc0295c5f142d2b5",
       "target": "src/en/engenharia-agentes-ia.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.799Z"
+      "at": "2026-12-24T16:34:33.235Z"
     },
     "src/engenharia-confianca.html": {
-      "sha": "c682230ecdb46ebcfedcf76d305d57125a6dbdcbefb6adf6fa9d5940b967cf71",
+      "sha": "9f044cb8174ec59d147624395e83e25ac80ef8e97e2cfba1bd60da76e55b9af0",
       "target": "src/en/engenharia-confianca.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.800Z"
+      "at": "2026-12-24T16:34:33.235Z"
     },
     "src/formulacao-de-problemas.html": {
-      "sha": "a1c94965daa6896230b3aaec064f4123f5c79ff269beafdb11b96250f6ebca93",
+      "sha": "591abbb95d8a035297c4b8e1279cb027a250d386ee08af05a77e706c7e78ccd3",
       "target": "src/en/formulacao-de-problemas.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.802Z"
+      "at": "2026-12-24T16:34:33.236Z"
     },
     "src/index.html": {
-      "sha": "8429f40a9092a6107235abdf23ee80952d6e4fbbb682a73ce9a8f59c1debefae",
+      "sha": "08b04b59243539e9105b39e010dadcb1c8af07a976a011e9eaf8a76b9bfb2cc2",
       "target": "src/en/index.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.804Z"
+      "at": "2026-12-24T16:34:33.237Z"
     },
     "src/know.html": {
       "sha": "56204896e94acc1596c18c5ea1c30e0c41572790c5f03a806d65cb5490906df0",
@@ -92,10 +92,10 @@
       "at": "2026-12-10T09:36:04.804Z"
     },
     "src/knowledge-os-presentation.html": {
-      "sha": "d4ec3bd108d56c76601b60c4d6e1baa1604aa31c10bb68effb86e5f0c94202ef",
+      "sha": "0cf0ad602e9b26097dedb2ccd55ff4389ef09ae44c2ce881e37faab7e8bd2415",
       "target": "src/en/knowledge-os-presentation.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.805Z"
+      "at": "2026-12-24T16:34:33.237Z"
     },
     "src/life.html": {
       "sha": "573a67c756efe87cccc888c1fc01b6bab472acdb9877a2f64c160094d42c0aee",
@@ -110,10 +110,10 @@
       "at": "2026-12-10T09:36:04.807Z"
     },
     "src/operacao-capital-cognitivo.html": {
-      "sha": "5306babaec15574dce1928b04959e77a9f5a4ae13660ead9d0ef71cece1e9bf5",
+      "sha": "e94b6de37a841ab3bd0ec2f998b66e9cd2f4ae2be9f3c46c9b4cc9ab3cdafe70",
       "target": "src/en/operacao-capital-cognitivo.html",
       "engine": "argos",
-      "at": "2026-12-03T16:11:55.584Z"
+      "at": "2026-12-24T16:34:33.237Z"
     },
     "src/privacidade.html": {
       "sha": "76948c0020b025759d4ad0222e017df1496a84050a6645d2b7e3648743374845",
@@ -134,16 +134,16 @@
       "at": "2026-12-10T09:36:04.809Z"
     },
     "src/salesforce-agentic-dev.html": {
-      "sha": "2c86cedf053b940c858f50ae5ec103d2ee52952cb292ba4dbbe39eabf49a3dee",
+      "sha": "83e1c1788e28cb5dce32278b09a4e84f5192da6f267c8202f4c518c879949fe4",
       "target": "src/en/salesforce-agentic-dev.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.810Z"
+      "at": "2026-12-24T16:34:33.238Z"
     },
     "src/salesforce-agentic-quickstart.html": {
-      "sha": "7544181f5d7785a676c7af7fd4408c229fc483a2429c4b620435a24401fcfe9c",
+      "sha": "942617611a1884834e19dfb01276043407e6017393d33ba696e36677e0c3241f",
       "target": "src/en/salesforce-agentic-quickstart.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.810Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "src/service-operations-2-0.html": {
       "sha": "b70d5988fe1af484ba098ca791efc60d682988fe7cab41837b9285625e0331ce",
@@ -158,10 +158,10 @@
       "at": "2026-12-10T09:36:04.813Z"
     },
     "src/sustentacao.html": {
-      "sha": "1c4b8f4bede390f293ed8d4fa771aed37b163a0fe11f76cc6ff18e4a120d1df3",
+      "sha": "f269ab996febdabef4b5592426e4b0a59b08200c065f0124ad0a48456ee9a55e",
       "target": "src/en/sustentacao.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.813Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "src/terminal-evolutivo.html": {
       "sha": "ab0f01936f5c1340218f4f8710091b21b46c74f0ed8b557298ac016fadc3f04d",
@@ -248,10 +248,10 @@
       "at": "2026-11-13T12:28:58.569Z"
     },
     "public/index.md": {
-      "sha": "8b76a644d3938c1841ff5d684d014e1542e55cc4c7ac76ecc81cbc1042c0044d",
+      "sha": "14e12e7495e6d4ec4ed0409b2650e72f7de09ae604b495a0f05b13090f5c27da",
       "target": "public/en/index.md",
       "engine": "argos",
-      "at": "2026-11-26T19:14:06.693Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "public/knowledge-os-presentation.md": {
       "sha": "4e031ea63bbc7addab26e2cc9edbe8f4cb9a03802e3a8de1734934a2956ee8c7",
@@ -314,10 +314,10 @@
       "at": "2026-12-19T13:54:43.192Z"
     },
     "public/llms-full.txt": {
-      "sha": "58bb0fb0fcbc256c4a064966e94b7d5b5dc5bee3ca318699f0dde7e904fe56dc",
+      "sha": "e61353d4590e16201bbd84f4bf7b1ce35dd0ada7766407ad0d46e28bc5c027d1",
       "target": "public/en/llms-full.txt",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.192Z"
+      "at": "2026-12-24T16:34:33.240Z"
     },
     "public/cv.json": {
       "sha": "fc49943c8e1585b97b00a91b8ad34746c9c602b9178282a4d0074a4dad08dc4b",
@@ -332,10 +332,10 @@
       "at": "2026-11-13T12:28:58.573Z"
     },
     "src/curiosidade-e-investigacao.html": {
-      "sha": "ab8ebcea473e8ffe3aa99dd5742a85774496b1e4195bad4fe577426946e35323",
+      "sha": "9773c38c6feaffb574c46a307de0c2f1fe40a081f1fe040c3cd021ae39dbb8c8",
       "target": "src/en/curiosidade-e-investigacao.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.780Z"
+      "at": "2026-12-24T16:34:33.232Z"
     },
     "public/curiosidade-e-investigacao.md": {
       "sha": "f14b2f759ccdb60517463d0c7584257f8d65b67a64e78db821243dca2e75c2ea",
@@ -344,10 +344,10 @@
       "at": "2026-11-13T12:28:58.566Z"
     },
     "public/catalogo.md": {
-      "sha": "4b018c521c407b8ab9e6f4ac3f4c2cf77214eec1bbd157c4a7b47bbcfd5e6329",
+      "sha": "1cd287050692c34c69db117fee4959ad1223a315c63bf495708a211553a14eaf",
       "target": "public/en/catalogo.md",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.192Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "public/cookies.md": {
       "sha": "c444540851daf4b9690e2c50697b14433bd6fd2d8797005ad06964239c467454",
@@ -404,10 +404,10 @@
       "at": "2026-11-13T12:28:58.567Z"
     },
     "src/develop-engineering.html": {
-      "sha": "ec448d0e83ca954af51240a20c2d6b63345665b0c6df315c9ba119975cd55148",
+      "sha": "9da6fa7700f511b39f41a19fe87bc23f5d561c1222ed2ba233e099a2da7fc06f",
       "target": "src/en/develop-engineering.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.788Z"
+      "at": "2026-12-24T16:34:33.233Z"
     },
     "src/curriculo.html": {
       "sha": "ccd39fc02f85b7174276fa9f70ae3344863e976646ec0dc98b882e70294512a8",
@@ -446,34 +446,34 @@
       "at": "2026-12-24T13:52:31.325Z"
     },
     "src/aprendizagem-autorregulada-artigo.html": {
-      "sha": "7eba25d8691b36e3800350c416fcd5e478a49e6e3a52a030cab20f6e78e687ed",
+      "sha": "c1a5dcf17fd1bdf561247830915ce78dadacc3ff4ef12028a9d7f316965da2fa",
       "target": "src/en/aprendizagem-autorregulada-artigo.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.753Z"
+      "at": "2026-12-24T16:34:33.231Z"
     },
     "src/aprendizagem-autorregulada.html": {
-      "sha": "1e9df35bb870c36636bd6ded01f275721eee695e3a1a38f3955bcfe9114ee2da",
+      "sha": "aeacfed4ee1503272e27dad418a8d66d08f3afc8a351c672ea8053d775e27448",
       "target": "src/en/aprendizagem-autorregulada.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.756Z"
+      "at": "2026-12-24T16:34:33.231Z"
     },
     "public/aprendizagem-autorregulada-artigo.md": {
-      "sha": "acdd585fd3029fed433c2e9f36e581ade2536b0af57fe574a27d516480b64b2b",
+      "sha": "1b3b99bca49dc955db719a1b014282439db3060c8c43910264fde832149800a6",
       "target": "public/en/aprendizagem-autorregulada-artigo.md",
       "engine": "argos",
-      "at": "2026-12-24T13:52:31.325Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "public/aprendizagem-autorregulada.md": {
-      "sha": "6b4eff2c91bc483dc8c472d0c2c25bc345caf542c2a024dd5f1cfce0898ca4f2",
+      "sha": "a28a4464e92277142d2266f1161ae04a3c0c6d05fb4c408163ef71f25e382189",
       "target": "public/en/aprendizagem-autorregulada.md",
       "engine": "argos",
-      "at": "2026-12-24T13:52:31.325Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "src/especificacao-conversacional.html": {
-      "sha": "e69ee444df44dc5d3060e843f5fc9b799102ea892a3bdd3553c5ee8d15ffb77a",
+      "sha": "727be78dfd5498f960fe40b6d1e91a0caddde5b40cd2c4e4909f729913ace6ed",
       "target": "src/en/especificacao-conversacional.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.801Z"
+      "at": "2026-12-24T16:34:33.236Z"
     },
     "public/especificacao-conversacional.md": {
       "sha": "49132322e9edb5627229eda1b604a0b35b0103664ed9f6a032337ea745bf3f9f",
@@ -482,22 +482,22 @@
       "at": "2026-11-13T12:28:58.569Z"
     },
     "src/da-execucao-a-orquestracao.html": {
-      "sha": "d9db9ff4f6c86033632439d82d27f28faab65bba72339d1680b293438561026a",
+      "sha": "62a1a161614933bbf5368cb1436607f1060991ec1ecab8137233b22aab3f4bfe",
       "target": "src/en/da-execucao-a-orquestracao.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.786Z"
+      "at": "2026-12-24T16:34:33.233Z"
     },
     "public/da-execucao-a-orquestracao.md": {
-      "sha": "d4ec69f0c73b49a8adc0180da0dc6e639bc35b324578e7a71f20f1d162f97599",
+      "sha": "f08d270b6213f5b7f62b1be0f02cc734e2905e60e5a8bc4031b1f3af42d11312",
       "target": "public/en/da-execucao-a-orquestracao.md",
       "engine": "argos",
-      "at": "2026-12-24T13:52:31.326Z"
+      "at": "2026-12-24T16:34:33.239Z"
     },
     "src/videos/domine-a-ia-com-google-antigravity-da-codificacao-a.html": {
-      "sha": "a655764f48d403159ccfc0faedfa89b27189d8291a195491efc7f99231d6cf17",
+      "sha": "78bb162b9893881ac570b03755d43c56c16e1b7dfbc1d54777234fb8b930d800",
       "target": "src/en/videos/domine-a-ia-com-google-antigravity-da-codificacao-a.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.187Z"
+      "at": "2026-12-24T16:34:33.248Z"
     },
     "public/videos/domine-a-ia-com-google-antigravity-da-codificacao-a.md": {
       "sha": "71b8d7a438733a78636f9e18fc19ea72e03c782a52ff69e486ef78057001cb54",
@@ -506,10 +506,10 @@
       "at": "2026-11-13T12:28:58.576Z"
     },
     "src/videos/conheca-o-amazon-quick-o-assistente-de-ia-que-revoluciona-o.html": {
-      "sha": "26db28ae826ff19a45f1f215dbc2d045a65ee4ed2145975763eb96b83217a201",
+      "sha": "544e29743f9126e7e350ea9bf4d1afca303c2b407f169a5706e902a27f4e7760",
       "target": "src/en/videos/conheca-o-amazon-quick-o-assistente-de-ia-que-revoluciona-o.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.193Z"
+      "at": "2026-12-24T16:34:33.246Z"
     },
     "public/videos/conheca-o-amazon-quick-o-assistente-de-ia-que-revoluciona-o.md": {
       "sha": "6228d5e3a7cc04b248c1c2d674a39a1b2779b4fbc018aa2c1c3b8c1e81e33353",
@@ -518,10 +518,10 @@
       "at": "2026-11-13T12:28:58.575Z"
     },
     "src/videos/galaxy-ai-assistente-de-chamada.html": {
-      "sha": "ad28d24e27eeb6ce8b5828690e2a6ea00a0ce0bd469a6b6088881ee2de1ad4b7",
+      "sha": "e3d480055bf5ff42d6957ee45c1cd1a6f67ee04406e9bc52c707b201f6f1eabe",
       "target": "src/en/videos/galaxy-ai-assistente-de-chamada.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.194Z"
+      "at": "2026-12-24T16:34:33.249Z"
     },
     "public/videos/galaxy-ai-assistente-de-chamada.md": {
       "sha": "8b8eb50bd6cddc941a4c3dc90970847dac2c6efa047b34857fa8726fd8caced1",
@@ -530,10 +530,10 @@
       "at": "2026-11-13T12:28:58.577Z"
     },
     "src/videos/o-metodo-stutz-explicado-revolucao-ou-apenas-marketing.html": {
-      "sha": "35308af6b9927ae2cc00c3d8bce226bb178c1a7cedf6a0bd9531b527782681ec",
+      "sha": "4b4eb7d23b414426867964d689ddc8cb109eb4b892f1d54036ddaf49f0b94e83",
       "target": "src/en/videos/o-metodo-stutz-explicado-revolucao-ou-apenas-marketing.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.039Z"
+      "at": "2026-12-24T16:34:33.254Z"
     },
     "public/videos/o-metodo-stutz-explicado-revolucao-ou-apenas-marketing.md": {
       "sha": "cae9599b163c122dec4d074e1eeef43702c8ad0ea3b06303ee3d7a783d60bcd1",
@@ -542,10 +542,10 @@
       "at": "2026-11-13T12:28:58.578Z"
     },
     "src/videos/omniroute-pare-de-gastar-fortunas-com-assinaturas-de-ia.html": {
-      "sha": "2428ddcf996c2c52f441206bf8fc3972e3ecbfc1861d86d6273f800dc35cab05",
+      "sha": "6ebdda7cd2ee2228b3a05843bac4c8a30d48cd2e8d9d6dd73dea5805fca99633",
       "target": "src/en/videos/omniroute-pare-de-gastar-fortunas-com-assinaturas-de-ia.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.195Z"
+      "at": "2026-12-24T16:34:33.256Z"
     },
     "public/videos/omniroute-pare-de-gastar-fortunas-com-assinaturas-de-ia.md": {
       "sha": "fd13ac7d8cc01746d173fb53d5c2decbfa7f2f4fed545de191542aba3ca646e2",
@@ -554,10 +554,10 @@
       "at": "2026-11-13T12:28:58.578Z"
     },
     "src/videos/a-revolucao-da-engenharia-de-grafos-na-ia-deerflow-2-0.html": {
-      "sha": "926901cd6b2a97175cb25c650bcfcfd5685208049b60b6aa42655c05a5fbc49a",
+      "sha": "68df1fdaa5d843a7aae88d13cd3f238113a39bb31563fdb123f351d5a4555434",
       "target": "src/en/videos/a-revolucao-da-engenharia-de-grafos-na-ia-deerflow-2-0.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.184Z"
+      "at": "2026-12-24T16:34:33.242Z"
     },
     "public/videos/a-revolucao-da-engenharia-de-grafos-na-ia-deerflow-2-0.md": {
       "sha": "415134bdc82756be5be6f28d548d6d3200605f6f066fbc9c2bacdd103c76375b",
@@ -566,10 +566,10 @@
       "at": "2026-11-13T12:28:58.573Z"
     },
     "src/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia.html": {
-      "sha": "5517ca00f7a799707b4d95298420350a76546dbe3fdbbbd495d62c8015617685",
+      "sha": "69c568ea390eb7a568970fcdda5474209f3be06a44986422b9a1b3acc3919ede",
       "target": "src/en/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.185Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia.md": {
       "sha": "a662b310e0a6fa115ae9d02eee005420007f2f06888d16770c8658f5049f05bc",
@@ -578,10 +578,10 @@
       "at": "2026-11-13T12:28:58.574Z"
     },
     "src/videos/desmistificando-o-hyperframes-o-framework-que-transforma.html": {
-      "sha": "ec7151e57737f2d8efcc73a19d5d2a5f50288dc37113d258185fe46160819577",
+      "sha": "11d2a99639e02dcb4184d3554a3037317207e6be0cb7449df42d58a95b1a4332",
       "target": "src/en/videos/desmistificando-o-hyperframes-o-framework-que-transforma.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.186Z"
+      "at": "2026-12-24T16:34:33.247Z"
     },
     "public/videos/desmistificando-o-hyperframes-o-framework-que-transforma.md": {
       "sha": "99a155a21ffb437b10a3e49981022e1ea99b6361044a4b48c7ba79344f24ae1c",
@@ -590,10 +590,10 @@
       "at": "2026-11-13T12:28:58.575Z"
     },
     "src/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura.html": {
-      "sha": "24bd4d6ed665b339e27819e425f884ef5de912148e600dc68bc473ffe79adc89",
+      "sha": "7bcd7689b396bf258e7c3110abbf0bb71bc766db6e41bff28f8bb3ed7fe35207",
       "target": "src/en/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.188Z"
+      "at": "2026-12-24T16:34:33.248Z"
     },
     "public/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura.md": {
       "sha": "afb688896975da964aa1f69333cbb5085c014f9a2ea1684c75b917d7b1780ecf",
@@ -602,10 +602,10 @@
       "at": "2026-11-13T12:28:58.576Z"
     },
     "src/videos/magnitude-o-motor-de-ia-local-open-source-definitivo-rode.html": {
-      "sha": "e2b2ea8da16a17d0c9a0cdb2000923540f5ad66b565a5b554157d27384bda791",
+      "sha": "dd956ecca7b59c72654f9642de92caee51ab433127a1dab5606c7df1b2c3f16e",
       "target": "src/en/videos/magnitude-o-motor-de-ia-local-open-source-definitivo-rode.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.194Z"
+      "at": "2026-12-24T16:34:33.251Z"
     },
     "public/videos/magnitude-o-motor-de-ia-local-open-source-definitivo-rode.md": {
       "sha": "6582eaed4f7ffdfcefd130a8d726c3b898057b8fc0ba49ef7d07275ab2e5e894",
@@ -614,10 +614,10 @@
       "at": "2026-11-13T12:28:58.577Z"
     },
     "src/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual.html": {
-      "sha": "61092f3bf65b27245144a188eab19b31aff6882dd64168c59f1f8c85b5448329",
+      "sha": "3398749241c3b12f52e10136eaae2fc9fa23f3a966f6b46434e091ec5908eb43",
       "target": "src/en/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.037Z"
+      "at": "2026-12-24T16:34:33.241Z"
     },
     "public/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual.md": {
       "sha": "f4225996f3045478d928d644611525f4866ec0183c5dec687e5cb3c498cc5c68",
@@ -626,10 +626,10 @@
       "at": "2026-11-13T20:42:19.569Z"
     },
     "src/videos/kant-fundamentacao-da-metafisica-dos-costumes.html": {
-      "sha": "4db5a2b7109ef98a3cd077e410399a954184d3ff7bf08f820785df2745d10786",
+      "sha": "fe5ab9eedf9243df73bf8435e473af9c2b67d14ac9abfe10c26bdc64f763cd90",
       "target": "src/en/videos/kant-fundamentacao-da-metafisica-dos-costumes.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.038Z"
+      "at": "2026-12-24T16:34:33.251Z"
     },
     "public/videos/kant-fundamentacao-da-metafisica-dos-costumes.md": {
       "sha": "7ae1f601c8fa5baaf561aa2553f4f8c2b6b60ef3f155f2ed38d45e9121761612",
@@ -638,10 +638,10 @@
       "at": "2026-11-14T03:40:49.680Z"
     },
     "src/videos/a-arquitetura-da-mente-filosofia-metacognicao-e-lideranca.html": {
-      "sha": "32903ad277cd8df2a39b9f8a952c42b9dd03750b48abd8ba34a03a5e995c7ceb",
+      "sha": "49f5e26ca18808279d608ac139395f579501e8bc04999176a03197243e52ad5d",
       "target": "src/en/videos/a-arquitetura-da-mente-filosofia-metacognicao-e-lideranca.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.035Z"
+      "at": "2026-12-24T16:34:33.240Z"
     },
     "public/videos/a-arquitetura-da-mente-filosofia-metacognicao-e-lideranca.md": {
       "sha": "b3edb041d8ced06610a04448670a39bccaba951282841b3edcc14ca7a77f1428",
@@ -650,10 +650,10 @@
       "at": "2026-11-19T09:53:58.531Z"
     },
     "src/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera.html": {
-      "sha": "973786a7adc96e6e5298eeed9a57ff9fec08df1aba2da24ebd1b079b034648ea",
+      "sha": "324186bb30dcc90959ec2fc144a5f5d4450057335ab239e72eddcab0d87b8cf8",
       "target": "src/en/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.036Z"
+      "at": "2026-12-24T16:34:33.240Z"
     },
     "public/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera.md": {
       "sha": "4ff325eb1e063dbeedc0d9e4e70a9f0b7ad13d19090a5a978a3e5a4f8ff5b885",
@@ -662,10 +662,10 @@
       "at": "2026-11-19T09:53:58.532Z"
     },
     "src/videos/como-conectar-agentes-de-ia-ao-frontend-sem-gambiarras.html": {
-      "sha": "e4bc1e2d58caa71e3d7c58acad998f85521319c85b446bcdb31c981a7530570f",
+      "sha": "398818ee79f9eb90b565c229efdf9414d427cea4df573d880bbd1332d78ca7ba",
       "target": "src/en/videos/como-conectar-agentes-de-ia-ao-frontend-sem-gambiarras.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.185Z"
+      "at": "2026-12-24T16:34:33.245Z"
     },
     "public/videos/como-conectar-agentes-de-ia-ao-frontend-sem-gambiarras.md": {
       "sha": "ff2726623dbe9c23271bbecc5c062a72b0f09092614347111e01b7a259c5d7ea",
@@ -674,10 +674,10 @@
       "at": "2026-11-19T09:53:58.533Z"
     },
     "src/videos/como-o-git-ai-resolve-o-problema-de-escala-do-git-para.html": {
-      "sha": "d6b36802c9dc021965163a7dd6e662563fead2797c9964d464fe6cb0fd953de3",
+      "sha": "fb13e237407eecbec55c5bdaccea4568f991000e47a2270be4a3e3cfcdfa6365",
       "target": "src/en/videos/como-o-git-ai-resolve-o-problema-de-escala-do-git-para.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.186Z"
+      "at": "2026-12-24T16:34:33.246Z"
     },
     "public/videos/como-o-git-ai-resolve-o-problema-de-escala-do-git-para.md": {
       "sha": "048f919e1aeaec7f453bcbf899bab7cd44c3afa4b83228d1387c1d7be02f15d3",
@@ -686,10 +686,10 @@
       "at": "2026-11-19T09:53:58.534Z"
     },
     "src/videos/foi-assim-que-eu-turbinei-minhas-ia-s-e-voce-tambem-pode.html": {
-      "sha": "f11d79ceba102f31f9fded4e30d95fd55087be3147928c194cebfdee131215f9",
+      "sha": "7a5488d5b9c8479a6561d80de0bd6f94bf4f5df7fa1d18aa40dabd0c5cf29cf5",
       "target": "src/en/videos/foi-assim-que-eu-turbinei-minhas-ia-s-e-voce-tambem-pode.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.194Z"
+      "at": "2026-12-24T16:34:33.249Z"
     },
     "public/videos/foi-assim-que-eu-turbinei-minhas-ia-s-e-voce-tambem-pode.md": {
       "sha": "82d427d53a99966c085dbfb69027b297dca31eff674213c24307814c659e6e64",
@@ -698,10 +698,10 @@
       "at": "2026-11-19T09:53:58.535Z"
     },
     "src/videos/google-ax-o-como-escalar-milhoes-de-agentes-de-ia.html": {
-      "sha": "d3053649e62e502621da4c9e4555fd16f70048d7d4cda89c8d0b1b12bc61b454",
+      "sha": "bf75c0c1d636a52542d55d8af350f299b81bf12c0465dfae0e2085fa32f0b3ef",
       "target": "src/en/videos/google-ax-o-como-escalar-milhoes-de-agentes-de-ia.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.188Z"
+      "at": "2026-12-24T16:34:33.249Z"
     },
     "public/videos/google-ax-o-como-escalar-milhoes-de-agentes-de-ia.md": {
       "sha": "19bd7a6beda81273cad01dd1730e258c191ee0a30f05d781859389113b278779",
@@ -710,10 +710,10 @@
       "at": "2026-11-19T09:53:58.536Z"
     },
     "src/videos/google-willow-e-alphaqubit-o-fim-do-maior-gargalo-da.html": {
-      "sha": "d3c92e0fbe654d6cf955c59cfa22fad4f383132c7c3a5a7b6a2d4cec62fc7b28",
+      "sha": "146165de6c3e8969b62bfeb9d0c71b7eb058afa558779f90e688c2ff03811ef9",
       "target": "src/en/videos/google-willow-e-alphaqubit-o-fim-do-maior-gargalo-da.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.342Z"
+      "at": "2026-12-24T16:34:33.250Z"
     },
     "public/videos/google-willow-e-alphaqubit-o-fim-do-maior-gargalo-da.md": {
       "sha": "fbde164f51a7eb355ba9f9adacae8616b9dea6958216b548fbde4c986601edc7",
@@ -722,10 +722,10 @@
       "at": "2026-11-19T09:53:58.536Z"
     },
     "src/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do.html": {
-      "sha": "8af315165463aeff524cbe6c6b578dfa5329d462b601a91056e50bac2fad747f",
+      "sha": "0c25e739cd98c5f5bb087aca1e100a5d3611f1032d494147e2bac1d5010b342b",
       "target": "src/en/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.190Z"
+      "at": "2026-12-24T16:34:33.254Z"
     },
     "public/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do.md": {
       "sha": "575dfa0262bfa17be8b3085bbf385525af6b5ac4d598839176e8362119fd4030",
@@ -734,10 +734,10 @@
       "at": "2026-11-19T09:53:58.537Z"
     },
     "src/videos/openkb-criando-sua-base-de-conhecimento-inteligente.html": {
-      "sha": "5286f854edd7456c920f49fbe7a848ef1927c2dad5f1a54b88a349144d808678",
+      "sha": "96cf182931948df5ac568c6d872dcb99ba6d6f9f21d2866d67623b3484a763dc",
       "target": "src/en/videos/openkb-criando-sua-base-de-conhecimento-inteligente.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.662Z"
+      "at": "2026-12-24T16:34:33.256Z"
     },
     "public/videos/openkb-criando-sua-base-de-conhecimento-inteligente.md": {
       "sha": "fff4b9bb3fa6f21c5851a8c793efba8ee85e78d94dd46a68061443e31ed2579f",
@@ -746,10 +746,10 @@
       "at": "2026-11-19T09:53:58.538Z"
     },
     "src/videos/pare-de-ler-codigo-as-cegas-conheca-o-understand-anything.html": {
-      "sha": "3aa728cbd50e1ecc50c2fd285b763e980532972b5248e1216d64552c59baeade",
+      "sha": "492cb22c7a7b2d7c4fe455f959c4618745fc8c4f0ddc20740065798d48918d24",
       "target": "src/en/videos/pare-de-ler-codigo-as-cegas-conheca-o-understand-anything.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.191Z"
+      "at": "2026-12-24T16:34:33.257Z"
     },
     "public/videos/pare-de-ler-codigo-as-cegas-conheca-o-understand-anything.md": {
       "sha": "62ed009ffc7c36ab2eb70801ed160309efc182489698e723d1e357229fe3ed22",
@@ -758,10 +758,10 @@
       "at": "2026-11-19T09:53:58.538Z"
     },
     "src/videos/seu-novo-assistente-de-ia-automacao-sem-codigo-com-google.html": {
-      "sha": "f3054ecea8ec9273c2de033e2a7a2986b1bcd90a3eb26377ce194f90c3109ba5",
+      "sha": "cc085cbcfbd89d4fcc1433568910f815ba3b9f1f4f6d635ada44a387269d3f85",
       "target": "src/en/videos/seu-novo-assistente-de-ia-automacao-sem-codigo-com-google.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.196Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/seu-novo-assistente-de-ia-automacao-sem-codigo-com-google.md": {
       "sha": "6ddf8de663d2c1d264fabee353b2d4edf095b77a0f0d35c1eae8480fa3f1210d",
@@ -770,10 +770,10 @@
       "at": "2026-11-19T09:53:58.539Z"
     },
     "src/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso.html": {
-      "sha": "7838855335579c43bd4682aa20bc0b22f521e8071c97e95ab890c5520cf501b4",
+      "sha": "241bfd341099fd077d5fdfc73a703db00e3bce15dfd3b1778a251d5da18ec524",
       "target": "src/en/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.186Z"
+      "at": "2026-12-24T16:34:33.246Z"
     },
     "public/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso.md": {
       "sha": "a5c26def8d84371c579fcdfdc30e7bfdecd33ccd13077beeba9f13ad1ade98dd",
@@ -782,10 +782,10 @@
       "at": "2026-11-19T10:41:05.679Z"
     },
     "src/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de.html": {
-      "sha": "7636b26805984cd47a0a1efbe1302160f79676b50950e83c2266d625f1270223",
+      "sha": "526f155d8ba952fcd3545b4f44ebb8c966dea1ac7b79caedaac84bc72664077d",
       "target": "src/en/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.188Z"
+      "at": "2026-12-24T16:34:33.250Z"
     },
     "public/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de.md": {
       "sha": "d30f40ea1e9949120bb3f5c74a43b7b33f54f54616522a9474cf7b3b3c45ee40",
@@ -794,10 +794,10 @@
       "at": "2026-11-19T10:41:05.680Z"
     },
     "src/videos/padrao-saga-e-transactional-outbox-em-microsservicos.html": {
-      "sha": "578caec864dda6cf6afb1227ad2d4fcde9f958e403bb35530abbc38761b035ac",
+      "sha": "d120d665c1269588a67651d13c40f63ff8c4e4a5ca4b7d05e8f3a3723172ef77",
       "target": "src/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.182Z"
+      "at": "2026-12-24T16:34:33.256Z"
     },
     "public/videos/padrao-saga-e-transactional-outbox-em-microsservicos.md": {
       "sha": "3c6128617ddfdc98b20c2b1ac680baf20be4e54d1e77bc77add53b5e95b36283",
@@ -806,10 +806,10 @@
       "at": "2026-11-19T10:41:05.680Z"
     },
     "src/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto.html": {
-      "sha": "bb44b7350af251a8d2d5206814226cf6211c08c71b956d719bb34b9dfc1b9079",
+      "sha": "d69d698f3b7c53818f6695bc96df25dec9e5d3eacfcd469635771fca83dfd447",
       "target": "src/en/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.192Z"
+      "at": "2026-12-24T16:34:33.257Z"
     },
     "public/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto.md": {
       "sha": "25e857cc308cf10a8046ba58d728d3736ca30254abdb84c3c3717afc54c739f4",
@@ -818,10 +818,10 @@
       "at": "2026-11-19T10:41:05.681Z"
     },
     "src/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que.html": {
-      "sha": "1b27b1765be05e973fedaf576368c3e55effefca6b86b12c9eb34bdf8e3d5d2c",
+      "sha": "154d8d2e92924d4054e2339c643313e6b6bf6027b78dfb3c73cfecca3921217d",
       "target": "src/en/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.192Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que.md": {
       "sha": "d5411a2c0159d264a00bdfdce5a98ab805a5ee63d892ab2bd2d1b7bd2933f2cb",
@@ -830,10 +830,10 @@
       "at": "2026-11-19T10:41:05.682Z"
     },
     "src/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para.html": {
-      "sha": "af51f03fa743eb35bcc030307e0e4c71361ba8557a27e727387fd1e0aedcbf46",
+      "sha": "191392cd48f5013232b18a791a6ef0b990525c617071d726ae13c0514aa624c3",
       "target": "src/en/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.187Z"
+      "at": "2026-12-24T16:34:33.248Z"
     },
     "public/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para.md": {
       "sha": "d062833adda4c34594a45f6f677cb8a5ce6288915e4c1ab1f7220dbf53e7b801",
@@ -842,10 +842,10 @@
       "at": "2026-11-19T12:13:07.857Z"
     },
     "src/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados.html": {
-      "sha": "623befbffa1d8a6e9ceddba654c09df6b21fccda1eabf1e0c55782496fd13e9d",
+      "sha": "b3053d40bd77dd97d38c259a18ceec07effff90db265e0d09f2f59c14402339d",
       "target": "src/en/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.039Z"
+      "at": "2026-12-24T16:34:33.253Z"
     },
     "public/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados.md": {
       "sha": "682d471ebf8a8c7f65893a1402ba57d2413bb1f35dc63f416fc9e1049917997d",
@@ -854,10 +854,10 @@
       "at": "2026-11-19T12:13:07.859Z"
     },
     "src/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos.html": {
-      "sha": "eb5be8d4703f483b6846914f2744524eba6e7690263ae092e6c0e9d25f9604e8",
+      "sha": "427bab4db4a52af10219fe5183f37f0a0ce1c5b0d2829f786ba168a9d8037edd",
       "target": "src/en/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.661Z"
+      "at": "2026-12-24T16:34:33.255Z"
     },
     "public/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos.md": {
       "sha": "2d1171d29e19998aaa4d055eba1a7372650438220ad9e45d4b7236b1d207a0bb",
@@ -866,10 +866,10 @@
       "at": "2026-11-19T12:13:07.860Z"
     },
     "src/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de.html": {
-      "sha": "f79ebab6485a2e0ac336348efce8f7d711a833cf31ef31350c5556cc7f668659",
+      "sha": "d29d02e27c9e84e98d5bd6fa8546c89763e1fd72b1ed2ccbb28bb0f41b52da87",
       "target": "src/en/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.191Z"
+      "at": "2026-12-24T16:34:33.256Z"
     },
     "public/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de.md": {
       "sha": "bfe836dc84e3abf50901a27637221b60969c1fbc20278c8278009a8f7604c304",
@@ -878,10 +878,10 @@
       "at": "2026-11-19T12:13:07.861Z"
     },
     "src/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto.html": {
-      "sha": "462122989de65df5616a81ef0b4774f1021bc1245f9c8b030094d0eed48076b8",
+      "sha": "b5ce8cc88616e54fa42af2b3e4c2e5eb801621763882e3f3426dc6d0a266c6ba",
       "target": "src/en/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.040Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto.md": {
       "sha": "09cfa60ee965cc752db623b1503ced0d781b72351e88d912b4164053e894f473",
@@ -890,10 +890,10 @@
       "at": "2026-11-19T12:13:07.861Z"
     },
     "src/videos/digital-workplace-agentico-como-evoluir-do-portal.html": {
-      "sha": "de11e2ea5ec2203d82f29503980c251d92ec019f3311b1be34a30f6adc60a8ef",
+      "sha": "d27075440080d2bec9c9dab5e09693e8b3196eeba37fb5a82c0e5d4d105a715e",
       "target": "src/en/videos/digital-workplace-agentico-como-evoluir-do-portal.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.187Z"
+      "at": "2026-12-24T16:34:33.247Z"
     },
     "public/videos/digital-workplace-agentico-como-evoluir-do-portal.md": {
       "sha": "05ad7b342b08631e198bd1972a6a5a9ea507192ca729a9c1f9a8ba891f22aabc",
@@ -902,10 +902,10 @@
       "at": "2026-11-19T14:42:50.789Z"
     },
     "src/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e.html": {
-      "sha": "7899ab1124d8ce6362d27911e804f19c2b777f174f0c9e78d49df628375dd6c6",
+      "sha": "59ee45f8b3ab5a3ea47a75ed5b921b8d441eb5aa8150a33021ae8dc70dfa29d8",
       "target": "src/en/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.182Z"
+      "at": "2026-12-24T16:34:33.250Z"
     },
     "public/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e.md": {
       "sha": "b11ac4dd13f3b298539fa253df14fb49b6c79f00f3dd659fa1a1bf00daf90039",
@@ -914,10 +914,10 @@
       "at": "2026-11-19T14:42:50.790Z"
     },
     "src/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado.html": {
-      "sha": "e5aa8814b949e25638e0a2c238299233c785b18539c6db8f4390b095eb04a50b",
+      "sha": "ac98c6d2e959d6b21f597ed5ddef9f126ff4e2bcf20f7bc003ab3b738ea46c28",
       "target": "src/en/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.658Z"
+      "at": "2026-12-24T16:34:33.252Z"
     },
     "public/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado.md": {
       "sha": "8b61996a44a153ed0c6747cd43be7db26bea39bf33f3261576376a96deb5d3f9",
@@ -926,10 +926,10 @@
       "at": "2026-11-19T14:42:50.790Z"
     },
     "src/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador.html": {
-      "sha": "ae515a4f3e117d79c30754d6af3382c57ef884710c754fd7a1ad3f9a3e5eb4c9",
+      "sha": "dc9c737c2fd8f66181bfee211121a04646c02d3abbb8081aeb3b55df650e15bd",
       "target": "src/en/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.190Z"
+      "at": "2026-12-24T16:34:33.253Z"
     },
     "public/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador.md": {
       "sha": "a4a024d9f06b4f64a0ca9b49258edf38a04061fdd9d249e53238f56e885174db",
@@ -938,10 +938,10 @@
       "at": "2026-11-19T14:42:50.791Z"
     },
     "src/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de.html": {
-      "sha": "0369b3eca5c9dddaa1f27210bc2dc34e37f60fb5eb175747e3716c616f272a2a",
+      "sha": "72cf3124b82b1e05b23d253ca836519a1c99ac863524cf5715e58f416cdf70cd",
       "target": "src/en/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.182Z"
+      "at": "2026-12-24T16:34:33.257Z"
     },
     "public/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de.md": {
       "sha": "2382d6cfa0e44f69096b387d6d01dc0181816259be0b1d29d5981b81f1e03410",
@@ -950,10 +950,10 @@
       "at": "2026-11-19T14:42:50.792Z"
     },
     "src/videos/decifrando-people-analytics-como-transformar-dados-em.html": {
-      "sha": "40734a142f9f2da1425eab0be684601d7df05c2896def87ce36ea09c212e0ac4",
+      "sha": "5290de1bf9264275615c4444f2878c36a1b8c1d4c05b2f9b05ea49fa68e50186",
       "target": "src/en/videos/decifrando-people-analytics-como-transformar-dados-em.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.651Z"
+      "at": "2026-12-24T16:34:33.247Z"
     },
     "public/videos/decifrando-people-analytics-como-transformar-dados-em.md": {
       "sha": "ea3dd7bd4224c87ae2a32fa1873d665da3bd3cbc8334acd9f7d048de6e6a0ed7",
@@ -962,10 +962,10 @@
       "at": "2026-11-19T15:24:29.464Z"
     },
     "src/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para.html": {
-      "sha": "da44562c590b4593108d39778731373bc26e3110cf4d7774feedaf4225f6a9d5",
+      "sha": "a98b0204693430aa9833bbbb4922c9fe00405cff6482765db86f118d8ad047a2",
       "target": "src/en/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.186Z"
+      "at": "2026-12-24T16:34:33.247Z"
     },
     "public/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para.md": {
       "sha": "3aaf41106cb64f2d9064d3f28eafa8f1d1685445f2a2e0cd5aa4d2e45384f9a9",
@@ -974,10 +974,10 @@
       "at": "2026-11-19T15:24:29.465Z"
     },
     "src/videos/inferencia-causal.html": {
-      "sha": "f180ec1ddf431fe92b3f5348e21d50043164bca64a6fd74b3d4180cb8edfa1f1",
+      "sha": "25a2699cd7191df84500e799e298e1e1bb92c8df0ffce5a0a36de7f065a3a390",
       "target": "src/en/videos/inferencia-causal.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.657Z"
+      "at": "2026-12-24T16:34:33.250Z"
     },
     "public/videos/inferencia-causal.md": {
       "sha": "f0ff131eec8eb5706b1275bf7ebb81ae0dd6a0672aed0fea021220f36fbfed56",
@@ -986,10 +986,10 @@
       "at": "2026-11-19T15:24:29.466Z"
     },
     "src/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem.html": {
-      "sha": "09c055457031c274c8d51984f3cfe9eefcb93c39b2daee95d8ad42498bd7d1c1",
+      "sha": "1c332ef0d41f9a441ac93f342f524de61456b2b367327cadd60d7976f186b321",
       "target": "src/en/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.189Z"
+      "at": "2026-12-24T16:34:33.252Z"
     },
     "public/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem.md": {
       "sha": "3417f7987ebd77caf650ca3aefea37c36005bf53f0f1f942280ae7228dce320f",
@@ -998,10 +998,10 @@
       "at": "2026-11-19T15:24:29.467Z"
     },
     "src/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven.html": {
-      "sha": "e4ec2a84150fb2121aa736c2e6f5acc31e406b30054b62c93045a615d6fdafa7",
+      "sha": "ea5e06c5829c73535373513be438ed85b27c19028b7eaaf5243fc4ab8509a720",
       "target": "src/en/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.190Z"
+      "at": "2026-12-24T16:34:33.253Z"
     },
     "public/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven.md": {
       "sha": "5b1de706dbd9d91acfdba0c093f4b670359acba601c45f142247c256b19ad47b",
@@ -1010,10 +1010,10 @@
       "at": "2026-11-19T15:24:29.468Z"
     },
     "src/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala.html": {
-      "sha": "8715bc07b1b686a92b471620fbdc8b66b8fd73e053cbd956a14b4ff0846dc23a",
+      "sha": "ee2c1bfbc63e6693af465876073b12d36b025536a53d59ee4a8c1c8af291ac8a",
       "target": "src/en/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.184Z"
+      "at": "2026-12-24T16:34:33.242Z"
     },
     "public/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala.md": {
       "sha": "7ae57a931c016bf8e057ad824bd152c083882df40503bede83faad63801b3e99",
@@ -1022,10 +1022,10 @@
       "at": "2026-11-19T15:41:52.553Z"
     },
     "src/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de.html": {
-      "sha": "63a0cc4e61e41eb9da7b79e8c7e2cc7876b8eca550cddc268f35df7e531bca2b",
+      "sha": "4f81345a3154e1430a66197d599b1449caf2b25fac5578feac2a4f7a6d497899",
       "target": "src/en/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.187Z"
+      "at": "2026-12-24T16:34:33.248Z"
     },
     "public/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de.md": {
       "sha": "1d596c6ac484348874e58cb738ac7ddae49b5371cd20d349f899c4baf52ca627",
@@ -1034,10 +1034,10 @@
       "at": "2026-11-19T15:41:52.554Z"
     },
     "src/videos/o-fim-do-chat-na-ia-conheca-o-a2ui-a-revolucao-visual-do.html": {
-      "sha": "3852ca4cdd077d1379f83e58b87de2b50d0d83553db157b5c2639e0a4f43ef36",
+      "sha": "bb68d82d396294eab797a4aefc0c5422c1e5186a1d023e0e2f8e048e7537547b",
       "target": "src/en/videos/o-fim-do-chat-na-ia-conheca-o-a2ui-a-revolucao-visual-do.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.189Z"
+      "at": "2026-12-24T16:34:33.253Z"
     },
     "public/videos/o-fim-do-chat-na-ia-conheca-o-a2ui-a-revolucao-visual-do.md": {
       "sha": "76fb079dd5c64bfc2c4f593baca0d001f771ac12a3da6188cd572fcbab4f4c4b",
@@ -1046,10 +1046,10 @@
       "at": "2026-11-19T15:41:52.555Z"
     },
     "src/videos/o-que-faz-um-forward-deployed-engineer-fde.html": {
-      "sha": "e6ecc4e53d866e5c5394b842d884b15e30cd9d43cedb48d04d1ca1a73dcebf95",
+      "sha": "ee85a0a5693018902a95e94cdbf2d9335b8ca4a660e9498041f213cca065f187",
       "target": "src/en/videos/o-que-faz-um-forward-deployed-engineer-fde.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.191Z"
+      "at": "2026-12-24T16:34:33.255Z"
     },
     "public/videos/o-que-faz-um-forward-deployed-engineer-fde.md": {
       "sha": "3db34ca38d45e4c5af69d56fd66eb642e93f16f16ab92e673bf21b0069d297b3",
@@ -1058,10 +1058,10 @@
       "at": "2026-11-19T15:41:52.555Z"
     },
     "src/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software.html": {
-      "sha": "74a908fea848202b109ec8662553abe0a7a81840b61559a4bf7bbcc6a973b47f",
+      "sha": "f4ffb2c1de95894c7aae4ce345597cdb09dd62eac91ee4f910da9a6177610b77",
       "target": "src/en/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.182Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software.md": {
       "sha": "4a524cc5c83c25d84b651a42c06f6283e7f5bd6007ff0c8a4b807c1f99f8a123",
@@ -1070,10 +1070,10 @@
       "at": "2026-11-19T15:41:52.556Z"
     },
     "src/videos/a-arquitetura-da-mente.html": {
-      "sha": "328e348313f7bc5986ef6d302d0b5ee696db6298011a51a4d8d8ba8f778f0a28",
+      "sha": "bf9efeda8d61154bffb46893946bf66d4054fe0e5f13af72166d9dbeae4c9c88",
       "target": "src/en/videos/a-arquitetura-da-mente.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.036Z"
+      "at": "2026-12-24T16:34:33.240Z"
     },
     "public/videos/a-arquitetura-da-mente.md": {
       "sha": "ea0fde917307b3f690745b9ec4c93034ffb35078407eef18db6d80948b184008",
@@ -1082,10 +1082,10 @@
       "at": "2026-11-19T17:15:39.069Z"
     },
     "src/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada.html": {
-      "sha": "387770b212aa13ad801b5cb1a3e20293f13cc3200a7af8fcabd447d62138e886",
+      "sha": "c2c6a4bab534de8420c99c2cb0d5f54d0d5f1c29969035b934d4330d9477943f",
       "target": "src/en/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.038Z"
+      "at": "2026-12-24T16:34:33.243Z"
     },
     "public/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada.md": {
       "sha": "57c7c2cdd718d874c8a80470632085257c6adad9ed431d8a19bebb2cb6cbf10d",
@@ -1094,10 +1094,10 @@
       "at": "2026-11-19T17:15:39.070Z"
     },
     "src/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.html": {
-      "sha": "e330137b03e4bd870da7943c7c38cd2d6ceb29f8544acef250a737b8eb87135e",
+      "sha": "899e5a524d4185baca089a546f1edc8e8e96f196319ed1f7406918d96e7d5d70",
       "target": "src/en/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.html",
       "engine": "argos",
-      "at": "2026-12-12T13:25:11.898Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon.md": {
       "sha": "5d28565866152f5c090ecef8de1a870df135bec1424fc21f49b99b01eed777ec",
@@ -1106,10 +1106,10 @@
       "at": "2026-11-19T17:15:39.070Z"
     },
     "src/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical.html": {
-      "sha": "bf60f2a7693655be8c0b08a0971c4ab1ad55ac78648c4d2e045f93f486882aa5",
+      "sha": "7ff753bf376234eb50fe29c70d1a32bd2190272d4885562ffab2abcbbc54fb11",
       "target": "src/en/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical.html",
       "engine": "argos",
-      "at": "2026-11-19T17:15:39.071Z"
+      "at": "2026-12-24T16:34:33.250Z"
     },
     "public/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical.md": {
       "sha": "593001058fae22cc716e417115073838099610ab9f923ca34067bce2b39bef85",
@@ -1118,10 +1118,10 @@
       "at": "2026-11-19T17:15:39.071Z"
     },
     "src/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que.html": {
-      "sha": "1ed1e549bcde0ff5a6cd965896e021972280ddf6af6bbe3f5ac68c4de6d59a38",
+      "sha": "60e85ac7b81568600c3c1bb667846fc889d8544f1455390143eb0d6be2ee2ad5",
       "target": "src/en/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que.html",
       "engine": "argos",
-      "at": "2026-11-25T02:52:33.664Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que.md": {
       "sha": "775ef5d72c3b207c72a26d11f7666b1c985a6407615e913da19daf08c4cb674b",
@@ -1130,10 +1130,10 @@
       "at": "2026-11-19T17:15:39.071Z"
     },
     "src/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.html": {
-      "sha": "eabd55e00919cc4c7ee25b040fb380ffd8802f1a00539e3cb93612c62e8385a0",
+      "sha": "a0c16ac6608a43a8f609c230b3ceae3475dd51e3f2eae2da8b6afb525e86e230",
       "target": "src/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.html",
       "engine": "argos",
-      "at": "2026-12-12T13:25:11.898Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia.md": {
       "sha": "9269810eb6fe875a9e49b8bcce77a970b370b395c4b38f2fab76e16584f82d85",
@@ -1142,10 +1142,10 @@
       "at": "2026-11-19T19:34:39.244Z"
     },
     "src/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que.html": {
-      "sha": "be93e4a196da127767211498cf1c2ffe869e70f37ccb40ea620c4025823d0409",
+      "sha": "bc2c84fe472b8b30380395431bc2a510208b175692d2f099193f938eab18c58e",
       "target": "src/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.181Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que.md": {
       "sha": "9b1e1231a9064197179fd4454c54420afc4b1ac3c46fc22511673d9a48b82af3",
@@ -1154,10 +1154,10 @@
       "at": "2026-11-19T19:34:39.244Z"
     },
     "src/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos.html": {
-      "sha": "451614784837779512bd8f0c290d9ac27efa318461b875d27c0072344a4187b5",
+      "sha": "0e9a7554210ff532dd5328dae2ead89e93ae1397f56b5a3854522632820f491f",
       "target": "src/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.181Z"
+      "at": "2026-12-24T16:34:33.245Z"
     },
     "public/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos.md": {
       "sha": "070841c078c4cf5e2a33b535b2d0b054fb3797c12466a30ab865e1c1475abe0c",
@@ -1166,10 +1166,10 @@
       "at": "2026-11-19T19:34:39.245Z"
     },
     "src/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software.html": {
-      "sha": "b26b26c5086e0f2bb0c418ccb3683a0157370c218bce53095fd4653480a48829",
+      "sha": "3c23d6b73c707792d441a3b76f2f02df5a5f3238f0b93172ace99c6fe3de7620",
       "target": "src/en/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.189Z"
+      "at": "2026-12-24T16:34:33.251Z"
     },
     "public/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software.md": {
       "sha": "b5de8bae6b7f12549b6c38a7e57fdc137541d726b9109fc686bdcf20b704756e",
@@ -1178,10 +1178,10 @@
       "at": "2026-11-19T19:34:39.246Z"
     },
     "src/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia.html": {
-      "sha": "df6119531a1428468600381ce005e6dad5d3b37db3b0c98eefe7aed0fe24a13a",
+      "sha": "61540bd48e71581c9bc2fbefb2288be1799803b4ddc9629dcf74b8c82766a178",
       "target": "src/en/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.191Z"
+      "at": "2026-12-24T16:34:33.254Z"
     },
     "public/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia.md": {
       "sha": "7569c26c907cea3e9fce91d0abafe74ccee2f5c178faa6bdf85894715771bcc3",
@@ -1190,10 +1190,10 @@
       "at": "2026-11-19T19:34:39.247Z"
     },
     "src/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como.html": {
-      "sha": "9f9c2b621bbb57473d8b387ff5fb462f25e44b08d1e2f01670f5881a23eb365c",
+      "sha": "53a61de7ae5348a618adda88b13b67957cf8f6303f0b67da32b1bb5bae2e6eb1",
       "target": "src/en/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.183Z"
+      "at": "2026-12-24T16:34:33.241Z"
     },
     "public/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como.md": {
       "sha": "6ec1ac8246f91847b330fede4efb9fc5cb5876845d01dea56ba414c20d136533",
@@ -1202,10 +1202,10 @@
       "at": "2026-11-19T20:28:06.158Z"
     },
     "src/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google.html": {
-      "sha": "5111e636f18e1d691ae8c859546c57635188a5f0b09d031f7acca2c09455d93d",
+      "sha": "9291d3818c32193432a88102780a4f4715a80697f542db01d632ad0fe8fa3374",
       "target": "src/en/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.184Z"
+      "at": "2026-12-24T16:34:33.241Z"
     },
     "public/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google.md": {
       "sha": "5e1948b4b08af6e7f133869e53c30c861c1bba02dccd33c94a406e705ccd194b",
@@ -1214,10 +1214,10 @@
       "at": "2026-11-19T20:28:06.158Z"
     },
     "src/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre.html": {
-      "sha": "f49385d93a0317bf97b5890304c44fcc99e8106565f8c3ed9a9cb3fcf17b6f7d",
+      "sha": "ffd25ebd7c909a145396a482883ea77d45fdbf0c6289f018e6386ef209501788",
       "target": "src/en/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.037Z"
+      "at": "2026-12-24T16:34:33.241Z"
     },
     "public/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre.md": {
       "sha": "bf2ab94e164189974b7a2c7a837e048666cc5eb6a437b61f7586be06072d8884",
@@ -1226,10 +1226,10 @@
       "at": "2026-11-19T20:28:06.160Z"
     },
     "src/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos.html": {
-      "sha": "ddeaf197af74fd74bddcba096819217bc5dcd34889b1f9fdd6f52bdf2d8ca60e",
+      "sha": "e6b9a0e347683a2904341612095d75ca9a9c5c2924413deec9f6d01eef29e6b4",
       "target": "src/en/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.196Z"
+      "at": "2026-12-24T16:34:33.257Z"
     },
     "public/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos.md": {
       "sha": "e76b560310323fbb2d990b5ae9b4bdf17c2b3a7d84a8ed9f0873b81d9853ff6e",
@@ -1238,10 +1238,10 @@
       "at": "2026-11-19T20:28:06.160Z"
     },
     "src/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.html": {
-      "sha": "342dda0d316e2e57b48ccd07ba8cc49b30691f3b296371e1229bb5ec1691ac5f",
+      "sha": "b3048a350841001d122b5cecf58cb25d12e488a11237ba430d4fd0c5ecee244e",
       "target": "src/en/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.html",
       "engine": "argos",
-      "at": "2026-12-12T13:25:11.898Z"
+      "at": "2026-12-24T16:34:33.259Z"
     },
     "public/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.md": {
       "sha": "76bf68ad4ec76dafb1a2159076eb96e04720adc4119125831c4e4cec85674393",
@@ -1250,10 +1250,10 @@
       "at": "2026-11-19T20:28:06.161Z"
     },
     "src/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de.html": {
-      "sha": "f5d0cdc8e38319f1836276822d9f8696f1bd0e8379bf67d8c978612cc6e58189",
+      "sha": "c9ef6e4273d6c4e60967acb7299adf7d5fbe5b599e4fa81a589494563c77a876",
       "target": "src/en/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de.html",
       "engine": "argos",
-      "at": "2026-11-19T22:00:54.086Z"
+      "at": "2026-12-24T16:34:33.243Z"
     },
     "public/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de.md": {
       "sha": "793c1bf538a40934297d2ea694f89ee599e9f67444bf6c4c541f05b7af6ff10b",
@@ -1262,10 +1262,10 @@
       "at": "2026-11-19T22:00:54.103Z"
     },
     "src/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da.html": {
-      "sha": "5dec3f2a5d9ae8a4e9bef5bd05c4302b5e768799dd9b6830827a156fe1b30028",
+      "sha": "4d2f30662ef84f127a2710b220525c6e7c76fc2a022c257c7c1abdcbf15f52d0",
       "target": "src/en/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.188Z"
+      "at": "2026-12-24T16:34:33.249Z"
     },
     "public/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da.md": {
       "sha": "8027a08016f8d88719d32706aaa5c39449fa0b94e9a0e5db5c616c9e2ccbd19e",
@@ -1274,10 +1274,10 @@
       "at": "2026-11-19T22:00:54.104Z"
     },
     "src/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e.html": {
-      "sha": "df3f8a5b4e2c82fbcddede722aa1e285ea9f1fbca5df5c4411f8e2f2c1343fc1",
+      "sha": "01ef3e92721ae3b43afe22766ce87081e48d1d19fc12f2582696652255c28511",
       "target": "src/en/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.189Z"
+      "at": "2026-12-24T16:34:33.251Z"
     },
     "public/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e.md": {
       "sha": "13618abaa38e551687298f15885e281ac198ea873a83db2e555c27ad518d360e",
@@ -1286,10 +1286,10 @@
       "at": "2026-11-19T22:00:54.104Z"
     },
     "src/videos/o-misterio-da-segunda-lei-a-jornada-de-50-anos-de-stephen.html": {
-      "sha": "1bad7446d320e113722688209e62c9f73f1d0d57e666815cbba1a3be27005ec5",
+      "sha": "b0f67bc5134459191eb041ae3aa7e4a353b4d73c99182c7cc60bae0cbd00641a",
       "target": "src/en/videos/o-misterio-da-segunda-lei-a-jornada-de-50-anos-de-stephen.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.343Z"
+      "at": "2026-12-24T16:34:33.254Z"
     },
     "public/videos/o-misterio-da-segunda-lei-a-jornada-de-50-anos-de-stephen.md": {
       "sha": "ba433b74fc5f780b9abfb0db04204672a550e5ad715529ee86aefedcb3bbe5c6",
@@ -1298,10 +1298,10 @@
       "at": "2026-11-19T22:00:54.105Z"
     },
     "src/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu.html": {
-      "sha": "67ed99e2ae105a75548064009935e322a95d32d179f2aa06b3550213da950271",
+      "sha": "8a006f9d15630e2edcdc786cf8affad66e500aae4f9a2621e7910077b5258c9b",
       "target": "src/en/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu.html",
       "engine": "argos",
-      "at": "2026-12-02T10:46:07.040Z"
+      "at": "2026-12-24T16:34:33.256Z"
     },
     "public/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu.md": {
       "sha": "cfeb36063b114d004959003c93ea437c364ba442411f922725e12ca12449091f",
@@ -1310,10 +1310,10 @@
       "at": "2026-11-19T22:00:54.106Z"
     },
     "src/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o.html": {
-      "sha": "5f14a9ffc2e86df0981540d326c8fd64e49e1dd4f5495178fc4925b73ad45883",
+      "sha": "6539e76b68ffeb38c559df8c34085c8bd9c5c44a5a9d5a4f9493865cd2b5720d",
       "target": "src/en/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.185Z"
+      "at": "2026-12-24T16:34:33.245Z"
     },
     "public/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o.md": {
       "sha": "6c15add8a7049ce2de04918dbceaad89fe90a33f7168f94f75e053b8e6d330a9",
@@ -1334,10 +1334,10 @@
       "at": "2026-11-22T13:24:30.646Z"
     },
     "src/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de.html": {
-      "sha": "a689ace68e77a5fff67124d9a9372efbab6099bc0246884a3c27c29185f4d740",
+      "sha": "f0d5b1fc02374ea6089b33a5d70698919a9570fa226f69913e7e689209318133",
       "target": "src/en/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.184Z"
+      "at": "2026-12-24T16:34:33.242Z"
     },
     "public/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de.md": {
       "sha": "bddc6616465de25448d697bfe8d883326147026efe2de2cfbdeb42b0db8d9105",
@@ -1346,10 +1346,10 @@
       "at": "2026-11-22T13:24:30.662Z"
     },
     "src/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl.html": {
-      "sha": "e6a5f1811f50d8907be88c78f894073fadf89381e867f56cc545cba3c982bce3",
+      "sha": "830dc2c9d35d69c5c797b310cbaacbea7704f4bb8e9c67d311a7c2b0d3dcd2cf",
       "target": "src/en/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.342Z"
+      "at": "2026-12-24T16:34:33.245Z"
     },
     "public/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl.md": {
       "sha": "8a44ea47e28bd7365affe2219cb004bee0cd1d9db100812aacab7160dc6e84a5",
@@ -1358,10 +1358,10 @@
       "at": "2026-11-25T02:52:33.643Z"
     },
     "src/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e.html": {
-      "sha": "8dda04078b87f5fe4978d8bfad7e14d270257090289593b841b0ebed211a3771",
+      "sha": "e4f59db79909cd91c0f213643e74439d3cdfa2fb31e87ea3623dfcee459e186d",
       "target": "src/en/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.186Z"
+      "at": "2026-12-24T16:34:33.246Z"
     },
     "public/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e.md": {
       "sha": "e9ee32005bb7b998f28a84bb368db0070b98a7f95e60ede5fec39a4385a272d3",
@@ -1370,10 +1370,10 @@
       "at": "2026-11-25T02:52:33.645Z"
     },
     "src/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e.html": {
-      "sha": "be5875f3edb79a54d2cd636ea6677539d0f0df71a98c8bafc3f854821f4f431c",
+      "sha": "03007d459ada58cc6f622e44c8ec48e31cd0c96f78c17fa756c1a09c40c674bd",
       "target": "src/en/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.197Z"
+      "at": "2026-12-24T16:34:33.258Z"
     },
     "public/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e.md": {
       "sha": "aa7247afb2ada0a638d266ae05621f3e186dde596f56a8a60260c9e347115253",
@@ -1382,10 +1382,10 @@
       "at": "2026-11-25T02:52:33.646Z"
     },
     "src/frustracao-diante-da-ia.html": {
-      "sha": "68fd314f85fc846196518bc8c38d0af3dfc47abd63478683a1775cf53123a48f",
+      "sha": "3836fd7123ee21d03d13befd5f3346a5e60adb65569f3f1b7c9ad3b3b23221c5",
       "target": "src/en/frustracao-diante-da-ia.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.803Z"
+      "at": "2026-12-24T16:34:33.237Z"
     },
     "public/frustracao-diante-da-ia.md": {
       "sha": "e40aebfe890819cbe96b31514e3c0f435b549064d6b2a74f554e285b0b32e0d2",
@@ -1394,10 +1394,10 @@
       "at": "2026-12-02T09:22:11.849Z"
     },
     "src/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo.html": {
-      "sha": "a52fc38991de9138607ba34f16a38ed275f819ec53d42ec4fbdee0634a071a50",
+      "sha": "3d84a63c94fc41debf0049c0cf449c693ba7024f8c75128443336db388f76a1a",
       "target": "src/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.181Z"
+      "at": "2026-12-24T16:34:33.247Z"
     },
     "public/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo.md": {
       "sha": "d1008d6aff4683b35285f030c78bc74cb56ff708bf9c20d36c34c313f0decf10",
@@ -1406,10 +1406,10 @@
       "at": "2026-12-03T16:11:55.583Z"
     },
     "src/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.html": {
-      "sha": "7e22ca187c31d60692fb3d1455acd8bc796aadc40411e3884a5e4aade25f55ec",
+      "sha": "64b34c9da9e696527e67822a32b448f9d8e6e3c5c84705db6514a209cc6e1f99",
       "target": "src/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.html",
       "engine": "argos",
-      "at": "2026-12-12T13:25:11.897Z"
+      "at": "2026-12-24T16:34:33.252Z"
     },
     "public/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a.md": {
       "sha": "facdc6538c2e2b8486e40b34e0c3c2203b3e3a541137b955f271ec89f89a7c91",
@@ -1418,10 +1418,10 @@
       "at": "2026-12-12T13:25:11.897Z"
     },
     "src/videos/archify-diagramas-interativos-diagnostico-de-codigo-e.html": {
-      "sha": "ad7422d6ec8e503d9dfcd0c262dabcda8d59666a991b508d3821ecbe63eb973c",
+      "sha": "90d435a0d0fd9b533de087380adf619b0fe5f6417182641ab6dd83cef031c7eb",
       "target": "src/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e.html",
       "engine": "argos",
-      "at": "2026-12-19T13:54:43.193Z"
+      "at": "2026-12-24T16:34:33.243Z"
     },
     "public/videos/archify-diagramas-interativos-diagnostico-de-codigo-e.md": {
       "sha": "c4e28ee5388cd7ffb7865bf8444c5405f98fe146026b7c23d4059874672386d7",
@@ -1430,10 +1430,10 @@
       "at": "2026-12-17T11:58:33.151Z"
     },
     "src/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem.html": {
-      "sha": "9d9bb4e92dd086b834b005b798c157b1f3c3a17ccccb73655e3b0e5fdb8fbb4c",
+      "sha": "4dc45a22263115bd37d4c7d4120f55cd2f4d1b3998847649a215813454b93c0c",
       "target": "src/en/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem.html",
       "engine": "argos",
-      "at": "2026-12-17T12:31:52.190Z"
+      "at": "2026-12-24T16:34:33.254Z"
     },
     "public/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem.md": {
       "sha": "a2a28d71c3afe817207a7fe2043bc14c0f39c17e04b3e8abe0db4b74a2379dd3",
@@ -1454,10 +1454,10 @@
       "at": "2026-12-19T19:43:25.541Z"
     },
     "src/videos/04-a-ilusao-do-pensamento.html": {
-      "sha": "b92fc47fddf64d6afc9cae23c603f03f4b0d5307f1484891b6b4d6f8a3aed647",
+      "sha": "aa0647c4121c946d1c7b9a1aff3a24c491d4074fce7660aadef227950445f9a5",
       "target": "src/en/videos/04-a-ilusao-do-pensamento.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.179Z"
+      "at": "2026-12-24T16:34:33.240Z"
     },
     "public/videos/04-a-ilusao-do-pensamento.md": {
       "sha": "61944b766796d6dee1c4635276042a96c6d5d44c78d3bdf6bb64bc9fd69255a2",
@@ -1466,10 +1466,10 @@
       "at": "2026-12-24T14:34:30.180Z"
     },
     "src/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e.html": {
-      "sha": "0eaf861bdb15bc19ad7c6a07a04225dbd55320c05b1c4e38be685dcedf747979",
+      "sha": "90042559bd2df910cc770456425ad07a110c243e19882ed4b891db5748e9b83f",
       "target": "src/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.180Z"
+      "at": "2026-12-24T16:34:33.242Z"
     },
     "public/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e.md": {
       "sha": "4971f292fccef2215a695575de8735815cca2989e3e2e29b8c8f13199be097f7",
@@ -1478,10 +1478,10 @@
       "at": "2026-12-24T14:34:30.180Z"
     },
     "src/videos/colapso-do-preco-na-era-da-ia.html": {
-      "sha": "e64fa4029c0c6333cbd3632aa0a2d2424d4b24616d7d93494a3c4909a7e2e86a",
+      "sha": "554ead7d1c6b9d606d2549a3cc7a51ceb03f9cf7687069378f68fe504ed08471",
       "target": "src/en/videos/colapso-do-preco-na-era-da-ia.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.342Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/colapso-do-preco-na-era-da-ia.md": {
       "sha": "0c2430bb1689c255a4348bf1103e012fba1840ede44afb54bb7924b40bbfaf0e",
@@ -1490,10 +1490,10 @@
       "at": "2026-12-24T14:34:30.180Z"
     },
     "src/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao.html": {
-      "sha": "e0328a63fbe63dded0ef5baf4da0fb4862f5162243961afb2c64c5a3bd37c6a5",
+      "sha": "11fc4501f0063083264eff47bb94b686917b402866cc17c1deb7109627b3c306",
       "target": "src/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.343Z"
+      "at": "2026-12-24T16:34:33.255Z"
     },
     "public/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao.md": {
       "sha": "2d62d726dcc1ba65090c29718873750955f8af6c0c0384373921aa84e1be7565",
@@ -1502,10 +1502,10 @@
       "at": "2026-12-24T14:34:30.180Z"
     },
     "src/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do.html": {
-      "sha": "2b81f0c90c8075e73c1b4ddf1bfce88b7486f0efb4f5b5fdb794127b2ce68624",
+      "sha": "c558ded3b1e759296ae751080637e78cb412ec5d4827a09ef6fe22f91e3b0f65",
       "target": "src/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do.html",
       "engine": "argos",
-      "at": "2026-12-24T14:34:30.180Z"
+      "at": "2026-12-24T16:34:33.257Z"
     },
     "public/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do.md": {
       "sha": "fbb934c9ea33d0293a0c6ede16a81f0c6dad9202d47cda048a24fcaea9c2b116",
@@ -1514,10 +1514,10 @@
       "at": "2026-12-24T14:34:30.181Z"
     },
     "src/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna.html": {
-      "sha": "2908d8a26c8fdc4db831a29a727b02ae4b8efa4baf66fd51031dba4c2fb0ef33",
+      "sha": "0f637885233310f973b5cb0f29f41d73ef3ab155baf0a7c5aa4666bf7dab5b63",
       "target": "src/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.341Z"
+      "at": "2026-12-24T16:34:33.242Z"
     },
     "public/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna.md": {
       "sha": "2bfbd701f4b1b900dce40f9212df71e6620124f96e7fe9f2dd01d77bdd472235",
@@ -1526,10 +1526,10 @@
       "at": "2026-12-24T14:52:37.341Z"
     },
     "src/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua.html": {
-      "sha": "46bd6b9abbc190dcc2ee4883dc3fe3631fcc2a6e6e423a52470826c2426980f4",
+      "sha": "7ad2eef5bb41ebae2253c456318d7253b315640e92ffb425416cbcd4f2155ef6",
       "target": "src/en/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.341Z"
+      "at": "2026-12-24T16:34:33.244Z"
     },
     "public/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua.md": {
       "sha": "fb7d537bc60aea4520fe79d070bf9077d4c578886eb8aeb170da47d1102311e1",
@@ -1538,10 +1538,10 @@
       "at": "2026-12-24T14:52:37.341Z"
     },
     "src/videos/o-algoritmo-da-consistencia.html": {
-      "sha": "9f324b99d38abacbd23087ebed71ea0aa04a7b03396ba7b38302b9a304b3912a",
+      "sha": "57f8c991ba09772432d50d03a46a6877b57452e4293f52f35416a5f6c5659af5",
       "target": "src/en/videos/o-algoritmo-da-consistencia.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.341Z"
+      "at": "2026-12-24T16:34:33.252Z"
     },
     "public/videos/o-algoritmo-da-consistencia.md": {
       "sha": "4f0a6608d97a87ba73697f8aff0391a7bc88d393ea8184c3d1ca94554633435e",
@@ -1550,10 +1550,10 @@
       "at": "2026-12-24T14:52:37.341Z"
     },
     "src/videos/o-blueprint-para-ia-confiavel.html": {
-      "sha": "f401ff4bcac21838236e19f4fe6a2d08c7642bd5bb01bdcd4c3eea4cc4f21523",
+      "sha": "6b6372b90d57acdbe04e463fef980031794729ea231d70b1d7fa21fbfe13f0bf",
       "target": "src/en/videos/o-blueprint-para-ia-confiavel.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.342Z"
+      "at": "2026-12-24T16:34:33.252Z"
     },
     "public/videos/o-blueprint-para-ia-confiavel.md": {
       "sha": "4763dc92cf80cbdbb663c7a668df3f9794cbe62a6b834c7cda935bf444dc82f5",
@@ -1562,10 +1562,10 @@
       "at": "2026-12-24T14:52:37.342Z"
     },
     "src/videos/o-seu-site-esta-pronto-para-ia.html": {
-      "sha": "067dd111626c3caf84e322bb717b4b33cec3c960ffb62f8da3f5ac4bee0992e5",
+      "sha": "9b5f4d55f5918992b7e521be0b65eb0448dc52786fe94f3ec954930cd4b0cacc",
       "target": "src/en/videos/o-seu-site-esta-pronto-para-ia.html",
       "engine": "argos",
-      "at": "2026-12-24T14:52:37.342Z"
+      "at": "2026-12-24T16:34:33.255Z"
     },
     "public/videos/o-seu-site-esta-pronto-para-ia.md": {
       "sha": "0d90f0bc79ad2ee648434abe0e3c0c54f98f598b0111339afc45f05354d403b5",

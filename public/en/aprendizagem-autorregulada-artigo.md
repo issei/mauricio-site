@@ -649,7 +649,7 @@ The references below consolidate the sources cited. The comment summarizes its f
 
 If this theme interests you
 
-- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) Also in Learning and Mind.
+- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) Also in Learning and Mind.
 - [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) Also in Learning and Mind.
 
 

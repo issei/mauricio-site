@@ -149,8 +149,8 @@ Because the sense of understanding is a bad indicator: comprehension judgments c
 
 If this theme interests you
 
-- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) Also in Learning and Mind.
 - [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) Also in Learning and Mind.
+- [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) Also in Learning and Mind.
 
 
 ## Frequently Asked Questions
