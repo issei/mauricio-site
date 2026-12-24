@@ -357,4 +357,5 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
 - **Nota 45 — Busca por seções e "Ver todos" (24/12/2026).** Evolução v2.0, lote 6 (BUS-01 a BUS-08). `public/js/busca.js`: páginas antes de vídeos, total por grupo e um botão que completa a lista.
   - **Teclado e leitor de tela:** o botão diz o total e o grupo ("Ver todos os 56 em Vídeos"). Ao acionar, o foco vai ao primeiro resultado novo e o `role="status"` anuncia o total do grupo. Alvo de 44 px.
   - **Testes (Chromium):** `busca`, `catalogo` e `site-header`: 62 passam e 1 é pulado, com axe na lista expandida, sem violação séria.
+  - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
