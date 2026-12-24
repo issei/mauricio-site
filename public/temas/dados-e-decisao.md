@@ -22,6 +22,7 @@ Dados, métricas, aprendizado de máquina e modelos para transformar informaçã
 - [A busca por uma régua melhor: por que nossas métricas falham?](https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — 23 de janeiro de 2026
 - [Desmistificando Story Points: como estimar melhor em times ágeis](https://mauricio.issei.com.br/videos/desmistificando-story-points-como-estimar-melhor-em-times) — 23 de janeiro de 2026
 - [Dominando a Avaliação de IA: como analisar, validar e evoluir soluções inteligentes](https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir) — 23 de janeiro de 2026
+- [O Blueprint para IA Confiável](https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel) — 17 de janeiro de 2026
 - [O que é Otimização? Do Algoritmo Simplex ao Mundo Real](https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real) — 7 de janeiro de 2026
 - [Desvendando Machine Learning: conceitos, aplicações e impactos reais](https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e) — 4 de janeiro de 2026
 - [IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)](https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre) — 5 de dezembro de 2025

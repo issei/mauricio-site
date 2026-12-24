@@ -1,7 +1,77 @@
 # O Algoritmo da Consistência
 
+O vídeo troca a explicação da força de vontade por um sistema: o cérebro como máquina de previsões que aprende com o erro, a quase criticidade entre rigidez e caos, as emoções como painel de dados, a corregulação pelo ambiente social e um ritmo de quatro passos para a consistência.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 19 de dezembro de 2025 (7 min 31 s).
 Assistir: https://www.youtube.com/watch?v=enMth-aVpmA
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## O mito da força de vontade
+
+Algumas pessoas continuam, dia após dia, enquanto muitas desistem no meio do caminho. O vídeo pergunta qual é o segredo delas [00:00]. Elas aparecem e fazem o que precisa ser feito, com motivação ou sem, e parece que nasceram assim [00:22].
+
+A resposta mais comum é força de vontade e disciplina, como se fosse um superpoder [00:43]. Segundo o vídeo, a ciência aponta outra coisa: a consistência depende de um sistema, da forma como o cérebro e o ambiente funcionam juntos [00:43].
+
+O plano tem cinco partes: derrubar o mito da força de vontade, entender o cérebro, ver as emoções como aliadas, analisar o ambiente e montar um novo algoritmo para a consistência [01:04].
+
+A batalha interna para dar o primeiro passo esgota qualquer pessoa [01:24]. Se a consistência depende de vencer uma guerra contra si mesmo todo dia, a derrota é quase certa. O problema não é falta de força, é estratégia errada [01:44].
+
+## O cérebro que prevê
+
+A estratégia certa começa por entender a máquina. O cérebro não espera instruções: tenta prever a próxima curva para economizar energia. Ele é, em essência, uma máquina de previsões [01:44].
+
+O conceito central é o erro de predição. O cérebro aposta que algo vai acontecer de um jeito, e acontece de outro [02:06]. Essa diferença não é fracasso: é o principal sinal de aprendizado, o momento em que o cérebro ajusta o mapa para a próxima vez [02:28].
+
+O processo é físico. Como na inteligência artificial, o cérebro aprende fortalecendo as conexões entre neurônios. Cada repetição pavimenta um caminho neural, que fica mais fácil e mais rápido na vez seguinte [02:50].
+
+## Entre o gelo e o vapor
+
+Para aprender bem, o cérebro precisa de um estado que o vídeo chama de quase criticidade [02:50]. A imagem é a corda de um violão: frouxa demais, não soa; apertada demais, arrebenta. A quase criticidade é o ponto de tensão em que o cérebro fica estável para manter o foco e flexível para aprender [03:10].
+
+O vídeo usa também a metáfora do rio. A quase criticidade é o canal principal, onde o barco flui sem esforço [03:31]. Fora dele estão os extremos [03:54]:
+
+- O gelo: rigidez, rotina cega e incapacidade de aprender coisas novas [03:54].
+- O vapor: caos, distração e incapacidade de manter o foco [03:54].
+
+## As emoções como painel
+
+Para saber onde o barco está, o vídeo aponta os sinais internos: emoções e sensações do corpo [04:15]. Cansaço, frustração e ansiedade costumam ser tratados como inimigos. A proposta é tratá-los como dados do painel de controle [04:36].
+
+A leitura muda [04:36]:
+
+- O cansaço não diz "você é preguiçoso"; diz que o sistema precisa de recuperação [04:36].
+- A frustração não diz "você é incompetente"; diz que a realidade foi diferente do esperado, uma chance de aprender [04:58].
+- Os erros são o GPS recalculando a rota [04:58].
+
+## A infraestrutura de fora
+
+O cérebro não opera isolado. A consistência depende de uma infraestrutura externa de apoio [04:58]. Uma peça importante é a corregulação: as pessoas regulam o estado umas das outras. Um treinador calmo ou um grupo focado funciona como uma correnteza que mantém o barco no centro do rio [05:18].
+
+Isso acontece por gestos simples: espelhar quem se admira, entender a intenção dos outros, estar num ambiente com foco claro e poucas distrações [05:39]. Um bom ambiente, social e físico, funciona como filtro: deixa passar o que importa e bloqueia o ruído [05:39].
+
+## O ritmo da consistência
+
+O vídeo junta tudo numa estratégia prática [06:02]:
+
+1. Construa a infraestrutura: molde o espaço físico e social para empurrar na direção certa [06:22].
+2. Escute o corpo: use os sinais internos como guia [06:22].
+3. Ajuste a rota: sincronize intenção, ação e resultado, aprendendo com o retorno [06:22].
+4. Repita: a repetição inteligente cria os caminhos neurais da maestria [06:42].
+
+Para o vídeo, consistência não é empurrar uma pedra morro acima, é construir uma alavanca. Não é traço de personalidade, é o resultado de um sistema que alinha cérebro, corpo e ambiente [06:42]. A reflexão final propõe tratar os objetivos como um ritmo a descobrir, não como uma guerra contra si mesmo [07:03].
+
+## Perguntas frequentes
+
+### Por que a força de vontade não sustenta a consistência?
+
+Porque depender dela é travar uma batalha interna todo dia, e essa batalha esgota. Segundo o vídeo, o problema não é falta de força, é a estratégia [01:44].
+
+### O que é o erro de predição?
+
+É a diferença entre o que o cérebro previu e o que aconteceu. O vídeo trata essa diferença como o principal sinal de aprendizado, não como fracasso [02:28].
+
+Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
 
 Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

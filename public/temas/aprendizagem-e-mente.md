@@ -25,6 +25,7 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [Taxonomia de Bloom  Como Dominar Qualquer Assunto](https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto) — 3 de setembro de 2026
 - [A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming](https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre) — 1 de setembro de 2026
 - [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — 29 de agosto de 2026
+- [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — 17 de julho de 2026
 - [A Postura Estratégica: Domine sua Rotina e seus Relacionamentos](https://mauricio.issei.com.br/videos/a-postura-estrategica-domine-sua-rotina-e-seus) — 29 de junho de 2026
 - [A Arquitetura da Mente](https://mauricio.issei.com.br/videos/a-arquitetura-da-mente) — 27 de maio de 2026
 - [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — 18 de maio de 2026
