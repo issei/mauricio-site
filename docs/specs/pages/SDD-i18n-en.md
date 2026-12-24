@@ -343,6 +343,8 @@ chamada de API de LLM participa da tradução.**
 * Em Markdown, cerca de código, bloco indentado, front matter e tabela são
   copiados literalmente; `#`, `-`, `>`, `**` e `` ` `` sobrevivem porque o
   marcador é recortado antes de o texto ir ao modelo.
+* Data numérica em `<time datetime>` sai por extenso no espelho (`07/05/2026` →
+  `7 May 2026`): em inglês dos EUA, a forma numérica troca o dia pelo mês.
 * Em JSON, só **valores** de prosa são traduzidos: chave, tipo e forma são
   preservados (`src/js/cv-renderer.js` lê `dado.Resumo`).
 * Trechos opacos viram marcador antes do NMT e são **conferidos na volta**. Se o
