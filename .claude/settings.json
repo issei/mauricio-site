@@ -7,13 +7,36 @@
       "Bash(npm test:*)",
       "Bash(npx playwright test:*)",
       "Bash(npx vite build:*)",
-      "Bash(node scripts/:*)"
+      "Bash(npm run i18n:check:*)",
+      "Bash(node scripts/a11y-static.mjs:*)",
+      "Bash(node scripts/a11y-sweep.mjs:*)",
+      "Bash(node scripts/audit-site.mjs:*)",
+      "Bash(node scripts/check-md-twins.mjs:*)",
+      "Bash(node scripts/gen-busca.mjs:*)",
+      "Bash(node scripts/gen-cabecalho.mjs:*)",
+      "Bash(node scripts/gen-catalogo.mjs:*)",
+      "Bash(node scripts/gen-continuacao.mjs:*)",
+      "Bash(node scripts/gen-editorial.mjs:*)",
+      "Bash(node scripts/gen-feed.mjs:*)",
+      "Bash(node scripts/gen-hero-counter.mjs:*)",
+      "Bash(node scripts/gen-hub-data.mjs:*)",
+      "Bash(node scripts/gen-imagens.mjs:*)",
+      "Bash(node scripts/gen-llms.mjs:*)",
+      "Bash(node scripts/gen-natureza.mjs:*)",
+      "Bash(node scripts/gen-portfolio.mjs:*)",
+      "Bash(node scripts/gen-videos.mjs:*)",
+      "Bash(node scripts/home/gen-home.mjs:*)",
+      "Bash(node scripts/optimize-critical-path.mjs:*)",
+      "Bash(node scripts/perf-budget.mjs:*)",
+      "Bash(node scripts/quality-gate.mjs:*)",
+      "Bash(node scripts/sync-i18n.mjs:*)",
+      "Bash(node scripts/gate/risco.mjs:*)"
     ]
   },
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Write|Edit",
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
         "hooks": [
           {
             "type": "command",
@@ -38,7 +61,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node scripts/stop-gate.mjs"
+            "command": "node scripts/stop-gate.mjs",
+            "timeout": 900
           }
         ]
       }

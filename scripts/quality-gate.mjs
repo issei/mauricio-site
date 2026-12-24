@@ -22,11 +22,13 @@
  *   node scripts/quality-gate.mjs --no-build # sem build e sem o que lê dist/
  *   node scripts/quality-gate.mjs --no-e2e   # tudo menos o Playwright (job estático do CI)
  *   node scripts/quality-gate.mjs --leve     # no escopo "tudo", só o chromium (hook de Stop)
+ *   node scripts/quality-gate.mjs --i18n-local # sem Argos na máquina, espelho velho vira PENDENTE (hook de Stop)
  *   node scripts/quality-gate.mjs --paginas devin,index  # impacto forçado nessas páginas
  *   node scripts/quality-gate.mjs --grep "EAI" --project chromium  # foco (implica escopo manual)
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { readdirSync } from 'node:fs';
+import { listarAlteracoes } from './gate/alteracoes.mjs';
 import { selecionar } from './gate/impacto.mjs';
 
 const args = process.argv.slice(2);
@@ -46,15 +48,9 @@ const paginasForcadas = getFlag('--paginas');
 
 /* ── Escopo ─────────────────────────────────────────────────────────────── */
 
-const git = (...a) => spawnSync('git', a, { encoding: 'utf8' });
 function alterados() {
-  const base = git('merge-base', 'HEAD', 'origin/main');
-  if (base.status !== 0) return null; // sem origin/main não dá para saber → tudo
-  const linhas = (r) => (r.stdout || '').split('\n').map((l) => l.trim()).filter(Boolean);
-  return [...new Set([
-    ...linhas(git('diff', '--name-only', base.stdout.trim())),     // commits da branch + working tree
-    ...linhas(git('ls-files', '--others', '--exclude-standard')), // arquivos novos
-  ])];
+  const m = listarAlteracoes(); // lança se o Git falhar: erro explícito, não "nada mudou"
+  return m.semBase ? null : m.arquivos; // sem origin/main não dá para saber → tudo
 }
 function specsExistentes(dir = 'tests', out = []) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -98,7 +94,7 @@ etapas.push({
 });
 
 // O gêmeo /en/ é artefato gerado: fonte PT mudou e espelho não → página EN mentindo.
-etapas.push({ label: 'espelhos /en/ em dia', cmd: 'node scripts/sync-i18n.mjs --check' });
+etapas.push({ label: 'espelhos /en/ em dia', cmd: tem('--i18n-local') ? 'node scripts/gate/i18n-local.mjs' : 'node scripts/sync-i18n.mjs --check' });
 
 // Coerência do GRAFO (links, órfãs, SSOT): roda sempre, inclusive no modo impacto,
 // porque é o que pega uma página quebrando outra.

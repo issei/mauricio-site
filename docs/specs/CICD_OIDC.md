@@ -45,25 +45,60 @@ As seguintes secrets devem estar configuradas no GitHub (Settings > Secrets and 
 
 ## Pipeline de Deploy (`deploy.yml`)
 
-O pipeline é acionado a cada **push na branch main**.
+O deploy roda a cada **push na `main`** ou à mão, em **Actions → CI/CD - Deploy to AWS → Run workflow**.
+Ele **não espera o Quality Gate** (decisão D3 da [especificação de evolução v2.0](evolucao-v2/ESPECIFICACAO.md)). Falha de conteúdo, acessibilidade ou interface se corrige no PR seguinte.
 
-1.  **Checkout**: Baixa o código.
-2.  **Setup Node.js**: Prepara o ambiente Node (v20).
-3.  **Install**: `npm install` (instala dependências, incluindo Vite e Tailwind).
-4.  **Build**: `npm run build`. O Vite gera os arquivos estáticos na pasta `dist/`.
-5.  **Auth AWS**: Assume a role via OIDC.
-6.  **Test Edge Function**: `node --test tests/cloudfront-viewer-request.test.js` — a function fica na frente de todo request; regressão de roteamento falha antes do sync.
-7.  **S3 Sync**:
-    *   Comando: `aws s3 sync dist/ s3://... --delete`
-    *   Sincroniza a pasta `dist` com o bucket.
-    *   `--delete`: Remove arquivos no bucket que não existem mais no build (limpeza automática).
-8.  **Publish CloudFront Function** (`MarkdownCovert`, viewer-request):
-    *   `update-function` com `infra/cloudfront-functions/viewer-request.js` → `test-function` no estágio DEVELOPMENT (evento `infra/cloudfront-functions/test-event.json`; falha o job em erro de runtime) → `publish-function` para LIVE.
-    *   Existe porque o publish manual deixou a function em produção defasada do repo (`docs/specs/AGENT_READINESS_POR_PAGINA.md`, C2).
-    *   **Permissão exigida no role**: `cloudfront:DescribeFunction`, `cloudfront:UpdateFunction`, `cloudfront:TestFunction` e `cloudfront:PublishFunction`, com `Resource` restrito à function `MarkdownCovert` (policy inline no role de deploy). Sem ela o job falha depois do sync e antes da invalidação — "Re-run failed jobs" após corrigir.
-9.  **CloudFront Invalidation**:
-    *   Comando: `aws cloudfront create-invalidation ...`
-    *   Invalida o cache globalmente (`/*`) para garantir que os usuários vejam a versão nova imediatamente.
+O que impede a publicação:
+
+- build quebrado;
+- artefato sem as entradas essenciais, ou com um possível segredo;
+- teste da função de borda reprovado;
+- release mais velha que a que está no ar;
+- plano de exclusão que alcança `static/`.
+
+### Job `build` (sem credencial da AWS)
+
+`npm ci` e o build executam código de terceiros. Por isso este job não pode pedir o token OIDC.
+Ele gera `dist/release.json` (SHA da release) e guarda dois artefatos por 90 dias: `site-<sha>` e `manifesto-<sha>` (lista de arquivos).
+
+### Job `deploy` (ambiente `production`)
+
+1. Baixa e verifica o artefato (`scripts/deploy/artefato.mjs`) e testa a função de borda.
+2. Lê `/release.json` no site e baixa o manifesto da release anterior.
+3. Assume a role via OIDC.
+4. **Envia** `dist/` ao S3 sem apagar nada e corrige os `Content-Type` (`publicar.sh enviar`).
+5. **Publica a CloudFront Function** `MarkdownCovert`: `update-function`, `test-function` em DEVELOPMENT, `publish-function` para LIVE.
+   A role precisa de `cloudfront:DescribeFunction`, `UpdateFunction`, `TestFunction` e `PublishFunction`, só nessa função.
+6. **Apaga** o que saiu do site (`publicar.sh excluir`).
+7. Grava `release.json` por último, invalida o cache e espera.
+8. Roda o **smoke** (`scripts/deploy/smoke.mjs`), escreve o resumo com o tempo desde o merge e avisa WebSub e IndexNow.
+
+Um deploy roda por vez (`concurrency: deploy-producao`) e nunca é cancelado no meio. Se vários esperam, o GitHub mantém só o mais novo.
+
+### O que o deploy pode apagar
+
+| Objeto | Tratamento |
+| :-- | :-- |
+| Asset com hash em `assets/` | Apaga |
+| Arquivo que está no manifesto da release anterior | Apaga. O build recria a partir do Git |
+| Mais de 40 arquivos sem hash de uma vez | Mantém e avisa. Para apagar, rode à mão com `permitir_exclusoes` |
+| Arquivo que nenhum manifesto conhece (envio manual) | Mantém e lista no log |
+| `static/` | Nunca. Se o plano alcançar a pasta, o deploy para |
+
+### Voltar para uma release anterior
+
+1. Abra o resumo do último deploy bom e copie o SHA. O resumo de cada deploy traz também o SHA da release anterior.
+2. Em **Run workflow**, informe `sha` com os 40 caracteres. O commit precisa fazer parte da `main`.
+3. O deploy refaz o build daquele commit, republica páginas, metadados e função de borda, e apaga o que é da release nova.
+4. Corrija a causa em um PR. **O próximo merge na `main` publica a `main` de novo.**
+
+O retorno é uma decisão sua. Nenhum teste vermelho dispara retorno automático.
+O retorno não recupera `static/`, que não está no Git, nem desfaz a exposição de um segredo: troque a credencial.
+
+### Sinal de publicação incompleta
+
+Se o job falhou depois de "Enviar ao S3", o bucket pode ter arquivos das duas versões. `/release.json` ainda mostra o SHA antigo.
+Leia a causa e use **Re-run failed jobs**, ou volte para a release anterior.
 
 ## Manutenção
 
@@ -77,6 +112,8 @@ O pipeline é acionado a cada **push na branch main**.
 ## Intervenção Manual e Manutenção (CloudShell)
 
 Sempre que uma alteração na infraestrutura for necessária fora do fluxo automático do GitHub Actions (ou para ajustes finos iniciais) que não seja para publicação de recurso estático e limpeza do cache do cloudfront (que o github actions já faz):
+
+O inventário de recuperação (versionamento, retenção e permissões da role) sai de `infra/scripts/inventario-recuperacao.sh`, que só lê.
 
 1. **Scripts Prontos**: O Agent deve fornecer um script shell (`.sh`) completo.
 2. **Compatibilidade**: O script deve ser compatível com o **AWS CloudShell** (web terminal).

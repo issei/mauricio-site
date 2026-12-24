@@ -32,12 +32,24 @@ jobs:
     runs-on: ubuntu-24.04 # Playwright 1.58 não instala navegadores no ubuntu-latest (26.04)
     timeout-minutes: 15
     steps:
+      # Histórico completo (sem os blobs antigos): a atualidade do REPORT.md é medida por
+      # commits, e num clone raso o resultado muda (scripts/gate/a11y-atualidade.mjs).
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: 'npm'
+
+      # Informativo: diz o que o PR tem de operacional (R2) ou sensível (R3). Não reprova.
+      - name: Classificar o risco do PR
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: git diff --name-only --no-renames "$BASE...HEAD" | node scripts/gate/risco.mjs | tee -a "$GITHUB_STEP_SUMMARY"
 
       - run: npm ci
 

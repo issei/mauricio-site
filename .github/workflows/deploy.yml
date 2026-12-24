@@ -1,24 +1,60 @@
 name: CI/CD - Deploy to AWS (OIDC)
 
+# Publicação rápida e recuperável (docs/specs/evolucao-v2/ESPECIFICACAO.md §5;
+# operação e retorno: docs/specs/CICD_OIDC.md).
+#
+# NÃO depende do quality-gate.yml, que roda em paralelo: regressão de conteúdo, a11y ou
+# UI se corrige depois (decisão D3). O que impede a publicação é build quebrado, artefato
+# incompleto, segredo exposto, release obsoleta ou exclusão sem recuperação.
 on:
   push:
     branches:
-      - main # O deploy só acontece quando você faz push ou merge na main
+      - main
+  workflow_dispatch: # retorno a uma release anterior, ou nova publicação da main
+    inputs:
+      sha:
+        description: 'SHA completo de um commit da main (vazio = commit atual da main)'
+        required: false
+      permitir_exclusoes:
+        description: 'Apagar páginas além do limite de segurança (confira a lista de um deploy anterior)'
+        type: boolean
+        default: false
 
-# Permissões necessárias para que o GitHub consiga solicitar o token JWT da AWS
+# Um deploy por vez. Nunca cancela o que está publicando: um sync cortado deixaria
+# metade do site em cada versão.
+concurrency:
+  group: deploy-producao
+  cancel-in-progress: false
+
 permissions:
-  id-token: write
   contents: read
 
-jobs:
-  deploy:
-    name: Build and Deploy
-    runs-on: ubuntu-latest
-    environment: production # Vincula este job ao ambiente de produção do GitHub
+env:
+  SITE: https://mauricio.issei.com.br
+  ALVO: ${{ inputs.sha || github.sha }}
 
+jobs:
+  # Sem credencial da AWS: `npm ci` e o build executam código de terceiros.
+  build:
+    name: Build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout Repository
+      - name: Conferir se o commit é da main
+        if: inputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$ALVO" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::Informe o SHA completo (40 caracteres)."; exit 1; }
+          S=$(gh api "repos/$GITHUB_REPOSITORY/compare/main...$ALVO" --jq .status)
+          [ "$S" = behind ] || [ "$S" = identical ] || { echo "::error::$ALVO não faz parte da main ($S)."; exit 1; }
+
+      - name: Checkout da release
         uses: actions/checkout@v4
+        with:
+          ref: ${{ env.ALVO }}
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -27,12 +63,111 @@ jobs:
           cache: 'npm'
 
       - name: Install Dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build Project
         run: npm run build
-        # Como configuramos outDir: '../dist' no vite.config.js, 
-        # a pasta dist estará na raiz do repositório.
+
+      # Uma release antiga pode não ter estes scripts: as ferramentas vêm sempre da main.
+      - name: Checkout das ferramentas de deploy
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: .deploy-tools
+          sparse-checkout: scripts/deploy
+          persist-credentials: false
+
+      - name: Identificar a release
+        run: node .deploy-tools/scripts/deploy/artefato.mjs gerar --dist dist --sha "$ALVO" --manifesto manifesto.txt
+
+      - name: Guardar o artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ env.ALVO }}
+          path: dist
+          include-hidden-files: true # .well-known/
+          overwrite: true
+          retention-days: 90
+
+      # O deploy seguinte usa a lista para saber o que pode apagar.
+      - name: Guardar o manifesto
+        uses: actions/upload-artifact@v4
+        with:
+          name: manifesto-${{ env.ALVO }}
+          path: manifesto.txt
+          overwrite: true
+          retention-days: 90
+
+  deploy:
+    name: Publicar
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production # também faz parte da confiança OIDC da role
+    permissions:
+      id-token: write # token OIDC trocado por credencial temporária da AWS
+      contents: read
+      actions: read # manifesto da release anterior
+    steps:
+      - name: Checkout da release
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.ALVO }}
+          persist-credentials: false
+
+      - name: Checkout das ferramentas de deploy
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: .deploy-tools
+          sparse-checkout: scripts/deploy
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Baixar o artefato
+        uses: actions/download-artifact@v4
+        with:
+          name: site-${{ env.ALVO }}
+          path: dist
+
+      - name: Verificar o artefato
+        run: node .deploy-tools/scripts/deploy/artefato.mjs verificar --dist dist --sha "$ALVO"
+
+      - name: Test Edge Function
+        # A function de viewer-request fica na frente de TODO request do site:
+        # uma regressão de roteamento derruba páginas inteiras. Falha antes do sync.
+        run: node --test tests/cloudfront-viewer-request.test.js
+
+      - name: Conferir a release no ar
+        id: anterior
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NO_AR=$(curl -fsS --retry 3 --max-time 15 "$SITE/release.json" | jq -r .sha 2>/dev/null || true)
+          [[ "$NO_AR" =~ ^[0-9a-f]{40}$ ]] || NO_AR=''
+          if [ -z "$NO_AR" ]; then
+            echo "::warning::O site não informou a release no ar. Exclusões limitadas a assets com hash."
+            exit 0
+          fi
+          echo "sha=$NO_AR" >> "$GITHUB_OUTPUT"
+          # Reexecução de um run antigo não pode sobrescrever uma release mais nova.
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$NO_AR" != "$ALVO" ]; then
+            S=$(gh api "repos/$GITHUB_REPOSITORY/compare/$ALVO...$NO_AR" --jq .status)
+            if [ "$S" = ahead ]; then
+              echo "::error::A release no ar (${NO_AR::7}) é mais nova que ${ALVO::7}. Para voltar de propósito, use Run workflow com o SHA."
+              exit 1
+            fi
+          fi
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=manifesto-$NO_AR&per_page=100" \
+            --jq '[.artifacts[] | select(.expired | not)] | max_by(.created_at) | .id // empty')
+          if [ -n "$ID" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ID/zip" > "$RUNNER_TEMP/manifesto.zip"
+            unzip -oq "$RUNNER_TEMP/manifesto.zip" -d "$RUNNER_TEMP/anterior"
+          fi
 
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
@@ -40,39 +175,10 @@ jobs:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ secrets.AWS_REGION }}
 
-      - name: Test Edge Function
-        # A function de viewer-request fica na frente de TODO request do site:
-        # uma regressão de roteamento derruba páginas inteiras. Falha antes do sync.
-        run: node --test tests/cloudfront-viewer-request.test.js
-
-      - name: Deploy to S3
-        # O sync garante que o S3 seja um espelho exato da pasta dist/.
-        # --exclude "static/*" preserva a pasta de assets grandes (áudios, PDFs,
-        # imagens > 3MB) mantida manualmente via AWS Console — ver docs/s3-migration/.
-        run: |
-          aws s3 sync dist/ s3://${{ secrets.S3_BUCKET_NAME }} --delete --exclude "static/*"
-
-      - name: Fix Content-Type dos manifestos .well-known sem extensão
-        # aws s3 sync deduz o Content-Type pela extensão do arquivo. Os manifestos
-        # OAuth/OIDC e de descoberta agêntica (RFC 8414/9727/9728) não têm extensão
-        # e caem no default binary/octet-stream — pendência conhecida
-        # (docs/AGENT_READINESS.md §8). Ferramentas mais estritas (validadores ARD/
-        # OAuth) rejeitam esse Content-Type mesmo com corpo JSON válido.
-        run: |
-          for f in api-catalog agent-catalog oauth-authorization-server oauth-protected-resource openid-configuration; do
-            aws s3 cp "dist/.well-known/$f" "s3://${{ secrets.S3_BUCKET_NAME }}/.well-known/$f" \
-              --content-type "application/json" --metadata-directive REPLACE
-          done
-
-      - name: Fix Content-Type das imagens AVIF e WebP
-        # O mimetypes do Python usado pelo aws cli nem sempre conhece .avif e cai
-        # em binary/octet-stream. As imagens da home (SDD-elementos-visuais §6)
-        # ficam em img/; o tipo explícito garante que o <picture> as aceite.
-        run: |
-          aws s3 cp dist/img "s3://${{ secrets.S3_BUCKET_NAME }}/img" --recursive \
-            --exclude "*" --include "*.avif" --content-type "image/avif" --metadata-directive REPLACE
-          aws s3 cp dist/img "s3://${{ secrets.S3_BUCKET_NAME }}/img" --recursive \
-            --exclude "*" --include "*.webp" --content-type "image/webp" --metadata-directive REPLACE
+      - name: Enviar ao S3 (sem apagar)
+        env:
+          BUCKET: ${{ secrets.S3_BUCKET_NAME }}
+        run: bash .deploy-tools/scripts/deploy/publicar.sh enviar
 
       - name: Publish CloudFront Function (viewer-request)
         # Antes, o publish era manual e a function em produção ficou defasada do
@@ -85,7 +191,7 @@ jobs:
         run: |
           ETAG=$(aws cloudfront describe-function --name "$FN" --query ETag --output text)
           ETAG=$(aws cloudfront update-function --name "$FN" --if-match "$ETAG" \
-            --function-config "Comment=viewer-request deploy ${GITHUB_SHA::7},Runtime=cloudfront-js-2.0" \
+            --function-config "Comment=viewer-request deploy ${ALVO::7},Runtime=cloudfront-js-2.0" \
             --function-code fileb://infra/cloudfront-functions/viewer-request.js \
             --query ETag --output text)
           R=$(aws cloudfront test-function --name "$FN" --if-match "$ETAG" --stage DEVELOPMENT \
@@ -105,17 +211,17 @@ jobs:
           [ "$STATUS" != "UNASSOCIATED" ] \
             || echo "::warning::$FN publicada, mas não associada a nenhuma distribution — o site não a executa."
 
-      - name: Fix Content-Type dos feeds RSS
-        # aws s3 sync deduz o Content-Type pela extensão; .xml pode cair em
-        # application/xml, mas leitores de feed exigem application/rss+xml.
-        # SDD-feed.md §7.2 (RF-FD-30).
-        run: |
-          for f in feed.xml en/feed.xml; do
-            aws s3 cp "dist/$f" "s3://${{ secrets.S3_BUCKET_NAME }}/$f" \
-              --content-type "application/rss+xml; charset=utf-8" --metadata-directive REPLACE
-          done
+      - name: Remover o que saiu do site
+        # Só o que a release anterior publicou, ou asset com hash. static/ e envios
+        # manuais ficam (scripts/deploy/exclusoes.mjs).
+        env:
+          BUCKET: ${{ secrets.S3_BUCKET_NAME }}
+          MANIFESTO_ANTERIOR: ${{ runner.temp }}/anterior/manifesto.txt
+          PERMITIR_EXCLUSOES: ${{ inputs.permitir_exclusoes || 'false' }}
+        run: bash .deploy-tools/scripts/deploy/publicar.sh excluir
 
       - name: Baixar feeds antes da invalidação (snapshot para avisos)
+        if: github.event_name == 'push'
         # Captura as versões em cache ANTES de invalidar, para comparar com as
         # novas e identificar itens realmente novos (RF-FD-30).
         run: |
@@ -123,6 +229,11 @@ jobs:
             -o scripts/videos/feed-antes.xml || true
           curl -sf https://mauricio.issei.com.br/en/feed.xml \
             -o scripts/videos/feed-antes-en.xml || true
+
+      - name: Marcar a release como publicada
+        env:
+          BUCKET: ${{ secrets.S3_BUCKET_NAME }}
+        run: bash .deploy-tools/scripts/deploy/publicar.sh confirmar
 
       - name: Invalidate CloudFront Cache
         # Limpa o cache para que as alterações reflitam imediatamente no domínio
@@ -142,7 +253,29 @@ jobs:
             --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
             --id ${{ steps.invalidation.outputs.invalidation_id }}
 
+      - name: Smoke
+        id: smoke
+        run: node .deploy-tools/scripts/deploy/smoke.mjs --url "$SITE" --sha "$ALVO"
+
+      - name: Resumo
+        if: always()
+        env:
+          MERGE_EM: ${{ github.event.head_commit.timestamp }}
+          ANTERIOR: ${{ steps.anterior.outputs.sha }}
+          SMOKE: ${{ steps.smoke.outcome }}
+          RESULTADO: ${{ job.status }}
+        run: |
+          {
+            echo "### Deploy: $RESULTADO"
+            echo "- Release: \`$ALVO\`"
+            echo "- Release anterior: \`${ANTERIOR:-desconhecida}\`"
+            echo "- Smoke: ${SMOKE:-não executado}"
+            [ -z "$MERGE_EM" ] || echo "- Do merge até aqui: $(( $(date +%s) - $(date -d "$MERGE_EM" +%s) )) s"
+            [ -z "$ANTERIOR" ] || echo "- Para voltar: Run workflow com \`sha=$ANTERIOR\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Avisar WebSub e IndexNow
+        if: github.event_name == 'push' # retorno a release antiga não anuncia nada
         # RF-FD-31/33: notifica hub e IndexNow com os itens novos dos dois feeds.
         # RF-FD-34: falhas viram ::warning:: e não reprovam o deploy.
         # RF-FD-35: a chave do IndexNow não aparece no log além do nome do arquivo.
