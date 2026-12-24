@@ -5,16 +5,18 @@
 
 ## In short
 
-Studying well is not reread: it is to alternate prediction, targeted search, recovery without query, self-explanation and spaced reviews. Each link has its own evidence; the complete cycle, as a package, has not yet been tested.
+To study well is not to read again: it is to alternate prediction, oriented search, recovery without query, self-explanation and spaced reviews. Each link has its own evidence; the complete cycle, as a package, has not yet been tested.
 
-- **Recovery** — trying to remember without consulting exceeds the rereading of late retention (strong evidence).
+- **Recovery** — trying to remember without consulting overcomes the rereading of late retention (strong evidence).
 - **Spacing** — distribute the recoveries over time favours retention (strong evidence), without universal timetable.
-- **Self-explanation** — explain relations and justifications gives average gain of understanding (g 
+- **Self-explanation** — explaining relationships and justifications gives average gain of understanding (g 
 - **Guidance** (d) 0.50–0.71).
 
 ## Full content of the page
 
 Stop relying only on rereading and illusion of understanding.
+
+Nature: Study
 
 ### The Self-regulated Learning Cycle: from summary to new question
 
@@ -37,7 +39,7 @@ The Problem
 #### Why do most study routines fail?
 
 - ####### The illusion of depth
-  Often, our perception of understanding is false: we think we know something until we need to explain.
+  Often our perception of understanding is false: we think we know something until we need to explain.
 - ♪ subjective judgments aren't enough ♪
   Science shows that our trust and judgments about what we understand predict our real performance very weakly (correlation *r* = 0.178 in meta-analysis).
 - Curiosity alone does not generate retention
@@ -54,7 +56,7 @@ There is no magic pill, but there is an iterative cycle of research and learning
 2. ##2. Targeted search (inquiry)
   Turn your curiosity into verifiable questions and do a search focused on reliable sources, evaluating the evidence.
 3. ##3. Recovery practice
-  Close the materials. The most robust step for late memory is to try to remember information without consulting sources.
+  Close the materials. The most robust step for late memory is trying to remember information without consulting sources.
 4. ##4. Self-explanation (generative learning)
   Explain the causal mechanisms and chains for yourself or for a fictional audience, in order to diagnose errors and missing links.
 5. Five. Spacing and new questions
@@ -70,7 +72,7 @@ This model is not achism: it is a synthesis of best cognitive practices, with th
 
 - Strong evidence
   ### Recovery
-  Trying to remember something without reading the material surpasses the simple rereading when long-term retention is measured.
+  Trying to remember something without reading the material surpasses the simple rereading when measuring long-term retention.
 - Strong evidence
   ### Spacing
   Distributing attempts to remember content over time benefits retention. However, there is no universal timetable.
@@ -83,7 +85,7 @@ This model is not achism: it is a synthesis of best cognitive practices, with th
 
 ##### What has not yet been tested
 
-Each link has its own evidence, but no study has tested the complete cycle as a package. The combination is a project inference, plausible and coherent, and the article treats this difference rigorously.
+Each link has its own evidence, but no study has tested the complete cycle as a package. The combination is a project inference, plausible and coherent, and the article treats this difference with rigor.
 
 Practical implementation
 
@@ -102,7 +104,7 @@ You don't need to be a cognitive scientist to apply this routine. The article pr
   Close the books and the tabs. Try writing the answers and examples from scratch.
 4. 35–60 min
   ### Explanation and feedback
-  Explain the “how” and “why”, check with the original sources, correct the errors with another color and schedule your 24-hour test.
+  Explain the “how” and “why”, check with the original sources, correct errors with another color and schedule your 24-hour test.
 
 #### Ready to turn your way of studying and research?
 
@@ -116,11 +118,11 @@ In short
 
 #### What this page summarizes
 
-Studying well is not reread: it is to alternate prediction, targeted search, recovery without query, self-explanation and spaced reviews. Each link has its own evidence; the complete cycle, as a package, has not yet been tested.
+To study well is not to read again: it is to alternate prediction, oriented search, recovery without query, self-explanation and spaced reviews. Each link has its own evidence; the complete cycle, as a package, has not yet been tested.
 
-- **Recovery** — trying to remember without consulting exceeds the rereading of late retention (strong evidence).
+- **Recovery** — trying to remember without consulting overcomes the rereading of late retention (strong evidence).
 - **Spacing** — distribute the recoveries over time favours retention (strong evidence), without universal timetable.
-- **Self-explanation** — explain relations and justifications gives average gain of understanding (g 
+- **Self-explanation** — explaining relationships and justifications gives average gain of understanding (g 
 - **Guidance** (d) 0.50–0.71).
 
 [full scientific review](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo) synthesis, with evidence matrix and 103 references.
@@ -143,7 +145,12 @@ Because the sense of understanding is a bad indicator: comprehension judgments c
 
 **What's the 45–60 minute protocol like?**
 
-0–5 min: writing from memory and defining the gap; 5–25 min: turning the gap into questions and searching for evidence; 25–35 min: closing the sources and recovering; 35–60 min: explaining how and why, checking, correcting and scheduling new tests within 24 hours and 7 days.
+0–5 min: writing from memory and defining the gap; 5–25 min: turning the gap into questions and seeking evidence; 25–35 min: closing the sources and recovering; 35–60 min: explaining how and why, checking, correcting and scheduling new tests in 24 hours and 7 days.
+
+If this theme interests you
+
+- [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) Also in Learning and Mind.
+- [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) Also in Learning and Mind.
 
 
 ## Frequently Asked Questions
@@ -162,12 +169,12 @@ Because the sense of understanding is a bad indicator: comprehension judgments c
 
 **What's the 45–60 minute protocol like?**
 
-0–5 min: writing from memory and defining the gap; 5–25 min: turning the gap into questions and searching for evidence; 25–35 min: closing the sources and recovering; 35–60 min: explaining how and why, checking, correcting and scheduling new tests within 24 hours and 7 days.
+0–5 min: writing from memory and defining the gap; 5–25 min: turning the gap into questions and seeking evidence; 25–35 min: closing the sources and recovering; 35–60 min: explaining how and why, checking, correcting and scheduling new tests in 24 hours and 7 days.
 
 ## Glossary
 
 - **Recovery Practice** — Try to retrieve information from memory before consulting it; distinct from restudy, search and explanation.
-- **Self-explanation** — Produce relationships, justifications, inferences and repairs for yourself while studying.
+- **Self-explanation** — Produce for yourself relationships, justifications, inferences and repairs while studying.
 - **Self-regulated learning** — Learning in which the person himself plans, monitors, and adjusts strategies, goals, and use of resources.
 
 *© 2026 Maurício Yokoyama Issei. Citable content with assignment (fair use educational).*

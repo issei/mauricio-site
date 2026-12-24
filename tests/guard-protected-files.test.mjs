@@ -19,13 +19,14 @@ const BLOQUEADOS = [
   'public/feed.xml', 'public/busca/pt.json', 'public/catalogo.md', 'public/videos.md', 'public/index.md',
   'src/videos/01-a-crise-cognitiva.html', 'src/temas/engenharia-agentica.html',
   'public/temas/dados-e-decisao.md', 'src/videos.html', 'src/busca.html',
-  'src/js/apresentacao/hub-data.js', 'dist/index.html', 'package-lock.json', '.env.local',
+  'public/devin.md', 'public/curriculo.md', 'src/js/apresentacao/hub-data.js', 'dist/index.html', 'package-lock.json', '.env.local',
 ];
 const PERMITIDOS = [
   // autorais
+  'public/cv-for-ai.md', 'public/auth.md', 'public/pagina-que-nao-existe.md', 'scripts/seo/pages.mjs',
   'src/rattle.html', 'public/cv.json', 'content/videos/abc.md', 'specs/ecosystem.nav.yaml', 'docs/x.md',
   // parciais (blocos entre marcadores): edição autoral permitida, o --check confere o bloco
-  'src/catalogo.html', 'src/index.html', 'src/curriculo.html',
+  'src/catalogo.html', 'src/index.html', 'src/curriculo.html', 'src/devin.html',
 ];
 
 for (const f of BLOQUEADOS) {

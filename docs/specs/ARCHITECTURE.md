@@ -35,6 +35,7 @@ O inventário completo, com a fonte de cada arquivo, está em [`ARTEFATOS-GERADO
 | Plugins do build | `vite.config.js` | Injetam em toda página: WebMCP, `hreflang`, link do feed, foco visível |
 | Lista de conteúdos | `specs/ecosystem.nav.yaml` | Pilares, natureza, temas e relações ([`ECOSYSTEM.md`](../../ECOSYSTEM.md)) |
 | Função de borda | `infra/cloudfront-functions/viewer-request.js` | URL sem `.html`, gêmeo `.md` para `Accept: text/markdown` e rotas de descoberta |
+| Geração | `scripts/gerar.mjs` | Lista única dos geradores e da ordem entre eles (`npm run gen`, [`ARTEFATOS-GERADOS.md`](../ARTEFATOS-GERADOS.md)) |
 | Gate | `scripts/quality-gate.mjs` | Confere build, gerados, espelhos, links, testes e acessibilidade ([`TESTING_GUIDE.md`](TESTING_GUIDE.md)) |
 | Deploy | `.github/workflows/deploy.yml`, `scripts/deploy/` | Publica, confere e volta atrás ([`CICD_OIDC.md`](CICD_OIDC.md)) |
 | Arquivos grandes | `static/` no bucket | Áudio e PDF mantidos à mão, fora do Git ([`MANUTENCAO.md`](../s3-migration/MANUTENCAO.md)) |

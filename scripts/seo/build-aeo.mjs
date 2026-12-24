@@ -1,10 +1,10 @@
 // Injetor AEO/GEO idempotente.
-//   node scripts/seo/build-aeo.mjs [slug ...] [--dry] [--md]
+//   node scripts/seo/build-aeo.mjs [slug ...] [--dry] [--check]
 // - Sem slugs: processa todas as páginas de pages.mjs.
 // - Remove blocos AEO antigos + tags de meta conflitantes no <head>, reinsere o bloco gerado.
 // - Insere o bloco visível (Em síntese + FAQ) no marcador <!-- AEO-BODY --> ou antes do último <footer>.
 // - --dry: imprime o <head> resultante do primeiro slug, sem gravar.
-// - --md:  (re)grava os companions public/<slug>.md.
+// - --check: não grava; sai ≠ 0 se alguma página ou gêmeo public/<slug>.md divergir de pages.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,14 +17,12 @@ const PUB = path.resolve(__dirname, '../../public');
 
 const args = process.argv.slice(2);
 const dry = args.includes('--dry');
-const doMd = args.includes('--md');
+const check = args.includes('--check');
+const divergentes = [];
 const slugs = args.filter((a) => !a.startsWith('--'));
 
-// Remove um bloco entre dois marcadores (inclusive), idempotente.
-function stripMarked(s, start, end) {
-  const re = new RegExp(`[\\t ]*${start}[\\s\\S]*?${end}\\n?`, 'g');
-  return s.replace(re, '');
-}
+const LUGAR = '<!-- AEO-LUGAR -->'; // só existe em memória
+const SEPARADOR = /^<!-- ={10,} -->\n/; // primeira linha do bloco, fora dos marcadores AEO
 
 // Remove tags de meta gerenciadas no <head> (fora dos marcadores, já removidos antes).
 function stripManagedHeadTags(head) {
@@ -59,11 +57,9 @@ function processPage(p) {
   let html = original.replace(/\r\n/g, '\n');
 
   // 1) limpa execuções anteriores
-  // O separador `<!-- ==== -->` é a primeira linha do bloco gerado, mas fica
-  // FORA dos marcadores AEO:START/END — sem removê-lo aqui, cada regeneração
-  // deixava mais uma linha dele acumulada no <head>.
-  html = html.replace(/(?:^[\t ]*<!-- ={10,} -->\n)+(?=[\t ]*<!-- AEO:START)/gm, '');
-  html = stripMarked(html, '<!-- AEO:START', '<!-- AEO:END -->');
+  // O bloco sai e deixa LUGAR: o seguinte entra na mesma posição. Sem isso ele ia para o fim
+  // do <head>, e regenerar tudo mexia em mais de 30 páginas sem mudar conteúdo nenhum.
+  html = html.replace(/<!-- AEO:START[\s\S]*?<!-- AEO:END -->/, LUGAR);
   // O bloco visível some, mas o MARCADOR fica no lugar dele.
   //
   // O marcador `<!-- AEO-BODY -->` é consumido na primeira injeção (vira o
@@ -84,10 +80,12 @@ function processPage(p) {
   let rest = html.slice(hi);
   head = stripManagedHeadTags(head);
 
-  // 3) injeta bloco de head antes de </head>
+  // 3) grava o bloco no lugar em que ele já estava; página nova recebe antes de </head>
   const headBlock = buildHead(p);
-  head = head.replace(/\s*$/, '\n');
-  html = `${head}  ${headBlock}\n${rest}`;
+  head = head.includes(LUGAR)
+    ? head.replace(LUGAR, () => headBlock.replace(SEPARADOR, '')) // o separador já está no arquivo
+    : `${head.replace(/\s*$/, '\n')}  ${headBlock}\n`;
+  html = head + rest;
 
   // 4) bloco visível
   const body = buildBody(p);
@@ -107,22 +105,30 @@ function processPage(p) {
     return;
   }
   // Grava só o que mudou: regenerar uma página não toca as outras.
-  const final = crlf ? html.replace(/\n/g, '\r\n') : html;
-  if (final !== original) fs.writeFileSync(file, final);
-  console.log(`${final === original ? '·' : '✓'} ${p.slug}.html`);
+  gravar(file, original, crlf ? html.replace(/\n/g, '\r\n') : html);
 
-  if (p.hasMd && (doMd || true)) {
+  if (p.hasMd) {
     const mdFile = path.join(PUB, `${p.slug}.md`);
     const antes = fs.existsSync(mdFile) ? fs.readFileSync(mdFile, 'utf8') : '';
-    const md = antes.includes('\r\n') ? buildMd(p).replace(/\r?\n/g, '\r\n') : buildMd(p);
-    if (md !== antes) {
-      fs.writeFileSync(mdFile, md);
-      console.log(`  ↳ public/${p.slug}.md`);
-    }
+    const md = buildMd(p);
+    gravar(mdFile, antes, antes.includes('\r\n') ? md.replace(/\r?\n/g, '\r\n') : md);
   }
+}
+
+function gravar(file, antes, depois) {
+  if (antes === depois) return;
+  const rel = path.relative(path.resolve(SRC, '..'), file);
+  divergentes.push(rel);
+  if (check) return console.error(`✗ [aeo] ${rel}`);
+  fs.writeFileSync(file, depois);
+  console.log(`✓ [aeo] ${rel}`);
 }
 
 const list = slugs.length ? PAGES.filter((p) => slugs.includes(p.slug)) : PAGES;
 if (!list.length) { console.error('Nenhuma página correspondente em pages.mjs:', slugs); process.exit(1); }
 for (const p of list) processPage(p);
-console.log(`\nConcluído: ${list.length} página(s).`);
+if (check && divergentes.length) {
+  console.error(`✗ [aeo] ${divergentes.length} arquivo(s) fora de sincronia com pages.mjs. Rode: node scripts/seo/build-aeo.mjs`);
+  process.exit(1);
+}
+if (!dry) console.log(`✓ [aeo] ${list.length} página(s), ${divergentes.length} arquivo(s) atualizado(s)`);

@@ -166,6 +166,17 @@ export function buildGraph(p) {
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
+/** Consent Mode v2 com tudo negado, mais a escolha já gravada (cookie-consent.js, CONSENT_VERSION 2.0). */
+const CONSENT_DEFAULT = `gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+window.__consentDefault = true;
+try {
+var cc = JSON.parse(localStorage.getItem('consent_v') || 'null');
+if (cc && cc.v === '2.0' && cc.categories) {
+var mk = cc.categories.marketing ? 'granted' : 'denied';
+gtag('consent', 'update', { ad_storage: mk, ad_user_data: mk, ad_personalization: cc.categories.personalization ? 'granted' : 'denied', analytics_storage: cc.categories.analytics ? 'granted' : 'denied' });
+}
+} catch (e) { }`;
+
 // ----------------------------------------------------------------------------
 // <head> block
 // ----------------------------------------------------------------------------
@@ -178,7 +189,16 @@ export function buildHead(p) {
   L.push(`<!-- AEO:START — bloco gerado por scripts/seo/build-aeo.mjs (NÃO editar à mão) -->`);
   // GA4
   L.push(`<script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}"></script>`);
-  L.push(`<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${SITE.ga4}');</script>`);
+  // `consentNoGtag`: a página não tem o script consent-default-inline próprio (teto de scripts
+  // inline no head, ver perf-budget). O padrão negado vai junto do gtag, antes do config.
+  const gtagInicio = 'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}';
+  const gtagConfig = `gtag('js',new Date());gtag('config','${SITE.ga4}');`;
+  if (p.consentNoGtag) {
+    L.push('<!-- consent-default-inline (junto do gtag para não passar do teto de scripts inline no head; ver perf-budget) -->');
+    L.push(`<script>${gtagInicio}\n${CONSENT_DEFAULT}\n${gtagConfig}</script>`);
+  } else {
+    L.push(`<script>${gtagInicio}${gtagConfig}</script>`);
+  }
   // Identidade / indexação
   L.push(`<meta name="author" content="${esc(SITE.name)}" />`);
   L.push(`<meta name="theme-color" content="${p.themeColor || '#0d1117'}" />`);

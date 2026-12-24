@@ -2,6 +2,8 @@
 // cartão HTML on-brand e tirando screenshot com o Chromium do Playwright (já
 // instalado). Sem dependências novas.
 //   node scripts/seo/gen-og.mjs [slug ...]
+// Na nuvem, onde o navegador do Playwright fixado não está instalado:
+//   PW_CHROMIUM=/opt/pw-browsers/chromium node scripts/seo/gen-og.mjs <slug>
 import { chromium } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -56,7 +58,7 @@ function card(p) {
 const args = process.argv.slice(2);
 const list = args.length ? PAGES.filter((p) => args.includes(p.slug)) : PAGES;
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 for (const p of list) {
   await page.setContent(card(p), { waitUntil: 'networkidle' });

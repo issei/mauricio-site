@@ -82,16 +82,8 @@ if (!skipBuild) etapas.push({ label: 'build', cmd: 'npx vite build' });
 // existe: toda URL do sitemap precisa do gêmeo. Lê dist/.
 if (!skipBuild) etapas.push({ label: 'gêmeos .md do sitemap', cmd: 'node scripts/check-md-twins.mjs', depoisDoBuild: true });
 
-// Artefatos gerados não podem divergir da fonte.
-etapas.push({
-  label: 'artefatos gerados em dia',
-  cmd: 'node scripts/gen-hub-data.mjs --check && node scripts/gen-hero-counter.mjs --check' +
-    ' && node scripts/gen-portfolio.mjs --check && node scripts/home/gen-home.mjs --check && node scripts/gen-imagens.mjs --check && node scripts/gen-editorial.mjs --check' +
-    ' && node scripts/gen-videos.mjs --check && node scripts/gen-busca.mjs --check && node scripts/gen-catalogo.mjs --check && node scripts/gen-cabecalho.mjs --check && node scripts/gen-natureza.mjs --check && node scripts/gen-continuacao.mjs --check' +
-    ' && node scripts/gen-llms.mjs --check' +
-    ' && node scripts/gen-feed.mjs --check' +
-    ' && node scripts/optimize-critical-path.mjs --check',
-});
+// Artefatos gerados não podem divergir da fonte. A lista de geradores mora em scripts/gerar.mjs.
+etapas.push({ label: 'artefatos gerados em dia', cmd: 'node scripts/gerar.mjs --check' });
 
 // O gêmeo /en/ é artefato gerado: fonte PT mudou e espelho não → página EN mentindo.
 etapas.push({ label: 'espelhos /en/ em dia', cmd: tem('--i18n-local') ? 'node scripts/gate/i18n-local.mjs' : 'node scripts/sync-i18n.mjs --check' });

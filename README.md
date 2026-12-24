@@ -224,6 +224,9 @@ No Windows, `local.bat` instala as dependências, roda o gerador do currículo e
 | `npm run dev` | Sobe o servidor de desenvolvimento na porta 5173. |
 | `npm run build` | Gera o build em `dist/`. Antes, roda `i18n:sync` em modo `--soft`. |
 | `npm run preview` | Serve o `dist/` localmente. |
+| `npm run gen` | Roda todos os geradores de conteúdo, na ordem certa, e confere o resultado. |
+| `npm run gen:check` | Só confere. Lista tudo o que está fora de sincronia. |
+| `npm run nova-pagina -- <slug>` | Cria a spec de uma página nova e, com a spec aceita, a página. |
 | `npm run gate` | Roda o quality gate. Veja [Testes e quality gate](#-testes-e-quality-gate). |
 | `npm test` | Roda o Playwright inteiro. |
 | `npm run test:unit` | Roda os testes `node:test` do EAI e da CloudFront Function. |
@@ -242,7 +245,7 @@ No Windows, `local.bat` instala as dependências, roda o gerador do currículo e
 
 ## ⚙️ Conteúdo gerado
 
-Alguns arquivos não são escritos à mão. Para mudar o conteúdo deles, edite a fonte e rode o gerador.
+Alguns arquivos não são escritos à mão. Para mudar o conteúdo deles, edite a fonte e rode `npm run gen`.
 
 | Gerador | Fonte | Saída |
 | :-- | :-- | :-- |
@@ -258,7 +261,7 @@ Alguns arquivos não são escritos à mão. Para mudar o conteúdo deles, edite 
 | `scripts/gen-cabecalho.mjs` | `entradas` de `specs/ecosystem.nav.yaml` | Cabeçalho comum entre os marcadores `SITE-HEADER` de cada página |
 
 Todos os geradores aceitam `--check`. Com essa opção, o gerador não escreve nada e sai com erro se a saída estiver desatualizada.
-O quality gate roda o `--check` de cada gerador. Lista completa: [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
+O quality gate roda `npm run gen:check`, que confere todos. Lista completa: [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
 
 ---
 
@@ -396,7 +399,7 @@ As etapas são:
 
 1. Build (`vite build`).
 2. Gêmeos `.md` de toda URL do sitemap.
-3. Artefatos gerados em dia (`--check` de cada gerador).
+3. Artefatos gerados em dia (`npm run gen:check`).
 4. Espelhos `/en/` em dia.
 5. Coerência global do site: links, páginas órfãs e fontes de verdade (`audit-site.mjs --strict`).
 6. Invariantes `node:test` (`tests/*.test.mjs`).

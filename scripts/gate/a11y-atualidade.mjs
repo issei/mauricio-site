@@ -2,8 +2,8 @@
 // Spec evolução v2.0, A02 / AUT-07 / CA-04. Usado por scripts/a11y-static.mjs; função pura
 // (recebe `git(...args) → stdout|null`) para ser testada sem repositório.
 
-/** Pastas de src/ 100% geradas: commit que só toca nelas não é mudança de interface. */
-const GERADOS = ['src/en', 'src/videos', 'src/temas'];
+/** O que é 100% gerado em src/ (docs/ARTEFATOS-GERADOS.md): commit que só toca nisso não é mudança de interface. */
+const GERADOS = ['src/en', 'src/videos', 'src/videos.html', 'src/temas'];
 
 const ultimo = (git, ...caminhos) => {
   const l = git('log', '-1', '--format=%H %cI', '--', ...caminhos);
@@ -13,7 +13,7 @@ const ultimo = (git, ...caminhos) => {
 
 /**
  * Refaz o critério de atualidade do REPORT.md.
- * - commits que só tocam pastas geradas (src/en, src/videos, src/temas) não contam como mudança de interface;
+ * - commits que só tocam arquivos gerados (GERADOS) não contam como mudança de interface;
  * - num clone raso, um commit de fronteira parece tocar todos os arquivos: se a resposta
  *   depende dele, o resultado é NÃO VERIFICADO (aviso), nunca aprovado nem reprovado.
  * @param {string} texto  saída do verify-a11y.py

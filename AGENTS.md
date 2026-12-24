@@ -26,7 +26,7 @@ O índice de toda a documentação é [`docs/README.md`](docs/README.md).
 ## 2. Limites
 
 1. **Trabalhe em branch e abra PR.** Não envie direto para a `main`: o merge na `main` publica o site. O merge é do Issei.
-2. **Não edite arquivo gerado.** Mude a fonte e rode o gerador. A lista está em [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
+2. **Não edite arquivo gerado.** Mude a fonte e rode `npm run gen`. A lista está em [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
 3. **Não traduza com LLM.** O `/en/` sai do Argos (seção 5).
 4. **Não pule, desligue nem afrouxe teste** para o gate ficar verde. A catraca de acessibilidade só desce.
 5. **Não invente** número, data, fonte ou resultado. O que você não verificou fica escrito como não verificado.
@@ -84,6 +84,7 @@ Nunca edite `src/en/` nem `public/en/`. Corrija o português.
 ## 6. Validar, publicar e voltar atrás
 
 ```bash
+npm run gen                       # regrava todos os arquivos gerados, na ordem certa
 npm run gate                      # só as páginas alteradas; escala sozinho se mudar arquivo compartilhado
 npm run gate -- --no-e2e          # tudo menos o Playwright
 npm run gate -- --full            # suíte inteira

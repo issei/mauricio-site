@@ -20,8 +20,8 @@ O gate é local, determinístico e para na primeira falha. No fim, ele lista o q
 | Etapa | Causa comum | O que fazer |
 | :-- | :-- | :-- |
 | build | import ou HTML inválido | corrija o arquivo citado |
-| gêmeos `.md` | página do sitemap sem `public/<slug>.md` | `node scripts/seo/build-aeo.mjs <slug> --md` |
-| artefatos gerados | fonte mudou, saída não | rode o gerador que a mensagem cita |
+| gêmeos `.md` | página do sitemap sem `public/<slug>.md` | `npm run gen` |
+| artefatos gerados | fonte mudou, saída não | `npm run gen`. Se voltar a falhar, leia a etapa que a mensagem cita |
 | espelhos `/en/` | português mudou | skill [`sync-i18n`](../sync-i18n/SKILL.md) |
 | coerência global | link quebrado, página órfã, título fora do tamanho | corrija a página ou o YAML |
 | invariantes | contrato quebrado | leia o comentário do topo do teste antes de mexer nele |
