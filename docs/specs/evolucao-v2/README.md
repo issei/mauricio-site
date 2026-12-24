@@ -10,8 +10,8 @@
 | 1. Segurança e guardrails | No ar desde 24/12/2026 (PR #260). Falta corrigir as permissões da role (abaixo) |
 | 2. Governança agêntica | Integrado em 24/12/2026 (PR #261) |
 | 3. Automação | No ar desde 24/12/2026 (PR #262) |
-| 4. Metadados e cartões | Implementado |
-| 5. Temas e trilhas | A fazer. A curadoria das trilhas é do Issei |
+| 4. Metadados e cartões | No ar desde 24/12/2026 (PR #267) |
+| 5. Temas e trilhas | Implementado. A curadoria (4 trilhas e 10 inícios) espera o aceite do Issei |
 | 6. Busca | A fazer |
 | 7. Navegação transversal | A fazer |
 
@@ -61,7 +61,28 @@ Limites da estimativa de leitura:
 - "Simulador" e "Narrativa pessoal" ficam sem estimativa.
 - Quatro páginas têm um tempo escrito pelo autor no texto, que difere do calculado: `curiosidade-e-investigacao` (14 e 20 min), `engenharia-confianca` (25 e 38 min), `aprendizagem-autorregulada-artigo` (40 e 29 min, porque as referências comentadas não contam) e `aprendizagem-autorregulada` (6 e 5 min). O texto do autor não mudou.
 
-As trilhas, que fecham o CA-11, ficam no lote 5.
+As trilhas, que fecham o CA-11, estão no lote 5.
+
+## Lote 5: contrato e critério de aceite
+
+- **Trilhas:** bloco `trilhas` em `specs/ecosystem.nav.yaml` (2.4.0). Validação INV-9 em `scripts/catalogo/dados.mjs`.
+- **Início do tema:** campo `inicio` em `content/temas.yml`. O gerador recusa um início que não existe ou que é de outro tema.
+- **Contagem única:** `acervoDoTema()` em `scripts/gen-videos.mjs` alimenta o catálogo e a página do tema. O vídeo que vive em uma página do tema conta uma vez, na página.
+- **Âncoras preservadas:** `#projetos`, `#trajetoria` e `#tema-<id>`.
+- **O que saiu da tela:** os cartões do catálogo. A mesma informação está na "Lista completa", fechada e presente no HTML.
+
+| Critério | Evidência |
+| :-- | :-- |
+| CA-09 | `tests/catalogo.gen.test.mjs`: a contagem do catálogo é igual à da página do tema e à lista dela, sem item repetido. `tests/catalogo.spec.js`: caminho do catálogo ao tema |
+| CA-10 | `tests/catalogo.spec.js`: altura a 390 × 844, sem rolagem lateral de 320 a 1280 px, teclado, e lista completa sem JavaScript |
+| CA-11, trilhas | `tests/catalogo.gen.test.mjs`: ordem do YAML e tempo igual à soma das páginas |
+
+| Altura depois do lote 5 | Celular (390 × 844) | Computador (1440 × 900) |
+| :-- | --: | --: |
+| Catálogo | 5,0 telas (eram 20,5) | 2,8 telas (eram 10,3) |
+| Tema "Engenharia agêntica" | 15,6 telas (eram 27,2) | 7,2 telas (eram 7,1) |
+
+O teste aceita até 5,5 telas, porque os títulos de "Recentes" mudam sozinhos.
 
 ## Medição de partida (24/12/2026, antes do lote 4)
 

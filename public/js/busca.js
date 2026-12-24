@@ -213,8 +213,8 @@ export function montaBusca(host, { lang = idiomaDaPagina(), consultaInicial = ''
 
 let dialogo;
 
-/** Abre a busca num <dialog> (RF-BU-02). `gatilho` recebe o foco de volta ao fechar. */
-export function abrir(gatilho) {
+/** Abre a busca num <dialog> (RF-BU-02), com `consulta` se houver. `gatilho` recebe o foco de volta ao fechar. */
+export function abrir(gatilho, consulta) {
   injetaEstilo();
   const lang = idiomaDaPagina();
   const t = TEXTOS[lang];
@@ -232,6 +232,7 @@ export function abrir(gatilho) {
     dialogo.addEventListener('click', (e) => { if (e.target.closest('.bs-res a')) dialogo.close(); });
   }
   dialogo._gatilho = gatilho;
+  if (consulta) { dialogo._campo.value = consulta; dialogo._campo.dispatchEvent(new Event('input')); }
   dialogo.showModal();
   dialogo._campo.focus();
   dialogo._campo.select();

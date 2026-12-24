@@ -51,8 +51,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" data-async-css media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" /></noscript>
     <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-        crossorigin="anonymous" referrerpolicy="no-referrer" data-async-css media="print" onload="this.media='all'" />
+    
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
 
     <!-- Structured Data: breadcrumb + coleção por tema -->
@@ -84,47 +83,6 @@
             scroll-behavior: smooth;
         }
 
-        .section-title {
-            position: relative;
-            display: inline-block;
-            padding-bottom: 8px;
-        }
-
-        .section-title::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, var(--eco-accent), var(--eco-accent-2));
-            border-radius: 2px;
-            box-shadow: 0 0 10px rgba(0, 123, 255, 0.5), 0 0 20px rgba(138, 43, 226, 0.5);
-        }
-
-        .card-glass {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            transition: all 0.3s ease;
-        }
-
-        .card-glass:hover {
-            border-color: rgba(0, 123, 255, 0.4);
-            background: rgba(255, 255, 255, 0.05);
-            transform: translateY(-4px);
-            box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
-        }
-
-        /* Foco visível para navegação por teclado (WCAG 2.4.7) */
-        .card-glass:focus-visible,
-        .journey-step:focus-visible {
-            outline: 2px solid var(--eco-accent-soft);
-            outline-offset: 3px;
-            border-color: rgba(0, 123, 255, 0.5);
-        }
-
         .gradient-text {
             background: linear-gradient(135deg, var(--eco-accent) 0%, var(--eco-accent-2) 100%);
             -webkit-background-clip: text;
@@ -132,159 +90,37 @@
             background-clip: text;
         }
 
-        .category-tag {
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            padding: 2px 8px;
-            border-radius: 4px;
-            background: rgba(0, 123, 255, 0.12);
-            color: var(--eco-accent-soft);
-            border: 1px solid rgba(0, 123, 255, 0.25);
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        /* ===== Journey rail (L0/L1 — Progressive Disclosure) ===== */
-        .journey {
-            list-style: none;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 0.75rem;
-            position: relative;
-        }
+        /* ===== Catálogo compacto (prefixo ct-): evolução v2.0, NAV-01 ===== */
+        .ct-busca { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: 40rem; }
+        .ct-busca label { flex-basis: 100%; color: var(--eco-text); font-size: 0.95rem; }
+        .ct-busca input { flex: 1 1 10rem; min-width: 0; min-height: 44px; padding: 0 0.9rem; border: 1px solid #6e7681; border-radius: 8px; background: #161b22; color: #fff; font: inherit; }
+        .ct-busca button { min-height: 44px; padding: 0 1.2rem; border: 1px solid var(--eco-accent-soft); border-radius: 8px; background: transparent; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+        .ct-busca button:hover { background: rgba(0, 123, 255, 0.15); }
+        .ct-secao { margin-top: 1.9rem; }
+        .ct-h2 { margin: 0 0 0.6rem; padding-bottom: 0.35rem; border-bottom: 1px solid rgba(255, 255, 255, 0.14); color: #fff; font-size: 1.35rem; font-weight: 700; }
+        .ct-resumo { margin: 0 0 0.6rem; color: #9ca3af; font-size: 0.95rem; }
+        .ct-lista, .ct-temas { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem 2rem; }
+        .ct-item { line-height: 1.45; }
+        .ct-link { color: var(--eco-accent-soft); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+        .ct-link:hover { color: #fff; }
+        .ct-meta { display: block; margin: 0.15rem 0 0; color: #9ca3af; font-size: 0.85rem; }
+        .ct-desc { display: block; margin: 0.15rem 0 0; color: var(--eco-text); font-size: 0.92rem; line-height: 1.45; }
+        .ct-feed { margin-top: 1.5rem; }
+        .ct-tema h3 { margin: 0; font-size: 1.02rem; }
+        .ct-forte { color: #fff; font-weight: 600; }
+        .ct-trilhas { display: grid; gap: 0.6rem; align-items: start; }
+        .ct-trilha, .ct-completa { border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 10px; background: rgba(255, 255, 255, 0.03); }
+        .ct-trilha summary, .ct-completa summary { min-height: 44px; padding: 0.6rem 0.9rem; border-radius: 10px; cursor: pointer; }
+        .ct-completa summary { color: #fff; font-weight: 600; }
+        .ct-trilha summary:hover, .ct-completa summary:hover { background: rgba(255, 255, 255, 0.05); }
+        .ct-trilha summary .ct-meta { padding-left: 1.05rem; }
+        .ct-trilha ol { margin: 0; padding: 0.3rem 0.9rem 0.9rem 2.4rem; list-style: decimal; display: grid; gap: 0.6rem; }
+        .ct-completa section { padding: 0.4rem 0.9rem 1rem; }
+        .ct-completa h3 { margin: 0.6rem 0; color: #fff; font-size: 1.05rem; font-weight: 700; }
+        .ct-busca :focus-visible, .ct-link:focus-visible, .ct-secao summary:focus-visible { outline: 2px solid var(--eco-accent-soft); outline-offset: 3px; border-radius: 4px; }
 
         @media (min-width: 768px) {
-            .journey {
-                grid-template-columns: repeat(5, 1fr);
-            }
-
-            /* linha-guia da jornada (sequência CA-01) */
-            .journey::before {
-                content: '';
-                position: absolute;
-                top: 34px;
-                left: 8%;
-                right: 8%;
-                height: 2px;
-                background: linear-gradient(90deg, var(--eco-accent), var(--eco-accent-2));
-                opacity: 0.35;
-                z-index: 0;
-            }
-        }
-
-        .journey-step {
-            position: relative;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            gap: 6px;
-            padding: 14px 10px;
-            border-radius: 14px;
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            color: var(--eco-text);
-            text-decoration: none;
-            transition: all 0.25s ease;
-        }
-
-        .journey-step:hover {
-            border-color: rgba(0, 123, 255, 0.4);
-            background: rgba(255, 255, 255, 0.05);
-        }
-
-        .journey-badge {
-            width: 40px;
-            height: 40px;
-            display: grid;
-            place-items: center;
-            border-radius: 50%;
-            font-weight: 800;
-            font-size: 0.95rem;
-            color: #fff;
-            background: linear-gradient(135deg, var(--eco-accent), var(--eco-accent-2));
-            box-shadow: 0 0 14px rgba(0, 123, 255, 0.35);
-        }
-
-        .journey-eyebrow {
-            font-size: 0.62rem;
-            font-weight: 700;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            color: var(--eco-accent-soft);
-        }
-
-        .journey-label {
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: #fff;
-            line-height: 1.2;
-        }
-
-        /* ===== Cabeçalho de pilar ===== */
-        .pillar-head {
-            display: flex;
-            align-items: baseline;
-            gap: 18px;
-            flex-wrap: wrap;
-        }
-
-        .pillar-num {
-            font-size: 2.6rem;
-            font-weight: 800;
-            line-height: 1;
-            letter-spacing: -0.02em;
-        }
-
-        .pillar-eyebrow {
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--eco-accent-soft);
-        }
-
-        .pillar-summary {
-            color: #9ca3af;
-            max-width: 46rem;
-        }
-
-        /* Conector de herança entre pilares (arestas RESEARCH §2.3) */
-        .eco-connector {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 6px;
-            color: #8b95a5;
-            font-size: 0.78rem;
-            letter-spacing: 0.04em;
-            padding: 6px 0;
-        }
-
-        .eco-connector .line {
-            width: 1px;
-            height: 28px;
-            background: linear-gradient(180deg, rgba(0, 123, 255, 0.5), rgba(138, 43, 226, 0.15));
-        }
-
-        /* Anotação de crosslink (não-link, informativa) */
-        .crosslink {
-            margin-top: 14px;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: #9aa6c2;
-            border-top: 1px dashed rgba(255, 255, 255, 0.08);
-            padding-top: 10px;
-        }
-
-        .crosslink i {
-            color: var(--eco-accent-soft);
+            .ct-lista, .ct-temas, .ct-trilhas { grid-template-columns: 1fr 1fr; }
         }
 
         /* Compensa a navbar fixa ao saltar para âncoras */
@@ -293,19 +129,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-
-            html {
-                scroll-behavior: auto;
-            }
-
-            .card-glass,
-            .journey-step {
-                transition: none;
-            }
-
-            .card-glass:hover {
-                transform: none;
-            }
+            html { scroll-behavior: auto; }
         }
     </style>
   <!-- ============================================================ -->
@@ -477,25 +301,23 @@
 </div></header>
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
 <!-- SITE-HEADER:END -->
-    <main id="conteudo" class="pt-16 pb-16 px-6">
-        <div class="container mx-auto max-w-6xl">
-            <!-- Hero / Intro -->
-            <div class="text-center mb-14">
-                <p class="text-sm font-semibold tracking-[0.2em] uppercase text-blue-400 mb-4">Por tema</p>
-                <h1 class="text-5xl md:text-6xl font-black mb-6 tracking-tight"><span
-                        class="gradient-text">Conteúdos</span></h1>
-                <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-                    Artigos, estudos, guias e casos, agrupados em 10 temas. Cada conteúdo aparece uma vez, no seu
-                    tema principal. O cartão diz a natureza: se é experiência real, estudo, proposta, experimento
-                    ou referência.
-                </p>
-            </div>
+    <main id="conteudo" class="pt-6 pb-6 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h1 class="text-4xl md:text-5xl font-black mb-3 tracking-tight"><span class="gradient-text">Conteúdos</span></h1>
+            <p class="text-gray-300 max-w-3xl leading-relaxed mb-5">Artigos, estudos, guias, casos e vídeos, agrupados em 10 temas.</p>
+
+            <!-- Sem JavaScript, o formulário leva a /busca. Com ele, abre a busca do cabeçalho com o texto digitado. -->
+            <form class="ct-busca" role="search" action="/busca" method="get">
+                <label for="ct-q">Buscar no acervo</label>
+                <input id="ct-q" name="q" type="search" autocomplete="off" enterkeyhint="search" required>
+                <button type="submit">Pesquisar</button>
+            </form>
 
             <!-- Comece por aqui (docs/specs/editorial/EDITORIAL-AUDIT.md §6): três portas por objetivo,
                  para quem chega sem saber por qual tema entrar. Sem heading: não desloca h1 → h2. -->
-            <nav aria-labelledby="comece-titulo" class="max-w-3xl mx-auto mb-14">
-                <p id="comece-titulo" class="text-sm font-semibold tracking-[0.2em] uppercase text-blue-400 mb-4">Comece por aqui</p>
-                <ul class="list-disc pl-5 space-y-2 text-gray-300 leading-relaxed">
+            <nav aria-labelledby="comece-titulo" class="ct-secao">
+                <p id="comece-titulo" class="ct-h2">Comece por aqui</p>
+                <ul class="list-disc pl-5 space-y-2 text-gray-300 text-sm leading-relaxed">
                     <li>Para <strong class="text-gray-200">entender o método</strong>: <a href="./apresentacao.html" class="text-blue-400 underline underline-offset-2">Arquitetura de IA auditável</a>, a visão geral em leitura executiva ou de engenharia.</li>
                     <li>Para <strong class="text-gray-200">aplicar no Salesforce</strong>: <a href="./salesforce-agentic-quickstart.html" class="text-blue-400 underline underline-offset-2">Quick Start: Salesforce + Devin + Flosum</a>, o passo a passo até o primeiro deploy governado.</li>
                     <li>Para <strong class="text-gray-200">avaliar o profissional</strong>: <a href="./curriculo.html" class="text-blue-400 underline underline-offset-2">a carreira de Maurício Yokoyama Issei</a>, com a experiência e os projetos.</li>
@@ -504,530 +326,175 @@
 
             <!-- CATALOGO:START -->
             <!-- Gerado por scripts/gen-catalogo.mjs a partir de specs/ecosystem.nav.yaml. Não edite à mão. -->
-            <section aria-labelledby="recentes-title" class="max-w-3xl mx-auto mb-14">
-                <h2 id="recentes-title" class="text-sm font-semibold tracking-[0.2em] uppercase text-blue-400 mb-4">Recentes</h2>
-                <ul class="space-y-3 text-gray-300 leading-relaxed list-none">
-                    <li><a href="/videos/04-a-ilusao-do-pensamento" class="text-blue-400 underline underline-offset-2">04 - A Ilusão do Pensamento</a><span class="block text-gray-400 text-sm">Vídeo com artigo · Publicado em <time datetime="2026-12-24">24/12/2026</time> · leitura estimada: 5 min</span></li>
-                    <li><a href="/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna" class="text-blue-400 underline underline-offset-2">A Origem do Transformer: A Revolução que Criou a IA Moderna</a><span class="block text-gray-400 text-sm">Vídeo com artigo · Publicado em <time datetime="2026-12-24">24/12/2026</time> · leitura estimada: 4 min</span></li>
-                    <li><a href="/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e" class="text-blue-400 underline underline-offset-2">APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional</a><span class="block text-gray-400 text-sm">Vídeo com artigo · Publicado em <time datetime="2026-12-24">24/12/2026</time> · leitura estimada: 4 min</span></li>
-                    <li><a href="/videos/aws-transit-gateway" class="text-blue-400 underline underline-offset-2">AWS Transit Gateway</a><span class="block text-gray-400 text-sm">Vídeo com artigo · Publicado em <time datetime="2026-12-24">24/12/2026</time> · leitura estimada: 3 min</span></li>
-                    <li><a href="/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua" class="text-blue-400 underline underline-offset-2">Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira</a><span class="block text-gray-400 text-sm">Vídeo com artigo · Publicado em <time datetime="2026-12-24">24/12/2026</time> · leitura estimada: 4 min</span></li>
+            <section id="recentes" class="ct-secao anchor-target" aria-labelledby="recentes-title">
+                <h2 id="recentes-title" class="ct-h2">Recentes</h2>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="/videos/04-a-ilusao-do-pensamento" class="ct-link">04 - A Ilusão do Pensamento</a><span class="ct-meta">Vídeo com artigo · <time datetime="2026-12-24">24/12/2026</time> · 5 min de leitura</span></li>
+                    <li class="ct-item"><a href="/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna" class="ct-link">A Origem do Transformer: A Revolução que Criou a IA Moderna</a><span class="ct-meta">Vídeo com artigo · <time datetime="2026-12-24">24/12/2026</time> · 4 min de leitura</span></li>
+                    <li class="ct-item"><a href="/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e" class="ct-link">APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional</a><span class="ct-meta">Vídeo com artigo · <time datetime="2026-12-24">24/12/2026</time> · 4 min de leitura</span></li>
+                    <li class="ct-item"><a href="/videos/aws-transit-gateway" class="ct-link">AWS Transit Gateway</a><span class="ct-meta">Vídeo com artigo · <time datetime="2026-12-24">24/12/2026</time> · 3 min de leitura</span></li>
+                    <li class="ct-item"><a href="/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua" class="ct-link">Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira</a><span class="ct-meta">Vídeo com artigo · <time datetime="2026-12-24">24/12/2026</time> · 4 min de leitura</span></li>
                 </ul>
             </section>
 
-            <nav aria-label="Temas" class="mb-20">
-                <ul class="flex flex-wrap justify-center gap-3">
-                    <li><a href="#tema-engenharia-agentica" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Engenharia agêntica <span class="ml-2 text-gray-400 text-sm">16</span></a></li>
-                    <li><a href="#tema-gestao-e-estrategia" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Gestão e estratégia <span class="ml-2 text-gray-400 text-sm">9</span></a></li>
-                    <li><a href="#tema-especificacao-e-desenvolvimento" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Especificação e desenvolvimento <span class="ml-2 text-gray-400 text-sm">7</span></a></li>
-                    <li><a href="#tema-salesforce-e-vendas" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Salesforce e vendas <span class="ml-2 text-gray-400 text-sm">5</span></a></li>
-                    <li><a href="#tema-ferramentas-de-ia" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Ferramentas de IA <span class="ml-2 text-gray-400 text-sm">4</span></a></li>
-                    <li><a href="#tema-aprendizagem-e-mente" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Aprendizagem e mente <span class="ml-2 text-gray-400 text-sm">4</span></a></li>
-                    <li><a href="#tema-cloud-e-confiabilidade" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Cloud e confiabilidade <span class="ml-2 text-gray-400 text-sm">3</span></a></li>
-                    <li><a href="#tema-tecnologia-e-cultura" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Tecnologia e cultura <span class="ml-2 text-gray-400 text-sm">3</span></a></li>
-                    <li><a href="#tema-dados-e-decisao" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Dados e decisão <span class="ml-2 text-gray-400 text-sm">2</span></a></li>
-                    <li><a href="#tema-acessibilidade-e-design" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">Acessibilidade e design <span class="ml-2 text-gray-400 text-sm">1</span></a></li>
+            <section id="trilhas" class="ct-secao anchor-target" aria-labelledby="trilhas-title">
+                <h2 id="trilhas-title" class="ct-h2">Trilhas</h2>
+                <p class="ct-resumo">Percursos de leitura, na ordem sugerida.</p>
+                <div class="ct-trilhas">
+                    <details class="ct-trilha" id="trilha-agentes-em-producao">
+                        <summary><span class="ct-forte">Colocar agentes em produção</span><span class="ct-meta">4 páginas · leitura estimada: 1 h 52 min</span></summary>
+                        <ol>
+                            <li class="ct-item"><a href="./engenharia-agentes-ia.html" class="ct-link">Engenharia de Agentes de IA</a><span class="ct-meta">Material interativo · 28 min</span></li>
+                            <li class="ct-item"><a href="./develop-engineering.html" class="ct-link">Deterministic Grounding</a><span class="ct-meta">Artigo · 19 min</span></li>
+                            <li class="ct-item"><a href="./case-agents.html" class="ct-link">Case Agents</a><span class="ct-meta">Case técnico · 31 min</span></li>
+                            <li class="ct-item"><a href="./a-quem-a-empresa-delega.html" class="ct-link">Delegar à IA</a><span class="ct-meta">Artigo · 34 min</span></li>
+                        </ol>
+                    </details>
+                    <details class="ct-trilha" id="trilha-salesforce-com-governanca">
+                        <summary><span class="ct-forte">Entregar Salesforce com governança</span><span class="ct-meta">4 páginas · leitura estimada: 47 min</span></summary>
+                        <ol>
+                            <li class="ct-item"><a href="./salesforce-agentic-quickstart.html" class="ct-link">Quick Start: Salesforce + Devin + Flosum</a><span class="ct-meta">Tutorial · 7 min</span></li>
+                            <li class="ct-item"><a href="./devops-salesforce.html" class="ct-link">DevOps Salesforce</a><span class="ct-meta">Guia prático · 16 min</span></li>
+                            <li class="ct-item"><a href="./salesforce-agentic-dev.html" class="ct-link">Agentic DevOps for Salesforce</a><span class="ct-meta">Guia prático · 19 min</span></li>
+                            <li class="ct-item"><a href="./proposta-engenharia-reversa.html" class="ct-link">Engenharia Reversa Assistida por IA</a><span class="ct-meta">Proposta técnica · 5 min</span></li>
+                        </ol>
+                    </details>
+                    <details class="ct-trilha" id="trilha-operar-e-sustentar">
+                        <summary><span class="ct-forte">Operar e sustentar</span><span class="ct-meta">3 páginas · leitura estimada: 16 min</span></summary>
+                        <ol>
+                            <li class="ct-item"><a href="./sustentacao.html" class="ct-link">Do Caos à Resiliência</a><span class="ct-meta">Curso · 3 min</span></li>
+                            <li class="ct-item"><a href="./service-operations-2-0.html" class="ct-link">Service Operations 2.0</a><span class="ct-meta">Apresentação · 9 min</span></li>
+                            <li class="ct-item"><a href="./proposta-observabilidade-mobile.html" class="ct-link">Observabilidade SRE para Mobilidade</a><span class="ct-meta">Proposta técnica · 4 min</span></li>
+                        </ol>
+                    </details>
+                    <details class="ct-trilha" id="trilha-aprender-com-ia">
+                        <summary><span class="ct-forte">Aprender com IA</span><span class="ct-meta">3 páginas · leitura estimada: 1 h 3 min</span></summary>
+                        <ol>
+                            <li class="ct-item"><a href="./aprendizagem-autorregulada.html" class="ct-link">O Ciclo da Aprendizagem Autorregulada</a><span class="ct-meta">Revisão científica · 5 min</span></li>
+                            <li class="ct-item"><a href="./curiosidade-e-investigacao.html" class="ct-link">Curiosidade e Investigação</a><span class="ct-meta">Ensaio · 20 min</span></li>
+                            <li class="ct-item"><a href="./frustracao-diante-da-ia.html" class="ct-link">Frustração diante da IA</a><span class="ct-meta">Artigo · 38 min</span></li>
+                        </ol>
+                    </details>
+                </div>
+            </section>
+
+            <section id="temas" class="ct-secao anchor-target" aria-labelledby="temas-title">
+                <h2 id="temas-title" class="ct-h2">Temas</h2>
+                <ul class="ct-temas">
+                    <li id="tema-engenharia-agentica" class="ct-tema anchor-target"><h3><a href="/temas/engenharia-agentica" class="ct-link">Engenharia agêntica</a></h3><p class="ct-desc">Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.</p><p class="ct-meta">16 páginas · 65 vídeos, 48 com artigo</p></li>
+                    <li id="tema-gestao-e-estrategia" class="ct-tema anchor-target"><h3><a href="/temas/gestao-e-estrategia" class="ct-link">Gestão e estratégia</a></h3><p class="ct-desc">Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.</p><p class="ct-meta">9 páginas · 24 vídeos, 10 com artigo</p></li>
+                    <li id="tema-especificacao-e-desenvolvimento" class="ct-tema anchor-target"><h3><a href="/temas/especificacao-e-desenvolvimento" class="ct-link">Especificação e desenvolvimento</a></h3><p class="ct-desc">Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.</p><p class="ct-meta">7 páginas · 32 vídeos, 18 com artigo</p></li>
+                    <li id="tema-salesforce-e-vendas" class="ct-tema anchor-target"><h3><a href="/temas/salesforce-e-vendas" class="ct-link">Salesforce e vendas</a></h3><p class="ct-desc">Salesforce, RevOps e arquiteturas para vendas, marketing e relacionamento com o cliente.</p><p class="ct-meta">5 páginas · 8 vídeos, 2 com artigo</p></li>
+                    <li id="tema-ferramentas-de-ia" class="ct-tema anchor-target"><h3><a href="/temas/ferramentas-de-ia" class="ct-link">Ferramentas de IA</a></h3><p class="ct-desc">Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.</p><p class="ct-meta">4 páginas · 25 vídeos, 21 com artigo</p></li>
+                    <li id="tema-aprendizagem-e-mente" class="ct-tema anchor-target"><h3><a href="/temas/aprendizagem-e-mente" class="ct-link">Aprendizagem e mente</a></h3><p class="ct-desc">Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.</p><p class="ct-meta">4 páginas · 31 vídeos, 16 com artigo</p></li>
+                    <li id="tema-cloud-e-confiabilidade" class="ct-tema anchor-target"><h3><a href="/temas/cloud-e-confiabilidade" class="ct-link">Cloud e confiabilidade</a></h3><p class="ct-desc">AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.</p><p class="ct-meta">3 páginas · 29 vídeos, 13 com artigo</p></li>
+                    <li id="tema-tecnologia-e-cultura" class="ct-tema anchor-target"><h3><a href="/temas/tecnologia-e-cultura" class="ct-link">Tecnologia e cultura</a></h3><p class="ct-desc">Ciência, história da IA, computação quântica e as ideias por trás da tecnologia.</p><p class="ct-meta">3 páginas · 14 vídeos, 8 com artigo</p></li>
+                    <li id="tema-dados-e-decisao" class="ct-tema anchor-target"><h3><a href="/temas/dados-e-decisao" class="ct-link">Dados e decisão</a></h3><p class="ct-desc">Dados, métricas, aprendizado de máquina e modelos para transformar informação em decisão.</p><p class="ct-meta">2 páginas · 21 vídeos, 12 com artigo</p></li>
+                    <li id="tema-acessibilidade-e-design" class="ct-tema anchor-target"><h3><a href="/temas/acessibilidade-e-design" class="ct-link">Acessibilidade e design</a></h3><p class="ct-desc">Acessibilidade digital, design inclusivo e o fator humano na tecnologia.</p><p class="ct-meta">1 página · 5 vídeos, 2 com artigo</p></li>
                 </ul>
-            </nav>
+            </section>
 
-            <div class="space-y-10">
+            <section id="projetos" class="ct-secao anchor-target" aria-labelledby="projetos-title">
+                <h2 id="projetos-title" class="ct-h2">Projetos</h2>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./acessibilidade.html" class="ct-link">Acessibilidade como requisito de engenharia</a><span class="ct-desc">O A11Y.md no contexto do agente, com evidência.</span></li>
+                    <li class="ct-item"><a href="./case-agents.html" class="ct-link">Case Agents</a><span class="ct-desc">Quando o agente não deve executar.</span></li>
+                    <li class="ct-item"><a href="./agent-ready.html" class="ct-link">Agent Ready</a><span class="ct-desc">A superfície do site legível por agentes de IA.</span></li>
+                    <li class="ct-item"><a href="./boutique-empresarial-showcase.html" class="ct-link">Boutique Empresarial</a><span class="ct-desc">Arquitetura, SDD e pipeline agêntico de um projeto real.</span></li>
+                </ul>
+            </section>
 
-                <!-- Tema: Engenharia agêntica -->
-                <section id="tema-engenharia-agentica" class="anchor-target" aria-labelledby="tema-engenharia-agentica-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">16 conteúdos</p>
-                                <h2 id="tema-engenharia-agentica-title" class="text-3xl font-bold text-white section-title">Engenharia agêntica</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./devin.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Apresentação</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Vibe Coding com Devin</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-down" aria-hidden="true"></i> Executor concreto nos guias de Salesforce</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Ferramentas de IA</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-05-19">19/05/2026</time> · leitura estimada: 35 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./apresentacao.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Apresentação</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Arquitetura de IA auditável</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">GraphRAG, Spec-Driven Development e DevOps Salesforce em duas leituras da mesma verdade: a executiva, medida em risco e retorno; a de engenharia, em cobertura e latência.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Referência · Também em: Especificação e desenvolvimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-07-23">23/07/2026</time> · leitura estimada: 7 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Escolher a perspectiva →</span>
-                        </a>
-                        <a href="./engenharia-confianca.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Jornada</span>
-                            <h3 class="text-xl font-bold text-white mb-3">A Engenharia da Confiança</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Da Intenção à Execução Agêntica: quatro módulos que conectam Engenharia Reversa, Engenharia de Agentes e Vibe Coding — do caos da IA-como-mágica à governança da IA-como-engenharia.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-06-19">19/06/2026</time> · leitura estimada: 38 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Iniciar a jornada →</span>
-                        </a>
-                        <a href="./engenharia-agentes-ia.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Material interativo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Engenharia de Agentes de IA</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Os dez princípios que tornam sistemas de IA confiáveis: pouca IA no caminho crítico, contratos, FinOps e governança agent-driven.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-down" aria-hidden="true"></i> Agentes de IA aplicados ao SocialSelling</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-06-10">10/06/2026</time> · leitura estimada: 28 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./develop-engineering.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Deterministic Grounding</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Como ancorar contexto, restringir ações e validar mudanças de agentes em software sem confundir um resultado verde com correção global.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Especificação e desenvolvimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-09-18">18/09/2026</time> · leitura estimada: 19 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./agent-ready.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Tutorial</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Agent Ready</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Como tornar um site legível, descobrível e utilizável por agentes de IA: Link headers, Markdown negociado, Content Signals, API Catalog, MCP e Agent Skills — com o código real deste domínio.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experiência · Também em: Especificação e desenvolvimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-09-07">07/09/2026</time> · leitura estimada: 35 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./case-agents.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Case técnico</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Case Agents</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Roteamento de queries e seleção segura de tools num agente bancário: barreira pré-execução de 4 camadas e controle de Crash Silencioso.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experiência</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-09-10">10/09/2026</time> · leitura estimada: 31 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./knowledge-os-presentation.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Apresentação</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Knowledge OS Enterprise</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">O sistema de conhecimento que dá rastreabilidade e segurança à IA: decisões mais rápidas sem perder o controle.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-down" aria-hidden="true"></i> Fundamenta a Engenharia Reversa</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Proposta · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-05-07">07/05/2026</time> · leitura estimada: 20 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./digital-workplace-agentico.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Estudo técnico</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Digital Workplace agêntico</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Como um portal corporativo evolui de uma lista de links para uma plataforma que resolve intenções: cinco estágios de maturidade, arquitetura em camadas, AG-UI, identidade delegada, conhecimento governado e roadmap.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-10-03">03/10/2026</time> · leitura estimada: 76 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./a-quem-a-empresa-delega.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Delegar à IA</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Autonomia, autoridade e responsabilidade na era dos agentes de IA: o caso PocketOS, as cinco perguntas antes de ligar um agente e por que a empresa não automatiza a responsabilidade.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-11-22">22/11/2026</time> · leitura estimada: 34 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./da-execucao-a-orquestracao.html" class="text-blue-400 underline underline-offset-2">Da execução à orquestração do trabalho</a>, <a href="./especificacao-conversacional.html" class="text-blue-400 underline underline-offset-2">Especificação Conversacional Estruturada</a>, <a href="./boutique-empresarial-showcase.html" class="text-blue-400 underline underline-offset-2">Boutique Empresarial</a>, <a href="./devops-salesforce.html" class="text-blue-400 underline underline-offset-2">DevOps Salesforce</a>, <a href="./proposta-engenharia-reversa.html" class="text-blue-400 underline underline-offset-2">Engenharia Reversa Assistida por IA</a>, <a href="./socialselling.html" class="text-blue-400 underline underline-offset-2">SocialSelling</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/engenharia-agentica" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre engenharia agêntica →</a></p>
-                </section>
+            <section id="lista" class="ct-secao anchor-target" aria-labelledby="lista-title">
+                <h2 id="lista-title" class="ct-h2">Lista completa</h2>
+                <details class="ct-completa"><summary>Mostrar as 31 páginas, por tema principal</summary>
+                <section data-tema="engenharia-agentica" aria-labelledby="lista-engenharia-agentica">
+                <h3 id="lista-engenharia-agentica">Engenharia agêntica</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./devin.html" class="ct-link">Vibe Coding com Devin</a><span class="ct-meta">Apresentação · Natureza: Estudo · Também em: Ferramentas de IA · Executor concreto nos guias de Salesforce · Publicado em <time datetime="2026-05-19">19/05/2026</time> · leitura estimada: 35 min</span><span class="ct-desc">Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.</span></li>
+                    <li class="ct-item"><a href="./apresentacao.html" class="ct-link">Arquitetura de IA auditável</a><span class="ct-meta">Apresentação · Natureza: Referência · Também em: Especificação e desenvolvimento · Publicado em <time datetime="2026-07-23">23/07/2026</time> · leitura estimada: 7 min</span><span class="ct-desc">GraphRAG, Spec-Driven Development e DevOps Salesforce em duas leituras da mesma verdade: a executiva, medida em risco e retorno; a de engenharia, em cobertura e latência.</span></li>
+                    <li class="ct-item"><a href="./engenharia-confianca.html" class="ct-link">A Engenharia da Confiança</a><span class="ct-meta">Jornada · Natureza: Estudo · Publicado em <time datetime="2026-06-19">19/06/2026</time> · leitura estimada: 38 min</span><span class="ct-desc">Da Intenção à Execução Agêntica: quatro módulos que conectam Engenharia Reversa, Engenharia de Agentes e Vibe Coding — do caos da IA-como-mágica à governança da IA-como-engenharia.</span></li>
+                    <li class="ct-item"><a href="./engenharia-agentes-ia.html" class="ct-link">Engenharia de Agentes de IA</a><span class="ct-meta">Material interativo · Natureza: Estudo · Agentes de IA aplicados ao SocialSelling · Publicado em <time datetime="2026-06-10">10/06/2026</time> · leitura estimada: 28 min</span><span class="ct-desc">Os dez princípios que tornam sistemas de IA confiáveis: pouca IA no caminho crítico, contratos, FinOps e governança agent-driven.</span></li>
+                    <li class="ct-item"><a href="./develop-engineering.html" class="ct-link">Deterministic Grounding</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Especificação e desenvolvimento · Publicado em <time datetime="2026-09-18">18/09/2026</time> · leitura estimada: 19 min</span><span class="ct-desc">Como ancorar contexto, restringir ações e validar mudanças de agentes em software sem confundir um resultado verde com correção global.</span></li>
+                    <li class="ct-item"><a href="./agent-ready.html" class="ct-link">Agent Ready</a><span class="ct-meta">Tutorial · Natureza: Experiência · Também em: Especificação e desenvolvimento · Publicado em <time datetime="2026-09-07">07/09/2026</time> · leitura estimada: 35 min</span><span class="ct-desc">Como tornar um site legível, descobrível e utilizável por agentes de IA: Link headers, Markdown negociado, Content Signals, API Catalog, MCP e Agent Skills — com o código real deste domínio.</span></li>
+                    <li class="ct-item"><a href="./case-agents.html" class="ct-link">Case Agents</a><span class="ct-meta">Case técnico · Natureza: Experiência · Publicado em <time datetime="2026-09-10">10/09/2026</time> · leitura estimada: 31 min</span><span class="ct-desc">Roteamento de queries e seleção segura de tools num agente bancário: barreira pré-execução de 4 camadas e controle de Crash Silencioso.</span></li>
+                    <li class="ct-item"><a href="./knowledge-os-presentation.html" class="ct-link">Knowledge OS Enterprise</a><span class="ct-meta">Apresentação · Natureza: Proposta · Também em: Gestão e estratégia · Fundamenta a Engenharia Reversa · Publicado em <time datetime="2026-05-07">07/05/2026</time> · leitura estimada: 20 min</span><span class="ct-desc">O sistema de conhecimento que dá rastreabilidade e segurança à IA: decisões mais rápidas sem perder o controle.</span></li>
+                    <li class="ct-item"><a href="./digital-workplace-agentico.html" class="ct-link">Digital Workplace agêntico</a><span class="ct-meta">Estudo técnico · Natureza: Estudo · Também em: Gestão e estratégia · Publicado em <time datetime="2026-10-03">03/10/2026</time> · leitura estimada: 76 min</span><span class="ct-desc">Como um portal corporativo evolui de uma lista de links para uma plataforma que resolve intenções: cinco estágios de maturidade, arquitetura em camadas, AG-UI, identidade delegada, conhecimento governado e roadmap.</span></li>
+                    <li class="ct-item"><a href="./a-quem-a-empresa-delega.html" class="ct-link">Delegar à IA</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Gestão e estratégia · Publicado em <time datetime="2026-11-22">22/11/2026</time> · leitura estimada: 34 min</span><span class="ct-desc">Autonomia, autoridade e responsabilidade na era dos agentes de IA: o caso PocketOS, as cinco perguntas antes de ligar um agente e por que a empresa não automatiza a responsabilidade.</span></li>
+                </ul></section>
+                <section data-tema="gestao-e-estrategia" aria-labelledby="lista-gestao-e-estrategia">
+                <h3 id="lista-gestao-e-estrategia">Gestão e estratégia</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./know.html" class="ct-link">Navegando na Complexidade</a><span class="ct-meta">Ensaio · Natureza: Estudo · Publicado em <time datetime="2026-02-05">05/02/2026</time> · leitura estimada: 6 min</span><span class="ct-desc">O Framework Cynefin e o fim das melhores práticas: como liderar inovação e processos emergentes em ambientes complexos.</span></li>
+                    <li class="ct-item"><a href="./formulacao-de-problemas.html" class="ct-link">Formulação de Problemas</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Dados e decisão · Publicado em <time datetime="2026-08-20">20/08/2026</time> · leitura estimada: 25 min</span><span class="ct-desc">Formular é engenharia da redução de incerteza — e precisa parar: seis incertezas, seis estados de conhecimento, regra de parada e o penalizador de hiper-resolução.</span></li>
+                    <li class="ct-item"><a href="./da-execucao-a-orquestracao.html" class="ct-link">Da execução à orquestração do trabalho</a><span class="ct-meta">Áudio comentado · Natureza: Estudo · Também em: Engenharia agêntica · Publicado em <time datetime="2026-10-28">28/10/2026</time> · leitura estimada: 11 min</span><span class="ct-desc">Um áudio sobre IA e trabalho, com revisão de 56 afirmações: o que a evidência sustenta, o que corrigir enquanto ouve e três cenários.</span></li>
+                </ul></section>
+                <section data-tema="especificacao-e-desenvolvimento" aria-labelledby="lista-especificacao-e-desenvolvimento">
+                <h3 id="lista-especificacao-e-desenvolvimento">Especificação e desenvolvimento</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./rattle-verificacao-formal.html" class="ct-link">Rattle e verificação formal</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Ferramentas de IA · Publicado em <time datetime="2026-12-19">19/12/2026</time> · leitura estimada: 27 min</span><span class="ct-desc">A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</span></li>
+                    <li class="ct-item"><a href="./especificacao-conversacional.html" class="ct-link">Especificação Conversacional Estruturada</a><span class="ct-meta">Ensaio · Natureza: Proposta · Também em: Engenharia agêntica · Publicado em <time datetime="2026-10-10">10/10/2026</time> · leitura estimada: 21 min</span><span class="ct-desc">Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.</span></li>
+                    <li class="ct-item"><a href="./boutique-empresarial-showcase.html" class="ct-link">Boutique Empresarial</a><span class="ct-meta">Case técnico · Natureza: Experiência · Também em: Engenharia agêntica · Publicado em <time datetime="2026-11-14">14/11/2026</time> · leitura estimada: 4 min</span><span class="ct-desc">Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.</span></li>
+                </ul></section>
+                <section data-tema="salesforce-e-vendas" aria-labelledby="lista-salesforce-e-vendas">
+                <h3 id="lista-salesforce-e-vendas">Salesforce e vendas</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./devops-salesforce.html" class="ct-link">DevOps Salesforce</a><span class="ct-meta">Guia prático · Natureza: Referência · Também em: Engenharia agêntica · Publicado em <time datetime="2026-04-10">10/04/2026</time> · leitura estimada: 16 min</span><span class="ct-desc">Entrega contínua agêntica: arquitetura híbrida unindo a governança do Flosum, a flexibilidade do GitHub e a velocidade da IA no ecossistema Salesforce.</span></li>
+                    <li class="ct-item"><a href="./proposta-engenharia-reversa.html" class="ct-link">Engenharia Reversa Assistida por IA</a><span class="ct-meta">Proposta técnica · Natureza: Proposta · Também em: Engenharia agêntica · Publicado em <time datetime="2026-05-01">01/05/2026</time> · leitura estimada: 5 min</span><span class="ct-desc">Transformação de sistemas Salesforce legados via IA: do código herdado à especificação viva, sem refactor manual.</span></li>
+                    <li class="ct-item"><a href="./salesforce-agentic-quickstart.html" class="ct-link">Quick Start: Salesforce + Devin + Flosum</a><span class="ct-meta">Tutorial · Natureza: Referência · Também em: Ferramentas de IA · Tem o Devin como executor · Publicado em <time datetime="2026-04-22">22/04/2026</time> · leitura estimada: 7 min</span><span class="ct-desc">Passo a passo para configurar o ambiente de desenvolvimento agêntico e realizar o primeiro deploy governado em tempo recorde.</span></li>
+                    <li class="ct-item"><a href="./salesforce-agentic-dev.html" class="ct-link">Agentic DevOps for Salesforce</a><span class="ct-meta">Guia prático · Natureza: Referência · Também em: Especificação e desenvolvimento · Publicado em <time datetime="2026-04-20">20/04/2026</time> · leitura estimada: 19 min</span><span class="ct-desc">Portal de treinamento em Spec-Driven Development e agentes autônomos para desenvolvimento eficiente e sem débito técnico.</span></li>
+                    <li class="ct-item"><a href="./socialselling.html" class="ct-link">SocialSelling</a><span class="ct-meta">Documentação de projeto · Natureza: Experimento · Também em: Engenharia agêntica · Resultado da Engenharia de Agentes de IA · Publicado em <time datetime="2026-03-01">01/03/2026</time> · leitura estimada: 17 min</span><span class="ct-desc">Overview do projeto e modelo de boas práticas para vendas sociais potencializadas por agentes de IA.</span></li>
+                </ul></section>
+                <section data-tema="aprendizagem-e-mente" aria-labelledby="lista-aprendizagem-e-mente">
+                <h3 id="lista-aprendizagem-e-mente">Aprendizagem e mente</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./capacidade-antes-do-acesso.html" class="ct-link">Capacidade Antes do Acesso</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Tecnologia e cultura · Publicado em <time datetime="2026-08-27">27/08/2026</time> · leitura estimada: 22 min</span><span class="ct-desc">Competência docente, mediação pedagógica e governança da IA generativa na educação infantil e fundamental inicial — necessidade, suficiência e condicionalidade postas à prova.</span></li>
+                    <li class="ct-item"><a href="./curiosidade-e-investigacao.html" class="ct-link">Curiosidade e Investigação</a><span class="ct-meta">Ensaio · Natureza: Estudo · Publicado em <time datetime="2026-09-12">12/09/2026</time> · leitura estimada: 20 min</span><span class="ct-desc">Informação não é conhecimento, acesso não é compreensão, reconhecer não é dominar: como transformar curiosidade em investigação usando a IA como bancada, não como oráculo.</span></li>
+                    <li class="ct-item"><a href="./aprendizagem-autorregulada.html" class="ct-link">O Ciclo da Aprendizagem Autorregulada</a><span class="ct-meta">Revisão científica · Natureza: Estudo · Publicado em <time datetime="2026-10-07">07/10/2026</time> · leitura estimada: 5 min</span><span class="ct-desc">Do resumo à nova pergunta: o que a ciência comprova sobre recuperação, espaçamento e autoexplicação, com protocolo de 45–60 minutos e ficha de estudo.</span></li>
+                    <li class="ct-item"><a href="./frustracao-diante-da-ia.html" class="ct-link">Frustração diante da IA</a><span class="ct-meta">Artigo · Natureza: Estudo · Também em: Ferramentas de IA · Publicado em <time datetime="2026-12-02">02/12/2026</time> · leitura estimada: 38 min</span><span class="ct-desc">Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.</span></li>
+                </ul></section>
+                <section data-tema="cloud-e-confiabilidade" aria-labelledby="lista-cloud-e-confiabilidade">
+                <h3 id="lista-cloud-e-confiabilidade">Cloud e confiabilidade</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./sustentacao.html" class="ct-link">Do Caos à Resiliência</a><span class="ct-meta">Curso · Natureza: Referência · Publicado em <time datetime="2026-02-20">20/02/2026</time> · leitura estimada: 3 min</span><span class="ct-desc">Sustentação de sistemas em produção: gestão de incidentes críticos, confiabilidade (SRE) e comunicação efetiva em crise.</span></li>
+                    <li class="ct-item"><a href="./service-operations-2-0.html" class="ct-link">Service Operations 2.0</a><span class="ct-meta">Apresentação · Natureza: Proposta · Também em: Gestão e estratégia · Publicado em <time datetime="2026-03-15">15/03/2026</time> · leitura estimada: 9 min</span><span class="ct-desc">Visão executiva do Protocolo Manchester aplicado à TI, para resiliência sistêmica e proteção do faturamento comercial.</span></li>
+                    <li class="ct-item"><a href="./proposta-observabilidade-mobile.html" class="ct-link">Observabilidade SRE para Mobilidade</a><span class="ct-meta">Proposta técnica · Natureza: Proposta · Publicado em <time datetime="2026-03-10">10/03/2026</time> · leitura estimada: 4 min</span><span class="ct-desc">Correlação inteligente entre dispositivos, rede e aplicações usando Datadog e Azure.</span></li>
+                </ul></section>
+                <section data-tema="tecnologia-e-cultura" aria-labelledby="lista-tecnologia-e-cultura">
+                <h3 id="lista-tecnologia-e-cultura">Tecnologia e cultura</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./artifice.html" class="ct-link">O Artífice Invisível</a><span class="ct-meta">Ensaio com autodiagnóstico · Natureza: Estudo · Também em: Gestão e estratégia · Publicado em <time datetime="2026-08-08">08/08/2026</time> · leitura estimada: 13 min</span><span class="ct-desc">O paradoxo da maestria técnica: por que a sofisticação vira carga invisível — e como recuperar a soberania do seu ofício.</span></li>
+                </ul></section>
+                <section data-tema="dados-e-decisao" aria-labelledby="lista-dados-e-decisao">
+                <h3 id="lista-dados-e-decisao">Dados e decisão</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./operacao-capital-cognitivo.html" class="ct-link">Operação Capital Cognitivo</a><span class="ct-meta">Simulador · Natureza: Experimento · Também em: Gestão e estratégia · Coloca em prática o FinOps de IA dos Agentes · Publicado em <time datetime="2026-11-14">14/11/2026</time></span><span class="ct-desc">Simulador executivo de FinOps de IA: investigue a fatura oculta e deduza o framework Useful Intelligence per Dollar (UI/$) defendendo decisões perante um Conselho dinâmico.</span></li>
+                </ul></section>
+                <section data-tema="acessibilidade-e-design" aria-labelledby="lista-acessibilidade-e-design">
+                <h3 id="lista-acessibilidade-e-design">Acessibilidade e design</h3>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./acessibilidade.html" class="ct-link">Acessibilidade como requisito de engenharia</a><span class="ct-meta">Case técnico · Natureza: Experiência · Publicado em <time datetime="2026-10-06">06/10/2026</time> · leitura estimada: 21 min</span><span class="ct-desc">Como o A11Y.md entrou no desenvolvimento deste site com agentes de IA: o fluxo real, os diffs, a catraca que só deixa a dívida cair e o que ainda não foi verificado.</span></li>
+                </ul></section>
+                </details>
+            </section>
 
-                <!-- Tema: Gestão e estratégia -->
-                <section id="tema-gestao-e-estrategia" class="anchor-target" aria-labelledby="tema-gestao-e-estrategia-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">9 conteúdos</p>
-                                <h2 id="tema-gestao-e-estrategia-title" class="text-3xl font-bold text-white section-title">Gestão e estratégia</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./know.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Ensaio</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Navegando na Complexidade</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">O Framework Cynefin e o fim das melhores práticas: como liderar inovação e processos emergentes em ambientes complexos.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-02-05">05/02/2026</time> · leitura estimada: 6 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./formulacao-de-problemas.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Formulação de Problemas</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Formular é engenharia da redução de incerteza — e precisa parar: seis incertezas, seis estados de conhecimento, regra de parada e o penalizador de hiper-resolução.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Dados e decisão</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-08-20">20/08/2026</time> · leitura estimada: 25 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./da-execucao-a-orquestracao.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Áudio comentado</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Da execução à orquestração do trabalho</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Um áudio sobre IA e trabalho, com revisão de 56 afirmações: o que a evidência sustenta, o que corrigir enquanto ouve e três cenários.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-10-28">28/10/2026</time> · leitura estimada: 11 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./artifice.html" class="text-blue-400 underline underline-offset-2">O Artífice Invisível</a>, <a href="./operacao-capital-cognitivo.html" class="text-blue-400 underline underline-offset-2">Operação Capital Cognitivo</a>, <a href="./knowledge-os-presentation.html" class="text-blue-400 underline underline-offset-2">Knowledge OS Enterprise</a>, <a href="./digital-workplace-agentico.html" class="text-blue-400 underline underline-offset-2">Digital Workplace agêntico</a>, <a href="./a-quem-a-empresa-delega.html" class="text-blue-400 underline underline-offset-2">Delegar à IA</a>, <a href="./service-operations-2-0.html" class="text-blue-400 underline underline-offset-2">Service Operations 2.0</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/gestao-e-estrategia" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre gestão e estratégia →</a></p>
-                </section>
+            <section id="trajetoria" class="ct-secao anchor-target" aria-labelledby="trajetoria-title">
+                <h2 id="trajetoria-title" class="ct-h2">Carreira e vídeos</h2>
+                <ul class="ct-lista">
+                    <li class="ct-item"><a href="./curriculo.html" class="ct-link">Carreira</a><span class="ct-desc">Experiência profissional, formação, certificações e os resultados em formato STAR.</span></li>
+                    <li class="ct-item"><a href="./life.html" class="ct-link">A Jornada em Pixel Art</a><span class="ct-meta">Narrativa pessoal · Natureza: Experimento · Também em: Tecnologia e cultura · Publicado em <time datetime="2026-01-20">20/01/2026</time></span><span class="ct-desc">Experiência interativa contando a trajetória pessoal e profissional desde o início em 1982 até os dias de hoje.</span></li>
+                    <li class="ct-item"><a href="./life3d.html" class="ct-link">Vida em 3D</a><span class="ct-meta">Narrativa pessoal · Natureza: Experimento · Publicado em <time datetime="2026-01-22">22/01/2026</time></span><span class="ct-desc">Uma viagem contemplativa e imersiva em 3D pela história e memórias de Maurício Issei.</span></li>
+                    <li class="ct-item"><a href="./terminal-evolutivo.html" class="ct-link">Terminal Evolutivo</a><span class="ct-meta">Narrativa pessoal · Natureza: Experimento · Publicado em <time datetime="2026-06-22">22/06/2026</time></span><span class="ct-desc">A jornada de 1982 a 2026 numa narrativa que envelhece conforme você rola — com os casos STAR embutidos no fluxo.</span></li>
+                    <li class="ct-item"><a href="/videos.html" class="ct-link">Vídeos do canal</a><span class="ct-desc">Os vídeos do canal no YouTube, organizados por assunto.</span></li>
+                </ul>
+            </section>
 
-                <!-- Tema: Especificação e desenvolvimento -->
-                <section id="tema-especificacao-e-desenvolvimento" class="anchor-target" aria-labelledby="tema-especificacao-e-desenvolvimento-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">7 conteúdos</p>
-                                <h2 id="tema-especificacao-e-desenvolvimento-title" class="text-3xl font-bold text-white section-title">Especificação e desenvolvimento</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./rattle-verificacao-formal.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Rattle e verificação formal</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Ferramentas de IA</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-12-19">19/12/2026</time> · leitura estimada: 27 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./especificacao-conversacional.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Ensaio</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Especificação Conversacional Estruturada</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Proposta · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-10-10">10/10/2026</time> · leitura estimada: 21 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./boutique-empresarial-showcase.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Case técnico</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Boutique Empresarial</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experiência · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-11-14">14/11/2026</time> · leitura estimada: 4 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./apresentacao.html" class="text-blue-400 underline underline-offset-2">Arquitetura de IA auditável</a>, <a href="./develop-engineering.html" class="text-blue-400 underline underline-offset-2">Deterministic Grounding</a>, <a href="./agent-ready.html" class="text-blue-400 underline underline-offset-2">Agent Ready</a>, <a href="./salesforce-agentic-dev.html" class="text-blue-400 underline underline-offset-2">Agentic DevOps for Salesforce</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/especificacao-e-desenvolvimento" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre especificação e desenvolvimento →</a></p>
-                </section>
-
-                <!-- Tema: Salesforce e vendas -->
-                <section id="tema-salesforce-e-vendas" class="anchor-target" aria-labelledby="tema-salesforce-e-vendas-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">5 conteúdos</p>
-                                <h2 id="tema-salesforce-e-vendas-title" class="text-3xl font-bold text-white section-title">Salesforce e vendas</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Salesforce, RevOps e arquiteturas para vendas, marketing e relacionamento com o cliente.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./devops-salesforce.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Guia prático</span>
-                            <h3 class="text-xl font-bold text-white mb-3">DevOps Salesforce</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Entrega contínua agêntica: arquitetura híbrida unindo a governança do Flosum, a flexibilidade do GitHub e a velocidade da IA no ecossistema Salesforce.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Referência · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-04-10">10/04/2026</time> · leitura estimada: 16 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./proposta-engenharia-reversa.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Proposta técnica</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Engenharia Reversa Assistida por IA</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Transformação de sistemas Salesforce legados via IA: do código herdado à especificação viva, sem refactor manual.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Proposta · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-05-01">01/05/2026</time> · leitura estimada: 5 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./salesforce-agentic-quickstart.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Tutorial</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Quick Start: Salesforce + Devin + Flosum</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Passo a passo para configurar o ambiente de desenvolvimento agêntico e realizar o primeiro deploy governado em tempo recorde.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-up" aria-hidden="true"></i> Tem o Devin como executor</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Referência · Também em: Ferramentas de IA</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-04-22">22/04/2026</time> · leitura estimada: 7 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./salesforce-agentic-dev.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Guia prático</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Agentic DevOps for Salesforce</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Portal de treinamento em Spec-Driven Development e agentes autônomos para desenvolvimento eficiente e sem débito técnico.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Referência · Também em: Especificação e desenvolvimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-04-20">20/04/2026</time> · leitura estimada: 19 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./socialselling.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Documentação de projeto</span>
-                            <h3 class="text-xl font-bold text-white mb-3">SocialSelling</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Overview do projeto e modelo de boas práticas para vendas sociais potencializadas por agentes de IA.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-up" aria-hidden="true"></i> Resultado da Engenharia de Agentes de IA</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experimento · Também em: Engenharia agêntica</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-03-01">01/03/2026</time> · leitura estimada: 17 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-sm mt-4"><a href="/temas/salesforce-e-vendas" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre salesforce e vendas →</a></p>
-                </section>
-
-                <!-- Tema: Ferramentas de IA -->
-                <section id="tema-ferramentas-de-ia" class="anchor-target" aria-labelledby="tema-ferramentas-de-ia-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">4 conteúdos</p>
-                                <h2 id="tema-ferramentas-de-ia-title" class="text-3xl font-bold text-white section-title">Ferramentas de IA</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.</p>
-                    </header>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./devin.html" class="text-blue-400 underline underline-offset-2">Vibe Coding com Devin</a>, <a href="./frustracao-diante-da-ia.html" class="text-blue-400 underline underline-offset-2">Frustração diante da IA</a>, <a href="./rattle-verificacao-formal.html" class="text-blue-400 underline underline-offset-2">Rattle e verificação formal</a>, <a href="./salesforce-agentic-quickstart.html" class="text-blue-400 underline underline-offset-2">Quick Start: Salesforce + Devin + Flosum</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/ferramentas-de-ia" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre ferramentas de ia →</a></p>
-                </section>
-
-                <!-- Tema: Aprendizagem e mente -->
-                <section id="tema-aprendizagem-e-mente" class="anchor-target" aria-labelledby="tema-aprendizagem-e-mente-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">4 conteúdos</p>
-                                <h2 id="tema-aprendizagem-e-mente-title" class="text-3xl font-bold text-white section-title">Aprendizagem e mente</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./capacidade-antes-do-acesso.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Capacidade Antes do Acesso</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Competência docente, mediação pedagógica e governança da IA generativa na educação infantil e fundamental inicial — necessidade, suficiência e condicionalidade postas à prova.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Tecnologia e cultura</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-08-27">27/08/2026</time> · leitura estimada: 22 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./curiosidade-e-investigacao.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Ensaio</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Curiosidade e Investigação</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Informação não é conhecimento, acesso não é compreensão, reconhecer não é dominar: como transformar curiosidade em investigação usando a IA como bancada, não como oráculo.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-09-12">12/09/2026</time> · leitura estimada: 20 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./aprendizagem-autorregulada.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Revisão científica</span>
-                            <h3 class="text-xl font-bold text-white mb-3">O Ciclo da Aprendizagem Autorregulada</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Do resumo à nova pergunta: o que a ciência comprova sobre recuperação, espaçamento e autoexplicação, com protocolo de 45–60 minutos e ficha de estudo.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-10-07">07/10/2026</time> · leitura estimada: 5 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./frustracao-diante-da-ia.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Artigo</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Frustração diante da IA</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Ferramentas de IA</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-12-02">02/12/2026</time> · leitura estimada: 38 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-sm mt-4"><a href="/temas/aprendizagem-e-mente" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre aprendizagem e mente →</a></p>
-                </section>
-
-                <!-- Tema: Cloud e confiabilidade -->
-                <section id="tema-cloud-e-confiabilidade" class="anchor-target" aria-labelledby="tema-cloud-e-confiabilidade-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">3 conteúdos</p>
-                                <h2 id="tema-cloud-e-confiabilidade-title" class="text-3xl font-bold text-white section-title">Cloud e confiabilidade</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./sustentacao.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Curso</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Do Caos à Resiliência</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Sustentação de sistemas em produção: gestão de incidentes críticos, confiabilidade (SRE) e comunicação efetiva em crise.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Referência</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-02-20">20/02/2026</time> · leitura estimada: 3 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./service-operations-2-0.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Apresentação</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Service Operations 2.0</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Visão executiva do Protocolo Manchester aplicado à TI, para resiliência sistêmica e proteção do faturamento comercial.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Proposta · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-03-15">15/03/2026</time> · leitura estimada: 9 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                        <a href="./proposta-observabilidade-mobile.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Proposta técnica</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Observabilidade SRE para Mobilidade</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Correlação inteligente entre dispositivos, rede e aplicações usando Datadog e Azure.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Proposta</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-03-10">10/03/2026</time> · leitura estimada: 4 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-sm mt-4"><a href="/temas/cloud-e-confiabilidade" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre cloud e confiabilidade →</a></p>
-                </section>
-
-                <!-- Tema: Tecnologia e cultura -->
-                <section id="tema-tecnologia-e-cultura" class="anchor-target" aria-labelledby="tema-tecnologia-e-cultura-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">3 conteúdos</p>
-                                <h2 id="tema-tecnologia-e-cultura-title" class="text-3xl font-bold text-white section-title">Tecnologia e cultura</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Ciência, história da IA, computação quântica e as ideias por trás da tecnologia.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./artifice.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Ensaio com autodiagnóstico</span>
-                            <h3 class="text-xl font-bold text-white mb-3">O Artífice Invisível</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">O paradoxo da maestria técnica: por que a sofisticação vira carga invisível — e como recuperar a soberania do seu ofício.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Estudo · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-08-08">08/08/2026</time> · leitura estimada: 13 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./capacidade-antes-do-acesso.html" class="text-blue-400 underline underline-offset-2">Capacidade Antes do Acesso</a>, <a href="./life.html" class="text-blue-400 underline underline-offset-2">A Jornada em Pixel Art</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/tecnologia-e-cultura" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre tecnologia e cultura →</a></p>
-                </section>
-
-                <!-- Tema: Dados e decisão -->
-                <section id="tema-dados-e-decisao" class="anchor-target" aria-labelledby="tema-dados-e-decisao-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">2 conteúdos</p>
-                                <h2 id="tema-dados-e-decisao-title" class="text-3xl font-bold text-white section-title">Dados e decisão</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Dados, métricas, aprendizado de máquina e modelos para transformar informação em decisão.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./operacao-capital-cognitivo.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Simulador</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Operação Capital Cognitivo</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Simulador executivo de FinOps de IA: investigue a fatura oculta e deduza o framework Useful Intelligence per Dollar (UI/$) defendendo decisões perante um Conselho dinâmico.</p>
-                            <span class="crosslink"><i class="fa-solid fa-arrow-turn-down" aria-hidden="true"></i> Coloca em prática o FinOps de IA dos Agentes</span>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experimento · Também em: Gestão e estratégia</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-11-14">14/11/2026</time></p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: <a href="./formulacao-de-problemas.html" class="text-blue-400 underline underline-offset-2">Formulação de Problemas</a>.</p>
-                    <p class="text-sm mt-4"><a href="/temas/dados-e-decisao" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre dados e decisão →</a></p>
-                </section>
-
-                <!-- Tema: Acessibilidade e design -->
-                <section id="tema-acessibilidade-e-design" class="anchor-target" aria-labelledby="tema-acessibilidade-e-design-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">1 conteúdo</p>
-                                <h2 id="tema-acessibilidade-e-design-title" class="text-3xl font-bold text-white section-title">Acessibilidade e design</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Acessibilidade digital, design inclusivo e o fator humano na tecnologia.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./acessibilidade.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Case técnico</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Acessibilidade como requisito de engenharia</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Como o A11Y.md entrou no desenvolvimento deste site com agentes de IA: o fluxo real, os diffs, a catraca que só deixa a dívida cair e o que ainda não foi verificado.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experiência</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-10-06">06/10/2026</time> · leitura estimada: 21 min</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Acessar conteúdo →</span>
-                        </a>
-                    </div>
-                    <p class="text-sm mt-4"><a href="/temas/acessibilidade-e-design" class="text-blue-400 underline underline-offset-2">Artigos e vídeos sobre acessibilidade e design →</a></p>
-                </section>
-
-                <!-- Projetos -->
-                <section id="projetos" class="anchor-target" aria-labelledby="projetos-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">4 projetos</p>
-                                <h2 id="projetos-title" class="text-3xl font-bold text-white section-title">Projetos</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">Os projetos documentados neste site. Cada um tem a sua própria página, e o cartão dele está no tema principal.</p>
-                    </header>
-                    <ul class="text-gray-300 text-sm leading-relaxed mt-6 space-y-2 list-none">
-                            <li><a href="./acessibilidade.html" class="text-blue-400 underline underline-offset-2">Acessibilidade como requisito de engenharia</a>: O A11Y.md no contexto do agente, com evidência.</li>
-                            <li><a href="./case-agents.html" class="text-blue-400 underline underline-offset-2">Case Agents</a>: Quando o agente não deve executar.</li>
-                            <li><a href="./agent-ready.html" class="text-blue-400 underline underline-offset-2">Agent Ready</a>: A superfície do site legível por agentes de IA.</li>
-                            <li><a href="./boutique-empresarial-showcase.html" class="text-blue-400 underline underline-offset-2">Boutique Empresarial</a>: Arquitetura, SDD e pipeline agêntico de um projeto real.</li>
-                    </ul>
-                </section>
-
-                <!-- Carreira e vídeos -->
-                <section id="trajetoria" class="anchor-target" aria-labelledby="trajetoria-title">
-                    <header class="mb-10">
-                        <div class="pillar-head">
-                            <div>
-                                <p class="pillar-eyebrow">Quem escreve</p>
-                                <h2 id="trajetoria-title" class="text-3xl font-bold text-white section-title">Carreira e vídeos</h2>
-                            </div>
-                        </div>
-                        <p class="pillar-summary mt-5">A carreira profissional, as narrativas pessoais e os vídeos do canal.</p>
-                    </header>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <a href="./curriculo.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Carreira</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Carreira</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Experiência profissional, formação, certificações e os resultados em formato STAR.</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Ver a carreira →</span>
-                        </a>
-                        <a href="./life.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Narrativa pessoal</span>
-                            <h3 class="text-xl font-bold text-white mb-3">A Jornada em Pixel Art</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Experiência interativa contando a trajetória pessoal e profissional desde o início em 1982 até os dias de hoje.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experimento · Também em: Tecnologia e cultura</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-01-20">20/01/2026</time></p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Iniciar jornada →</span>
-                        </a>
-                        <a href="./life3d.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Narrativa pessoal</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Vida em 3D</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Uma viagem contemplativa e imersiva em 3D pela história e memórias de Maurício Issei.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-01-22">22/01/2026</time></p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Iniciar jornada →</span>
-                        </a>
-                        <a href="./terminal-evolutivo.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Narrativa pessoal</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Terminal Evolutivo</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">A jornada de 1982 a 2026 numa narrativa que envelhece conforme você rola — com os casos STAR embutidos no fluxo.</p>
-                            <p class="card-meta text-gray-400 text-xs mt-4">Natureza: Experimento</p>
-                            <p class="card-meta text-gray-400 text-xs mt-1">Publicado em <time datetime="2026-06-22">22/06/2026</time></p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Iniciar jornada →</span>
-                        </a>
-                        <a href="/videos.html" class="card-glass p-6 rounded-2xl flex flex-col h-full">
-                            <span class="category-tag">Vídeos</span>
-                            <h3 class="text-xl font-bold text-white mb-3">Vídeos do canal</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed flex-grow">Os vídeos do canal no YouTube, organizados por assunto.</p>
-                            <span class="text-blue-400 text-xs font-semibold mt-4">Ver os vídeos →</span>
-                        </a>
-                    </div>
-                </section>
-
-                <p class="text-center text-sm text-gray-400 mt-8"><a href="/feed.xml" class="text-blue-400 underline underline-offset-2">Assinar o feed RSS</a></p>
-            </div>
+            <p class="ct-feed"><a href="/feed.xml" class="ct-link">Assinar o feed RSS</a></p>
             <!-- CATALOGO:END -->
         </div>
     </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-950 text-gray-400 py-12 text-center text-sm border-t border-white/5">
+    <footer class="bg-gray-950 text-gray-400 py-6 text-center text-sm border-t border-white/5">
         <div class="container mx-auto px-6">
             <p>&copy; <span id="current-year"></span> Maurício Issei. Todos os direitos reservados.</p>
             <p class="mt-2">Arquitetura de Informação e Design para Performance.</p>
@@ -1036,6 +503,12 @@
 
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
+        document.querySelector('.ct-busca').addEventListener('submit', function (e) {
+            var q = this.elements.q;
+            e.preventDefault();
+            import('/js/busca.js').then(function (m) { m.abrir(q, q.value); })
+                .catch(function () { location.href = '/busca?q=' + encodeURIComponent(q.value); });
+        });
     </script>
     <script type="module" src="./js/cookie-consent.js"></script>
 </body>

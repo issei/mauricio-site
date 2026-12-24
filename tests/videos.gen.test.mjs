@@ -15,7 +15,7 @@ import { tmpdir } from 'node:os';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { build, escolheDestaque, prateleirasDoIndice, duracaoRelogio, artigosDoYaml, loadContent, parseVtt, paragrafos, slugify, duracaoPt, dataPt, validate, run, avisos, problemasDoArtigo, STATUS_PERMITIDOS_FASE_1 } from '../scripts/gen-videos.mjs';
+import { build, escolheDestaque, prateleirasDoIndice, duracaoRelogio, artigosDoYaml, acervoDoTema, resumoDoAcervo, inicioDoTema, loadContent, parseVtt, paragrafos, slugify, duracaoPt, dataPt, validate, run, avisos, problemasDoArtigo, STATUS_PERMITIDOS_FASE_1 } from '../scripts/gen-videos.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FIXTURES = join(ROOT, 'tests/fixtures/videos');
@@ -267,16 +267,34 @@ test('o índice real cabe em 120 KB gzip', async () => {
 });
 
 test('assunto lista os artigos do site com o tema antes dos vídeos (F5a)', () => {
-  const artigo = { titulo: 'Um artigo', href: '/um-artigo.html', natureza: 'Estudo', formato: 'Ensaio', descricao: 'Sobre agentes.', temas: ['engenharia-agentica'] };
+  const artigo = { rota: '/um-artigo', titulo: 'Um artigo', href: '/um-artigo.html', natureza: 'Estudo', formato: 'Ensaio', descricao: 'Sobre agentes.', temas: ['engenharia-agentica'] };
   const out = build(fixture(), { artigos: [artigo] });
   const tema = out['src/temas/engenharia-agentica.html'];
-  assert.match(tema, /<h2>Artigos e páginas<\/h2>/);
+  assert.match(tema, /<h2 id="h-paginas">Páginas e artigos/);
   assert.match(tema, /<a href="\/um-artigo\.html">Um artigo<\/a>/);
   assert.match(tema, /Estudo · Ensaio/);
-  assert.ok(tema.indexOf('Artigos e páginas') < tema.indexOf('<h2>Vídeos</h2>'), 'artigos antes dos vídeos');
+  assert.ok(tema.indexOf('id="h-paginas"') < tema.search(/id="h-(com|sem)-artigo"/), 'artigos antes dos vídeos');
   assert.match(tema, /"@type":"WebPage"|"@type": "WebPage"/);
-  assert.match(out['public/temas/engenharia-agentica.md'], /## Artigos e páginas[\s\S]*\[Um artigo\]/);
+  assert.match(out['public/temas/engenharia-agentica.md'], /## Páginas e artigos[\s\S]*\[Um artigo\]/);
   assert.throws(() => build(fixture(), { artigos: [{ ...artigo, temas: ['nao-existe'] }] }), /tema "nao-existe"/);
+});
+
+test('NAV-10 · o vídeo que vive em uma página do tema conta uma vez, na página', () => {
+  const v = (extra) => ({ status: 'ficha', temas: ['t'], slug: 's', youtube: { publicado_em: '2026-01-01' }, ...extra });
+  const paginas = [{ rota: '/p', temas: ['t'] }];
+  const acervo = acervoDoTema('t', [v({ pagina: '/p' }), v({ pagina: '/fora' }), v({ status: 'publicado' }), v({}), v({ status: 'removido' })], paginas);
+  assert.deepEqual([acervo.paginas.length, acervo.comArtigo.length, acervo.semArtigo.length], [1, 2, 1]);
+  assert.equal(resumoDoAcervo(acervo), '1 página · 3 vídeos, 2 com artigo');
+});
+
+test('NAV-02 · todo tema tem um início publicado que é do próprio tema', () => {
+  const content = loadContent(join(ROOT, 'content'));
+  const artigos = artigosDoYaml();
+  for (const [chave, t] of Object.entries(content.temas)) {
+    assert.ok(inicioDoTema(t, content.videos, artigos)?.temas.includes(chave), `${chave}: início "${t.inicio}"`);
+  }
+  const temas = { ...content.temas, 'ferramentas-de-ia': { ...content.temas['ferramentas-de-ia'], inicio: 'nao-existe' } };
+  assert.throws(() => build({ ...content, temas }, { artigos }), /inicio "nao-existe"/);
 });
 
 test('todo tema do YAML tem ao menos um artigo e todo artigo aponta para uma página que existe (F5a)', () => {
