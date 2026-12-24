@@ -11,8 +11,8 @@
 | 2. Governança agêntica | Integrado em 24/12/2026 (PR #261) |
 | 3. Automação | No ar desde 24/12/2026 (PR #262) |
 | 4. Metadados e cartões | No ar desde 24/12/2026 (PR #267) |
-| 5. Temas e trilhas | Implementado. A curadoria (4 trilhas e 10 inícios) espera o aceite do Issei |
-| 6. Busca | A fazer |
+| 5. Temas e trilhas | No ar desde 24/12/2026 (PR #268). Curadoria (4 trilhas e 10 inícios) aceita pelo Issei no mesmo dia |
+| 6. Busca | Implementado |
 | 7. Navegação transversal | A fazer |
 
 ## Lote 1: critérios de aceite
@@ -83,6 +83,23 @@ As trilhas, que fecham o CA-11, estão no lote 5.
 | Tema "Engenharia agêntica" | 15,6 telas (eram 27,2) | 7,2 telas (eram 7,1) |
 
 O teste aceita até 5,5 telas, porque os títulos de "Recentes" mudam sozinhos.
+
+## Lote 6: critério de aceite
+
+Contrato: [SDD da busca, §4.0](../arquitetura-informacao/SDD-catalogo-videos-e-busca.md).
+
+| Critério | Evidência |
+| :-- | :-- |
+| CA-12, relevância | `tests/busca.test.mjs`: consultas reais em PT e EN, com o esperado conferido no acervo |
+| CA-12, "ver todos" | `tests/busca.spec.js`: o total anunciado é alcançado, com foco e axe |
+| CA-12, ordem | A mesma consulta dá a mesma ordem com o índice invertido. A regra dos grupos está escrita no SDD |
+
+| Busca | Antes | Depois |
+| :-- | --: | --: |
+| "wcag" | 0 | 4 |
+| "prompt" | 3 | 15 |
+| "agentes" | 52 | 72, com acesso a todos |
+| "snapshot capsule" | 0 | 1 |
 
 ## Medição de partida (24/12/2026, antes do lote 4)
 

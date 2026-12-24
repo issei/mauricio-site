@@ -66,6 +66,10 @@ SEGMENTOS: dict[str, str] = {
     "Dados e decisão": "Data and decision-making",
     "Ferramentas de IA": "AI tools",
     "Acessibilidade e design": "Accessibility and design",
+    # Rótulos do catálogo e das trilhas (24/12/2026): "Search in acquis", "Sign RSS Feed", "Learn from AI".
+    "Buscar no acervo": "Search the site",
+    "Assinar o feed RSS": "Subscribe to the RSS feed",
+    "Aprender com IA": "Learning with AI",
     # Políticas (termos, privacidade, cookies). O Argos errou estes rótulos nos
     # espelhos publicados em 2026-11-13 ("Registers", "Meet request", "meeting").
     "Cadastrais": "Registration data",
