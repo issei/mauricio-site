@@ -1614,6 +1614,24 @@
       "target": "src/en/videos/webrtc-a-magia-da-comunicacao-em-tempo-real.html",
       "engine": "argos",
       "at": "2026-12-24T17:51:18.254Z"
+    },
+    "src/catalogo.html": {
+      "sha": "de42935fc1aafc073e820684018c0ccc83d523c97a96cd47776cebfa9c7582a7",
+      "target": "src/en/catalogo.html",
+      "engine": "argos",
+      "at": "2026-12-24T18:09:34.770Z"
+    },
+    "public/catalogo.md": {
+      "sha": "51fbe06edd25521c2124b54b06103d2983edcb1444c12aeae7486886d6e6d0fc",
+      "target": "public/en/catalogo.md",
+      "engine": "argos",
+      "at": "2026-12-24T18:09:34.770Z"
+    },
+    "public/llms-full.txt": {
+      "sha": "13d63b4c62b5ebf81956ffe15184b4a36e79854bc7b0fa187d132a2e90c71c44",
+      "target": "public/en/llms-full.txt",
+      "engine": "argos",
+      "at": "2026-12-24T18:09:34.770Z"
     }
   }
 }

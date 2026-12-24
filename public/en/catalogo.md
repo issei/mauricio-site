@@ -37,7 +37,7 @@ By theme, the theme with more content for the less. Each content appears once, i
 2. [Service Operations 2.0](https://mauricio.issei.com.br/en/service-operations-2-0)
 3. [RES Observation for Mobility](https://mauricio.issei.com.br/en/proposta-observabilidade-mobile)
 
-**Learn from AI** (estimated reading: 1 h 3 min)
+**Learning with AI** (estimated reading: 1 h 3 min)
 
 1. [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada)
 2. [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao)
