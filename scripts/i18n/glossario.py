@@ -85,8 +85,8 @@ SEGMENTOS: dict[str, str] = {
     "vedada": "prohibited",
     "Conduta vedada": "Prohibited conduct",
     "sessão": "session",
-    "Ícone 🍪 no canto inferior esquerdo reabre as preferências a qualquer momento.":
-        "The 🍪 icon in the lower-left corner reopens the preferences at any time.",
+    "O botão Preferências de cookies, no fim da página, reabre as preferências a qualquer momento.":
+        "The cookie preferences button (Preferências de cookies), at the end of the page, reopens the preferences at any time.",
 }
 
 #: Regex sobre o segmento inteiro → função que devolve a tradução.

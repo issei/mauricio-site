@@ -98,7 +98,7 @@ const hreflangPt = () => ({
     const file = ctx.filename.replace(/\\/g, '/');
     // Página da raiz (`src/x.html`) ou vídeo publicado (`src/videos/x.html`, SDD-fase-2 §6).
     const m = file.match(/\/src\/((?:videos\/)?[^/]+)\.html$/);
-    if (!m || html.includes('hreflang=') || !existsSync(resolve(__dirname, 'src/en', `${m[1]}.html`))) return;
+    if (!m || /<link\b[^>]*\bhreflang=/.test(html) || !existsSync(resolve(__dirname, 'src/en', `${m[1]}.html`))) return;
     const slug = m[1];
     const pt = slug === 'index' ? '/' : `/${slug}`;
     const en = slug === 'index' ? '/en/' : `/en/${slug}`;

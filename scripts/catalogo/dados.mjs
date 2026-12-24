@@ -185,3 +185,11 @@ export function catalogoMdSections({ eco, temas } = loadEcossistema()) {
   secs.push({ h: 'Carreira e vídeos', body: linhas.join('\n') });
   return secs;
 }
+
+let lido;
+/** Tema principal da página editorial: o primeiro da lista `temas` do nó. null na trajetória e fora do YAML (NAV-05). */
+export function temaPrincipal(slug, dados = (lido ??= loadEcossistema())) {
+  const n = dados.eco.nodes[slug];
+  const id = n?.pillar && n.temas?.[0];
+  return id ? { id, nome: dados.temas[id].nome } : null;
+}

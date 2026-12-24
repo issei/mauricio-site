@@ -831,7 +831,7 @@ ${cartoes(semArtigo)}</details></section>`,
   // A página de assunto reúne artigos e vídeos do site e é alcançada pela home
   // e pelo catálogo; por isso a trilha leva a Conteúdos, não ao índice de vídeos
   // (o cabeçalho marca a mesma área, ver areaDe em scripts/gen-cabecalho.mjs).
-  const corpo = `<p class="crumb"><a href="/catalogo">Conteúdos</a></p>
+  const corpo = `<p class="crumb"><a href="/catalogo">Conteúdos</a> › <span aria-current="page">${esc(tema.nome)}</span></p>
 <h1>${esc(tema.nome)}</h1>
 ${tema.resumo ? `<p>${esc(tema.resumo)}</p>` : ''}
 <p class="meta">${total}</p>

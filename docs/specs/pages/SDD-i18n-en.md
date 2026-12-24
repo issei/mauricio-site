@@ -356,7 +356,9 @@ chamada de API de LLM participa da tradução.**
 `scripts/i18n/i18n-manifest.json` guarda o sha256 de cada fonte no momento em
 que o espelho foi gerado. Comparar `mtime` não serviria: um `git checkout`
 reescreve a data de todo mundo e o espelho "envelheceria" sem que uma linha
-mudasse. Fonte, espelho e manifesto são commitados juntos.
+mudasse. Fonte, espelho e manifesto são commitados juntos. O bloco do cabeçalho comum
+(`SITE-HEADER` e `SITE-HEADER-CSS`) não entra no hash: `gen-cabecalho.mjs` o escreve
+nos dois idiomas e tem `--check` próprio.
 
 O `--check` distingue dois estados de propósito: **VELHO** (espelho publicado
 mentindo sobre o conteúdo atual) é sempre falha; **FALTANDO** (página ainda sem

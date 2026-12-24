@@ -122,7 +122,7 @@ export const HUB_ITEMS = [
     "blurb": "Workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código.",
     "href": "./especificacao-conversacional.html",
     "tab": "especificar",
-    "minutes": 27,
+    "minutes": 28,
     "complexity": "Tópico Profundo"
   },
   {

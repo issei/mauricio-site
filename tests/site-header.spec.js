@@ -201,3 +201,52 @@ for (const [pagina, area, abaixo] of L4) {
     expect(b.y).toBeGreaterThanOrEqual(sh.y + sh.height - 1);
   });
 }
+
+/* Evolução v2.0, lote 7: caminho (NAV-05) e idioma (NAV-07). */
+// Uma página de cada tipo de topo: sem barra, barra que gruda, barra que era fixa (no celular e só no computador).
+const COM_CAMINHO = ['acessibilidade', 'devin', 'devops-salesforce', 'knowledge-os-presentation', 'proposta-observabilidade-mobile', 'salesforce-agentic-dev', 'salesforce-agentic-quickstart', 'service-operations-2-0', 'proposta-engenharia-reversa', 'sustentacao'];
+for (const largura of [320, 1280]) {
+  test.describe(`caminho a ${largura} px`, () => {
+    test.use({ viewport: { width: largura, height: 700 } });
+    for (const pagina of COM_CAMINHO) {
+      test(`${pagina}: caminho visível, clicável e sem rolagem lateral`, async ({ page, javaScriptEnabled }) => {
+        test.skip(javaScriptEnabled === false, 'a medição usa JavaScript');
+        await page.goto(`/${pagina}.html`);
+        const caminho = page.getByRole('navigation', { name: 'Você está aqui' });
+        for (const link of await caminho.getByRole('link').all()) {
+          await link.click({ trial: true });
+          expect((await link.boundingBox()).height, 'alvo de toque com ao menos 44 px').toBeGreaterThanOrEqual(44);
+        }
+        const topo = await page.locator('header.sh').boundingBox();
+        const c = await caminho.boundingBox();
+        expect(c.y).toBeGreaterThanOrEqual(topo.y + topo.height - 1);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(largura);
+      });
+    }
+  });
+}
+
+test('o caminho leva ao tema principal e ao catálogo', async ({ page }) => {
+  await page.goto('/sustentacao.html');
+  const caminho = page.getByRole('navigation', { name: 'Você está aqui' });
+  await expect(caminho.locator('[aria-current="page"]')).toHaveCount(1);
+  await caminho.getByRole('link', { name: 'Cloud e confiabilidade' }).click();
+  await expect(page).toHaveURL(/\/temas\/cloud-e-confiabilidade/);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Cloud e confiabilidade');
+});
+
+test('o link de idioma leva à mesma página em inglês e volta', async ({ page }) => {
+  await page.goto('/curriculo.html');
+  await page.getByRole('link', { name: 'EN: English version' }).click();
+  await expect(page).toHaveURL(/\/en\/curriculo/);
+  await expect(page.locator('html')).toHaveAttribute('lang', /^en/);
+  await page.getByRole('link', { name: 'PT: versão em português' }).click();
+  await expect(page).not.toHaveURL(/\/en\//);
+});
+
+test('caminho e idioma sem violações serious/critical', async ({ page, javaScriptEnabled }) => {
+  test.skip(javaScriptEnabled === false, 'o axe usa JavaScript');
+  await page.goto('/acessibilidade.html');
+  await expectNoSeriousA11yViolations(page, '.sh-trilha');
+  await expectNoSeriousA11yViolations(page, 'header.sh');
+});

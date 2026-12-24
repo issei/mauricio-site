@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { SITE, PERSON, PERSON_PROFILE, WEBSITE } from './identity.mjs';
 import { mainToMarkdown } from './html-to-md.mjs';
 import { EDITORIAL } from '../editorial/editorial.data.mjs';
+import { temaPrincipal } from '../catalogo/dados.mjs';
 
 const SRC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../src');
 
@@ -117,11 +118,14 @@ export function buildGraph(p) {
     webpage.mainEntity = { '@id': webpage['@id'] };
   }
 
-  // Breadcrumb: Início → Conteúdos → página (sem 3º item p/ a própria home e o catálogo).
+  // Breadcrumb: Início → Conteúdos → tema principal → página (a home e o catálogo param antes).
+  // O tema é o mesmo do caminho visível (scripts/gen-cabecalho.mjs, NAV-05).
   const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${SITE.origin}/` }];
   if (p.slug !== 'index' && p.slug !== 'catalogo') {
     crumbs.push({ '@type': 'ListItem', position: 2, name: 'Conteúdos', item: `${SITE.origin}/catalogo` });
-    crumbs.push({ '@type': 'ListItem', position: 3, name: p.breadcrumbName || p.title });
+    const tema = temaPrincipal(p.slug);
+    if (tema) crumbs.push({ '@type': 'ListItem', position: 3, name: tema.nome, item: `${SITE.origin}/temas/${tema.id}` });
+    crumbs.push({ '@type': 'ListItem', position: crumbs.length + 1, name: p.breadcrumbName || p.title });
   } else if (p.slug === 'catalogo') {
     crumbs.push({ '@type': 'ListItem', position: 2, name: 'Conteúdos' });
   }
