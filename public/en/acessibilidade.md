@@ -5,7 +5,7 @@
 
 ## In short
 
-Protocol **A11Y.md** entered the repository as context of the AI agents who write the code, and accessibility became measured to each pull request by a **ratchet**: an automatic measurement that fails any change that increases the failure count. The page shows the flow, the code of each change and what **No one checked**: the site report is in **CONDITIONAL**Because approval depends on tests only people can do.
+Protocol **A11Y.md** entered the repository as context of the AI agents who write the code, and accessibility was measured at each pull request by a **ratchet**: an automatic measurement that fails any change that increases the failure count. The page shows the flow, the code of each change and what **No one checked**: the site report is in **CONDITIONAL**Because approval depends on tests only people can do.
 
 - **Measurement** — the first complete scan found 207 occurrences on 36 pages; outside the 7 utilitarian pages with the exception recorded, the occurrences detected by the automated gate reached zero. This does not mean absence of barriers, and the study does not isolate the effect of A11Y.md.
 - **Independent review** — an AI agent in a new context found faults that the green turnstile did not see; a second audit, done in the same work that corrected the findings, found others, as an impossible exercise to complete without mouse. No independent human evaluation has been made.
@@ -24,9 +24,9 @@ How A11Y.md was incorporated into the development of this site — and what chan
 3. Validation
 4. Result
 
-This page does not state that the site is accessible. It shows the process used, what was measured, by whom, and what has not yet been verified. The facts cited point to a public repository file or commit; what is inference is marked as such.
+This page does not state that the site is accessible. It shows the process used, what was measured, by whom, and what has not yet been verified. The cited facts point to a public repository file or commit; what is inference is marked as such.
 
-The zero of the second item applies to the WCAG rules of the axe, measured at 1280 px and without the content of third-party iframes (such as YouTube player), and for the minimum width, motion and spacing probes. This does not mean the absence of accessibility barriers: it is only the result of automated checks performed under these conditions. It doesn't cover what requires human verification. Results and Limits details.
+The zero of the second item is for the WCAG rules of the axe, measured at 1280 px and without the content of third-party iframes (such as YouTube player), and for the minimum width, motion and spacing probes. This does not mean the absence of accessibility barriers: it is only the result of automated checks performed under these conditions. It doesn't cover what requires human verification. Results and Limits details.
 
 View real flow View code changes See what not verified
 
@@ -42,13 +42,13 @@ Current interfaces accumulate animation, custom-made components, content that on
 
 Fact Before the work described here, the site already ran the **axe** — an open engine testing a page against WCAG's automated rules, the W3C accessibility guidelines — **CI**, the system that performs the tests automatically at each change. But only on 14 of the 41 pages, and without WCAG 2.2 criteria.
 
-When the measurement began to cover all the pages, on the production build (the compiled version that goes on air), found **207 occurrences in 36 pages**, about 128 of them text with contrast below the minimum. Reading the code still found problems that no automatic rule pointed out. Example: a modal of cookies that was announced as a modal for the screen reader, but did not focus on it.
+When the measurement began to cover all the pages, on the production build (the compiled version that goes on air), found **207 occurrences in 36 pages**, about 128 of them of text with contrast below the minimum. Reading the code still found problems that no automatic rule pointed out. Example: a modal of cookies that was announced as modal for the screen reader, but did not focus on it.
 
 Evidence: [initial audit (accessibility-audit.md)](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/accessibility-audit.md), finding G-01 · [commit a5ef956](https://github.com/issei/mauricio-site/commit/a5ef956177d4cf5f88f739d33bc7b3b55c6aa8f6).
 
 ##### Where the AI enters
 
-Fact By 2026-10-05, 162 of the 352 commits of the repository register co-authorship of a Claude model (161 of the 265 that are not of merge). All the commits of the accessibility work, except those of merge, have this co-authorship, with the models Sonnet 5.5 and Opus 5.5, via Claude Code. The configuration is in the repository folder `.claude/`.
+Fact By 2026-10-05, 162 of the 352 commits of the repository record co-authorship of a Claude model (161 of the 265 that are not of merge). All the commits of the accessibility work, except those of merge, have this co-authorship, with the models Sonnet 5.5 and Opus 5.5, via Claude Code. The configuration is in the repository folder `.claude/`.
 
 To play: `git log da61b0a --format=%H%n%B` and count commits with the line `Co-Authored-By: Claude`.
 
@@ -80,17 +80,17 @@ A main file and guides per component (modal, tabs, form, media), read only when 
 
 ###### Delivery report
 
-`REPORT.md` filled from a template: what was verified, what failed and what nobody checked.
+`REPORT.md` filled from a template: what was checked, what failed and what nobody checked.
 
 ###### Independent verification
 
-Whoever wrote the code can't be the only one who attests that it's compliant. The report declares the level of independence of the verification. If the only verifier is who wrote the code (*self-reported*), the report cannot be approved.
+Whoever wrote the code can't be the only one who attests that it's compliant. The report declares the level of independence of the verification. If the only verifier is the one who wrote the code (*self-reported*), the report cannot be approved.
 
 ##### How the pattern entered the repository
 
-Fact The architecture specification compared three ways: point to the remote file, copy a fixed version or integrate everything, including the Python tools. The chosen one, approved by the owner of the site in 2026-10-03, was the fixed copy: the files are in `docs/a11y/`, stuck to a commit of the original repository (`069e213`) and without local edition. House adjustments go to decision files and exceptions, never to copy.
+Fact The architecture specification compared three ways: point to remote file, copy a fixed version or integrate everything, including Python tools. The chosen one, approved by the owner of the site in 2026-10-03, was the fixed copy: the files are `docs/a11y/`, stuck to a commit of the original repository (`069e213`) and without local edition. House adjustments go to decision files and exceptions, never to copy.
 
-The main file is not loaded in every agent conversation: 41 KB would cost about 10,000 tokens (the unit in which the template measures the text you read) per session, including tasks unrelated to the interface. Instead, `AGENTS.md` — the instructions that every agent reads in this repository — has a conditional rule (file edge without Markdown formatting):
+The main file is not loaded in every agent's conversation: 41 KB would cost about 10,000 tokens (the unit in which the template measures the text you read) per session, including tasks unrelated to the interface. Instead, `AGENTS.md` — the instructions that every agent reads in this repository — has a conditional rule (file key, without Markdown formatting):
 
 ```
 Ao criar ou editar UI (src/**/*.html|css, src/js/**), aplique
@@ -112,31 +112,31 @@ The summary "require, context, code, validation" is more linear than what happen
   Fixed copy of A11Y.md in `docs/a11y/`, with registered origin.
   Evidence: [commit a5ef956](https://github.com/issei/mauricio-site/commit/a5ef956177d4cf5f88f739d33bc7b3b55c6aa8f6) (Phase 1).
 2. Agent Context
-  A rule in the `AGENTS.md` file is valid for every interface edition. The sub-reviewer of the repository, the `a11y-design-reviewer`, already existed; in the audit v2 he started to check pages against A11Y.md and WCAG 2.2, instead of WCAG 2.1.
+  A rule in the `AGENTS.md` file is valid for every interface edition. The sub-reviewer of the repository, `a11y-design-reviewer`, already existed; in the audit v2 he started to check pages against A11Y.md and WCAG 2.2, instead of WCAG 2.1.
   Evidence: [AGENTS.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/AGENTS.md) · [sub-agent reviewer definition](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.claude/agents/a11y-design-reviewer.md), updated on [commit 37f22b7](https://github.com/issei/mauricio-site/commit/37f22b7f1521a2d33fcac533ba6879416bc06a8f).
 3. Starting audit
-  axe on the production build in 41 pages in portuguese, more keyboard probes, 320 px width and reduced movement: 3 critical findings, 8 high, 4 medium and 1 process. Four themes were "not audited", including real screen reader and subtitles.
+  ax on the production build on 41 pages in portuguese, more keyboard probes, 320 px width and reduced movement: 3 critical findings, 8 high, 4 medium and 1 process. Four themes were "not audited", including real screen reader and subtitles.
   Evidence: [accessibility-audit.md, section 2](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/accessibility-audit.md).
 4. ♪ Ratchet on the gate ♪
-  Gate is the battery of checks that a change needs to pass to be accepted. It entered a script that measures the production build, served locally, and compares it to a reference file. If a count goes up, the gate fails. If you go down and no one records the gain, it fails, too. The debt can only decrease.
+  Gate is the battery of checks that a change needs to pass to be accepted. In it entered a script that measures the production build, served locally, and compares it to a reference file. If a count goes up, the gate fails. If you go down and no one records the gain, it fails, too. The debt can only decrease.
   Evidence: [scripts/a11y-sweep.mjs](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/scripts/a11y-sweep.mjs) · [tests/a11y/baseline.json](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/tests/a11y/baseline.json).
 5. Five-phase correction
   Contrast; consent of cookies; page structure and jump link; 320 px width and movement; interactive tasks. From Phase 2 to Phase 5, each one lowered the ratchet reference. In Phase 6 the measurement was expanded and the count rose from 34 to 38 (see table). From the third stage onwards, each brought new browser tests.
   Evidence: [implementation-plan.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/implementation-plan.md) · [PR #81](https://github.com/issei/mauricio-site/pull/81).
 6. # Independent review by agent in new context
-  An agent in a new context, in a session with no memory of the previous work, who did not read the specifications, tests or code history, wrote the probes themselves (automatic tests for this site) on 75 pages and found 4 high gravity faults that the existing tests did not see. One of them: the cookie banner covered 29 of the 131 Tab stops on the home page. The review was carried out in a separate context, but remains an automated AI evaluation and does not replace an independent human evaluation.
+  An agent in a new context, in a session without memory of the previous work, who did not read the specifications, tests or code history, wrote the probes themselves (automatic tests for this site) on 75 pages and found 4 high-gravity failures that the existing tests did not see. One of them: the cookie banner covered 29 of the 131 Tab stops on the home page. The review was carried out in a separate context, but remains an automated AI evaluation and does not replace an independent human evaluation.
   Evidence: [verificacao-independente-fase7.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/verificacao-independente-fase7.md) · corrections in [commit c9d085 c](https://github.com/issei/mauricio-site/commit/c9d085ca97acfb240108a83628b9ea4c6d3a26d0).
 7. Report and static gate
   The `REPORT.md` report was filled out from the A11Y.md template, with CONDITIONAL status. The static checker entered the gate with a ceiling of errors that can only decrease.
   Evidence: [commit 31edc75](https://github.com/issei/mauricio-site/commit/31edc75d49fd7d35feb94d4fff00fde579b238da) · [PR #82](https://github.com/issei/mauricio-site/pull/82).
 8. # External find
-  An external scanner pointed out 2 elements whose accessible name did not match the visible text. The probe then written on all pages found 60 divergences in 46 pages. In Axe, the rule that detects this (label-content-name-mismatch) comes off by default.
+  An external scanner pointed out two elements whose accessible name did not match the visible text. The probe then written on all pages found 60 divergences in 46 pages. In Axe, the rule that detects this (label-content-name-mismatch) comes off by default.
   Evidence: [commit 6f6d01 c](https://github.com/issei/mauricio-site/commit/6f6d01c969f21a32956ec7e0d64dd861acd8ac1c) · [PR #84](https://github.com/issei/mauricio-site/pull/84).
 9. # Audit v2
-  Audit v2 measured what the report listed as "not measured", separating fact, inference and hypothesis. She is not independent: the same work that wrote her corrected the findings. Among other failures, he found an exercise of the [Operation Cognitive Capital](https://mauricio.issei.com.br/en/operacao-capital-cognitivo) simulator (OCC) that could not be completed without a mouse and locked the following chapters. The ratchet has gained new metrics: text spacing, hidden content without JavaScript and best practice rules of the axe.
+  Audit v2 measured what the report listed as "not measured", separating fact, inference and hypothesis. She is not independent: the same work that wrote her corrected the findings. Among other failures, he found an exercise of the [Operation Cognitive Capital](https://mauricio.issei.com.br/en/operacao-capital-cognitivo) simulator (OCC) that could not be completed without a mouse and locked the following chapters. The ratchet has gained new metrics: text spacing, hidden content without JavaScript and rules of good practice of Axe.
   Evidence: [auditoria-v2.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md) · [PR #85](https://github.com/issei/mauricio-site/pull/85).
 
-Today, every pull request for the main branch runs the full gate in CI: turnstile, static verifier and Playwright tests in Chromium, Firefox and WebKit. Deploy, however, does not expect this result (see Limits). Gate prevents certain failures from advancing through the protected flow of development; this does not mean that all accessibility regression is blocked before going on air.
+Today, every pull request for the main branch runs the full gate in CI: turnstile, static checker and Playwright tests on Chromium, Firefox and WebKit. Deploy, however, does not expect this result (see Limits). Gate prevents certain failures from advancing through the protected flow of development; this does not mean that all accessibility regression is blocked before going on air.
 
 04 · What changed in the code
 
@@ -179,7 +179,7 @@ WCAG 2.4.3 Focus order, 2.1.2 No keyboard lock, 4.1.2 Name, function, value.
 
 **Problem**
 
-Only 16 out of 41 pages had a link to skip navigation, and 14 pages did not mark the main region with the `<main>` element. Without this link, those who use keyboards go through all navigation before reaching the content.
+Only 16 out of 41 pages had a link to skip navigation, and 14 pages did not mark the main region with the `<main>` element. Without this link, those who use keyboards go through the entire navigation before reaching the content.
 
 **Change**
 
@@ -233,7 +233,7 @@ WCAG 1.4.3 Contrast (minimum).
 
 **Problem**
 
-At 320 px wide (the equivalent of 400% zoom on a 1280 px screen), 14 pages required horizontal scrolling. The common cause: grid with minimum width larger than the screen.
+At 320 px wide (the equivalent of 400% zoom on a 1280 px screen), 14 pages required horizontal scrolling. The common cause: grid with minimum width greater than the screen.
 
 **Change**
 
@@ -268,7 +268,7 @@ WCAG 2.4.7 Visible focus; 2.4.11 Focus not obscured.
 
 **Evidence**
 
-[cb060c6 commit](https://github.com/issei/mauricio-site/commit/cb060c60f062df6487b2b40d63157e3af73c1e0e) and [commit 37f22b7](https://github.com/issei/mauricio-site/commit/37f22b7f1521a2d33fcac533ba6879416bc06a8f), `vite.config.js`
+[commit cb060c6](https://github.com/issei/mauricio-site/commit/cb060c60f062df6487b2b40d63157e3af73c1e0e) and [commit 37f22b7](https://github.com/issei/mauricio-site/commit/37f22b7f1521a2d33fcac533ba6879416bc06a8f), `vite.config.js`
 
 ```
 [object Object]
@@ -283,11 +283,11 @@ WCAG 2.4.7 Visible focus; 2.4.11 Focus not obscured.
 
 **Problem**
 
-Links with different `aria-label` text on screen. Those who use voice control speak what they see, and the command does not find the element.
+Links with different `aria-label` from text on screen. Those who use voice control speak what they see, and the command does not find the element.
 
 **Change**
 
-The accessible name becomes the visible text; the new tab notice goes in visually hidden text, which enters the accessible name. A new test checks all the pages, because Axe comes with this rule off.
+The accessible name becomes the visible text; the new tab warning goes in visually hidden text, which enters the accessible name. A new test checks all the pages, because Axe comes with this rule off.
 
 **Criteria**
 
@@ -308,11 +308,11 @@ Before, `ext()` injected `aria-label="… (abre em nova aba)"`, which replaced t
 
 **Problem**
 
-In Chapter 3 of the OCC simulator, the fraction was only mounted with the mouse by dragging or clicking. The blocks were focused, but Enter and Espaço did nothing, and the destination zones were not even focused. Without completing this exercise, chapters 4 to 6 were not released.
+In chapter 3 of the OCC simulator, the fraction was only mounted with the mouse by dragging or clicking. The blocks were focused, but Enter and Espaço did nothing, and the destination zones were not even focused. Without completing this exercise, chapters 4 to 6 were not released.
 
 **Change**
 
-The path "select and place": block and destination zone respond to Enter and Space, and the chosen block announces the state with `aria-pressed`. The two continue to be div with role=button, because Firefox does not drag a native button marked as dragable.
+The path "select and place": block and destination zone respond to Enter and Space, and the chosen block announces the state with `aria-pressed`. The two remain div with role=button, because Firefox does not drag a native button marked as dragable.
 
 **Criteria**
 
@@ -348,11 +348,11 @@ The count of occurrences recorded in the reference of the ratchet at the end of 
 | 5 · Reflow, zoom and motion | [ba640d7](https://github.com/issei/mauricio-site/commit/ba640d70db94c47d16f613599034c86e680cd753) | 34 |
 | 6 · Interactive tasks; measurement includes pages in English (75 in total) | [cb060c6](https://github.com/issei/mauricio-site/commit/cb060c60f062df6487b2b40d63157e3af73c1e0e) | 38 |
 
-Phase 4 started with 77, not 79: a parallel correction (commit a191c24, 2 occurrences) entered by merge. The rise from 34 to 38 came from 4 animations of an external CDN on the administration pages. At the end of Phase 5, the 34 occurrences were all on the utilitarian pages recorded in `EXCEPTIONS.md`; the 38 in Phase 6 also. The audit v2 added new metrics, with own count (see Result).
+Phase 4 started from 77, not 79: a parallel correction (commit a191c24, 2 occurrences) entered by merge. The rise from 34 to 38 came from 4 animations of an external CDN on the administration pages. At the end of Phase 5, the 34 occurrences were all on the utilitarian pages recorded in `EXCEPTIONS.md`; the 38 in Phase 6 also. The audit v2 added new metrics, with own count (see Result).
 
 ##### Causation limit
 
-The fall of 207 occurrences to the current state occurred during a set of changes that included new rules, tests, probes, corrections and changes in the measurement scope. This report does not isolate the effect of A11Y.md, and there is no controlled experiment. What he demonstrates is that the protocol was incorporated into the engineering process and began to guide the context used in implementation and validation.
+The fall of 207 occurrences to the current state occurred during a set of changes that included new rules, tests, probes, corrections and changes in the measurement scope. This report does not isolate the effect of A11Y.md, and there is no controlled experiment. What it demonstrates is that the protocol was incorporated into the engineering process and began to guide the context used in implementation and validation.
 
 05 · Validation
 
@@ -365,7 +365,7 @@ WCAG 2.2 AA is used here as an engineering and validation reference. This does n
 ##### Automated
 
 - **Ratchet:** Axe-core 4.11.4 with WCAG 2.0 to 2.2, levels A and AA, on the production build, in 75 pages (Portuguese and English). More own probes: `<main>`, jump link on the first Tab, a single `<h1>`, layout at 320 px wide, reduced movement, text spacing and hidden content without JavaScript.
-- **Static checker** A11Y.md: search for prohibited standards in code (`div` clickable, placeholder as the only label, incomplete ARIA) and check if the report is younger than the last interface change.
+- **Static checker** A11Y.md: search for prohibited standards in code (`div` clickable, placeholder as the only label, incomplete ARIA) and check whether the report is younger than the last interface change.
 - **Audit v2:** New probes for what was marked "not measured". It is not independent: it was done in the same work that corrected the findings.
 - **7 Playwright suites** in `tests/a11y/`: keyboard consent, visible focus by comparison of pixels, name label, 320 px width and zoom, tasks, widgets and auditor regressions.
 
@@ -376,22 +376,22 @@ WCAG 2.2 AA is used here as an engineering and validation reference. This does n
 
 ##### Human
 
-- The owner of the website approved decisions such as how to integrate the protocol and the color of the supporting text, and approved the exceptions, with a review proposed for April 2027.
+- The owner of the site approved decisions such as how to integrate the protocol and the color of the supporting text, and approved the exceptions, with a review proposed for April 2027.
 - **No person tested the site with screen reader, voice control or Safari.** The question about who would do this test has been unanswered since 2026-10-03.
 
 ##### Why not Lighthouse or an accessibility MCP
 
-Lighthouse accessibility audit uses axe-core as an engine (see [Lighthouse source code](https://github.com/GoogleChrome/lighthouse/blob/main/core/gather/gatherers/accessibility.js)). Therefore it should not be treated as a second independent engine of validation in relation to the ratchet, which also uses the axe-core. The v2 audit found the same on available accessibility MCP servers (MCP is the protocol that connects tools to AI agents), and registered as a proposal to extend the turnstile instead of adding tools: the gate needs to be deterministic and run on GitHub Actions without an agent session. The findings of the audit v2 came from own probes and rules of good practice of the axe itself; the label in the name came from an external scanner, and the correction gained a test of its own.
+Lighthouse accessibility audit uses axe-core as an engine (see [Lighthouse source code](https://github.com/GoogleChrome/lighthouse/blob/main/core/gather/gatherers/accessibility.js)). Therefore it should not be treated as a second independent engine of validation in relation to ratchet, which also uses axe-core. The v2 audit found the same on available accessibility MCP servers (MCP is the protocol that connects tools to AI agents), and registered as a proposal to extend the ratchet instead of adding tools: the gate needs to be deterministic and run on GitHub Actions without an agent session. The findings of the audit v2 came from own probes and rules of good practice of the axe itself; the label in the name came from an external scanner, and the correction gained a test of its own.
 
-Evidence: [auditoria-v2.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md), ADR-AV2-01 and ADR-AV2-02 (proposed) · [GitHub Actions test workflow](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.github/workflows/test.yml).
+Evidence: [auditoria-v2.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md), ADR-AV2-01 and ADR-AV2-02 (proposals) · [GitHub Actions test workflow](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.github/workflows/test.yml).
 
 06 · Result
 
 #### What the measurement shows today
 
-Outside the 7 utilitarian pages with the exception recorded in `EXCEPTIONS.md` (internal pages, test pages and demonstration pages), the ratchet records 0 occurrences of the WCAG rules of the axe and the probes of structure, minimum width, motion and spacing.
+Outside the 7 utilitarian pages with the exception registered in `EXCEPTIONS.md` (internal pages, test pages and demonstration pages), the ratchet records 0 occurrences of the WCAG rules of the axe and the probes of structure, minimum width, motion and spacing.
 
-Axe rotates at 1280 px and leaves out third-party frames. YouTube player, embedded in 18 pages, has 58 failed elements that this measurement does not count.
+Axe rotates at 1280 px and leaves out third-party frames. The YouTube player, embedded in 18 pages, has 58 failed elements that this measurement does not count.
 
 98 occurrences of rules remain *good practice* Axe, as level jumps between titles, in 28 pages (Portuguese and English). They are not WCAG criteria, but they are locked in the ratchet and can only decrease. There are also 2 occurrences of hidden text without JavaScript in `life3d` (English and Portuguese versions), a false positive recorded: they are layers of the game that are hidden until the game displays them, not content of the page.
 
@@ -415,7 +415,7 @@ Solid pairs of color measured between 6,65:1 and 12,26:1, above the minimum of 4
 
 ##### Movement
 
-Partial treatment of `prefers-reduced-motion`: with active preference, the measurement found no infinite CSS animation outside the exceptions, but the inventory and complete classification of the animations remain pending. Without this preference, the background animation of the [Reverse Engineering Assisted by AI](https://mauricio.issei.com.br/en/proposta-engenharia-reversa) page and the game [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life) have no pause control (open).
+Partial treatment of `prefers-reduced-motion`: with active preference, the measurement did not find infinite CSS animation outside the exceptions, but the inventory and complete classification of animations remain pending. Without this preference, the background animation of the [Reverse Engineering Assisted by AI](https://mauricio.issei.com.br/en/proposta-engenharia-reversa) page and the game [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life) have no pause control (open).
 
 ##### Reflow and zoom
 
@@ -441,24 +441,24 @@ Absence of automatic error is not absence of barrier. The site's own history sho
 | The site has automated accessibility validation | Local Gate and CI on each pull request (`quality-gate.mjs`, `test.yml`) | Proven |
 | Gate-detectable occurrences decreased | Ratchet reference recorded in each phase (table of section 04) | Proven, with scope change in Phase 6 |
 | A11Y.md has been incorporated into the process | `docs/a11y/`, `AGENTS.md`, `REPORT.md` | Proven |
-| The site complies with WCAG 2.2 AA | There was no complete evaluation or human evaluation. | Not declared |
+| The website complies with WCAG 2.2 AA | There was no complete evaluation or human evaluation. | Not declared |
 | One person validated the site with screen reader | No test performed | Not verified |
 | Automation detects all barriers | The history itself shows flaws that the green turnstile did not see | Not shown |
-| A11Y.md caused reduced occurrences | There was no controlled experiment. | Not shown |
-| The site works with extended text to 200% | Measured only at 320 px wide, and only what the gate measures | Not verified |
+| The A11Y.md caused reduced occurrences | There was no controlled experiment. | Not shown |
+| The site works with extended text to 200% | Measured only 320 px wide, and only what the gate measures | Not verified |
 
 ##### Not checked or open
 
 - Limit **Real screen reader:** no reader and browser pair (e.g. NVDA with Firefox or VoiceOver with Safari) was used. What the dynamic (aria-live) regions announce has never been heard.
-- Limit **Voice control:** the name label was code tested; no one used Voice Control, Voice Access or Dragon.
-- Limit **Safari:** jump link and focus were not checked on it (Safari does not lead Tab to links in the default setting).
+- Limit **Voice control:** the label in the name was code tested; no one used Voice Control, Voice Access or Dragon.
+- Limit **Safari:** jump link and focus were not checked on it (Safari does not lead Tab to links in default setting).
 - Limit **Media:** videos and audios without subtitles reviewed by person or transcribed verified. Not yet verified by human evaluation; the existence of technical mechanisms does not guarantee that the content is accessible.
 - Limit **Movement:** 118 infinite animations in 32 pages have not yet been classified as essential or decorative, and have no known pause mechanism.
-- Limit **Language:** the cookie warning and ecosystem menu have not been translated. On the English pages, their text remains in Portuguese, marked with the right language for the screen reader.
-- Limit **Publication:** The deploy doesn't wait for the gate to end. A regression can go on the air before the tests charge her.
-- Limit **Independence:** the only independent review was done by ai. No independent human evaluation was performed, and corrections made after Phase 7, of the c9d085c commit onward, were not reviewed again.
+- Limit **Language:** the cookie warning and ecosystem menu were not translated. On the English pages, their text remains in Portuguese, marked with the right language for the screen reader.
+- Limit **Publication:** Deploy doesn't wait for the gate to end. Regression can go on the air before the tests charge her.
+- Limit **Independence:** the only independent review was made by ai. No independent human evaluation was performed, and corrections made after Phase 7, of the c9d085c commit onward, were not reviewed again.
 
-That's why the report stays in CONDITIONAL. Getting out of this status requires people: testing with real screen reader, human review of subtitles, decisions of the owner on the translation of the cookie notice and pause of the animations, and a new independent review, preferably by people and, in addition, by another model. And new components can bring new barriers: the ratchet prevents a count from rising, not that there is a problem that it does not measure.
+That's why the report stays in CONDITIONAL. Getting out of this status requires people: testing with real screen reader, human review of subtitles, decisions of the owner on the translation of the cookie warning and pause of the animations, and a new independent review, preferably by people and, in addition, by another model. And new components can bring new barriers: the ratchet prevents a count from rising, not that there is a problem that it does not measure.
 
 Evidence: [REPORT.md in 2026-10-05](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/REPORT.md), sections 3 and 5 and notes 3, 6 and 7 · [auditoria-v2.md](https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md).
 
@@ -474,18 +474,23 @@ Accessibility should not be an inspection made after the interface is ready. Her
 4. Verification
 5. Evidence
 
-It is the same logic of other pages of the method on this site: autonomy proportional to the evidence, in [Trust Engineering](https://mauricio.issei.com.br/en/engenharia-confianca), and the interface of the website readable by agents, in [Agent Ready](https://mauricio.issei.com.br/en/agent-ready).
+It is the same logic as other pages of the method on this site: autonomy proportional to the evidence, in [Trust Engineering](https://mauricio.issei.com.br/en/engenharia-confianca), and the interface of the website readable by agents, in [Agent Ready](https://mauricio.issei.com.br/en/agent-ready).
 
 ##### This page
 
-It was written under the same rules: Native HTML, no specific JavaScript of this page (only the shared ecosystem menu), full content without script and measured by the same turnstile. Before the publication, an agent in a new context, who received only A11Y.md and the page, audited accessibility, and another verified each statement against the repository. The result is on [current version of REPORT.md](https://github.com/issei/mauricio-site/blob/main/REPORT.md).
+It was written under the same rules: Native HTML, no specific JavaScript of this page (only the shared ecosystem menu), full content without script and measured by the same turnstile. Before publication, an agent in a new context, who received only the A11Y.md and the page, audited accessibility, and another verified each statement against the repository. The result is on [current version of REPORT.md](https://github.com/issei/mauricio-site/blob/main/REPORT.md).
+
+If this theme interests you
+
+- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) Also of nature Experience.
+- [Case Agents](https://mauricio.issei.com.br/en/case-agents) Also of nature Experience.
 
 
 ## Frequently Asked Questions
 
 **Is the site accessible?**
 
-The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of WCAG Axe rules (without counting third-party iframes such as YouTube player) and structure probes, of minimum width, motion and spacing. But no person tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed.
+The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of the WCAG rules of the Axe (without counting third-party iframes, such as YouTube player) and the structure probes, of minimum width, motion and spacing. But no one tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed.
 
 **What is A11Y.md?**
 

@@ -5,12 +5,12 @@
 
 ## In short
 
-It's a corporate portal that stops **organize links** and passes the **resolve intentions**: the collaborator asks, the agent prepares, the person confirms and the process runs in the registration system. The agent is a link to a jail — **intent, agent, knowledge, tools, process, experience** — and depends on the foundations it crosses: if a link fails, it inherits the failure and does not correct it. Without them, he starts to perform actions with too broad credentials and no audit trail.
+It's a corporate portal that stops **organize links** and passes the **resolve intentions**: the collaborator asks, the agent prepares, the person confirms and the process runs in the registration system. The agent is a link to a jail — **intent, agent, knowledge, tools, process, experience** — and depends on the foundations it crosses: if a link fails, it inherits the failure and does not correct it. Without them, he starts to perform actions with too wide credentials and no audit trail.
 
 - **Five stages that accumulate** — from intranet to agentic platform; the model describes the cost of each stage jump, and maturity is assessed per journey, not by the entire portal.
 - **Six layers and a crossband** — the study recommends that the rule should live in the field, that identity should spread and never replace, that the agent should be a channel and that the generative IU should compose approved components.
-- **Autonomy goes up with evidence** — levels from 0 to 4 per class of action; the study recommends maintaining financial, legal or sensitive data at level 2 (implementation with confirmation) until there is evidence of safety.
-- **Critical Path** — delegated identity and content governed with permissions are usually the slowest dependencies (study inference); therefore roadmap begins in phase 0.
+- **Autonomy goes up with evidence** — levels from 0 to 4 per class of action; the study recommends maintaining financial, legal or sensitive data at level 2 (implementation with confirmation) until there is evidence of security.
+- **Critical Path** — delegated identity and content governed with permissions are usually the slowest dependencies (study inference); therefore roadmap begins them in phase 0.
 
 ## The thesis and its foundations
 
@@ -18,7 +18,7 @@ A corporate agent depends on the foundations it crosses: prioritized intent, gov
 
 ## The five stages
 
-1. Traditional Intranet (content, links, systems): “Where is it?” 2. Digital Workplace (content, services, personalization): “How do I ask?”. 3. Composite EXP (APIs, headless, journeys): “How do I resolve from end to end?” 4. AI-Enhanced Workplace: “What is the rule?” 5. Agentic Workplace: “Do this for me.” In the model proposed by the study, each stage accumulates the previous stages, and maturity is evaluated per day: an organization may be in stage 5 to consult holiday balance and number 2 to request access.
+1. Traditional Intranet (content, links, systems): “Where is it?” 2. Digital Workplace (content, services, personalization): “How do I ask?”. 3. Composite EXP (APIs, headless, journeys): “How do I resolve from end to end?” 4. AI-Enhanced Workplace: “What is the rule?” 5. Agent Workplace: “Do this for me.” In the model proposed by the study, each stage accumulates the previous stages, and maturity is evaluated per day: an organization may be in stage 5 to consult holiday balance and number 2 to request access.
 
 ## Where to start
 
@@ -28,11 +28,13 @@ For a high-volume and low-risk pilot journey, with six passing criterion phases 
 
 Agentic Digital Workplace
 
+Nature: Study
+
 ### From the portal that presents to the platform that solves
 
-Those who conduct a large corporate portal hear two requests that contradict each other: “put an AI agent in front of everything” and “first fix the house”. This study shows, layer by layer, what needs to exist before an agent acts on behalf of a collaborator — and what happens when one of these layers is jumped.
+Those who conduct a large corporate portal hear two requests that contradict each other: “put an AI agent in front of everything” and “first fix the house”. This study shows, layer by layer, what must exist before an agent acts on behalf of a collaborator — and what happens when one of these layers is jumped.
 
-A corporate agent is only as good as the foundations he goes through: prioritized intent, governed knowledge, delegated identity, API contracts and explicit processes. Without them, he's a chatbot with dangerous credentials. **[INFERENCE]**
+A corporate agent is only as good as the foundations he crosses: prioritized intent, governed knowledge, delegated identity, API contracts and explicit processes. Without them, he's a chatbot with dangerous credentials. **[INFERENCE]**
 
 Figure 1 · The chain of intent to experience **[RECOMMENDATION]**
 
@@ -61,7 +63,7 @@ See the chain of knowledge →
 
 “ With what identity will the agent act?”
 
-Delegation, non-impersonation: subject, actor, minimum scope and authorization at the point of the data.
+Delegation, non-impersonation: subject, actor, minimum scope and authorization at the point of data.
 
 See identity and autonomy →
 
@@ -110,13 +112,13 @@ Video summary **[RECOMMENDATION]**
 
 The video presents the ladder of evolution of the portal and the governance foundations that precede the agent. If you already know the model, skip to the problem: nothing that comes after depends on watching.
 
-**==References== How to Evolve from the Corporate Portal to the AI Agent.** The video deals with the architecture of knowledge and the danger of hallucination. Reinforces that maximum autonomy for sensitive actions remains in the **level 2**, which requires the formal review by HITL (identity, autonomy and governance). *
+**==References== How to evolve from the corporate portal to the AI agent.** The video deals with the architecture of knowledge and the danger of hallucination. Reinforces that maximum autonomy for sensitive actions remains in the **level 2**, which requires the formal review by HITL (identity, autonomy and governance). *
 
 Skip the video and continue reading ↓
 
 **Textual video summary**
 
-- **Knowledge:** the agent only responds well about what the architecture of knowledge governs; without canonical source, validity and permissions, the fluent response may be wrong (hallucination). See the chain of knowledge.
+- **Knowledge:** the agent only responds well on what the architecture of knowledge governs; without canonical source, validity and permissions, the fluent response may be wrong (hallucination). See the chain of knowledge.
 - **Delegated identity:** the agent acts with the identity of the collaborator in minimum scope, not in his place. See identity and governance.
 - **MCP:** is the bridge between the abstract intention of the request and the actual execution in the backend systems, by the integration layer. See architecture in six layers.
 - **Autonomy:** sensitive actions are at level 2, at most, with human confirmation (HITL) before effect.
@@ -127,7 +129,7 @@ The Problem **[INFERENCE]**
 
 #### The collaborator as a human integrator
 
-In a large corporate portal, the collaborator deals with dozens of systems: HR, point, benefits, accesses, calls, learning. The traditional portal organizes **links** for these systems. The person who integrates is the person: he needs to know where everything is, what the current rule is and in what state the request itself is.
+In a large corporate portal, the collaborator deals with dozens of systems: HR, point, benefits, accesses, calls, learning. The traditional portal organizes **links** for these systems. The person who integrates is the person: he needs to know where everything is, what the current rule and in what state the request itself is.
 
 The question that organizes this study is another: **what needs to exist so that “do this for me” is safe, auditable and useful — and in what order to build?**
 
@@ -158,7 +160,7 @@ Open protocols (MCP, A2A, AG-UI) and models with tool calling make it possible t
 
 **How to read stamps**
 
-Every block derived from the study carries a stamp. The label is text; the color is not the only carrier.
+Every block derived from the study carries a stamp. The label is text; color is not the only carrier.
 
 ****[FATO]****
 
@@ -184,7 +186,7 @@ Layer that organizes employee services and journeys on registration systems.
 
 **SoR (registration system)**
 
-Where is the official data and business rule: sheet, point, benefits, service.
+Where is the official data and the business rule: sheet, point, benefits, service.
 
 **ECM and CSP**
 
@@ -196,7 +198,7 @@ Structured content in fields and delivered by API to any channel without docked 
 
 **RAG (*retrieval-augmented generation*)**
 
-Answer generated by a model from excerpts from documents recovered by search.
+Answer generated by a model from excerpts from recovered documents by search.
 
 **Groundedness**
 
@@ -240,7 +242,7 @@ Maturity **[RECOMMENDATION]**
 
 The model describes the evolution of a five-stage portal. Each stage **accumulate** the previous: a `Agentic Workplace` without the foundations of stages 2 to 4 is a chatbot with dangerous credentials **[INFERENCE]**. The model is a proposal for discussion; the positioning of a concrete portal is only supported by criteria and evidence.
 
-1. # # 1. Traditional Intranet
+1. ##1. Traditional Intranet
   Content + Links + Systems
   **The collaborator asks**
   “Where is it?”
@@ -302,7 +304,7 @@ Agent with improvised integrations, broad credentials and ungoverned knowledge. 
 
 Well integrated actions, but untrustworthy knowledge responses without indexed permissions.
 
-It is possible to go in parallel by trails — start content governance of E4 while building the E3 APIs — but the study does not recommend operating the E5 without previous capabilities **within the scope of qualified intentions**. That is why maturity is assessed per day, not by the entire portal: an organization can be in stage 5 to “see holiday balance” and stage 2 to “request access” **[RECOMMENDATION]**.
+It is possible to move in parallel by trails — start content governance of E4 while building the E3 APIs — but the study does not recommend operating the E5 without previous capabilities **within the scope of qualified intentions**. This is why maturity is evaluated per day, not by the entire portal: an organization can be in stage 5 to “see holiday balance” and stage 2 to “request access” **[RECOMMENDATION]**.
 
 **Criteria to be considered at each stage**
 
@@ -333,9 +335,9 @@ To be in an internship, the organization meets the **all** His criteria. Stage 1
 - Token delegate (subject + actor) on all tools.
 - Data point authorization for all actions.
 - Formal HITL for effective actions.
-- Generating UI restricted to catalog.
+- Generative UI restricted to catalog.
 - Auditable execution log.
-- Quality SLOs with bug error.
+- Quality SLOs with error budget.
 
 **What each internship requires: capabilities, risks and organizational change**
 
@@ -344,10 +346,10 @@ To be in an internship, the organization meets the **all** His criteria. Stage 1
 | Stage | Capabilities | Main risks | Organisation |
 | --- | --- | --- | --- |
 | 1 · Intranet | intranet CMS, link directory, news, simple search | outdated content; collaborator as “human integration” | internal communication portal owner |
-| 2 · Digital Workplace | SSO, service catalogue, audiences, self-service in some domains, mobile app, call opening | catalog that is just a list of links; superficial customization | employee digital product begins to exist; domains provide services |
+| 2 · Digital Workplace | SSO, catalogue of services, audiences, self-service in some domains, mobile app, call opening | catalog that is just a list of links; superficial customization | employee digital product begins to exist; domains provide services |
 | 3 · Composite EXP | Domain APIs with contract; headless content; cross-domain journeys; multichannel system design; workflow for long processes | microservices and micro-frontends without need; BFF turning monolith | domains such as capabilities owners; platform team; journey owner |
 | 4 · AI-Enhanced | hybrid search with permissions; RAG with citations; copilots in specific tasks; workflows with LLM steps | RAG on ungoverned content; oversharing leakage; hallucination | owners of content with curated time; AI committee; AI platform team |
-| 5 · `Agentic` | agent with reading and writing tools; delegated identity; Formal HITL; regulated generative UI; interaction protocol; execution record | excess agency; agent-ESB; rules in the prompt; quiet incidents of quality; instability of protocols | tool and permission forum; process owners receiving agent feedback; Quality SRE |
+| 5 · `Agentic` | agent with reading and writing tools; delegated identity; Formal HITL; regulated generative UI; interaction protocol; execution record | excess agency; agent-ESB; rules in the prompt; silent incidents of quality; instability of protocols | tool and permission forum; process owners receiving agent feedback; Quality SRE |
 
 “Micro-frontends” in stage 3 formula indicates modularity of experience, not the obligation to adopt them in runtime.
 
@@ -355,7 +357,7 @@ Reference architecture **[RECOMMENDATION]**
 
 #### Six layers and a crossband
 
-The model below is neither a definitive architecture nor the description of a portal: it is a reference for positioning decisions, finding dependencies and talking between disciplines. Each layer has a responsibility and, as important as, what **no** It's her responsibility. The bottom layers (integration, knowledge, identity) are the prerequisite of the top layers (agent, generative UI).
+The model below is neither a definitive architecture nor the description of a portal: it is a reference to position decisions, find dependencies and talk between disciplines. Each layer has a responsibility and, as important as, what **no** It's her responsibility. The bottom layers (integration, knowledge, identity) are the prerequisite of the top layers (agent, generative UI).
 
 Collaborator — intent, navigation, confirmation
 
@@ -372,7 +374,7 @@ Collaborator — intent, navigation, confirmation
 
 AG-UI (events, state, interruptions)
 
-****Agent / Interaction Layer** Agent runtime, versioned instructions, task status, guardrails, HITL, MCP and A2A customers**
+****Agent / Interaction Layer** agent runtime, versioned instructions, task status, guardrails, HITL, MCP and A2A customers**
 
 **Agent / Interaction Layer**
 
@@ -406,7 +408,7 @@ service and day consultation · tools (MCP)
 | Is responsible for | You are not responsible for |
 | --- | --- |
 | canonical content with metadata, validity, owner and permissions | generate answers |
-| Hybrid index with synchronized ACLs | decide, in the generation, what the user can see |
+| hybrid index with synchronized ACLs | decide, in the generation, what the user can see |
 | retrieval with filters and reranking; high value entity graph |  |
 
 ****Integration** MCP servers by domain, gateway, agent BFF, APIs, workflow engine, events**
@@ -421,7 +423,7 @@ service and day consultation · tools (MCP)
 
 Contract APIs
 
-****Corporate Systems (SoR)** HR and sheet, point, benefits, ITSM, IAM, service, legacies**
+****Corporate Systems (SoR)** HR and sheet, point, benefits, ITSM, IAM, attendance, legacies**
 
 Source of truth and rule. Change slowly; architecture must **protect them.** the load and call patterns introduced by agents (rate limit, cache, reading projections).
 
@@ -439,7 +441,7 @@ Source of truth and rule. Change slowly; architecture must **protect them.** the
 
 *Figure 3 · Reference layers. Each track opens the table of responsibilities; the order of the document is the order of reading, from top to bottom.*
 
-##### Nine principles that cross the layers **[RECOMMENDATION]**
+##### Nine Principles Crossing Layers **[RECOMMENDATION]**
 
 1. **The rule lives in the domain.** No layer above registration systems and domain services decides eligibility.
 2. **Identity spreads, never replaces.** Every call carries who asked and who is acting.
@@ -448,7 +450,7 @@ Source of truth and rule. Change slowly; architecture must **protect them.** the
 5. **Process status is durable and external to the agent.**
 6. **Knowledge is governed in origin.** The index reflects; it does not correct.
 7. **Every execution is reconstructable:** Who, what, based on what, with what authorization.
-8. **Gracious degradation.** If the agent fails, the traditional navigation continues.
+8. **Gracious degradation.** If the agent fails, traditional navigation continues.
 9. **Protocols behind adapters.** AG-UI, MCP and A2A are encapsulated to absorb specification changes.
 
 **Open decisions per layer**
@@ -478,13 +480,13 @@ The sequence below is **illustrative**: is not a real execution or the descripti
 2. `RUN_STARTED` Agent → Interface Start of execution and creation of trace with correlation ID.
 3. `ACTIVITY_SNAPSHOT` Agent → Interface Transparent progress; the screen reader receives a moderate ad.
 4. Context of EXP and knowledge Agent → Tools Only the current and allowed content, with ID, version and validity, enters the context.
-5. `TOOL_CALL_START' · eligibility Agent → Tools (token delegate: subject + actor) The staff member receives “eligible, deadline, required documents”; does not decide eligibility.
+5. `TOOL_CALL_START` · eligibility Agent → Tools (token delegate: subject + actor) The staff member receives “eligible, deadline, required documents”; does not decide on eligibility.
 6. `TOOL_CALL_START` · render_dependant_form Agent → Interface Frontend tool: Who defines the catalog is the application, not the agent.
 7. `STATE_DELTA` Agent ↔ Atomic Patch JSON Interface: applies whole or is rejected, with snapshot resynchronization. The attachment goes to a document repository; the agent receives only the reference.
-8. `RUN_FINISHED` · interrupção `confirmation_action Agent → Interface “A interrupted execution is a finished execution”: the answer comes in a new execution.
+8. `RUN_FINISHED` · interruption `confirmacao_acao` Agent → Interface “A interrupted execution is a finished execution”: the answer comes in a new execution.
 9. Confirm Collaborator → Interface → Agent Explicit confirmation, with readable summary and possibility to edit without restarting.
 10. `TOOL_CALL_START` · start include Agent → Tools → Workflow Repeat call does not duplicate inclusion; process status lives in workflow engine.
-11. `TEXT_MESSAGE_*` · `RUN FINISHED` Agent → Interface Asynchronous conclusion: days later, the workflow publishes the event and the EXP notifies. If there is an exception, the human task is born with structured context.
+11. `TEXT_MESSAGE_*` · `RUN_FINISHED` Agent → Interface Asynchronous conclusion: days later, the workflow publishes the event and the EXP notifies. If there is an exception, the human task is born with structured context.
 
 All steps are visible. With JavaScript, you can browse them one by one.
 
@@ -492,7 +494,7 @@ All steps are visible. With JavaScript, you can browse them one by one.
 
 ##### What AG-UI is — and what is not
 
-**[FATO]** AG-UI (Agent User Interaction Protocol) is a protocol to connect user-oriented applications to agents by event flows. Each application initiates an execution (*run*) that returns events to the application. He lives with two other protocols: MCP connects agent and tools; A2A connects agents with each other; AG-UI connects the agent to the user.
+**[FATO]** AG-UI (Agent User Interaction Protocol) is a protocol to connect user-oriented applications to agents for event flows. Each application initiates an execution (*run*) that returns events to the application. He lives with two other protocols: MCP connects agent and tools; A2A connects agents to each other; AG-UI connects the agent to the user.
 
 So the answer to the question “AG-UI is UI protocol, integration or interaction?” is: **of interaction**. Him **no** is a generic UI specification (this is A2UI, MCP Apps, Open-JSON-UI), is not integration with corporate systems, is not authorisation mechanism and is not agent framework. It carries proposals for action; it authorizes tools and systems.
 
@@ -502,34 +504,34 @@ So the answer to the question “AG-UI is UI protocol, integration or interactio
 
 | Family | Events | Use in a Digital Workplace |
 | --- | --- | --- |
-| Runs and steps | `RUN_STARTED`, `RUN_FINISHED`, `RUN_ERROR`, `STEP_STARTED`, `STEP FINISHED` | life cycle of a request; basis for latency metrics |
-| Text messages | `TEXT_MESSAGE_*` | conversational response on streaming |
+| Runs and steps | `RUN_STARTED`, `RUN_FINISHED`, `RUN_ERROR`, `STEP_STARTED`, `STEP_FINISHED` | life cycle of a request; basis for latency metrics |
+| Text messages | `TEXT_MESSAGE_*` | Talkative response on streaming |
 | Tool calls | `TOOL_CALL_*` | proposed action; arguments come in fragments |
 | Reasoning | `REASONING_*` | visibility of reasoning, with encrypted artifacts |
-| Status | ‘STATE_SNAPSHOT`, `STATE_DELTA`, `MESSAGS SNAPSHOT` | shared status, such as draft of a request |
-| Activity | ‘ACTIVITY_SNAPSHOT`, `ACTIVITY_DELTA` | structured progress outside transcription (“checking eligibility...”) |
-| Subagents | 'SUBAGENT_STARTED`, `SUBAGENT_FINISHED`, `SUBAGENT ERROR` | output assignment to subagents |
-| Passthrough | `RAW`, `CUSTOM` | escape for proprietary events; in excess, loses interoperability |
+| Status | `STATE_SNAPSHOT`, `STATE_DELTA`, `MESSAGES_SNAPSHOT` | shared status, such as draft of a request |
+| Activity | `ACTIVITY_SNAPSHOT`, `ACTIVITY_DELTA` | structured progress outside transcription (“checking eligibility...”) |
+| Subagents | `SUBAGENT_STARTED`, `SUBAGENT_FINISHED`, `SUBAGENT_ERROR` | output assignment to subagents |
+| Passthrough | `RAW`, `CUSTOM` | escape to proprietary events; in excess, loses interoperability |
 
 **State, interruptions and transport**
 
-- **[FATO]** **Snapshot** replaces the whole state ("not a merge"). **Delta** applies JSON Patch (RFC 6902) operations atomicly. If a patch fails, the consumer rejects the partial result and the producer must resynchronize with a snapshot.
-- **[FATO]** An execution that needs external input ends with `RUN_FINISHED` loading a break (id, motive, readable message, response schema). The producer shall not report it as success or perform the action if the interruption is not covered by the resumption.
+- **[FATO]** **Snapshot** replaces the whole state (“not a merge”). **Delta** applies JSON Patch (RFC 6902) operations atomicly. If a patch fails, the consumer rejects the partial result and the producer must resynchronize with a snapshot.
+- **[FATO]** An execution that needs external input ends with `RUN_FINISHED` loading a break (id, motive, readable message, response schema). The producer shall not report it as success or execute the action if the interruption is not covered by the resumption.
 - **[INFERENCE]** Thus, human approval ceases to be an “if” in the agent code and becomes a protocol event, with schema of response, expiration and explicit rule of non-execution — which facilitates auditing.
 - **[FATO]** The required transport is HTTP with Server-Sent Events; Protobuf is optional; WebSocket is not binding default, but is allowed. Any transport shall deliver the events of an execution in an orderly and complete manner.
-- **[INFERENCE]** Proxies and CDNs cannot buffer SSE; the stream needs valid token throughout the run; on unstable mobile networks, snapshots resynchronize the state.
+- **[INFERENCE]** Proxies and CDNs cannot buffer SSE; the stream needs valid token throughout execution; on unstable mobile networks, snapshots resynchronize the state.
 
 **What changes if... (five variations of the scenario)**
 
-**Differences **[RECOMMENDATION]****
+**Changes **[RECOMMENDATION]****
 
 | Difference | Impact |
 | --- | --- |
 | The collaborator is in a collaboration tool | the same agent and status; the component renders as card; the attachment may require link to the app |
-| The benefits system is out of the air | circuit breaker open; agent explains, saves draft and offers reminder or call |
+| The benefits system is out of the air | circuit breaker open; the agent explains, saves the draft and offers reminder or call |
 | Politics changed yesterday. | the index reflects the new version per life cycle event; the responses cite the new version of the index. |
 | Ask for someone else's daughter | the tool solves “dependent” by the identity of the requester and does not accept arbitrary text IDs |
-| An indexed document contains malicious instruction | the recovered content is treated as given; guardrails and the absence of dangerous tools limit the impact of |
+| An indexed document contains malicious instruction | the recovered content is treated as given; guardrails and the absence of dangerous tools limit the impact |
 
 In the vertical of agents, the same drawing — agent cycle, fail-closed, HITL — is detailed in [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia).
 
@@ -543,7 +545,7 @@ Each pillar answers a question the agent alone does not answer. The cards summar
 
 ##### 1 · EXP and Digital Workplace
 
-The intranet **inform and forward**; a EXP **executes and accompanies**. It organizes services and journeys on registration systems, with identity, context and delivery in various channels.
+The intranet **inform and forward**; the EXP **executes and accompanies**. It organizes services and journeys on registration systems, with identity, context and delivery in various channels.
 
 **Modern Intranet × EXP, composable and MACH**
 
@@ -566,7 +568,7 @@ An EXP does not need to be componsible: for agents, the real requirement is that
 
 Micro-frontends solve a problem **organization** (deploy independent teams), not technical. Without the measured need, a modular monolith usually serves the same purpose **[INFERENCE]**.
 
-**When adopting micro-frontends in runtime**
+**When to adopt micro-frontends in runtime**
 
 Only if the three conditions are true:
 
@@ -590,13 +592,13 @@ The agent **composes** the screen from a catalogue of approved components; does 
 
 The current status of each specification may have changed since the date of the source.
 
-A record entry describes: when to use and when not to use (for agent), JSON Schema of props, issued shares, side effect, required context, accessibility audit and owner. Rules: only registered components are instantiated; props are validated before rendering; collateral-effect components run nothing on the client — the action passes through the backend, which reapplies the authorization; text from the model is given unreliable.
+A record entry describes: when to use and when not to use (for agent), JSON Schema of props, issued shares, side effect, required context, accessibility audit and owner. Rules: Only registered components are instantiated; props are validated before rendering; collateral-effect components run nothing on the client — the action passes through the backend, which reapplies the authorization; text from the model is given unreliable.
 
 **[FATO]** **[INFERENCE]**
 
 ##### 4 · Content governed: from ECM to headless
 
-The content must have usable metadata per machine: duration, owner, permission and applicability. Without it, search and RAG inherit the problem and cannot correct it.
+The content must have usable metadata by machine: duration, owner, permission and applicability. Without it, search and RAG inherit the problem and cannot correct it.
 
 **Three generations and what the agent requires of the content**
 
@@ -631,7 +633,7 @@ The agent needs to **contracts**Not microservices. The BFF shapes the capabiliti
 | Duration | ms to seconds | continuous | minutes to months |
 | Wrong usage sign | timeouts in long operations | events used as request-response | engine for a simple call |
 
-The agent's BFF reduces payload and noise (tokens cost and confuse), aggregates frequent queries, normalizes errors in explicable messages, imposes pagination and applies the agent channel specific policy. Legacy without events can use CDC; transactional outbox avoids “state changed, event lost”. The agent **start** the workflow with idempotence key, **consultation** the state and **responds** human signs — never keeps the state in its own memory.
+The agent's BFF reduces payload and noise (tokens cost and confuse), aggregates frequent queries, normalizes errors in explicable messages, imposes pagination and applies the agent channel's specific policy. Legacy without events can use CDC; transactional outbox avoids “state changed, event lost”. The agent **start** the workflow with idempotence key, **consultation** the state and **responds** human signs — never keeps the state in its own memory.
 
 **[FATO]** **[RECOMMENDATION]**
 
@@ -651,7 +653,7 @@ Lexical and semantic search have different blind spots; the hybrid combination w
 | Reranking | accuracy in the first results | latency and cost |
 | Knowledge graph | relational and global questions | construction and maintenance |
 
-The merging of lists by RRF (*Reciprocal Rank Fusion*) combines results by post without normalizing scores. The RAG was formalized by Lewis et al. (2020). O **Agent RAG** wins in composite questions (political + personal data) and loses in predictability, latency and cost; for simple policy questions, the classic RAG tends to be more appropriate. Models make worse use of information in the middle of long contexts (Liu et al., 2023): fewer excerpts, more relevant. Assessment by layer: recovery (recall@k, nDCG), permission (empty should be zero), grounding, correction and utility.
+The merging of lists by RRF (*Reciprocal Rank Fusion*) combines results by post, without normalizing scores. The RAG was formalized by Lewis et al. (2020). O **Agent RAG** wins in composite questions (political + personal data) and loses in predictability, latency and cost; for simple policy questions, the classic RAG tends to be more appropriate. Models make worse use of information in the middle of long contexts (Leu et al., 2023): fewer excerpts, more relevant. Evaluation by layer: recovery (recall@k, nDCG), permission (empty should be zero), grounding, correction and utility.
 
 **[INFERENCE]**
 
@@ -659,19 +661,19 @@ The merging of lists by RRF (*Reciprocal Rank Fusion*) combines results by post 
 
 The MCP is the standardized interface between the agent and the tool catalog; **no** solves business rule, integration with systems or long processes. Start with an entry agent and a catalogue filtered by intent.
 
-**Anatomy, MCP, A2A, guardrails and tests**
+**Anatomy, MCP, A2A, Guardrails and tests**
 
-- **[FATO]** MCP servers in HTTP transport are resource servers OAuth: validate the token audience and **don't go over** token received to APIs. The review 2026-07-28 removed sessions and the startup handshake and documented the trace context spread — the specification still changes incompatiblely.
-- **[RECOMMENDATION]** Servers Fine MCP, per domain, maintained by the domain team and calling BFF and APIs; not a central “corporate MCP server”.
-- **[FATO]** A2A is an open standard of communication between agents, under the Linux Foundation, with technical committee formed by large cloud providers, ERP and service. Use multi-agent when there is owner, policy or supplier border — not as “prompt organisation”.
-- **Guardrails** at each point: injection into the input; recovered content treated as unreliable data; filtered tool catalog; arguments validated by schema and solved by identity, not by text; foreign policy decides action; masking on exit; limit of steps, time and cost.
+- **[FATO]** MCP servers in HTTP transport are resource servers OAuth: validate token audience and **don't go over** token received to APIs. The review 2026-07-28 removed sessions and the startup handshake and documented the trace context spread — the specification still changes incompatiblely.
+- **[RECOMMENDATION]** Servers Fine MCP, by domain, maintained by the domain team and calling BFF and APIs; not a central “corporate MCP server”.
+- **[FATO]** A2A is an open standard of communication between agents, under the Linux Foundation, with technical committee formed by large cloud, ERP and service providers. Use multi-agent when there is owner, policy or supplier border — not as “prompt organisation”.
+- **Guardrails** at each point: injection in the input; recovered content treated as unreliable data; filtered tool catalog; arguments validated by schema and solved by identity, not by text; foreign policy decides action; masking on exit; limit of steps, time and cost.
 - **Layer tests:** tool (contract, idempotence, authorization), tool selection, trajectory, result with simulated systems, safety (red teaming), regression in IC and sample evaluation in production. Instructions, catalog and model version are versioned artifacts.
 
 **[FATO]**
 
 ##### 8 · AG-UI: interaction protocol
 
-It standardizes the conversation in real time between the agent and the application: what the agent is doing, what he proposes, what they both know and when he needs the human. It's not UI protocol, integration protocol, or authorization protocol.
+It standardizes the conversation in real time between the agent and the application: what the agent is doing, what he proposes, what they both know and when they need the human. It is not UI protocol, integration protocol or authorization protocol.
 
 **Dependencies, risks and maturity**
 
@@ -693,12 +695,12 @@ Every link in the chain **inherits the quality of the previous and cannot correc
 3. **2 · CSP**It exposes this content as services for various applications. “How do other applications access governed content?”
 4. **3 · Headless**Structures field experience content and API delivery. “How do I reuse the same content on web, app, collaboration and agent?”
 5. **Gate B · duration and permission in 100% of scope**
-  Status and duration (vigid, revoked, beginning and end) in all normative content; explicit and exportable permissions, synchronized with the index.
+  Status and duration (vigidant, revoked, beginning and end) in all normative content; explicit and exportable permissions, synchronized with the index.
 6. **4 · Search**Find the relevant passage respecting permission and context. “Where is the answer to this person?”
 7. **Gate C · evaluation set and leak test**
   Real questions with reference answers, measured recall and leak test with low privilege identities after each index load.
 8. **5 · RAG**It generates an answer based on the excerpts found. “How to respond in natural language without inventing?”
-9. **6 · Agent**Use knowledge and tools to resolve intent. “What to do with this information?”
+9. **6 · Agent**Uses knowledge and tools to resolve intent. “What to do with this information?”
 
 *Figure 5 · Chain of knowledge with ready gates. The gates are the criterion of passage between the stations; each opens the corresponding checklist.*
 
@@ -742,7 +744,7 @@ Without it, do not implement RAG in production.
 | Enrichment | inherited metadata, entities, synonyms | mandatory metadata present |
 | Vectorization | model versioned embeddings | registered model version |
 | Index | hybrid index with ACLs and metadata | leak test after each load |
-| Removal | withdrawal and discard propagated | Propagating SLO |
+| Removal | revocation and discard propagated | Propagating SLO |
 
 **Permission-aware retrieval** in five steps: permissions as metadata of each chunk, inherited from the origin; prefilter in the index, with the identity solved by the idP and *never after* of the model see the content; event-oriented synchronization, with SLO; continuous leak tests with low privilege identities; overshare review before indexing.
 
@@ -782,11 +784,11 @@ Simple and works with legacies. But every action seems done “by the system”,
 
 ##### Shortcut 2 · pass user token
 
-The registration system already understands the token. But he does not distinguish the user from the agent, the audience may be wrong, and the MCP expressly prohibits the *token passthrough*.
+The registration system already understands the token. But it does not distinguish the user from the agent, the audience may be wrong, and the MCP expressly prohibits the *token passthrough*.
 
 ##### Delegation, never impose **[FATO]**
 
-RFC 8693 distinguishes both cases. In impersonation, A “is indistinguishable from B”. In the delegation, A maintains its own identity and is explicit that acts as representing B: the claim `act` identifies the actor, and who consumes the token considers the subject and the actor when applying the policy. A delegate token, illustrative:
+RFC 8693 distinguishes both cases. In impersonation, A “is indistinguishable from B”. In the delegation, A maintains her own identity and is explicit that she acts representing B: the claim `act` identifies the actor, and who consumes the token considers the subject and the actor when applying the policy. A delegate token, illustrative:
 
 ```
 {
@@ -799,7 +801,7 @@ RFC 8693 distinguishes both cases. In impersonation, A “is indistinguishable f
 }
 ```
 
-Fictitious values. The “whose” comes from the token, never from parameters generated by the model: “my balance” turns the token `sub`, not an ID informed in the text.
+Fictitious values. The “whom” comes from the token, never from parameters generated by the model: “my balance” turns the token `sub`, not an ID informed in the text.
 
 ##### Autonomy ladder, from 0 to 4 **[RECOMMENDATION]**
 
@@ -809,8 +811,8 @@ Fictitious values. The “whose” comes from the token, never from parameters g
 | --- | --- | --- | --- |
 | 0 Informs | responds with sources | none | inside the ceiling |
 | 1 Suggests | proposes the action and prepares the form | user executes | inside the ceiling |
-| 2 Run with confirmation | summarizes and asks “confirm” | HITL interruption | inside the ceiling (limit) |
-| Recommended ceiling for sensitive actions: financial, legal or sensitive data in regulated sector remain at level 2, at most, until there is accumulated evidence of security. |  |  |  |
+| 2 Run with confirmation | summarizes and asks to “confirm” | HITL interruption | inside the ceiling (limit) |
+| Recommended ceiling for sensitive actions: financial, legal or sensitive data in regulated sector stay at level 2, at most, until there is accumulated evidence of security. |  |  |  |
 | 3 Executes and notifies | low risk reverse actions | undo available; audit | above the ceiling |
 | 4 Execute without human | very low risk routines | explicit policy; monitoring | above the ceiling |
 
@@ -836,11 +838,11 @@ Knowledge: only what the user sees, filtered in the index. Transactional: only b
 
 ##### What actions can you perform?
 
-It depends on the class of the action (table below): of own reading, allowed with delegated token, to actions that are not even exposed to the channel agent.
+Depends on the class of the action (table below): of own reading, allowed with delegated token, to actions that are not even exposed to the channel agent.
 
 ##### How to prove it later?
 
-With an immutable execution log per task, correlated to the log of the registration systems.
+With an immutable execution log per task, correlated with the log of the registration systems.
 
 **Action classes and suggested rule**
 
@@ -857,14 +859,14 @@ With an immutable execution log per task, correlated to the log of the registrat
 
 **Authorization: RBAC, ABAC, ReBAC, policy as code and Zero Trust**
 
-Agents push the authorization of pure RBAC for combinations with ABAC and ReBAC, because the decision depends on **actor**, **action** (risk class) and **context** (Was there confirmation? What channel?) **[INFERENCE]**.
+Agents push the authorization of pure RBAC for combinations with ABAC and ReBAC, because the decision depends on **actor**, **action** (risk class) and **context** (there was confirmation? What channel?) **[INFERENCE]**.
 
 - **RBAC:** roles; good for stable permissions per function; suffers from paper explosion.
 - **ABAC:** attributes of subject, resource, action and environment; good for contextual rules; complex auditing policies.
-- **ReBAC:** relationships (“is manager”); requires consistent graph; the reference is Zanzibar’s paper.
+- **ReBAC:** relationships (“is manager of”); requires consistent graph; the reference is Zanzibar’s paper.
 - **Policy as a code** (OPA, Cedar): consistency between layers and policy tests; requires governance of policies.
 
-**[RECOMMENDATION]** The point of application (PEP) **mandatory** is the closest to data — domain API or registration system. The former reduce the surface, but never replace the latter. OWASP recommends applying the authorization to downstream systems, and not depending on the decision of the LLM **[FATO]**. Zero Trust (NIST SP 800-207) turns: *tool call* with token, audience and scope of its own; no confidence for being “within the network”; short tokens; identity for runtime; agent traits in SIEM.
+**[RECOMMENDATION]** The point of application (PEP) **mandatory** is the closest to data — domain API or registration system. The former reduce the surface, but never replace the latter. OWASP recommends applying the authorization to downstream systems, and not depending on the decision of the LLM **[FATO]**. Zero Trust (NIST SP 800-207) turns: *tool call* with its own token, audience and scope; no confidence for being “within the network”; short tokens; identity for runtime; agent traits in SIEM.
 
 **Specific threats of agents**
 
@@ -883,19 +885,19 @@ Agents push the authorization of pure RBAC for combinations with ABAC and ReBAC,
 
 **Registration of execution, LGPD and AI governance**
 
-O **execution record** by task is a single artifact that serves security (forense), compliance (decision review, art. 20 of LGPD) and SRE (diagnostic). Fields: Correlation ID; subject; actor; channel; version of instructions and model; interpreted intention; consulted sources (with version); tools called (masked arguments); policy decisions; interruptions and responses; effects (protocols in the registration system). Reconstruction requires old versions of instructions and content to remain available for the audit period **[INFERENCE]**.
+O **execution record** by task is a single artifact that serves security (forense), compliance (decision review, art. 20 of LGPD) and SRE (diagnosis). Fields: Correlation ID; subject; actor; channel; instruction and model version; interpreted intention; sources consulted (with version); tools called (masked arguments); policy decisions; interruptions and responses; effects (protocols in the registration system). Reconstruction requires old versions of instructions and content to remain available for the audit period **[INFERENCE]**.
 
 **Data classification applied to agents **[RECOMMENDATION]****
 
 | Class | Does it fit into the context of the model? | Does it appear in the answer? | Detention in logs |
 | --- | --- | --- | --- |
-| Public or internal | Yes | Yes | default |
+| Public or internal | Yeah. | Yeah. | default |
 | Common staff | Yes, the holder himself | yes, to the holder himself | short |
 | Sensitive personnel (LGPD, Art. 5, II) | only the minimum, with registered purpose | summary to the holder himself | minimum or masked |
 | Business confidentiality | no, except authorised tool | no | according to policy |
 | Secrets | **never** | **never** | **never** |
 
-Explainability, here, is not explaining the weights of the model: it is telling the collaborator and the auditor which sources support the answer, which rules were applied and by whom, which data the collaborator was used and what the agent did, with which authorization. That gets a lot more direct when the rule is **outside the model** **[INFERENCE]**. In AI governance, the NIST AI RMF gives the risk structure, ISO/IEC 42001 serves those seeking certification and the OWASP Top 10 for LLMs is the technical checklist **[FATO]**.
+Explainability, here, is not explaining the weights of the model: it is telling the collaborator and the auditor which sources support the answer, which rules were applied and by whom, which data the collaborator was used and what the agent did, with which authorization. That gets a lot more direct when the rule is **outside the model** **[INFERENCE]**. In AI governance, NIST AI RMF gives the risk structure, ISO/IEC 42001 serves those seeking certification and the OWASP Top 10 for LLMs is the technical checklist **[FATO]**.
 
 Governance without stopping delivery **[RECOMMENDATION]**: automatically verifiable standards (classification of validated IC tools, leak tests, assessment suite with thresholds, policy as code); approval by risk class; review after delivery, by sampling, for knowledge responses, and review before for actions.
 
@@ -905,7 +907,7 @@ Cases **[RECOMMENDATION]**
 
 #### The agent within the process, and the human exceptions
 
-The agent is a **intelligent interface on explicit processes**Not a replacement for them. Corporate processes accumulate three types of knowledge: explicit rule (“dependent up to 21 years, or 24 if student”), tacit rule (“in practice, HR accepts the school statement by the end of the month”) and judgment (“I will consult the legal”). The agent tends to handle the first one well. In view of the second, it can produce a plausible version, but not verified; in the third, it can present as a decision something that requires a responsible **[INFERENCE]**.
+The agent is a **intelligent interface on explicit processes**Not a replacement for them. Corporate processes accumulate three types of knowledge: explicit rule (“dependent up to 21 years, or 24 if student”), tacit rule (“in practice, HR accepts the school statement by the end of the month”) and judgment (“I will consult the legal”). The agent tends to handle the first one well. Faced with the second, it can produce a plausible version, but not verified; in the third, it can present as a decision something that requires a responsible **[INFERENCE]**.
 
 That's why architecture separates four responsibilities, each with its own owner and tests: **interaction** (agent understands, collects, explains, confirms and accompanies), **orchestration** (workflow: state, stages, timers, human tasks, compensation), **decision** (area: eligibility, calculations, validations) and **log** (registration system). The agent can switch models without changing the rule; the rule can change without rewriting the agent.
 
@@ -929,7 +931,7 @@ That's why architecture separates four responsibilities, each with its own owner
 
 **[FATO]** For **user's own confirmation**, the interruption of AG-UI is appropriate: the execution ends and the response comes in new execution. **[INFERENCE]** For **third party approval** (manager, HR), the right place is the workflow engine, with human task and timers: the interruption is short and focused on the present user, and approval may take days. The SLA belongs to *Case*, not to the staff member — the staff member informs the time limit, does not create it.
 
-The agent also works as **process sensor** **[INFERENCE]**: the questions it does not solve and the exceptions it sends reveal ambiguous rules, API gaps and unnecessary steps. This feedback is a useful by-product of the agentic layer — as long as there is owner to receive it.
+The agent also works as **process sensor** **[INFERENCE]**: the questions it does not solve and the exceptions it sends reveal ambiguous rules, API gaps and unnecessary steps. This feedback is a useful by-product of the age layer — as long as there is owner to receive it.
 
 **What the agent does and doesn't do at every stage**
 
@@ -950,8 +952,8 @@ The agent also works as **process sensor** **[INFERENCE]**: the questions it doe
 **Four integration patterns and what to automate**
 
 - **Agent as initiator:** collect and initiate an existing process — most transactional services.
-- **Agent as human stage assistant:** summarizes, suggests and prepares for the human to decide — approvals, documentary analyses.
-- **LLM Step within the workflow:** the workflow calls the model for a delimited task (classify, extract, summarize). It matches what Anthropic calls *workflow* (predefined code paths) and tends to be the lowest risk for regulated processes **[INFERENCE]**.
+- **Agent as human stage assistant:** summarizes, suggests and prepares for the human to decide — approvals, documentary analysis.
+- **LLM step within the workflow:** the workflow calls the model for a delimited task (classify, extract, summarize). It matches what Anthropic calls *workflow* (predefined code paths) and tends to be the lowest risk for regulated processes **[INFERENCE]**.
 - **Agent as orchestrator:** decides the sequence between services — only for low risk journeys and high variability, with clear limits.
 
 **Universal examples of HR and IT **[RECOMMENDATION]****
@@ -959,7 +961,7 @@ The agent also works as **process sensor** **[INFERENCE]**: the questions it doe
 | Case | Volume | Variability | Risk | Suggested approach |
 | --- | --- | --- | --- | --- |
 | Consultation of holiday balance or hours | high | low | low | read tool; direct response |
-| Request for a holiday | high | low | medium | Initiating agent + confirmation |
+| Request for a vacation | high | low | medium | Initiator agent + confirmation |
 | Open call for IT | high | high | low | screening agent (LLM step) and opening |
 | Inclusion of dependents | medium | medium | high (sensitive data) | initiator agent + document + workflow with validation |
 | Request for access | high | medium | high | agent collects and justifies; mandatory human approval |
@@ -989,7 +991,7 @@ A agentic journey crosses disciplines that rarely talk. The architecture board a
 
 **Role, own question and consequence of omission.**
 
-| Paper | You ask what only he does | If ignored |
+| Paper | He's the only one who asks. | If ignored |
 | --- | --- | --- |
 | Enterprise Architect | What business capabilities does the platform expose and who owns each one? | agent becomes improvised integrator |
 | Integration Architect | API, event or workflow for each interaction? | coupling and inconsistent states |
@@ -1008,7 +1010,7 @@ Decisions **[RECOMMENDATION]**
 
 #### Trade-offs, anti-patterns and technological matrix
 
-There is no unique ideal architecture. The conflicts below are real and are not eliminated; what is chosen is **the mechanism that balances them**. Each card says what's at stake and how architectures usually handle it.
+There is no unique ideal architecture. The conflicts below are real and not eliminated; what is chosen is **the mechanism that balances them**. Each card says what's at stake and how architectures usually handle it.
 
 ##### Twelve trade-offs
 
@@ -1022,7 +1024,7 @@ The more free the platform, the harder it is to keep verifiable security, conten
 
 Autonomy makes the agent useful; control makes it acceptable.
 
-**Balance:** autonomy levels by class of action; formal interruptions; out-of-model controls, with permission in downstream systems.
+**Balance:** levels of autonomy by class of action; formal interruptions; controls outside the model, with authorization in downstream systems.
 
 ##### Customization × Consistency
 
@@ -1032,7 +1034,7 @@ Each employee sees something different; the organization needs a recognizable, b
 
 ##### Generating UI × Design system
 
-Generative UI promises custom screen; design system exists for consistency, accessibility and branding.
+Generative UI promises custom screen; the design system exists for consistency, accessibility and branding.
 
 **Balance:** catalogue composition, not free generation. The design system becomes the agent's vocabulary.
 
@@ -1040,7 +1042,7 @@ Generative UI promises custom screen; design system exists for consistency, acce
 
 AI evolves in weeks; formal compliance cycles take months.
 
-**Balance:** compliance embedded in the platform (classification, masking, retention, execution record); initial low risk scope; frameworks recognized as NIST AI RMF and ISO/IEC 42001.
+**Balance:** compliance embedded in the platform (classification, masking, retention, execution record); low risk initial scope; frameworks recognized as NIST AI RMF and ISO/IEC 42001.
 
 ##### Automation × Human-in-the-loop
 
@@ -1062,7 +1064,7 @@ They give deploy autonomy and charge with shared dependencies, integration tests
 
 ##### RAG × Reliability
 
-The RAG gives fluent responses; fluency is not accuracy.
+RAG gives fluent responses; fluency is not accuracy.
 
 **Balance:** governance at source; verifiable citations; lean context; continuous evaluation; rule in domain — the document explains, API decides.
 
@@ -1086,11 +1088,11 @@ Distributed architectures accept delays; the collaborator expects to see the res
 
 ##### Three additional paradoxes
 
-##### Platform agent × independent agent
+##### Platform Agent × Independent Agent
 
 When the experience runs on a SaaS platform, the native agent quickly integrates into its data, but becomes attached to the supplier and sees little of the other systems. The independent agent sees the entire ecosystem, but requires building integration, identity and UI.
 
-**In practice** **[INFERENCE]**: hybrid architectures — platform agents for tasks within it and an independent entry agent that delegates them via A2A.
+**In practice** **[INFERENCE]**: hybrid architectures — platform agents for tasks within it and an independent entry agent who delegates them via A2A.
 
 ##### Adoption of protocols × Stability
 
@@ -1102,7 +1104,7 @@ Adopting AG-UI, MCP and A2A early brings interoperability; specifications still 
 
 Larger models, more context and more steps increase quality and cost.
 
-**In practice:** complexity routing (smaller model for classification, higher for difficult cases), cache of knowledge responses by segment, budget by intention and cost alerts.
+**In practice:** complexity routing (smaller model for classification, higher for difficult cases), segment-by-segment cache of knowledge responses, budget by intention and cost alerts.
 
 ##### Seventeen anti-patterns
 
@@ -1162,7 +1164,7 @@ excess functionality, permission and autonomy (OWASP LLM06); an indirect injecti
 
 **How to detect**
 
-wildcard scopes; generic tools such as `executar_consulta`; the same credentials for all.
+wildfire scopes; generic tools such as `executar_consulta`; the same credentials for all.
 
 **Alternative**
 
@@ -1206,7 +1208,7 @@ the index schema has only `id`, `texto` and `vetor`.
 
 **Alternative**
 
-hybrid index with metadata and first class ACLs; pre-filter by identity.
+hybrid index with metadata and first class ACLs; prefilter by identity.
 
 06 Alta
 
@@ -1226,11 +1228,11 @@ injection surface, unpredictable accessibility, inconsistency, impossible to cer
 
 **Alternative**
 
-declarative composition on approved catalog, or IU isolated in sandbox, with props validation.
+declarative composition on approved catalogue, or isolated IU in sandbox, with props validation.
 
 07 Average
 
-##### Micro-frontends without need
+##### Unneeded Microfrontends
 
 **How it appears**
 
@@ -1298,7 +1300,7 @@ Synchronous API for immediate queries and commands; events for facts with multip
 
 **Because it's trouble**
 
-multiplies latency, cost and fault points; hinders clearance and evaluation. The recommendation is to start with the simplest solution.
+multiplies latency, cost and failure points; hinders clearance and evaluation. The recommendation is to start with the simplest solution.
 
 **How to detect**
 
@@ -1314,7 +1316,7 @@ an agent with a catalogue filtered by intention; separate only with a real borde
 
 **How it appears**
 
-a bot of questions and answers sold as “alone agent” — or an agent with writing tools governed as chatbot.
+a bot of questions and answers sold as “autonomous agent” — or an agent with writing tools governed as chatbot.
 
 **Because it's trouble**
 
@@ -1418,7 +1420,7 @@ The home becomes just a box of conversation.
 
 **Because it's trouble**
 
-who knows what he wants loses efficiency; the agent's faults are left with no alternative; trust falls.
+who knows what he wants loses efficiency; agent failures are left with no alternative; trust falls.
 
 **How to detect**
 
@@ -1434,7 +1436,7 @@ coexistence: agent as preferential entry, navigation always available; gradual r
 
 **How it appears**
 
-the project metric is “number of interactions with the assistant”.
+the design metric is “number of interactions with the assistant”.
 
 **Because it's trouble**
 
@@ -1465,7 +1467,7 @@ Any “yes” indicates an anti-pattern to treat before broadening the scope.
 
 The matrix **compares, does not elect**: necessary *capabilities*; technologies are alternatives to implementation.
 
-**Required capacity × implementation alternatives**
+**Required capacity × alternative implementation**
 
 | Required (capacity) | Implementation alternatives |
 | --- | --- |
@@ -1475,8 +1477,8 @@ The matrix **compares, does not elect**: necessary *capabilities*; technologies 
 | Durable processes with human stages | Temporal, BPMN engines, native SaaS system or platform workflow |
 | Content with metadata, duration and permissions | ECM/CSP, CMS headless, productivity platforms |
 | Hybrid search with permission filters | Elasticsearch, OpenSearch, managed services, combinations |
-| Interaction protocol agent ↔ IU | AG-UI, own protocol, SaaS platform features |
-| Generating IU governed | A2UI, MCP Apps, Open-JSON-UI, own design system schema |
+| Interaction protocol agent ↔ IU | AG-UI, own protocol, SaaS platform capabilities |
+| Generative UI governed | A2UI, MCP Apps, Open-JSON-UI, own design system schema |
 | Standard tool interface | MCP, native framework function calls, direct integration |
 | End-to-end observation | OpenTelemetry with any compatible backend |
 | Continuous assessment | various evaluation frameworks, own tools |
@@ -1487,13 +1489,13 @@ Operation **[RECOMMENDATION]**
 
 #### Operate an agent: strokes, SLOs quality and cost
 
-In traditional operation, a healthy system is an available and fast system. On an agent-oriented platform it may be available, fast and **wrong**: responding with a policy revoked, choosing the wrong tool, going into loops that multiply cost or slowly degrade after a model change. They are. **silent incidents**, invisible to the infrastructure panels.
+In traditional operation, a healthy system is an available and fast system. On an agent-oriented platform it may be available, fast and **wrong**: responding with a revoked policy, choosing the wrong tool, going into loops that multiply cost or slowly degrade after a model change. They are. **silent incidents**, invisible to the infrastructure panels.
 
 ##### Three observability plans
 
 ##### Services
 
-*Are you up and running?* RED/USE metrics, logs, distributed dashes. Owner: SRE and service teams.
+*Are you up and running?* ED/USE metrics, logs, distributed dashes. Owner: SRE and service teams.
 
 ##### Agent
 
@@ -1501,9 +1503,9 @@ In traditional operation, a healthy system is an available and fast system. On a
 
 ##### Quality and experience
 
-*Was the result good?* Ratings, groundedness, feedback, intent resolution, DEX. Owner: product, content and AI.
+*Was the result good?* Reviews, groundedness, feedback, intent resolution, DEX. Owner: product, content and AI.
 
-**[FATO]** OpenTelemetry maintains semantic conventions for GenAI (still evolving), and MCP review 2026-07-28 documents the spread of `traceparent` between agent and tool server. The `RUN events_*` e `STEP_*` from the AG-UI delimit executions and serve as anchor for experience side spans **[INFERENCE]**. Personal data in traces: prompts and full answers go to restricted storage and short retention, or are masked.
+**[FATO]** OpenTelemetry maintains semantic conventions for GenAI (still evolving), and MCP review 2026-07-28 documents the spread of `traceparent` between agent and tool server. The `RUN_*` and `STEP_*` events AG-UI delimit executions and serve as anchor for spans on the experience side **[INFERENCE]**. Personal data in strokes: prompts and complete responses go to restricted storage and short retention, or are masked.
 
 ##### SLOs that include quality and cost
 
@@ -1519,9 +1521,9 @@ In traditional operation, a healthy system is an available and fast system. On a
 | Value | humanless resolution in the intentions empowered | ≥ baseline per intention |
 | Cost | cost per resolved intention | ≤ budget per intention |
 
-When **quality error budget** it bursts — for example, groundedness below target for two weeks —, changes in prompt, model and tool catalog are frozen until correction. It is the same discipline that already exists for availability, applied to quality.
+When **quality error budget** pops — for example, groundedness below the target for two weeks — changes in prompt, model and tool catalog are frozen until correction. It is the same discipline that already exists for availability, applied to quality.
 
-**[INFERENCE]** An agent chaining tools inherits availability *combined* of dependencies: three systems with 99.5% each leave a response that depends on the three around 98.5%. Hence the graceful degradation by tool, reading projections and caches, the fallback of previously evaluated model and, finally, traditional navigation.
+**[INFERENCE]** An agent chaining tools inherits availability *combined* of dependencies: three systems with 99.5% each leave a response that depends on the three around 98.5%. Hence the graceful degradation by tool, reading projections and caches, the fallback model previously evaluated and, finally, traditional navigation.
 
 **Agent-specific metrics**
 
@@ -1535,7 +1537,7 @@ When **quality error budget** it bursts — for example, groundedness below targ
 | Agent | steps per task, replanning, tasks that reach the limit of steps | efficiency and loops |
 | Retrieval | empty results, average score, distribution of sources, age of content cited | quality of knowledge |
 | Security | policy denials, injection detections, abandoned interruptions | risk posture |
-| Quality | sampling groundness, evaluated correction, negative feedback by reason | perceived quality |
+| Quality | sample groundness, evaluated correction, negative feedback by reason | perceived quality |
 | Experience | resolution by intention, scaling, recount, abandonment | value delivered |
 
 Measure by **intention**, not by the screen: with the dynamic interface, time on the page and clicks lose meaning. Experience metrics are resolution rate, time to resolution, perceived effort, resolution shifts, editing rate in confirmations, step abandonment, scheduling and recount in 7 days. Combined with the telemetry and feeling of DEX tools, they form an independent view of the interface shape **[RECOMMENDATION]**.
@@ -1548,20 +1550,20 @@ Measure by **intention**, not by the screen: with the dynamic interface, time on
 | --- | --- | --- |
 | Availability | model provider out | error metrics |
 | Latency | slow system drops shifts | tool latency |
-| Quality | reindexion broke the chunking; answers without source | continuous evaluation, feedback |
+| Quality | reindication broke the chunking; answers without source | continuous evaluation, feedback |
 | Security | restricted content leak | continuous tests of permission, reports |
 | Cost | tool loop multiplies tokens | cost alerts per conversation |
-| Behavior | the agent started to perform action without confirmation after changing the prompt | regression tests, audit |
+| Behavior | the agent started performing action without confirmation after changing the prompt | regression tests, audit |
 
 1. **Kill switches** by tool, intent and whole agent.
 2. **Configuration Rollback:** instructions, catalog and model version are versioned and reversed.
 3. **Reproduction:** the execution record allows the execution of the case with the same context in test environment.
 4. **Communication:** if there was a wrong response about a policy, evaluate to notify the affected.
-5. **Postincident:** classify the cause by layer (content, search, model, tool, process, policy).
+5. **Post-incident:** classify the cause by layer (content, search, model, tool, process, policy).
 
 **Continuous assessment and internal platform**
 
-- **Production evaluation:** sampling with human evaluation; automatic evaluator calibrated by humans; periodic synthetic tests; continuous permission tests with low privilege identities; feedback analysis; canary and A/B configuration.
+- **Production evaluation:** sampling with human evaluation; automatic human calibrated evaluator; periodic synthetic tests; continuous permission tests with low privilege identities; feedback analysis; canary and A/B configuration.
 - **Internal platform:** paved paths (tool server template with delegated authentication, idempotence, telemetry and testing); catalog of tools and components with owner, version, classification and SLO; evaluation environments with simulated systems; model cost budgets per domain.
 - **[INFERENCE]** Maturity: SRE and distributed observability are mature; observability and evaluation of agents are in consolidation.
 
@@ -1573,7 +1575,7 @@ Roadmap **[RECOMMENDATION]**
 
 Phases have **passing criterion**; tracks advance in parallel and at different rhythms. There are no deadlines: the duration depends on the current state, which only the discovery reveals. The entire roadmap is the recommendation of the study and does not describe the plan of any organization.
 
-Delegated Identity (T2) and content governed with permissions (T3) are usually the slowest dependencies because they involve IdP providers, legacy systems and content owners of various areas **[INFERENCE]**. Starting them in phase 0 prevents them from blocking phases 3 and 4.
+Delegated identity (T2) and content governed with permissions (T3) are usually the slowest dependencies because they involve IdP providers, legacy systems and content owners of various areas **[INFERENCE]**. Starting them in phase 0 prevents them from blocking phases 3 and 4.
 
 **Seven tracks × six phases, with the criteria for crossing the footer. The T2 and T3 lines are the critical path.**
 
@@ -1583,16 +1585,16 @@ Delegated Identity (T2) and content governed with permissions (T3) are usually t
 | T2 · Identity and authorizationCritical pathSecurity / AMI | IdP inventory and protocols; feasibility of token exchange; current authorisation model | delegated token standard; policy engine for pilot APIs; specified execution log | — | token delegate in production; reading audit | incremental elevation of scope; resettlement for sensitive actions | repeats phases 1–4 on the new journey |
 | T3 · Content and knowledgeCritical pathContent / Search | pilot day content inventory; metadata diagnosis and permissions | canonical source, duration, owner and permissions; life cycle events | hybrid search with ACLs in the index; continuous leakage tests | — | — | repeats phases 1–4 on the new journey |
 | T4 · Capacity and integration Enterprise / Integration | inventory of API registration and maturity systems | APIs with contract; Agent channel BFF; workflow for long processes | — | — | start of workflows per tool; honest intermediate states; event notifications | repeats phases 1–4 on the new journey |
-| T5 · UX experience / Front-end | evaluation of system design and experience platform | initial catalogue of agent components (confirmation, progress, sources, handoff) | question and answer with preserved sources, feedback and navigation | interaction protocol (e.g. AG-UI encapsulated); data components (cards, tables) | Generating UI restricted to catalogue; fixed confirmation; formal interruptions | evolves the catalog guided by unmet intentions; additional channels |
+| T5 · UX experience / Front-end | evaluation of the system design and experience platform | initial catalogue of agent components (confirmation, progress, sources, handoff) | question and answer with preserved sources, feedback and navigation | interaction protocol (e.g. encapsulated AG-UI); data components (cards, tables) | Generating UI restricted to catalogue; fixed confirmation; formal interruptions | evolves the catalog guided by unmet intentions; additional channels |
 | T6 · AI and AI Architect agents | analysis of existing AI assistants, if any (catalogue, technology, handoff) | pilot day evaluation set | RAG with citations; assessment of groundedness | agent with reading tools; step limits and cost | idempotent writing tools | action class autonomy (“execut and notify”) based on evidence; domain agents (A2A) where there is real border |
-| T7 · Governance and operation Governance + SRE | current AI policy; data classification; observability stack | case of use in AI inventory; OpenTelemetry in Pilot APIs | Quality SLOs; intent panel; sample review | correlated agent traits; cost alerts | Sampling audit review; tested kill switches; agent incident runbook | repeats phases 1–4; measures cost per resolved intention |
+| T7 · Governance and operation Governance + SRE | current AI policy; data classification; observability stack | case of use in AI inventory; OpenTelemetry in Pilot APIs | Quality SLOs; intent panel; sample review | correlated agent traits; cost alerts | sample audit review; tested kill switches; agent incident runbook | repeats phases 1–4; measures cost per resolved intention |
 | Passing criterion | pilot days chosen by volume, value and viability; known priority gaps | RAG readiness checklist met in pilot scope; SLO pilot APIs | groundedness and recovery above thresholds; zero leaks in tests; measured resolution improvement | tool error and latency within SLO; security and compliance validated audit | acceptable action error rate for a defined period; no action without recorded confirmation; human exceptions with context | each expansion of autonomy requires evidence of safety and quality |
 
 *Figure 7 · Grid phases × trails. With JavaScript, the buttons faint the other lines (continue in the document and accessibility tree); without JavaScript, the table is complete.*
 
 ##### Six roadmap principles
 
-1. **Problem before technology:** each phase begins with intentions prioritized with data.
+1. **Problem before technology:** each phase begins with prioritized intentions with data.
 2. **Foundations before autonomy:** identity, contracts and governed content precede the agent's actions.
 3. **Vertical Scope:** advance journey by journey, not layer by layer throughout the company.
 4. **Early visible value:** each phase delivers something that the collaborator perceives.
@@ -1620,7 +1622,7 @@ Delegated Identity (T2) and content governed with permissions (T3) are usually t
 
 | Risk | Mitigation |
 | --- | --- |
-| “Invisible” foundations lose sponsorship | early deliver improved search (phase 2) as visible value |
+| “Invisible” Foundations lose sponsorship | early deliver improved search (phase 2) as visible value |
 | Pressure for jumping to stock | explicit and agreed pass criteria with sponsors |
 | Change of protocol specification | internal adapters; contract tests |
 | Supplier of a SaaS platform launches own agent during the program | explicit decision agent of the platform × independent, revisited at each stage |
@@ -1665,7 +1667,7 @@ Unanswered criterion counts as absent (0).
 
 - Governance approval: 0 absent · 1 partial · 2 complete
 
-The button requires JavaScript. Without it, do the sum of the points by hand and compare with the table of tracks next to it.
+The button requires JavaScript. Without it, make the sum of the points by hand and compare with the table of tracks next to it.
 
 Result
 
@@ -1680,12 +1682,12 @@ The track is an indicator, not an approval: gap in delegated identity or governe
 | Total | Reading |
 | --- | --- |
 | 0 to 9 | little ready for AI: working foundations |
-| 10 to 15 | ready for RAG and read tools if listed gaps are not blocked |
+| 10 to 15 | ready for RAG and read tools, if listed gaps are not blocking |
 | 16 to 20 | candidate for actions with confirmation, provided that delegated identity, governed content and governance are not at 0 |
 
 **Dimension maturity metrics and regression signals**
 
-**Twenty metrics and the stage at which they start importing **[RECOMMENDATION]****
+**Twenty metrics and the stage at which they begin to import **[RECOMMENDATION]****
 
 | Size | Metric | How to measure | Stage |
 | --- | --- | --- | --- |
@@ -1708,7 +1710,7 @@ The track is an indicator, not an approval: gap in delegated identity or governe
 | Operation | % of executions with trace end to end | observability | 4 |
 | Operation | compliance with quality SLOs | panel | 5 |
 | Cost | cost per resolved intention | observability | 4 |
-| Governance | % of AI use in approved inventory | inventory | 4 |
+| Governance | % of AI use cases in approved inventory | inventory | 4 |
 
 **Regression signs:** drop in groundedness after changing model or chunking; increase in editing rate in confirmations (the collection worsened); increase in staggering by “I did not understand”; increase in cost by intention without resolution gain; increasing average age of the quoted content (curacy stopped).
 
@@ -1738,31 +1740,31 @@ Not necessarily. Componibility is paid for with many domains, many channels and 
 
 **[RECOMMENDATION]**
 
-Possible strategy. API-first and headless are for agents; microservices only where there is organizational border. It is worth remembering that the MACH Alliance is an association of suppliers, and its material is market positioning.
+Possible strategy. API-first and headless are for agents; microservices only where there is organizational border. It is worth remembering that MACH Alliance is an association of suppliers, and its material is market positioning.
 
 **4. Where does AG-UI really fit?**
 
 **[FATO]**
 
-Between the agent runtime and the application the user operates. MCP connects agent and tools, A2A connects agents, AG-UI connects agent to user. It doesn't fit into integration with registration systems or authorization.
+Between the agent runtime and the application the user operates. MCP connects agent and tools, A2A connects agents, AG-UI connects agent to user. It does not fit into integration with registration systems or authorization.
 
 **5. AG-UI is a protocol of UI, integration or interaction?**
 
 **[FATO]**
 
-Interaction. The documentation describes it as the connection of bidirectional runtime between agent and application and distinguishes it from the specifications of generative IU. It doesn't define components or connect systems.
+Interaction. The documentation describes it as the bidirectional runtime connection between agent and application and distinguishes it from the specifications of generative IU. It doesn't define components or connect systems.
 
 **6. What is the relationship between AG-UI and generative UI?**
 
 **[FATO]** **[INFERENCE]**
 
-Channel and vocabulary. Generative UI specifications define *What?* render; AG-UI transports these orders to the client and brings the actions back. In practice, AG-UI frontend tools can request the rendering of catalog components.
+Channel and vocabulary. Generating UI specifications define *What?* render; AG-UI transports these orders to the client and brings the actions back. In practice, AG-UI frontend tools can request the rendering of catalog components.
 
 **7. How to preserve determinism in a generative interface?**
 
 **[RECOMMENDATION]**
 
-Determinism where it matters, adaptation in the rest. They are deterministic: the rendering of each component, the validation of props, the execution of actions and components of confirmation and legal notice. They are adaptive and restricted: the choice of the component within the catalogue, the explanatory text and the composition within templates. High volume intentions use fixed templates; the free composition stays for the long tail.
+Determinism where it matters, adaptation in the rest. They are deterministic: the rendering of each component, the validation of props, the execution of actions and the components of confirmation and legal notice. They are adaptive and restricted: the choice of the component within the catalogue, the explanatory text and the composition within templates. High volume intentions use fixed templates; the free composition stays for the long tail.
 
 **8. How does a system design become consumable by agents?**
 
@@ -1782,13 +1784,13 @@ A chain in which each link inherits the quality of the former and cannot correct
 
 **[RECOMMENDATION]**
 
-Six blockers: canonical source by type of content; explicit and exportable permissions to the index; status and validity; owner of each content; classification of information with rule of use by AI; evaluation set with real questions. Taxonomy, applicability metadata, section structure, life cycle events and deduplication are strongly recommended.
+Six blockers: canonical source by content type; explicit and exportable permissions to the index; status and validity; owner of each content; classification of information with rule of use by AI; evaluation set with real questions. Taxonomy, applicability metadata, section structure, life cycle events and deduplication are strongly recommended.
 
 **11. How to implement and verify permission-aware retrieval?**
 
 **[RECOMMENDATION]**
 
-With permission prefilter in the index, using IdP-resolved identity: permissions as metadata for each chunk; filter in the query, never after the model saw the content; synchronization by events with propagation SLO; continuous leak tests with low privilege identities; overshare review before indexing.
+With permission prefilter in the index, using IdP-resolved identity: permissions as metadata for each chunk; filter in the query, never after the model saw the content; synchronization by events with propagation SLO; continuous leakage tests with low privilege identities; overshare review before indexing.
 
 ##### 3 · Agents and integration (12 to 18)
 
@@ -1802,15 +1804,15 @@ When you decide dynamically the next step, you use tools with effect and itera t
 
 **[FATO]** **[RECOMMENDATION]**
 
-Who defines the sequence. In workflows, LLMs and tools are orchestrated by predefined code paths; in agents, LLM dynamically drives the process itself and the use of tools. Workflows gain in predictability and testability; agents gain in long tail flexibility. In regulated processes, prefer workflows with LLM steps.
+Who defines the sequence. In workflows, LLMs and tools are orchestrated by predefined code paths; in agents, LLM dynamically drives the process itself and the use of tools. Workflows gain in predictability and testability; agents in long tail flexibility. In regulated processes, prefer workflows with LLM steps.
 
 **14. What is the role of MCP in this architecture?**
 
 **[INFERENCE]**
 
-Standard interface between agent and tool catalog, with specified authorisation model. Solve discovery, call schema, OAuth authorization in server access and trace propagation. It does not solve business rule, integration with systems, long processes or events. It requires audience validation and prohibits *token passthrough*. It is recommended to encapsulate the protocol, given the speed of change.
+Standard interface between agent and tool catalog, with specified authorisation model. Solve discovery, call schema, OAuth clearance in server access and trace propagation. It does not solve business rule, integration with systems, long processes or events. It requires audience validation and prohibits *token passthrough*. It is recommended to encapsulate the protocol, given the speed of change.
 
-**15. What role does BFF play when agents have tools?**
+**15. What's the role of BFF when agents have tools?**
 
 **[RECOMMENDATION]**
 
@@ -1840,19 +1842,19 @@ When the process has been durable, human stages, timers, compensations or long d
 
 **[RECOMMENDATION]** **[FATO]**
 
-Explicit delegation with composite identity, verified in each resource: the user authenticates in the experience; for each tool, the runtime gets a token by *token exchange* (subject = user, actor = agent, clan `act`, minimum scope, specific audience, according to RFC 8693); the tool servers validate the audience and do not pass the token; the final authorization happens at the point of the data; and the “whose” comes from the token, never from parameters generated by the model.
+Explicit delegation with composed identity, verified in each resource: the user authenticates in the experience; for each tool, the runtime gets a token by *token exchange* (subject = user, actor = agent, clan `act`, minimum scope, specific audience, according to RFC 8693); the tool servers validate the audience and do not pass the token; the final authorization happens at the point of the data; and the “whose” comes from the token, never from parameters generated by the model.
 
 **20. How to audit a decision or action by an agent?**
 
 **[RECOMMENDATION]**
 
-With a task execution record, correlated with the registration system. The audit locates the execution by the transaction protocol, reconstructs the current context (instructions, sources and versions), verifies if the rule came from the domain and was not inferred by the model, confers subject, actor, scope and policy decision, verifies the explicit confirmation and allows the human review provided for in article 20 of the LGPD.
+With a task execution record, correlated with the registration system. The audit locates the execution by the transaction protocol, reconstructs the current context (instructions, sources and versions), verifies whether the rule came from the domain and was not inferred by the model, confers subject, actor, scope and policy decision, verifies the explicit confirmation and allows the human review provided for in article 20 of the LGPD.
 
 **21. How to deal with human exceptions?**
 
 **[RECOMMENDATION]**
 
-Treating exceptions as first class states of the process: each has type, queue with owner, SLA, structured context transferred and path to return to the flow. Present user confirmations use the interruption of AG-UI; third party approvals, a human task in the workflow engine.
+Treating exceptions as first class states of the process: each has type, queue with owner, SLA, structured context transferred and path of return to the flow. Present user confirmations use the interruption of AG-UI; third party approvals, a human task in the workflow engine.
 
 ##### 5 · Quality, operation and readiness (22-30)
 
@@ -1860,7 +1862,7 @@ Treating exceptions as first class states of the process: each has type, queue w
 
 **[RECOMMENDATION]**
 
-Measuring by intention, not by screen: resolution by intention, time to resolution, perceived effort, shifts by resolution, editing rate in confirmations, abandonment by step, scaling and motive, recounted in 7 days — combined with the telemetry and feeling of DEX tools.
+Measuring by intention, not by screen: resolution by intention, time to resolution, perceived effort, shifts by resolution, editing rate in confirmations, abandonment by step, staggering and motive, recounted in 7 days — combined with the telemetry and feeling of DEX tools.
 
 **23. How to test an interface that changes according to context?**
 
@@ -1872,19 +1874,19 @@ Testing components, contracts and behaviors, instead of fixed screens: component
 
 **[RECOMMENDATION]**
 
-In layers, with statistical evaluations and regression in IC: tools (contract, idempotence, authorization); tool selection; acceptable trajectory; environment result with simulated systems; safety (red injection teaming, climbing and leakage); regression with thresholds for each model change, prompt or catalog; and continuous sampling evaluation in production.
+In layers, with statistical evaluations and regression in IC: tools (contract, idempotence, authorization); tool selection; acceptable trajectory; result in environment with simulated systems; safety (red injection teaming, climbing and leakage); regression with thresholds for each model change, prompt or catalog; and continuous sample evaluation in production.
 
 **25. How to check accessibility in generative IU?**
 
 **[RECOMMENDATION]**
 
-Certifying components, not screens, and controlling dynamics: only audited components (WCAG 2.2 AA) enter the catalog; explicit focus management when the agent inserts or replaces components; moderate `aria-live`, with streaming announced per step; equivalent textual representation of each component; alternative navigation paths.
+Certifying components, not screens, and controlling the dynamics: only audited components (WCAG 2.2 AA) enter the catalog; explicit focus management when the agent inserts or replaces components; moderate `aria-live`, with streaming announced per step; equivalent textual representation of each component; alternative navigation paths.
 
 **26. How to preserve observability in agentic systems?**
 
 **[RECOMMENDATION]**
 
-Three-plan observability (services, agent, quality), with correlated dashes from end to end: OpenTelemetry with GenAI conventions; `traceparent` spread between agent and MCP servers; `RUN events_*` e `STEP_*` as anchors on the experience side; Quality and cost SLOs beyond availability and latency; personal data masked or in restricted storage.
+Observability in three planes (services, agent, quality), with correlated dashes from end to end: OpenTelemetry with GenAI conventions; `traceparent` spread between agent and MCP servers; `RUN_*` and `STEP_*` events as anchors on the experience side; Quality and cost SLOs beyond availability and latency; personal data masked or in restricted storage.
 
 **27. Which components should remain deterministic?**
 
@@ -1908,13 +1910,13 @@ Federated identity with delegation (act “in name” with traceability); author
 
 **[INFERENCE]**
 
-Needed are *capabilities*: identity with delegation, authorization, APIs with contract, durable processes, governed content, search with permission, protocol of interaction agent-IU, ruled generative UI, tool interface, observability and evaluation. AG-UI or own protocol, A2UI, MCP Apps or own schema, MCP or native calls, Elasticsearch or OpenSearch, Temporal or BPMN are alternatives. Micro-frontends, Kafka, service mesh, dedicated vector bank, multi-agent and full MACH **are not requirements**.
+Needed are *capabilities*: identity with delegation, authorization, APIs with contract, durable processes, governed content, search with permission, agent-IU interaction protocol, governed generativa UI, tool interface, observability and evaluation. AG-UI or own protocol, A2UI, MCP Apps or own schema, MCP or native calls, Elasticsearch or OpenSearch, Temporal or BPMN are alternatives. Micro-frontends, Kafka, service mesh, dedicated vector bank, multi-agent and full MACH **are not requirements**.
 
 Study **[RECOMMENDATION]**
 
 #### Study trails by profile
 
-The common core, for all, is: the problem, the maturity scale, the layer model and the anti-patterns. The learning goal is to be able to explain the difference between the portal it presents and the platform it solves — and why agents depend on foundations. Then each profile follows where your question lives.
+The common core for everyone is: the problem, the maturity scale, the layer model and the anti-patterns. The learning goal is to be able to explain the difference between the portal it presents and the platform it solves — and why agents depend on foundations. Then each profile follows where your question lives.
 
 ##### Corporate or solution architect
 
@@ -1942,9 +1944,9 @@ The common core, for all, is: the problem, the maturity scale, the layer model a
 
 ##### Platform or SRE
 
-**Read:** operation, front end and streaming, integration and resilience.
+**Read:** operation, front-end and streaming, integration and resilience.
 
-**Exercise:** set SLIs and SLOs for an intention, including a quality SLO with error budget and the rape runbook.
+**Exercise:** set SLIs and SLOs for an intention, including a quality SLO with error budget and the breach runbook.
 
 ##### Content
 
@@ -1961,17 +1963,22 @@ The common core, for all, is: the problem, the maturity scale, the layer model a
 **Integrator exercise for a multidisciplinary group**
 
 1. Choose a journey (e.g. vacation).
-2. Each profile analyzes the journey through the lens itself, alone — as in the architectural board.
+2. Each profile analyzes the journey through the lens itself, in isolation — as in the architectural board.
 3. Consolidate in a matrix of responsibilities between roles (the table of twelve lenses serves as a starting point).
 4. Identify conflicts and resolve them with trade-off standards.
 5. Position the journey in the maturity model and set the next stage of roadmap.
+
+If this theme interests you
+
+- [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation) Also in Agentic engineering and Management and Strategy.
+- [Delegate to AI](https://mauricio.issei.com.br/en/a-quem-a-empresa-delega) Also in Agentic engineering and Management and Strategy.
 
 
 ## Frequently Asked Questions
 
 **What is an agent-oriented Digital Workplace?**
 
-It is an intention-oriented corporate portal and agents: instead of organizing links to systems, it receives the employee's request, prepares the action with an agent, requests confirmation and follows the process to the end. The study describes it as the fifth stage of a maturity model that accumulates the previous: no delegated identity, API contracts, governed content and explicit processes, the agent performs actions with too wide credentials and no audit trail.
+It is an intention-oriented corporate portal and agents: instead of organizing links to systems, it receives the employee's request, prepares the action with an agent, requests confirmation and follows the process to the end. The study describes it as the fifth stage of a maturity model that accumulates the previous ones: no delegated identity, API contracts, governed content and explicit processes, the agent performs actions with too wide credentials and no audit trail.
 
 **What is an EXP and how does it differ from an intranet?**
 
@@ -1979,7 +1986,7 @@ Employee Experience Platform (EXP) organizes employee services and journeys on r
 
 **What is the AG-UI protocol?**
 
-AG-UI (Agent User Interaction Protocol) is an interaction protocol between an agent and the application that the user operates, based on event flows: executions, messages, tool calls, shared state, activity and interruptions for human confirmation. It is not a generic UI specification, it does not integrate corporate systems and does not authorize actions. It complements MCP, which connects agent and tools, and A2A, which connects agents to each other.
+AG-UI (Agent User Interaction Protocol) is an interaction protocol between an agent and the application that the user operates, based on event flows: executions, messages, tool calls, shared state, activity and interruptions for human confirmation. It is not a generic UI specification, it does not integrate corporate systems and does not authorize actions. It complements the MCP, which connects agent and tools, and the A2A, which connects agents to each other.
 
 **Why doesn't RAG replace content governance?**
 
@@ -1987,7 +1994,7 @@ Because each link in the chain of knowledge inherits the quality of the former a
 
 **With what identity should a corporate agent act?**
 
-With delegation, not impersonation: a token obtained by token exchange (RFC 8693) in which the subject is the collaborator and the actor is the agent, with minimum scope and specific audience per tool. The tool server validates the audience and does not pass on the received token; the final authorization should happen at the point of the data, and the “whose” comes from the token, never from parameters generated by the model.
+With delegation, non-impersonation: a token obtained by token exchange (RFC 8693) in which the subject is the collaborator and the actor is the agent, with minimum scope and specific audience per tool. The tool server validates the audience and does not pass on the received token; the final authorization must happen at the point of the data, and the “whose” comes from the token, never from parameters generated by the model.
 
 **Where to begin the evolution of a portal to this model?**
 
@@ -2000,7 +2007,7 @@ The study recommends starting with a high-volume and low-risk pilot journey, not
 - **AG-UI** — Agent-application interaction protocol, based on event flows, shared status and interruptions; it is neither UI nor integration specification.
 - **Component Registry** — Contract between agent and design system: catalogue of approved components, with prop schema, effects and accessibility requirements.
 - **Permission-aware retrieval** — Recovery where user permission is filtered in the index before the template sees the content.
-- **Delegated identity** — Token in which the subject is the user and the actor is the agent (RFC 8693), so that each action is attributable to both; the study recommends limiting it to the intersection of the permissions of both.
+- **Delegated identity** — Token where the subject is the user and the actor is the agent (RFC 8693), so that each action is attributable to both; the study recommends limiting it to the intersection of the permissions of both.
 - **Human-in-the-loop (HITL)** — Confirmation or formal human decision before an action with effect, registered as an event and with explicit rule of non-execution if not answered.
 - **Agent readiness index** — Score from 0 to 20 of a journey in ten criteria; suggests whether it is ready to work foundations, for RAG and reading or for actions with confirmation.
 
