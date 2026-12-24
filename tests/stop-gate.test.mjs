@@ -140,6 +140,11 @@ test('atualidade: commit só de página gerada não envelhece o relatório', () 
   assert.equal(reavaliarAtualidade(`${FRESH}\n✗ [aria] x`, gitDe(d)).descontar, 1);
 });
 
+test('atualidade: artigo de vídeo novo, que regrava a ficha, o índice e o tema, não envelhece o relatório', () => {
+  const d = historico('src/a.html', 'REPORT.md', 'src/videos/v.html', 'src/videos.html', 'src/temas/t.html');
+  assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 2);
+});
+
 test('atualidade: interface autoral mais nova que o relatório continua reprovando', () => {
   const d = historico('REPORT.md', 'src/a.html', 'src/en/a.html');
   assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 0);

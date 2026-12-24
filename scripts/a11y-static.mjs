@@ -9,7 +9,7 @@
 // os dois são o MESMO commit e a regra passa sempre; num clone completo, um commit que só regenera
 // o espelho src/en/ (bot do Argos) reprova a regra sem que a interface tenha mudado. Resultado: o
 // mesmo SHA dava PASS no CI e FAIL na máquina. Aqui a regra é refeita SÓ para esse critério:
-//   - commits que tocam apenas pastas geradas (src/en, src/videos, src/temas) não contam como mudança de interface — a varredura
+//   - commits que tocam apenas arquivos gerados (src/en, src/videos, src/videos.html, src/temas) não contam como mudança de interface — a varredura
 //     axe das páginas /en/ continua no gate, nada sai da validação de acessibilidade em inglês;
 //   - clone raso → "NÃO VERIFICADO" (aviso), nunca "aprovado". O job estático do CI busca o
 //     histórico completo (fetch-depth: 0) para a regra valer lá também.
