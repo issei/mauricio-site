@@ -2,7 +2,7 @@
 
 Ciência, história da IA, computação quântica e as ideias por trás da tecnologia.
 
-3 páginas · 14 vídeos, 8 com artigo.
+3 páginas · 14 vídeos, 9 com artigo.
 
 ## Comece por aqui
 
@@ -24,6 +24,7 @@ Ciência, história da IA, computação quântica e as ideias por trás da tecno
 - [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — 18 de março de 2026
 - [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — 7 de janeiro de 2026
 - [WebRTC  A Magia da Comunicação em Tempo Real](https://mauricio.issei.com.br/videos/webrtc-a-magia-da-comunicacao-em-tempo-real) — 6 de janeiro de 2026
+- [Computação Quântica  A Espada de Dois Gumes](https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes) — 28 de outubro de 2025
 
 ## Vídeos sem artigo
 
@@ -32,7 +33,6 @@ Ciência, história da IA, computação quântica e as ideias por trás da tecno
 - [A Gramática da Narrativa Visual](https://mauricio.issei.com.br/videos/a-gramatica-da-narrativa-visual) — 29 de janeiro de 2026
 - [O Segredo Oculto dos QR Codes: De Pixels a Obras de Arte](https://mauricio.issei.com.br/videos/o-segredo-oculto-dos-qr-codes-de-pixels-a-obras-de-arte) — 9 de janeiro de 2026
 - [IA em PT BR  A Evolução](https://mauricio.issei.com.br/videos/ia-em-pt-br-a-evolucao) — 29 de outubro de 2025
-- [Computação Quântica  A Espada de Dois Gumes](https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes) — 28 de outubro de 2025
 
 ## Temas próximos
 

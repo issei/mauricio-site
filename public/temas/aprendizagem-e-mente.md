@@ -2,7 +2,7 @@
 
 Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.
 
-4 páginas · 31 vídeos, 16 com artigo.
+4 páginas · 32 vídeos, 18 com artigo.
 
 ## Comece por aqui
 
@@ -25,8 +25,10 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [O Efeito Pigmaleão  Como Expectativas Moldam Resultados](https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados) — 3 de setembro de 2026
 - [Taxonomia de Bloom  Como Dominar Qualquer Assunto](https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto) — 3 de setembro de 2026
 - [A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming](https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre) — 1 de setembro de 2026
+- [O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)](https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes) — 7 de agosto de 2026
 - [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — 17 de julho de 2026
 - [A Arquitetura da Mente](https://mauricio.issei.com.br/videos/a-arquitetura-da-mente) — 27 de maio de 2026
+- [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — 18 de maio de 2026
 - [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — 18 de maio de 2026
 - [O Método Stutz Explicado: Revolução ou Apenas Marketing?](https://mauricio.issei.com.br/videos/o-metodo-stutz-explicado-revolucao-ou-apenas-marketing) — 20 de janeiro de 2026
 - [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — 7 de janeiro de 2026
@@ -41,7 +43,6 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [Como o Erro Constrói a Consistência](https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia) — 3 de setembro de 2026
 - [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — 29 de agosto de 2026
 - [A Postura Estratégica: Domine sua Rotina e seus Relacionamentos](https://mauricio.issei.com.br/videos/a-postura-estrategica-domine-sua-rotina-e-seus) — 29 de junho de 2026
-- [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — 18 de maio de 2026
 - [07 - Industrialização Cognitiva](https://mauricio.issei.com.br/videos/07-industrializacao-cognitiva) — 18 de maio de 2026
 - [06 - A Revelação Sistêmica](https://mauricio.issei.com.br/videos/06-a-revelacao-sistemica) — 18 de maio de 2026
 - [A Jornada](https://mauricio.issei.com.br/videos/a-jornada) — 18 de março de 2026
