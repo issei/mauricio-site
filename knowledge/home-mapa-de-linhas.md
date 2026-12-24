@@ -5,6 +5,8 @@ description: "A home (/) é o portfólio 'Mapa de Linhas' (carreira como mapa de
 generated: { by: agent/cli, at: "2026-09-23T03:16:19Z" }
 ---
 
+> **Parcialmente superado (nov. 2026).** A home atual segue o [`SDD-nova-home`](../docs/specs/pages/portfolio/SDD-nova-home.md). O Mapa de Linhas e a paleta `pf-` valem para `/curriculo`.
+
 # Related Concepts
 - [Agent readiness por página](agent-readiness-por-pagina.md): gera public/curriculo.md, o gêmeo .md que o gate exige para /curriculo
 - [i18n: terminologia técnica no Argos Translate (estudo, nada adotado)](i18n-terminologia-argos.md): o /en/ da home sai do Argos; rótulos do mapa herdam a limitação de terminologia (ex.: 'Mapa de linhas' → 'Linemap')

@@ -1,52 +1,46 @@
 ---
 name: ship-page
-description: Pre-push preflight for the mauricio-site MPA — runs the quality gate and verifies the release checklist (SEO, canonical, catalogo link, a11y) before pushing to main, which auto-deploys to AWS. Use when the user wants to ship, release, or push page changes.
+description: Use quando a mudança no site estiver pronta e for hora de conferir, enviar a branch e abrir o PR.
 disable-model-invocation: true
 ---
 
-# ship-page — preflight antes do push (deploy automático)
+# ship-page — conferir e abrir o PR
 
-Push em `main` dispara o deploy (GitHub Actions OIDC → S3/CloudFront). Esta skill garante que nada quebrado chegue lá. **Fail-closed**: pare na primeira falha.
+O merge na `main` publica o site, e o merge é do Issei. Seu trabalho termina num PR que diz a verdade sobre o que rodou.
 
-## Checklist
+## 1. Conferir
 
-### 1. Gate determinístico (build + testes + axe)
 ```bash
-npm run gate
-```
-Tem que sair verde (build OK + Playwright cross-browser, incl. a11y axe). Se vermelho, **não prossiga** — corrija e rode de novo.
-
-### 1b. Gêmeo `/en/` em dia
-```bash
+git fetch origin main
+git diff --name-only origin/main...HEAD
+npm run gate                     # ou -- --no-e2e, se a máquina não roda o Playwright
 npm run i18n:check
 ```
-Se acusar `VELHO` ou `FALTANDO`, rode a skill [`sync-i18n`](../sync-i18n/SKILL.md)
-antes de seguir. Deploy com espelho velho publica uma página em inglês que
-mente sobre o conteúdo atual. (O `npm run gate` do passo 1 já roda esta
-conferência; o comando avulso serve para diagnosticar sem esperar a suíte.)
 
-### 2. Checklist de release (por página alterada)
-Para cada `src/*.html` no diff:
-- [ ] `<title>` 10–60 chars e `<meta name="description">` 50–160 chars.
-- [ ] `<link rel="canonical">` aponta para a URL final correta.
-- [ ] `<meta name="robots">` **não** contém `noindex` (a menos que intencional).
-- [ ] Exatamente um `<h1>`.
-- [ ] Linkada em `src/catalogo.html` (se for conteúdo público).
-- [ ] Tokens Dark Tech respeitados; texto/azul com contraste AA.
-- [ ] Espelho em `src/en/` regerado e commitado junto com o manifesto.
+Falhou? Veja [`run-quality-gate`](../run-quality-gate/SKILL.md). Espelho velho? Veja [`sync-i18n`](../sync-i18n/SKILL.md).
 
-Use `git diff --name-only origin/main...HEAD -- src` para listar o que mudou.
+Para cada página alterada, o que o gate não vê:
 
-### 3. Mensagem de commit
-- `feat:` para página/feature nova; PT-BR curto para ajustes de conteúdo/CSS.
-- Rodapé: `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`.
+- [ ] O texto diz o que a fonte diz.
+- [ ] A página funciona no teclado e a 390 px de largura. Olhe uma captura.
+- [ ] Página pública nova está no YAML; página não listada tem `noindex`.
 
-### 4. Push
-Só depois de 1–3 verdes:
+## 2. Classificar o risco
+
+R1, R2 ou R3, pela tabela do [`AGENTS.md`](../../../AGENTS.md), seção 6. R3 para aqui: peça autorização antes.
+
+## 3. Enviar
+
 ```bash
-git push origin main
+git push -u origin <sua-branch>
 ```
-Depois confirme o workflow em Actions (deploy). Em caso de falha de deploy, investigue o run — não faça re-push às cegas.
 
-## Saída esperada
-Um resumo: o que mudou, resultado do gate, itens do checklist marcados, e a confirmação de que está seguro para deploy (ou a lista do que falta).
+Se a mensagem do último commit tem `[i18n-sync]`, espere o workflow e rode `git pull` antes de abrir o PR.
+
+Preencha `.github/pull_request_template.md`: o que muda, risco, como voltar atrás, o que rodou, **o que não rodou** e pendências. Abra como pronto para revisão.
+
+## 4. Depois do merge
+
+1. Veja o workflow de deploy. A última etapa confere o site no ar.
+2. O Quality Gate completo roda depois, em paralelo. Se falhar, abra um PR de correção.
+3. Deploy ruim no ar: Actions → Deploy → Run workflow, com o `sha` anterior.

@@ -1,3 +1,8 @@
+## 2026-12-24
+* **Creation**: Documented concept `governanca-agentica.md` (Governança agêntica).
+* **Creation**: Documented concept `deploy-e-recuperacao.md` (Deploy e recuperação).
+* **Update**: `home-mapa-de-linhas.md` marcado como parcialmente superado; índice com data de revisão.
+
 ## 2026-11-20
 * **Update**: Updated concept `transicoes-entre-paginas.md` (abertura imersiva início → vídeos).
 

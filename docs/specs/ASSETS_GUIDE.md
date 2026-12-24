@@ -56,7 +56,7 @@ Para manter a performance, evite vídeos pesados.
 
 Conforme definido no `STYLE_GUIDE.md`:
 
-* **Fontes Principais:** *Playfair Display* e *Inter*.
+* **Fonte:** *Inter*, a única do site.
 * **Implementação:** Preferencialmente via **Google Fonts** no `<head>` para aproveitar o cache do navegador, ou locais em `public/fonts/` se houver necessidade de privacidade total.
 * **Display:** Usar `font-display: swap;` no CSS para evitar o efeito de texto invisível durante o carregamento.
 

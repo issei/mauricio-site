@@ -1,3 +1,5 @@
+> **Histórico.** Não use como instrução. O que vale hoje está em [`docs/arquivo/README.md`](../README.md).
+
 # Learnings — construção `engenharia-agentes-ia`
 
 Lições recorrentes para não tropeçar duas vezes (doc 10). Append-only; cada item: contexto → lição.

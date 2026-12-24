@@ -1,6 +1,6 @@
 # ADR-eai-001 — Build autônomo, FinOps de tokens e política de push
 
-- **Status:** Aceito
+- **Status:** Aceito. O item 4 (push direto na `main`) foi **substituído** em 24/12/2026: o fluxo é branch e PR ([`AGENTS.md`](../../AGENTS.md), seção 2). O build terminou; `.ai/` foi para [`docs/arquivo/eai-build/`](../arquivo/eai-build/)
 - **Data:** 2026-06-17
 - **Escopo:** construção da página `src/engenharia-agentes-ia.html` e auxiliares
 - **Contexto-fonte:** `docs/specs/pages/engenharia-agentes-ia/BUILD_PLAN.md`,

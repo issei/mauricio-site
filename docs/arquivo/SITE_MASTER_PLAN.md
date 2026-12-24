@@ -1,3 +1,5 @@
+> **Histórico.** Não use como instrução. O que vale hoje está em [`docs/arquivo/README.md`](README.md).
+
 # Plano Mestre do Site — `mauricio.issei.com.br`
 
 **Documento:** SDD-SITE-001

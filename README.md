@@ -14,7 +14,7 @@ Cada página é um arquivo `.html` em `src/`. O Vite gera o build, e o GitHub Ac
 
 > [!IMPORTANT]
 > **Todo merge na branch `main` publica o site em produção.** Não existe ambiente de homologação.
-> Antes do merge, o quality gate do PR precisa estar verde.
+> O deploy não espera o quality gate completo: veja [CI/CD e deploy](#-cicd-e-deploy).
 
 ---
 
@@ -50,7 +50,7 @@ Cada página é um arquivo `.html` em `src/`. O Vite gera o build, e o GitHub Ac
 
 O site é a vitrine profissional de Maurício Issei. Ele reúne:
 
-- **Portfólio e currículo.** A home (`/`) mostra o "Mapa de Linhas" de competências. A página `/curriculo` mostra o currículo completo.
+- **Portfólio e currículo.** A home (`/`) apresenta o trabalho por temas. A página `/curriculo` mostra a trajetória completa e o "Mapa de Linhas" de competências.
 - **Páginas de conteúdo.** São artigos, estudos de caso, propostas e páginas interativas, organizados em quatro pilares de navegação.
 - **Páginas dos vídeos do canal do YouTube.** Cada vídeo tem uma ficha. Os assuntos têm páginas próprias.
 - **Versão em inglês.** Cada página pública em português tem uma cópia traduzida em `/en/`.
@@ -69,7 +69,7 @@ Assim, buscadores, leitores de currículo (ATS), agentes de IA e tradutores de n
 | Merge na `main` publica em produção. | O `deploy.yml` roda a cada push na `main`. | [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) |
 | Não edite `src/en/**` nem `public/en/**` à mão. | São gerados pelo tradutor e sobrescritos. Corrija o texto em português. | [`sync-i18n`](.claude/skills/sync-i18n/SKILL.md) |
 | Depois de mudar uma página pública em português, sincronize o `/en/`. | O quality gate reprova um espelho desatualizado. | [Versão em inglês](#-versão-em-inglês-en) |
-| Não edite à mão os blocos gerados (`PF:*`, `EDITORIAL*`) nem `src/videos/` e `src/temas/`. | Os geradores reescrevem esses trechos. | [Conteúdo gerado](#️-conteúdo-gerado) |
+| Não edite à mão os blocos gerados (`HM:*`, `PF:*`, `EDITORIAL*`) nem `src/videos/` e `src/temas/`. | Os geradores reescrevem esses trechos. | [Conteúdo gerado](#️-conteúdo-gerado) |
 | Não use fundo claro. A paleta é "Dark Tech". | É o padrão visual do site. | [`STYLE_GUIDE.md`](docs/specs/STYLE_GUIDE.md) |
 | A dívida de acessibilidade só pode diminuir. | A catraca reprova qualquer aumento. | [`tests/a11y/baseline.json`](tests/a11y/baseline.json) |
 | Nenhum script de analytics roda antes do aceite de cookies. | Exigência da LGPD. | [`LEGAL_PAGES.md`](docs/specs/pages/LEGAL_PAGES.md) |
@@ -81,7 +81,7 @@ Assim, buscadores, leitores de currículo (ATS), agentes de IA e tradutores de n
 
 ### Páginas
 
-- **49 páginas-fonte** em `src/*.html`, mais as páginas geradas de vídeos (`src/videos/`) e de assuntos (`src/temas/`).
+- **Páginas-fonte** em `src/*.html`, mais as páginas geradas de vídeos (`src/videos/`) e de assuntos (`src/temas/`).
 - **Hub do ecossistema** em [`src/catalogo.html`](src/catalogo.html), gerado por `scripts/gen-catalogo.mjs` a partir de [`specs/ecosystem.nav.yaml`](specs/ecosystem.nav.yaml). Ele liga as páginas pelos quatro pilares
   (Fundação → Engenharia de Confiança → Ecossistema Salesforce → Sustentação & Resiliência) e mostra o formato, a natureza e os temas de cada conteúdo.
 - **Navegação entre páginas** pelo cabeçalho comum, gerado do mesmo YAML por [`scripts/gen-cabecalho.mjs`](scripts/gen-cabecalho.mjs). Regras em [`ECOSYSTEM.md`](ECOSYSTEM.md).
@@ -93,7 +93,7 @@ Assim, buscadores, leitores de currículo (ATS), agentes de IA e tradutores de n
 - **Tema escuro** "Dark Tech": fundo `#0d1117`, acentos `#007bff` e `#8a2be2`, fonte Inter.
 - **Layout responsivo** para celular, tablet e desktop.
 - **Animações** com GSAP e Lenis, sempre com alternativa para `prefers-reduced-motion`.
-- **Duas exceções registradas** à paleta: `/apresentacao` (namespace `.ap-*`) e as 7 cores das linhas da home (namespace `pf-`). Veja [`AGENTS.md`](AGENTS.md).
+- **Três exceções registradas** à paleta: a home (`hm-`), a Carreira (`pf-`) e `/apresentacao` (`ap-`). Veja [`AGENTS.md`](AGENTS.md), "Famílias visuais".
 
 ---
 
@@ -104,7 +104,8 @@ Assim, buscadores, leitores de currículo (ATS), agentes de IA e tradutores de n
 ```
 Fontes                       Geradores (build time)             Saída
 ──────────────────────       ───────────────────────────        ──────────────────────
-public/cv.json        ──►    scripts/gen-portfolio.mjs   ──►    src/index.html, src/curriculo.html
+public/cv.json        ──►    scripts/gen-portfolio.mjs   ──►    src/curriculo.html
+YAML e home.data.mjs  ──►    scripts/home/gen-home.mjs   ──►    src/index.html
 content/videos/*.md   ──►    scripts/gen-videos.mjs      ──►    src/videos/, src/temas/, src/videos.html
 scripts/editorial/    ──►    scripts/gen-editorial.mjs   ──►    blocos EDITORIAL nas páginas
 src/*.html, public/*.md ──►  scripts/sync-i18n.mjs (Argos) ──►  src/en/, public/en/
@@ -145,10 +146,12 @@ Detalhes em [`docs/specs/ARCHITECTURE.md`](docs/specs/ARCHITECTURE.md).
 ```
 mauricio-site/
 ├── .claude/                 # Configuração dos agentes: hooks, skills e subagentes
-├── .github/workflows/       # deploy.yml, quality-gate.yml, videos-coleta.yml
+├── .github/workflows/       # deploy, quality-gate, i18n-sync, videos-coleta
 ├── content/                 # Fonte dos vídeos: videos/<id>.md, transcrições .vtt, temas.yml
 ├── docs/
 │   ├── a11y/                # Protocolo de acessibilidade (A11Y.md) e guias por componente
+│   ├── README.md            # Índice de toda a documentação
+│   ├── arquivo/             # Histórico: não use como instrução
 │   ├── decisions/           # ADRs gerais
 │   └── specs/               # Especificações: arquitetura, estilo, testes e uma pasta por página
 ├── infra/
@@ -243,7 +246,9 @@ Alguns arquivos não são escritos à mão. Para mudar o conteúdo deles, edite 
 
 | Gerador | Fonte | Saída |
 | :-- | :-- | :-- |
-| `scripts/gen-portfolio.mjs` | `public/cv.json` (e `public/star.json` para conferência) | Bloco `PF:*` em `src/index.html` e em `src/curriculo.html`, `public/curriculo.md` |
+| `scripts/gen-portfolio.mjs` | `public/cv.json` (e `public/star.json` para conferência) | Bloco `PF:*` em `src/curriculo.html`, `public/curriculo.md` |
+| `scripts/home/gen-home.mjs` | `public/cv.json`, `specs/ecosystem.nav.yaml`, `scripts/home/home.data.mjs` | Bloco `HM:*` em `src/index.html`, `public/index.md` |
+| `scripts/gen-catalogo.mjs` | `specs/ecosystem.nav.yaml` | Bloco `CATALOGO` em `src/catalogo.html`, `public/catalogo.md` |
 | `scripts/gen-videos.mjs` | `content/videos/*.md`, `content/temas.yml` | `src/videos/`, `src/temas/`, `src/videos.html`, `public/videos/`, `public/temas/`, `scripts/videos/sitemap-exclude.json` |
 | `scripts/gen-editorial.mjs` | `scripts/editorial/editorial.data.mjs` | Blocos `EDITORIAL` e `EDITORIAL-NEXT` nas páginas |
 | `scripts/gen-hub-data.mjs` | `scripts/seo/pages.mjs` e o texto das páginas | `src/js/apresentacao/hub-data.js` |
@@ -253,7 +258,7 @@ Alguns arquivos não são escritos à mão. Para mudar o conteúdo deles, edite 
 | `scripts/gen-cabecalho.mjs` | `entradas` de `specs/ecosystem.nav.yaml` | Cabeçalho comum entre os marcadores `SITE-HEADER` de cada página |
 
 Todos os geradores aceitam `--check`. Com essa opção, o gerador não escreve nada e sai com erro se a saída estiver desatualizada.
-O quality gate roda o `--check` de cada gerador.
+O quality gate roda o `--check` de cada gerador. Lista completa: [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
 
 ---
 
@@ -262,7 +267,7 @@ O quality gate roda o `--check` de cada gerador.
 ### Como funciona
 
 1. A fonte do currículo é [`public/cv.json`](public/cv.json).
-2. O `scripts/gen-portfolio.mjs` grava o conteúdo como HTML estático em `src/index.html` e `src/curriculo.html`.
+2. O `scripts/gen-portfolio.mjs` grava o conteúdo como HTML estático em `src/curriculo.html`. O `scripts/home/gen-home.mjs` usa o mesmo arquivo na home.
 3. Nenhuma página busca o JSON quando abre. Por isso, **mudar o currículo exige build e deploy**.
 
 O `public/cv.json` também é publicado e é lido por agentes de IA.
@@ -289,12 +294,12 @@ As chaves de primeiro nível são:
 ```
 
 Cada item de `Projetos` segue o método STAR (Situação, Tarefa, Ação, Resultado).
-Especificação: [`docs/specs/CV_SYSTEM.md`](docs/specs/CV_SYSTEM.md) e [`docs/specs/pages/portfolio/`](docs/specs/pages/portfolio/).
+Especificação: [`docs/specs/pages/portfolio/`](docs/specs/pages/portfolio/).
 
 ### Como atualizar o currículo
 
 1. Edite `public/cv.json`.
-2. Rode `node scripts/gen-portfolio.mjs`.
+2. Rode `node scripts/gen-portfolio.mjs`, `node scripts/home/gen-home.mjs` e `node scripts/gen-llms.mjs`.
 3. Rode `npm run i18n:sync`, porque o `cv.json` também tem gêmeo em inglês.
 4. Rode `npm run gate`.
 5. Abra um PR. O merge publica a mudança.
@@ -342,7 +347,7 @@ npm run i18n:check    # confere sem escrever
 > [!WARNING]
 > O modelo de tradução é baixado de `data.argosopentech.com`.
 > Os ambientes de nuvem dos agentes bloqueiam esse host. Nesses ambientes, `i18n:sync` não traduz.
-> Rode a sincronização na máquina local e faça commit do resultado.
+> Use o workflow [`i18n-sync.yml`](.github/workflows/i18n-sync.yml): ponha `[i18n-sync]` na mensagem do último commit de uma branch `claude/**`, espere o commit dos espelhos e só então abra o PR.
 
 Sem o Argos instalado, `npm run build` avisa e usa os espelhos que já estão no repositório.
 O quality gate, porém, reprova um espelho desatualizado.
@@ -484,7 +489,7 @@ Especificação: [`docs/AGENT_READINESS.md`](docs/AGENT_READINESS.md) e [`docs/s
 
 ## 🚀 CI/CD e deploy
 
-O repositório tem três workflows.
+O repositório tem quatro workflows.
 
 ### `quality-gate.yml`: regressão
 
@@ -494,19 +499,21 @@ Não publica nada. Roda:
 - em todo push na `main`, todo dia às 03:00 (horário de Brasília) e por disparo manual, na camada **full**: a camada fast mais `firefox` e `webkit`.
 
 Um job estático (build, geradores, i18n, `node:test`, acessibilidade e performance) roda em paralelo com o Playwright dividido em shards por navegador.
-O check único **Quality Gate** só fica verde quando todos os jobs passam. A proteção da branch usa esse check.
+O check único **Quality Gate** só fica verde quando todos os jobs passam. Ele informa; não bloqueia o merge nem o deploy (decisão D3 da [evolução v2.0](docs/specs/evolucao-v2/ESPECIFICACAO.md)).
 
 ### `deploy.yml`: publicação
 
-Roda a cada push na `main`, no ambiente `production` do GitHub. As etapas são:
+Roda a cada push na `main` ou à mão, em dois jobs:
 
-1. Instala as dependências e roda `npm run build`.
-2. Autentica na AWS por OIDC, sem chave fixa.
-3. Testa a CloudFront Function antes do envio.
-4. Sincroniza `dist/` com o bucket S3 (`aws s3 sync --delete`). A pasta `static/`, mantida à mão, fica de fora.
-5. Corrige o `Content-Type` dos manifestos `.well-known` sem extensão.
-6. Publica a CloudFront Function de *viewer-request*: testa no estágio DEVELOPMENT e promove para LIVE.
-7. Invalida o cache do CloudFront (`/*`).
+1. **`build`**, sem credencial da AWS: `npm ci`, build, artefato e manifesto da release, guardados por 90 dias.
+2. **`deploy`**, no ambiente `production`: confere o artefato, testa a CloudFront Function, autentica por OIDC, envia os arquivos, publica a função, apaga só o que uma release anterior comprovadamente publicou, invalida o cache e confere o site no ar.
+
+A pasta `static/` do bucket é mantida à mão e o deploy não a toca.
+Para voltar a uma release: Actions → Deploy → Run workflow, com o `sha`. Detalhes em [`CICD_OIDC.md`](docs/specs/CICD_OIDC.md).
+
+### `i18n-sync.yml`: espelhos em inglês
+
+Roda o Argos no GitHub e grava os espelhos na branch de trabalho. Veja [Versão em inglês](#-versão-em-inglês-en).
 
 ### `videos-coleta.yml`: coleta do canal
 
@@ -558,19 +565,16 @@ Este repositório segue o desenvolvimento guiado por especificação (SDD, *Spec
 3. Confira a especificação contra [`STYLE_GUIDE.md`](docs/specs/STYLE_GUIDE.md) e [`ARCHITECTURE.md`](docs/specs/ARCHITECTURE.md).
 4. Se o requisito mudar, atualize a especificação **antes** do código.
 
-Índice das especificações: [`docs/specs/000-INDEX.md`](docs/specs/000-INDEX.md).
+Índice da documentação: [`docs/README.md`](docs/README.md).
 
 ### Criar uma página nova
 
-1. Use [`src/service-operations-2-0.html`](src/service-operations-2-0.html) ou [`src/devops-salesforce.html`](src/devops-salesforce.html) como referência de estrutura.
-2. Crie `src/<pagina>.html`. O Vite descobre o arquivo sozinho.
-3. Aplique o checklist de SEO: título, meta description, Open Graph, canônico.
-4. Crie o gêmeo `public/<pagina>.md`.
-5. Crie o teste `tests/<pagina>.spec.js`, com axe.
-6. Acrescente a página em `specs/ecosystem.nav.yaml` (pilar, formato, natureza, temas e texto do cartão) e rode `node scripts/gen-catalogo.mjs`. O catálogo não se edita à mão.
-7. Rode `npm run i18n:sync` e `npm run gate`.
+1. Escreva a especificação.
+2. Crie a página e o CSS em `src/`, a entrada em `scripts/seo/pages.mjs` e o nó em `specs/ecosystem.nav.yaml`.
+3. Rode os geradores. O catálogo, a busca e os arquivos para agentes não se editam à mão.
+4. Escreva o teste, sincronize o `/en/` e abra o PR.
 
-A skill [`new-page`](.claude/skills/new-page/SKILL.md) faz esses passos.
+A skill [`new-page`](.claude/skills/new-page/SKILL.md) tem o passo a passo, com a ordem dos geradores.
 
 ---
 
@@ -582,16 +586,18 @@ O protocolo para agentes está em [`AGENTS.md`](AGENTS.md). O `CLAUDE.md` só im
 
 | Skill | Uso |
 | :-- | :-- |
-| `mauricio-site-patterns` | Convenções, design system e fluxos. Leia antes de qualquer tarefa grande. |
+| `mauricio-site-patterns` | Convenções, design system e testes. Leia antes de mudar código. |
 | `new-page` | Criar uma página nova. |
-| `ship-page` | Conferência antes do push para a `main`. |
+| `ship-page` | Conferir a mudança e abrir o PR. |
 | `sync-i18n` | Sincronizar o `/en/` depois de editar uma página em português. |
 | `video-artigo` | Escrever o rascunho do artigo de um vídeo. |
-| `build-eai-section`, `run-quality-gate` | Seções e gate da página `engenharia-agentes-ia`. |
+| `transcricao-local` | Transcrever um vídeo na máquina local. |
+| `run-quality-gate` | Rodar o gate e entender uma falha. |
+| `build-eai-section` | Mudar uma seção de `engenharia-agentes-ia`. |
 
 ### Hooks (`.claude/settings.json`)
 
-- **Antes de editar** (`guard-protected-files.mjs`): bloqueia a edição de `package-lock.json`, `dist/` e `.env*`.
+- **Antes de editar** (`guard-protected-files.mjs`): bloqueia a edição de `package-lock.json`, `.env*` e dos arquivos 100% gerados.
 - **Depois de editar** (`guard-ap-tokens.mjs`): bloqueia cor hexadecimal fora de `src/apresentacao.css`.
 - **Ao encerrar** (`stop-gate.mjs`): roda o gate por impacto quando há mudança não commitada em `src/`.
 
@@ -602,7 +608,7 @@ O protocolo para agentes está em [`AGENTS.md`](AGENTS.md). O `CLAUDE.md` só im
 ### Memória do projeto
 
 A pasta [`knowledge/`](knowledge/) é a memória do projeto no formato OKF v0.2.
-Use `okf search "<termo>"` antes de criar um conceito novo e `make validate` para conferir o pacote.
+Procure em [`knowledge/index.md`](knowledge/index.md) antes de criar um conceito novo. As ferramentas `okf` e outras são opcionais: veja [`AGENTS.md`](AGENTS.md).
 
 ---
 
@@ -634,7 +640,7 @@ O padrão se baseia na ABNT NBR ISO 24495-1 e no ASD-STE100 adaptado ao portugu�
 
 | Assunto | Documento |
 | :-- | :-- |
-| Índice das especificações | [`docs/specs/000-INDEX.md`](docs/specs/000-INDEX.md) |
+| Índice da documentação | [`docs/README.md`](docs/README.md) |
 | Arquitetura | [`docs/specs/ARCHITECTURE.md`](docs/specs/ARCHITECTURE.md) |
 | Guia de estilo | [`docs/specs/STYLE_GUIDE.md`](docs/specs/STYLE_GUIDE.md) |
 | Testes | [`docs/specs/TESTING_GUIDE.md`](docs/specs/TESTING_GUIDE.md) |

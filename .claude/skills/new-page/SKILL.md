@@ -1,91 +1,77 @@
 ---
 name: new-page
-description: Scaffold a new src/*.html landing/content page following the mauricio-site "Dark Tech" conventions — SEO head, design tokens, a Playwright smoke + axe a11y test, and the catalogo.html link. Use when the user asks to create a new page, proposal, or content area.
+description: Use quando o Issei pedir uma página nova em src/*.html (artigo, estudo, proposta ou área de conteúdo).
 disable-model-invocation: true
 ---
 
-# new-page — criar uma página nova end-to-end
+# new-page — criar uma página
 
-Scaffolda uma página `src/<nome>.html` no padrão do repositório, **sem esquecer** nenhum passo do ritual (SEO, tokens Dark Tech, teste Playwright + axe, link no catálogo). O Vite descobre `src/*.html` automaticamente — não é preciso tocar em `vite.config.js`.
+A lista de conteúdos do site é o YAML. O catálogo, o cabeçalho, a busca, os temas e os arquivos para agentes saem dele por gerador. Você escreve a página, o nó do YAML e a entrada de SEO; os geradores escrevem o resto.
 
-> Leia antes: [`AGENTS.md`](../../../AGENTS.md) e [`mauricio-site-patterns`](../mauricio-site-patterns/SKILL.md). Use uma página existente complexa (ex.: `src/engenharia-confianca.html` ou `src/service-operations-2-0.html`) como referência visual.
+Leia antes [`AGENTS.md`](../../../AGENTS.md) e [`mauricio-site-patterns`](../mauricio-site-patterns/SKILL.md).
+**Referência completa:** a página do Rattle: `docs/specs/pages/rattle-verificacao-formal/SPEC.md`, `src/rattle-verificacao-formal.html`, o CSS e o JS de mesmo nome e `tests/rattle-verificacao-formal.spec.js`.
 
-## Entradas a confirmar com o usuário
-1. **slug** do arquivo (`src/<slug>.html`) e **título** (10–60 chars).
-2. **meta description** (50–160 chars).
-3. **categoria** no `catalogo.html` (DevOps / Arquitetura / Gestão / Jornada).
-4. CSS dedicado (`src/<slug>.css`) ou estilos inline? (páginas grandes usam arquivo dedicado com prefixo de namespace, ex.: `.ec-`).
+## 1. Spec e decisões do Issei
 
-## Passos
+Preencha `docs/specs/PAGE_SPEC_TEMPLATE.md` em `docs/specs/pages/<slug>/SPEC.md`.
+São do Issei: slug, título, pilar, natureza e temas (1 a 3). Os valores aceitos estão em `specs/ecosystem.nav.yaml` (`natureza`, `temas`). Se faltar algum, proponha um valor na spec e pergunte.
 
-### 1. Criar `src/<slug>.html`
-Inclua **obrigatoriamente** no `<head>` (checklist de SEO):
-```html
-<title>Título Descritivo — Maurício Yokoyama Issei</title>
-<meta name="description" content="… 50–160 chars …" />
-<meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://mauricio.issei.com.br/<slug>" />
-<meta property="og:type" content="article" />
-<meta property="og:title" content="…" />
-<meta property="og:description" content="…" />
-<meta property="og:url" content="https://mauricio.issei.com.br/<slug>" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-```
-Estrutura mínima acessível: `<a class="skip" href="#conteudo">`, `<main id="conteudo">`, **exatamente um `<h1>`**.
+O texto-fonte do artigo fica em `content/artigos/<slug>.md`, sem alteração.
 
-### 2. Design system "Dark Tech" (NÃO desviar)
-- Fundo `#0d1117`; superfícies `#161b22` / `#1c2230`; borda `#30363d`.
-- Texto `#c9d1d9`; títulos `#fff`; **link/azul de texto `#58a6ff`** (contraste AA — não use `#007bff` em texto pequeno).
-- Acento decorativo/gradiente: `linear-gradient(90deg, #007bff, #8a2be2)`.
-- Fonte **Inter** sempre. Micro-interações: hover elevation + glow sutil.
-- Respeite `prefers-reduced-motion` (desligar animações).
+## 2. A página
 
-### 3. Criar o teste `tests/<slug>.spec.js`
-```js
-import { test, expect } from '@playwright/test';
-import { expectNoSeriousA11yViolations } from './_helpers/axe.js';
+Crie `src/<slug>.html` e `src/<slug>.css`, com prefixo de classe próprio. O Vite acha o arquivo sozinho.
 
-const PATH = '/<slug>.html';
+| Parte | Como |
+| :-- | :-- |
+| `<title>` e description | autorais: 10 a 60 e 50 a 160 caracteres |
+| Canonical, Open Graph, JSON-LD | bloco `AEO`, escrito pelo gerador a partir de `scripts/seo/pages.mjs` |
+| Cabeçalho | marcadores `SITE-HEADER-CSS` no `<head>` e `SITE-HEADER` no `<body>`; o gerador preenche |
+| Natureza | marcadores `NATUREZA` logo antes do `<h1>` |
+| Continuação | marcadores `CONTINUACAO` no fim do `<main>` |
+| Estrutura | link para pular ao conteúdo, um `<main>`, um `<h1>` |
+| Consentimento | copie da referência o script `consent-default-inline`, antes de qualquer tag |
+| Movimento | respeite `prefers-reduced-motion` |
+| Texto em figura | HTML, não `<svg>`: o tradutor não lê texto dentro de SVG |
 
-test('carrega, título/SEO e h1 único', async ({ page }) => {
-  const res = await page.goto(PATH);
-  expect(res?.status()).toBe(200);
-  await expect(page).toHaveTitle(/…/);
-  const desc = await page.getAttribute('meta[name="description"]', 'content');
-  expect(desc?.length).toBeGreaterThan(50);
-  await expect(page.locator('h1')).toHaveCount(1);
-});
+## 3. Os dados
 
-test('a11y: axe sem violações serious/critical', async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto(PATH);
-  await expectNoSeriousA11yViolations(page);
-});
+1. `scripts/seo/pages.mjs`: entrada da página.
+2. `specs/ecosystem.nav.yaml`: nó com todos os campos (o cabeçalho do arquivo explica cada um), slug em `pillars[].nodes` e novo `meta.version` com uma linha de histórico. Nó novo é versão *minor*.
 
-test('mobile: sem scroll horizontal', async ({ page }) => {
-  await page.setViewportSize({ width: 375, height: 812 });
-  await page.goto(PATH);
-  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-  expect(overflow).toBeLessThanOrEqual(1);
-});
-```
+## 4. Os geradores, nesta ordem
 
-### 4. Linkar em `src/catalogo.html`
-Adicione um `<a href="./<slug>.html" class="card-glass …">` na seção da categoria escolhida (siga o padrão dos cards existentes).
-
-### 5. Validar (fail-closed)
-Rode o gate antes de considerar pronto:
 ```bash
-npm run gate -- --grep "<slug>"   # ou: npm run gate
+node scripts/seo/build-aeo.mjs <slug> --md   # só o slug novo: sem argumento ele reescreve 30 páginas
+node scripts/seo/gen-og.mjs <slug>           # imagem de compartilhamento
+node scripts/gen-catalogo.mjs
+node scripts/gen-cabecalho.mjs
+node scripts/gen-natureza.mjs
+node scripts/gen-continuacao.mjs
+node scripts/gen-videos.mjs                  # páginas de tema
+node scripts/gen-hub-data.mjs
+node scripts/home/gen-home.mjs
+node scripts/gen-busca.mjs
+node scripts/gen-llms.mjs
 ```
-Critério de pronto: build verde + testes (smoke + a11y + mobile) verdes em chromium.
 
-### 6. Commit
-`feat: Add new page for <descrição>` (prefixo `feat:` para páginas novas).
+Os `gen-*` de conteúdo aceitam `--check`, e o gate cobra todos. O `gen-og.mjs` precisa do Chromium do Playwright: se ele não abrir na sua máquina, declare a imagem como pendência no PR.
 
-### Último passo: o gêmeo em inglês
+## 5. O teste
 
-Uma página nova não existe só em português. Antes de considerar a página pronta,
-rode a skill [`sync-i18n`](../sync-i18n/SKILL.md) para gerar `src/en/<slug>.html`
-e o `public/en/<slug>.md` correspondente — o `npm run gate` cobra isso.
+`tests/<slug>.spec.js`, a partir do teste da referência. O mínimo: resposta 200, um `<h1>`, canonical, axe sem violação grave (`tests/_helpers/axe.js`), sem rolagem horizontal a 320 px. Acrescente um teste para cada promessa da spec.
+
+## 6. Tradução e PR
+
+1. `npm run gate -- --paginas <slug>`.
+2. Commit `feat: …`. Sem o Argos na máquina, ponha `[i18n-sync]` na mensagem, envie a branch, espere o workflow e rode `git pull`.
+3. Rode a skill [`ship-page`](../ship-page/SKILL.md).
+
+## Erros comuns
+
+| Erro | Efeito |
+| :-- | :-- |
+| Escrever o cartão em `src/catalogo.html` | O gerador apaga; o hook bloqueia |
+| Mudar o YAML sem mudar `meta.version` | O teste do esquema reprova |
+| Abrir o PR antes dos espelhos | O gate não roda sobre o commit do robô |
+| Mudar interface sem atualizar o `REPORT.md` | O gate estático acusa relatório vencido |
