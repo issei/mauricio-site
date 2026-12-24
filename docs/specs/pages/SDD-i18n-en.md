@@ -383,7 +383,8 @@ runner do GitHub, que alcança o host. Nenhuma API de LLM participa.
 | Gatilho manual | `workflow_dispatch` com o nome do branch (só depois que o arquivo estiver na `main`). |
 | Nunca | Na `main`. O resultado é um commit no próprio branch, revisado no PR. |
 | Passos | Instala o Argos (torch só CPU), instala o modelo, `npm run i18n:sync` (que já roda `gen-cabecalho` e `gen-feed`), `gen-busca`, confere com `--check` e faz commit no branch. |
-| Cache | Modelo (`~/.local/share/argos-translate`) e segmentos (`scripts/i18n/.cache`) ficam no cache do Actions. |
+| Cache | Modelo (`~/.local/share/argos-translate`) e segmentos (`scripts/i18n/.cache`) ficam no cache do Actions. Ele é gravado também quando o job falha ou é cancelado, e a próxima execução continua de onde parou. |
+| Limite | 180 minutos. Mudança em quase todas as páginas, sem cache, passou de 45 minutos (24/12/2026). |
 
 Ordem de trabalho para um agente na nuvem:
 

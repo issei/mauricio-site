@@ -37,7 +37,8 @@ jobs:
       (github.event_name == 'workflow_dispatch' && github.event.inputs.branch != 'main') ||
       (github.event_name == 'push' && contains(github.event.head_commit.message, '[i18n-sync]'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    # Sem cache, cada página leva cerca de meio minuto. Uma mudança em quase todas as páginas passou de 45 min.
+    timeout-minutes: 180
     env:
       BRANCH: ${{ github.event.inputs.branch || github.ref_name }}
     steps:
@@ -66,7 +67,7 @@ jobs:
           python -m pip install -r scripts/i18n/requirements.txt
 
       - name: Cache do modelo e dos segmentos traduzidos
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             ~/.local/share/argos-translate
@@ -81,6 +82,16 @@ jobs:
       # sync-i18n já roda gen-cabecalho e gen-feed depois de traduzir.
       - name: Traduz o que está velho
         run: npm run i18n:sync
+
+      # Guarda também quando o job falha ou é cancelado: a próxima execução continua de onde parou.
+      - name: Guarda o cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            scripts/i18n/.cache
+          key: argos-pt-en-${{ hashFiles('scripts/i18n/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Índice da busca (lê os espelhos /en/)
         run: node scripts/gen-busca.mjs
