@@ -87,6 +87,17 @@ export function validar({ eco, temas }) {
     if (!slugs.has(c.to)) erros.push(`INV-4: crosslink to ${c.to}`);
   }
 
+  // INV-9 (evolução v2.0, §7.2)
+  const vistas = new Set();
+  for (const t of eco.trilhas || []) {
+    if (!t.id || !t.titulo || vistas.has(t.id)) erros.push(`INV-9: trilha sem id, sem título ou repetida: ${t.id}`);
+    vistas.add(t.id);
+    const itens = t.itens || [];
+    if (itens.length < 2 || itens.length > 6) erros.push(`INV-9: ${t.id}: ${itens.length} itens (esperado 2 a 6)`);
+    if (new Set(itens).size !== itens.length) erros.push(`INV-9: ${t.id}: item repetido`);
+    for (const s of itens) if (!slugs.has(s) || nodes[s].catalogo === false) erros.push(`INV-9: ${t.id}: ${s} não é um nó com cartão`);
+  }
+
   // INV-5
   const absolutosPrevistos = new Set(['/videos.html']);
   const files = [...Object.values(nodes).map((n) => n.file), ...(eco.entradas || []).map((e) => e.file)];

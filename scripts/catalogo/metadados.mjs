@@ -77,3 +77,18 @@ export function recentes({ eco, videos }, quantas = Infinity) {
     .sort((a, b) => b.data.localeCompare(a.data) || a.rota.localeCompare(b.rota))
     .slice(0, quantas);
 }
+
+/**
+ * As trilhas do YAML, com título, formato e tempo de cada página (evolução v2.0, §7.2).
+ * O total soma só as páginas com estimativa.
+ */
+export const trilhas = (eco) => (eco.trilhas ?? []).map((t) => {
+  const itens = t.itens.map((slug) => {
+    const n = eco.nodes[slug];
+    return { slug, file: n.file, titulo: cardTitle(n), kind: n.kind, minutos: metaDoNo(n).minutos };
+  });
+  return { ...t, itens, minutos: itens.reduce((s, i) => s + (i.minutos ?? 0), 0) };
+});
+
+/** 112 → "1 h 52 min"; 47 → "47 min" */
+export const horas = (min) => [Math.floor(min / 60) && `${Math.floor(min / 60)} h`, min % 60 && `${min % 60} min`].filter(Boolean).join(' ') || '0 min';

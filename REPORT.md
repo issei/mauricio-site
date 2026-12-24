@@ -349,3 +349,8 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Os textos novos ficam nos mesmos elementos.
   - **Espelhos /en/:** regenerados pelo Argos (`i18n:check`: 234 em dia). Mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
+- **Nota 43 — Catálogo compacto e páginas de tema (24/12/2026).** Evolução v2.0, lote 5 (NAV-01, NAV-02, NAV-10). `src/catalogo.html` troca os cartões por listas: busca, recentes, trilhas, 10 temas, projetos, lista completa e carreira. As páginas `/temas/<tema>` separam páginas, vídeos com artigo e vídeos sem artigo, com um "Comece por aqui".
+  - **Estrutura:** um `h1`, `h2` por seção e `h3` por tema. Trilhas, lista completa e vídeos sem artigo usam `<details>` nativo: abrem por teclado e sem JavaScript. A busca é um `<form role="search">` com rótulo visível; sem JavaScript, leva a `/busca`.
+  - **Testes (Chromium):** `catalogo`, `apresentacao.ecossistema`, `feed`, `videos`, `busca`, `site-header` e `transicoes`: 120 passam e 1 é pulado. axe (A, AA e boas práticas) em `/catalogo` e `/temas/engenharia-agentica`, com tudo aberto, a 390 e 1280 px: 0 violações.
+  - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.

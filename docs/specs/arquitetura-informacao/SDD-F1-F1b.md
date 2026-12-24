@@ -739,6 +739,12 @@ Vídeos. Todo o conteúdo que sai da home já está em `/curriculo` desde a F2.
 
 ## F8.2 Requisitos — temas no lugar dos pilares (A)
 
+> **Mudança de 24/12/2026 (evolução v2.0, NAV-01 e NAV-02).** O catálogo ficou compacto. Vale o
+> [contrato do lote 5](../evolucao-v2/README.md#lote-5-contrato-e-critério-de-aceite). O "cartão" dos RF-F1-14
+> e RF-F8-04 passou a ser uma entrada da "Lista completa", com os mesmos dados. O índice do RF-F8-05
+> traz a descrição e a contagem de cada tema e leva a `/temas/<tema>`. As âncoras `#tema-<id>` continuam.
+> A linha "Também tratam deste tema" saiu, porque a página do tema lista todos os conteúdos dele.
+
 - **RF-F8-03.** O catálogo agrupa os conteúdos pelos 10 temas. Ordem: total de conteúdos do tema
   (decrescente) e, no empate, a ordem de `content/temas.yml`.
 - **RF-F8-04.** Cada conteúdo tem **um** cartão, no seu primeiro tema (o tema principal, primeiro da

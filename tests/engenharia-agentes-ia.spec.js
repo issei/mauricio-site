@@ -45,7 +45,9 @@ test.describe('EAI — shell + hero (WU-0/WU-1)', () => {
   test('WU-7: a página está listada no catálogo do site', async ({ page }) => {
     const res = await page.goto('/catalogo.html');
     expect(res?.status()).toBe(200);
-    await expect(page.locator('a[href="./engenharia-agentes-ia.html"]')).toBeVisible();
+    // Desde a evolução v2.0 (lote 5), a página fica na "Lista completa", que começa fechada.
+    await page.locator('#lista summary').first().click();
+    await expect(page.locator('#lista a[href="./engenharia-agentes-ia.html"]')).toBeVisible();
   });
 
   test('shell: nav da trilha aponta para as seções e footer presente', async ({ page }) => {

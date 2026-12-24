@@ -14,6 +14,34 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 - [AWS Transit Gateway](https://mauricio.issei.com.br/videos/aws-transit-gateway) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 3 min
 - [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
 
+## Trilhas
+
+**Colocar agentes em produção** (leitura estimada: 1 h 52 min)
+
+1. [Engenharia de Agentes de IA](https://mauricio.issei.com.br/engenharia-agentes-ia)
+2. [Deterministic Grounding](https://mauricio.issei.com.br/develop-engineering)
+3. [Case Agents](https://mauricio.issei.com.br/case-agents)
+4. [Delegar à IA](https://mauricio.issei.com.br/a-quem-a-empresa-delega)
+
+**Entregar Salesforce com governança** (leitura estimada: 47 min)
+
+1. [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart)
+2. [DevOps Salesforce](https://mauricio.issei.com.br/devops-salesforce)
+3. [Agentic DevOps for Salesforce](https://mauricio.issei.com.br/salesforce-agentic-dev)
+4. [Engenharia Reversa Assistida por IA](https://mauricio.issei.com.br/proposta-engenharia-reversa)
+
+**Operar e sustentar** (leitura estimada: 16 min)
+
+1. [Do Caos à Resiliência](https://mauricio.issei.com.br/sustentacao)
+2. [Service Operations 2.0](https://mauricio.issei.com.br/service-operations-2-0)
+3. [Observabilidade SRE para Mobilidade](https://mauricio.issei.com.br/proposta-observabilidade-mobile)
+
+**Aprender com IA** (leitura estimada: 1 h 3 min)
+
+1. [O Ciclo da Aprendizagem Autorregulada](https://mauricio.issei.com.br/aprendizagem-autorregulada)
+2. [Curiosidade e Investigação](https://mauricio.issei.com.br/curiosidade-e-investigacao)
+3. [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia)
+
 ## Engenharia agêntica
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.

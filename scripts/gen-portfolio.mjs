@@ -459,7 +459,7 @@ function homeHero() {
 /** Os 10 temas, na ordem do catálogo, com o número de conteúdos (SDD Parte 8, RF-F8-06). */
 function temasHome() {
   return `<ul class="pf-temas">
-${temasDoSite(ecossistema).map((t) => `  <li><a href="./catalogo.html#tema-${t.id}">${svg(`temas/${t.id}.svg`)}${esc(t.nome)}</a> <span class="pf-tema-n">${t.total} ${t.total === 1 ? 'conteúdo' : 'conteúdos'}</span></li>`).join('\n')}
+${temasDoSite(ecossistema).map((t) => `  <li><a href="./catalogo.html#tema-${t.id}">${svg(`temas/${t.id}.svg`)}${esc(t.nome)}</a> <span class="pf-tema-n">${t.total} ${t.total === 1 ? 'página' : 'páginas'}</span></li>`).join('\n')}
 </ul>
 <p class="pf-more"><a href="./catalogo.html">Ver todos os conteúdos</a></p>`;
 }
