@@ -186,15 +186,21 @@ function injectStyles() {
 .cc-toggle[aria-disabled="true"] { opacity: .6; cursor: not-allowed; }
 .cc-modal-actions { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; justify-content: flex-end; }
 
+/* No fim da página, no fluxo: não cobre texto, foco nem controle (evolução v2.0, NAV-08). */
+.cc-rodape { display: flex; justify-content: center; padding: 12px 16px; background: #0d1117; }
 .cc-fab {
-    position: fixed; bottom: 16px; left: 16px; z-index: 99997;
-    width: 44px; height: 44px; border-radius: 50%;
+    min-height: 44px; padding: 8px 16px; border-radius: 8px;
     background: #161b22; border: 1px solid #6e7681; color:#c9d1d9;
-    cursor: pointer; display: flex; align-items: center; justify-content: center;
-    font-size: 18px; transition: transform .15s ease, box-shadow .15s ease;
+    cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
+    font: 500 .9rem/1.2 Inter, system-ui, sans-serif;
 }
-.cc-fab[hidden] { display: none; }
-.cc-fab:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(0,123,255,0.3); }
+.cc-fab:focus-visible { outline: 2px solid #58a6ff; outline-offset: 2px; }
+/* Página imersiva, sem rolagem (life, life3d): não há fim de página. Só ali o botão flutua. */
+.cc-rodape--fixo { position: fixed; bottom: 16px; left: 16px; z-index: 99997; padding: 0; background: none; }
+.cc-rodape--fixo .cc-fab { width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 18px; }
+.cc-rodape--fixo .cc-fab-texto { display: none; }
+.cc-fab[hidden], .cc-rodape[hidden] { display: none; }
+.cc-fab:hover { border-color: #58a6ff; color: #fff; }
 .cc-sr-only { position: absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
 
 /*
@@ -314,7 +320,7 @@ function buildFab(onClick) {
     btn.className = 'cc-fab';
     btn.setAttribute('aria-label', 'Preferências de cookies');
     btn.title = 'Preferências de cookies';
-    btn.textContent = '🍪';
+    btn.innerHTML = '<span aria-hidden="true">🍪</span><span class="cc-fab-texto">Preferências de cookies</span>';
     btn.addEventListener('click', onClick);
     return btn;
 }
@@ -335,7 +341,22 @@ function init() {
     document.body.appendChild(live);
 
     const fab = buildFab(() => openPreferences());
-    document.body.appendChild(fab);
+    const rodape = ptLang(document.createElement('aside'));
+    rodape.className = 'cc-rodape';
+    rodape.setAttribute('aria-label', 'Cookies');
+    const semRolagem = [document.documentElement, document.body].some((el) => getComputedStyle(el).overflowY === 'hidden');
+    rodape.classList.toggle('cc-rodape--fixo', semRolagem);
+    rodape.appendChild(fab);
+    document.body.appendChild(rodape);
+
+    // O gatilho some com a faixa. O foco volta ao começo do conteúdo, sem rolar: levá-lo ao botão do fim
+    // da página pularia o texto inteiro.
+    function focarConteudo() {
+        const alvo = document.querySelector('main') || document.body;
+        if (!alvo.hasAttribute('tabindex')) alvo.setAttribute('tabindex', '-1');
+        alvo.style.outline = 'none'; // região inteira: o foco aqui é ponto de partida, não um controle
+        alvo.focus({ preventScroll: true });
+    }
 
     function openPreferences() {
         if (document.querySelector('dialog.cc-dialog')) return;
@@ -344,11 +365,16 @@ function init() {
         dialog.addEventListener('close', () => {
             dialog.remove();
             // O navegador já devolveu o foco a quem abriu o diálogo. Se esse gatilho sumiu
-            // (o banner se remove ao salvar), o foco cairia no <body>: leva ao botão fixo.
-            if (!document.activeElement || document.activeElement === document.body) fab.focus();
+            // (o banner se remove ao salvar), o foco cairia no <body>: volta ao conteúdo.
+            if (!document.activeElement || document.activeElement === document.body) focarConteudo();
         });
+        // O navegador rola a página de trás ao mover o foco para o diálogo e ao devolvê-lo. Quem lê não saiu do lugar.
+        const y = window.scrollY;
+        const manterLugar = () => window.scrollTo({ top: y, behavior: 'instant' });
+        dialog.addEventListener('close', manterLugar);
         dialog.showModal();
-        dialog.querySelector('#cc-modal-title').focus(); // o leitor de tela lê "diálogo" + o título
+        dialog.querySelector('#cc-modal-title').focus({ preventScroll: true }); // o leitor de tela lê "diálogo" + o título; a página de trás não rola
+        manterLugar();
     }
 
     function showBanner() {
@@ -362,8 +388,8 @@ function init() {
         // Faixa fixa no rodapé cobriria o último conteúdo focado (WCAG 2.4.11): reserva a altura dela.
         bodyPaddingBefore = document.body.style.paddingBottom;
         const basePadding = parseFloat(getComputedStyle(document.body).paddingBottom) || 0;
-        // O botão fixo de cookies fica atrás da faixa e some do foco enquanto ela existe.
-        fab.hidden = true;
+        // Com a faixa aberta, o botão repetiria a mesma ação.
+        rodape.hidden = fab.hidden = true;
         bannerWatch = new ResizeObserver(() => {
             const h = banner.offsetHeight;
             document.body.style.paddingBottom = basePadding + h + 'px';
@@ -389,10 +415,10 @@ function init() {
         document.removeEventListener('focusin', keepFocusAboveBanner);
         document.body.style.paddingBottom = bodyPaddingBefore;
         document.documentElement.style.removeProperty('scroll-padding-bottom');
-        fab.hidden = false;
+        rodape.hidden = fab.hidden = false;
         const tinhaFoco = banner.contains(document.activeElement);
         banner.remove();
-        if (tinhaFoco) fab.focus(); // o botão clicado some: sem isto o foco cai no <body>
+        if (tinhaFoco) focarConteudo(); // o botão clicado some: sem isto o foco cai no <body>
         banner = null;
     }
 

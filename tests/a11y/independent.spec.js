@@ -98,13 +98,13 @@ for (const pagina of ['curriculo', 'service-operations-2-0', 'index', 'apresenta
   });
 }
 
-testDoGate(test, 'index')('recusar pelo teclado devolve o foco ao botão de preferências, não ao <body>', async ({ page }) => {
+testDoGate(test, 'index')('recusar pelo teclado leva o foco ao conteúdo, não ao <body>', async ({ page }) => {
   await page.goto('/index.html');
   const recusar = page.getByRole('button', { name: 'Recusar todos', exact: true });
   await recusar.focus();
   await page.keyboard.press('Enter');
   await expect(page.locator('.cc-banner')).toHaveCount(0);
-  await expect(page.locator('.cc-fab')).toBeFocused();
+  await expect(page.locator('main')).toBeFocused();
 });
 
 /* 2 — skip link funciona onde há scroll suave (2.4.1) */

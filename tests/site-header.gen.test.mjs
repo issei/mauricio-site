@@ -4,13 +4,13 @@
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { planejar, areaDe, renderCabecalho, hrefEntrada } from '../scripts/gen-cabecalho.mjs';
-import { loadEcossistema, ROOT } from '../scripts/catalogo/dados.mjs';
+import { planejar, areaDe, parDe, renderCabecalho, renderTrilha, hrefEntrada } from '../scripts/gen-cabecalho.mjs';
+import { loadEcossistema, temaPrincipal, ROOT } from '../scripts/catalogo/dados.mjs';
 
-const { eco } = loadEcossistema();
+const { eco, temas } = loadEcossistema();
 
 /** Lote L1 (F1b.5): entradas, legais e as páginas geradas de vídeos e temas. */
 const L1 = ['index', 'curriculo', 'catalogo', 'videos', 'privacidade', 'termos', 'cookies', '404'];
@@ -89,4 +89,59 @@ test('L4 · RF-F1b-06 · um só banner: um <header> de topo e nenhum role="banne
     assert.equal((semAninhados.match(/<header\b/g) || []).length, 1, `${s}: <header> de topo`);
     assert.equal((corpo.match(/role="banner"/g) || []).length, 0, `${s}: role="banner" explícito`);
   }
+});
+
+/* Evolução v2.0, lote 7: NAV-05 (caminho) e NAV-07 (PT/EN). */
+const lerPagina = (rel) => readFileSync(join(ROOT, 'src', rel), 'utf8');
+const decodifica = (t) => t.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+
+test('NAV-05 · toda página editorial mostra Conteúdos › tema principal, e só ela', () => {
+  const erradas = [];
+  for (const [slug, n] of Object.entries(eco.nodes)) {
+    if (!existsSync(join(ROOT, 'src', `${slug}.html`))) continue;
+    const nav = lerPagina(`${slug}.html`).match(/<nav class="sh-trilha"[\s\S]*?<\/nav>/)?.[0];
+    if (!n.pillar || !n.temas?.length) { if (nav) erradas.push(`${slug}: não devia ter caminho`); continue; }
+    if (!nav) { erradas.push(`${slug}: sem caminho`); continue; }
+    const links = [...nav.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map((m) => [m[1], decodifica(m[2])]);
+    assert.equal(links[0][1], 'Conteúdos', slug);
+    assert.deepEqual(links.slice(1).map((l) => l[1]), n.temas.map((t) => temas[t].nome), `${slug}: temas na ordem do YAML`);
+    for (const [href] of links.slice(1)) assert.ok(existsSync(join(ROOT, 'src', `${href.replace(/^\//, '').replace(/\.html$/, '')}.html`)), `${slug}: ${href} não existe`);
+  }
+  assert.deepEqual(erradas, []);
+});
+
+test('NAV-05 · o BreadcrumbList do JSON-LD usa o mesmo tema principal do caminho visível', () => {
+  const erradas = [];
+  for (const slug of Object.keys(eco.nodes)) {
+    const tema = temaPrincipal(slug);
+    if (!tema || !existsSync(join(ROOT, 'src', `${slug}.html`))) continue;
+    const bloco = lerPagina(`${slug}.html`).match(/<!-- AEO:START[\s\S]*?<!-- AEO:END -->/)?.[0];
+    if (!bloco) continue;
+    const json = JSON.parse(bloco.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const lista = json['@graph'].find((x) => x['@type'] === 'BreadcrumbList').itemListElement;
+    if (lista.length !== 4 || lista[2].name !== tema.nome || !lista[2].item.endsWith(`/temas/${tema.id}`)) erradas.push(slug);
+    assert.deepEqual(lista.map((i) => i.position), lista.map((_, i) => i + 1), slug);
+  }
+  assert.deepEqual(erradas, []);
+});
+
+test('NAV-07 · o link de idioma só existe quando a página equivalente existe, e a volta fecha o par', () => {
+  assert.equal(parDe('pagina.html', () => false), null, 'sem gêmeo, sem link');
+  const comLink = planejar().map((p) => [p.rel, p.depois.match(/<a class="sh-idioma"[^>]*href="([^"]+)"/)?.[1]]);
+  const quebrados = [];
+  for (const [rel, href] of comLink) {
+    const en = rel.startsWith('en/');
+    const gemeo = en ? rel.slice(3) : `en/${rel}`;
+    if (existsSync(join(ROOT, 'src', gemeo)) !== Boolean(href)) quebrados.push(`${rel}: ${href}`);
+    if (!href) continue;
+    const alvo = (href.replace(/^\//, '').replace(/\.html$/, '').replace(/\/$/, '') || 'index').replace(/^en$/, 'en/index');
+    if (`${alvo}.html` !== gemeo) quebrados.push(`${rel}: ${href} não é ${gemeo}`);
+  }
+  assert.deepEqual(quebrados, []);
+  assert.ok(comLink.filter(([, h]) => h).length > 60, 'a maior parte das páginas autorais tem par');
+});
+
+test('NAV-07 · o cabeçalho sem par não tem link de idioma', () => {
+  assert.doesNotMatch(renderCabecalho(eco, 'pt', null), /sh-idioma/);
+  assert.equal(renderTrilha(eco, temas, 'curriculo.html', { titulo: 'Carreira' }), '', 'trajetória fica fora da classificação editorial');
 });

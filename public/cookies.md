@@ -36,7 +36,7 @@ Lista, de forma técnica e nominal, os cookies e tecnologias similares (local st
 ## Como gerenciar as preferências
 
 - Banner de consentimento na primeira visita.
-- Ícone 🍪 no canto inferior esquerdo reabre as preferências a qualquer momento.
+- O botão Preferências de cookies, no fim da página, reabre as preferências a qualquer momento.
 - Bloqueio de cookies de terceiros no navegador.
 - O sinal **Global Privacy Control (GPC)** é respeitado automaticamente como opt-out de análise e marketing.
 

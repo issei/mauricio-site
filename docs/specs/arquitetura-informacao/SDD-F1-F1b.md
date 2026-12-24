@@ -314,6 +314,15 @@ utilitárias (`admin`, `diagnostic` etc.) e o `lifeos` (Q5). Elas não recebem o
 
 ### F1b.4.3 Implementação
 
+- **RF-F1b-18.** Caminho (evolução v2.0, NAV-05): em página editorial, o bloco gerado traz
+  `<nav aria-label="Você está aqui">` com Conteúdos › tema principal › página. O tema principal é o
+  primeiro de `temas` no YAML; os outros aparecem em "Também em". Página de trajetória (sem `pillar`)
+  não tem caminho. O `BreadcrumbList` do JSON-LD usa o mesmo tema (`temaPrincipal()`). Em inglês, o
+  tema leva ao catálogo em inglês, porque a página do tema só existe em português.
+- **RF-F1b-19.** Idioma (NAV-07): link "EN" ou "PT" para a mesma página no outro idioma, só quando ela
+  existe em `src/en/`. Fica fora da lista das 4 entradas e sempre visível, inclusive no celular.
+- **RF-F1b-20.** Barra de página não cobre o caminho: a que era `position: fixed` fica dentro de uma
+  caixa `sticky` de altura zero, começa abaixo do caminho e gruda abaixo do cabeçalho.
 - **RF-F1b-11.** Novo `scripts/gen-cabecalho.mjs`, no padrão de `gen-editorial.mjs`: insere o
   cabeçalho entre `<!-- SITE-HEADER:START -->` e `<!-- SITE-HEADER:END -->`, e o CSS em linha
   (`<style id="sh-css">`) entre `<!-- SITE-HEADER-CSS:START -->` e `<!-- SITE-HEADER-CSS:END -->`

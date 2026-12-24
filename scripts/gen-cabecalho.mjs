@@ -13,16 +13,20 @@
  * (decisão Q9): o bloco leva translate="no", o tradutor o copia intacto e o
  * scripts/sync-i18n.mjs roda este gerador depois de traduzir.
  *
+ * Evolução v2.0, lote 7: o bloco leva também a troca de idioma (NAV-07), só na página que tem par, e o
+ * caminho "Conteúdos › Tema › página" (NAV-05), só na página editorial. O tema é o primeiro da lista
+ * `temas` do nó; os outros aparecem em "Também em". A trajetória pessoal não entra: ela não tem tema principal.
+ *
  * Os marcadores nunca são consumidos. Página sem marcadores é ignorada: a adoção é
  * por lotes (F1b.5), e o espelho /en/ ganha os marcadores ao ser retraduzido.
  *
  * Uso: node scripts/gen-cabecalho.mjs [--check]
  */
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-import { loadEcossistema, ROOT } from './catalogo/dados.mjs';
+import { cardTitle, loadEcossistema, ROOT } from './catalogo/dados.mjs';
 
 export const MARCAS = {
   css: ['<!-- SITE-HEADER-CSS:START -->', '<!-- SITE-HEADER-CSS:END -->'],
@@ -81,7 +85,10 @@ export const CSS = [
   '.sh .sh-botao{display:none}',
   // Buscar (SDD-catalogo-videos-e-busca RF-BU-01): sem JS é link para /busca; com JS vira botão que abre o diálogo.
   '.sh .sh-nav{order:2;margin-left:auto}',
-  '.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;',
+  '.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;',
+  'color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}',
+  '.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}',
+  '.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;',
   'background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}',
   '.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}',
   '@media (max-width:639.98px){',
@@ -89,7 +96,9 @@ export const CSS = [
   '.sh .sh-in{gap:.5rem}',
   '.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}',
   '.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}',
-  '.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}',
+  '.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}',
+  '.sh .sh-idioma{order:0;margin-left:auto}',
+  '.sh .sh-marca+.sh-busca{margin-left:auto}',
   '.sh .sh-nav{order:0;margin-left:0}',
   '.sh.sh-js .sh-nav{margin-left:-1rem}',
   '.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;',
@@ -99,6 +108,17 @@ export const CSS = [
   'padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}',
   '.sh.sh-js.sh-aberto .sh-lista{display:flex}',
   '}',
+  // Caminho: rola com a página, logo abaixo do cabeçalho.
+  '.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}',
+  '.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}',
+  '.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}',
+  '.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}',
+  '.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}',
+  '.sh-trilha ol a:hover{color:#fff}',
+  '.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}',
+  '.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}',
+  // No celular o título já vem logo abaixo, no h1.
+  '@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}.sh-trilha ol a{min-height:2.25rem}}',
 ].join('');
 
 // Classic script (não module): roda assim que o cabeçalho é lido, sem esperar o resto.
@@ -119,8 +139,47 @@ export const JS = [
   '})();',
 ].join('');
 
+/** URL do par no outro idioma, ou null. O par em inglês existe quando o espelho existe. */
+export function parDe(rel, temPar = (r) => existsSync(join(ROOT, 'src/en', r))) {
+  const url = (base, r) => `${base}${r === 'index.html' ? '' : r}`;
+  if (rel.startsWith('en/')) return url('/', rel.slice(3));
+  return temPar(rel) ? url('/en/', rel) : null;
+}
+
+/** Nomes dos temas em inglês: os que o Argos escreveu no espelho do catálogo. Sem espelho, vale o português. */
+export function nomesEmIngles(html) {
+  return Object.fromEntries([...html.matchAll(/id="tema-([a-z-]+)"[^>]*>\s*<h3[^>]*><a [^>]*>([^<]+)<\/a>/g)].map((m) => [m[1], m[2].trim()]));
+}
+let nomesEn;
+const nomesEnDoSite = () => {
+  const p = join(ROOT, 'src/en/catalogo.html');
+  nomesEn ??= existsSync(p) ? nomesEmIngles(readFileSync(p, 'utf8')) : {};
+  return nomesEn;
+};
+
+/** O caminho da página editorial, ou '' (NAV-05). */
+export function renderTrilha(eco, temas, rel, { titulo, nomes = {} } = {}) {
+  const en = rel.startsWith('en/');
+  const n = eco.nodes[rel.replace(/^en\//, '').replace(/\.html$/, '')];
+  if (!n?.pillar || !n.temas?.length) return '';
+  const link = (t) => {
+    const nome = en ? nomes[t] : temas[t].nome;
+    // A página do tema só existe em português: em inglês, o destino é o tema no catálogo.
+    return `<a href="${en ? `/en/catalogo.html#tema-${t}` : `/temas/${t}`}"${nome ? '' : ' lang="pt-BR"'}>${nome ?? esc(temas[t].nome)}</a>`;
+  };
+  const catalogo = eco.entradas.find((e) => e.id === 'catalogo');
+  const [principal, ...outros] = n.temas;
+  const itens = [
+    `<li><a href="${hrefEntrada(catalogo, en ? 'en' : 'pt')}">${esc(en ? catalogo.label_en : catalogo.label)}</a></li>`,
+    `<li>${link(principal)}</li>`,
+    `<li aria-current="page">${titulo ?? esc(cardTitle(n))}</li>`,
+    ...(outros.length ? [`<li class="sh-tambem"><span>${en ? 'Also in' : 'Também em'}:</span> ${outros.map(link).join(' ')}</li>`] : []),
+  ];
+  return `<nav class="sh-trilha" translate="no" aria-label="${en ? 'You are here' : 'Você está aqui'}"><ol>${itens.join('')}</ol></nav>`;
+}
+
 /** O bloco do <body> (sem os marcadores). */
-export function renderCabecalho(eco, lang, area) {
+export function renderCabecalho(eco, lang, area, { par = null, trilha = '' } = {}) {
   const en = lang === 'en';
   const itens = eco.entradas.map((e) => {
     const cur = area && area.id === e.id ? ` aria-current="${area.atual}"` : '';
@@ -130,11 +189,13 @@ export function renderCabecalho(eco, lang, area) {
     '',
     `<header class="sh" translate="no"><div class="sh-in">`,
     `<a class="sh-marca" href="${en ? '/en/' : '/'}">Maurício Yokoyama Issei</a>`,
+    ...(par ? [`<a class="sh-idioma" href="${par}" hreflang="${en ? 'pt-BR' : 'en'}" lang="${en ? 'pt-BR' : 'en'}" aria-label="${en ? 'PT: versão em português' : 'EN: English version'}">${en ? 'PT' : 'EN'}</a>`] : []),
     `<a class="sh-busca" href="/busca">${en ? 'Search' : 'Buscar'}</a>`,
     `<button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>`,
     `<nav class="sh-nav" aria-label="${en ? 'Site navigation' : 'Navegação do site'}"><ul id="sh-lista" class="sh-lista">${itens.join('')}</ul></nav>`,
     `</div></header>`,
     `<script>${JS}</script>`,
+    ...(trilha ? [trilha] : []),
     '',
   ].join('\n');
 }
@@ -149,11 +210,14 @@ function trocar(html, [ini, fim], conteudo) {
 }
 
 /** Aplica os dois blocos a um HTML. Devolve null se a página não tem os marcadores. */
-export function aplicar(html, eco, rel) {
+export function aplicar(html, eco, rel, temas = loadEcossistema().temas) {
   if (!html.includes(MARCAS.html[0])) return null;
   const lang = rel.startsWith('en/') ? 'en' : 'pt';
   const area = areaDe(lang === 'en' ? rel.slice(3) : rel, eco);
-  let out = trocar(html, MARCAS.html, renderCabecalho(eco, lang, area));
+  const trilha = renderTrilha(eco, temas, rel, lang === 'en'
+    ? { nomes: nomesEnDoSite(), titulo: /<title>([^<]*)<\/title>/.exec(html)?.[1].replace(/\s*[|—–-]\s*Maur[ií]cio\b.*$/, '').trim() }
+    : {});
+  let out = trocar(html, MARCAS.html, renderCabecalho(eco, lang, area, { par: parDe(rel), trilha }));
   if (out === null) throw new Error(`${rel}: marcadores SITE-HEADER incompletos`);
   if (out.includes(MARCAS.css[0])) {
     out = trocar(out, MARCAS.css, renderCss());
@@ -175,13 +239,13 @@ function listarHtml(dir, out = []) {
 
 /** Arquivos com marcadores e o conteúdo esperado de cada um. */
 export function planejar() {
-  const { eco } = loadEcossistema();
+  const { eco, temas } = loadEcossistema();
   const src = join(ROOT, 'src');
   const plano = [];
   for (const f of listarHtml(src)) {
     const rel = relative(src, f).split(sep).join('/');
     const antes = readFileSync(f, 'utf8');
-    const depois = aplicar(antes, eco, rel);
+    const depois = aplicar(antes, eco, rel, temas);
     if (depois !== null) plano.push({ f, rel, antes, depois });
   }
   return plano;

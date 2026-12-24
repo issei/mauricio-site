@@ -359,3 +359,9 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Testes (Chromium):** `busca`, `catalogo` e `site-header`: 62 passam e 1 é pulado, com axe na lista expandida, sem violação séria.
   - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 46 — Caminho, idioma e botão de cookies (24/12/2026).** Evolução v2.0, lote 7 (NAV-05, NAV-07, NAV-08). O cabeçalho comum ganha o link "EN"/"PT" e, nas páginas editoriais, o caminho Conteúdos › tema › página. O botão de cookies sai do canto e vai para o fim da página, com texto visível. Padrões em `A11Y-DECISIONS.md`.
+  - **Barras de página:** 8 páginas tinham uma barra `fixed` que cobria o caminho. A barra passa a grudar abaixo do cabeçalho, sem cobrir nada.
+  - **Foco:** ao fechar a faixa ou salvar as preferências, o foco vai ao `<main>` e a página não rola. Antes, abrir o diálogo já rolava a página de trás.
+  - **Testes (Chromium):** 307 passam e 1 é pulado em 17 grupos de testes. Três falham só na máquina da nuvem, que bloqueia a CDN do Alpine e serve o build em vez dos módulos (`independent.spec.js`, menus de `salesforce-agentic-*` e painel do OCC). axe em 4 páginas, a 390 e 1280 px: nenhuma violação séria.
+  - **Limite:** em `life` e `life3d`, que não rolam, o botão continua fixo no canto e encosta na barra de progresso a 320 px.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.

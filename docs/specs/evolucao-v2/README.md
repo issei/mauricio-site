@@ -12,8 +12,8 @@
 | 3. Automação | No ar desde 24/12/2026 (PR #262) |
 | 4. Metadados e cartões | No ar desde 24/12/2026 (PR #267) |
 | 5. Temas e trilhas | No ar desde 24/12/2026 (PR #268). Curadoria (4 trilhas e 10 inícios) aceita pelo Issei no mesmo dia |
-| 6. Busca | Implementado |
-| 7. Navegação transversal | A fazer |
+| 6. Busca | No ar desde 24/12/2026 (PR #269) |
+| 7. Navegação transversal | Implementado |
 
 ## Lote 1: critérios de aceite
 
@@ -101,6 +101,33 @@ Contrato: [SDD da busca, §4.0](../arquitetura-informacao/SDD-catalogo-videos-e-
 | "agentes" | 52 | 72, com acesso a todos |
 | "snapshot capsule" | 0 | 1 |
 
+## Lote 7: critério de aceite
+
+Contrato: [SDD do cabeçalho, RF-F1b-18 a 20](../arquitetura-informacao/SDD-F1-F1b.md).
+
+| Critério | Evidência |
+| :-- | :-- |
+| CA-13, caminho | `tests/site-header.gen.test.mjs`: toda página editorial tem o caminho, com temas do YAML e destinos que existem. `tests/site-header.spec.js`: visível e clicável a 320 e 1280 px, em cada tipo de topo |
+| CA-13, idioma | O link só existe quando a página equivalente existe, e a volta fecha o par |
+| CA-13, cookies | `tests/a11y/consent.spec.js`: o botão fica no fim da página, depois do conteúdo, com 44 px. Fechar a faixa não rola a página |
+| CA-14 | O `BreadcrumbList` usa o mesmo tema do caminho visível. HTML, `.md`, RSS, índices e espelhos têm `--check` |
+| CA-15 | Nenhum teste saiu. Os de cookies mudaram com a regra: o foco vai ao conteúdo, não ao botão. Firefox e WebKit rodam no CI |
+
+O espelho em inglês deixa de ficar "velho" quando só o cabeçalho gerado muda: `sync-i18n.mjs` não conta esse bloco.
+
+## Resultado final (24/12/2026)
+
+| Medida | Antes | Depois |
+| :-- | --: | --: |
+| Catálogo no celular | 20,5 telas | 4,9 telas |
+| Catálogo no computador | 10,3 telas | 2,8 telas |
+| Tema "Engenharia agêntica" no celular | 27,2 telas | 15,9 telas |
+| `/videos` no celular | 72,8 telas | 78,4 telas |
+
+`/videos` cresceu porque cada item ganhou data e tempo de leitura. A especificação não pedia uma meta para essa página.
+
+**Falta, e depende de pessoas:** o teste com 3 a 5 visitantes (especificação, §11.3) e a leitura com leitor de tela.
+
 ## Medição de partida (24/12/2026, antes do lote 4)
 
 | Medida | Celular (390 × 844) | Computador (1440 × 900) |
@@ -120,7 +147,7 @@ Contrato: [SDD da busca, §4.0](../arquitetura-informacao/SDD-catalogo-videos-e-
 
 - O versionamento nunca tinha sido ligado. Aplicado no mesmo dia com `infra/scripts/ligar-versionamento.sh`.
 - Fora de `static/`, nenhum objeto do bucket estava sem dono no manifesto da release.
-- **Pendente, R3:** a role de deploy é compartilhada com outros sites e tem mais permissão do que a publicação precisa. A correção é uma role só deste site, restrita ao ambiente `production`. Depende do aceite do Issei.
+- **Pendente, R3:** a role de deploy é compartilhada com outros sites e tem mais permissão do que a publicação precisa. A role só deste site, restrita à `main` e ao ambiente `production`, foi criada em 24/12/2026 com o aceite do Issei. Falta trocar o segredo, conferir um deploy e tirar o site da role antiga.
 
 ## Primeiro deploy do fluxo novo
 
