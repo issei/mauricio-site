@@ -1,34 +1,18 @@
 ---
 name: build-eai-section
-description: Procedimento padrão para implementar UMA seção/Work-Unit da página engenharia-agentes-ia a partir do seu SDD, com teste antes do código.
-allowed-tools: [read, edit, write, bash]
-triggers: ['construir seção eai', 'WU-', 'implementar engenharia-agentes-ia']
+description: Use para mudar ou acrescentar uma seção da página engenharia-agentes-ia (src/engenharia-agentes-ia.html).
 ---
 
-# Build de uma seção (Work Unit) — engenharia-agentes-ia
+# build-eai-section — mudar uma seção de engenharia-agentes-ia
 
-Siga **nesta ordem** (BUILD_PLAN §6, loop autônomo). Uma WU por iteração.
+A página está publicada. A construção original terminou; o registro dela está em `docs/arquivo/eai-build/`.
 
-1. **Estado.** Leia `.ai/state/PROGRESS.md` → pegue a próxima WU e o ledger de tokens.
-2. **DoR.** Revalide o DoR (`docs/governance/dor-dod-eai.md`). Faltou algo essencial?
-   Escreva `BLOCKED: <motivo>` no PROGRESS e **pare** — não adivinhe.
-3. **Contexto mínimo.** Leia **apenas** o(s) SDD(s) da WU (não a pasta inteira). Use subagente
-   Explore/Plan para manter o contexto enxuto.
-4. **Teste primeiro.** Em `tests/engenharia-agentes-ia.spec.js`, adicione os 3 eixos da WU
-   (feliz / degradado / open-world+a11y) antes do markup. É o alvo executável.
-5. **Código mínimo.** Implemente em `src/engenharia-agentes-ia.html` + `.css` (e JS modular se preciso,
-   reusando `gsap`/`lenis`/`split-type` — sem libs novas sem ADR). Use os tokens `--eai-*`.
-   Sem cores hardcoded. Respeite `prefers-reduced-motion`.
-6. **Gate.** `node scripts/quality-gate.mjs`. Vermelho → corrija (máx. 3 tentativas; estourou →
-   BLOCKED e pare).
-7. **Commit + push.** `feat(eai): WU-x <resumo>` → push na `main` (gate verde obrigatório).
-8. **Estado.** Atualize PROGRESS (done, próxima ação, tokens, lição em `.ai/learnings.md`).
+1. **Spec.** Leia só o documento da seção em `docs/specs/pages/engenharia-agentes-ia/`. Se o pedido muda o requisito, mude a spec primeiro.
+2. **Teste.** Em `tests/engenharia-agentes-ia.spec.js`, escreva os três casos: uso normal; sem JavaScript, com movimento reduzido e em tela pequena; teclado e equivalente textual. Teste atributo (`data-state`), não frase.
+3. **Código.** `src/engenharia-agentes-ia.html`, o CSS de mesmo nome e `src/js/eai*.js`. Lógica pura fica no módulo `-model` ou `-rules`, com teste em `tests/eai.test.js`.
+   - Cores só pelos tokens `--eai-*`.
+   - Biblioteca nova pede ADR. O editor BPMN foi adiado em `docs/decisions/ADR-eai-002-fluxos-em-svg-sem-bpmnjs.md`.
+   - Toda animação ensina algo e respeita `prefers-reduced-motion`.
+4. **Conferir e abrir o PR.** Skill [`ship-page`](../ship-page/SKILL.md).
 
-## Contrato visual (DoD de UI)
-- Tokens do doc 07 (`--eai-*`); contraste AA no tema escuro; tipografia Inter.
-- Microinteração pedagógica (toda animação ensina algo); estados hover/foco; CLS≈0.
-- Equivalente textual para visualização complexa (doc 08).
-
-## Flag de publicação
-Enquanto a página não "abre as cortinas": manter `<meta name="robots" content="noindex,nofollow">` e
-seções incompletas atrás de `hidden`/fora do menu.
+Os nomes de pasta que aparecem na anatomia do repositório (como a pasta de estado do agente) são conteúdo didático da página, não a estrutura deste repositório.

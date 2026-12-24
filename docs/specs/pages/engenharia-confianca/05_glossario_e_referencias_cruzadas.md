@@ -37,7 +37,7 @@ Vocabulário de engenharia preferido ao de marketing (ver tom em 06 §1):
 | **Processamento em ondas** | Lotes resumíveis que param ao atingir o orçamento e retomam depois; *pagination* + *job queue* do mundo clássico. | guia-eai §4 |
 | **Cache semântico** | Corpus acumulativo com chave de identidade estável e *upsert* idempotente; nunca pagar duas vezes pelo mesmo processamento. | guia-eai §4 |
 | **BDD** | Cenários Dado/Quando/Então com *fixtures* gravadas; testa o sistema ao redor do modelo, não a "inteligência" do modelo. | guia-eai §5 / [`guia-agent-driven-development.md`](../../../references/guia-agent-driven-development.md) §2 |
-| **DoR / DoD** | Definition of Ready / Done — portões de governança que fecham o escopo antes de delegar e validam depois. | [`docs/governance/dor-dod-eai.md`](../../../governance/dor-dod-eai.md) |
+| **DoR / DoD** | Definition of Ready / Done — portões de governança que fecham o escopo antes de delegar e validam depois. | [`docs/arquivo/eai-build/dor-dod-eai.md`](../../../arquivo/eai-build/dor-dod-eai.md) |
 | **Fail-closed** | Se não foi possível concluir, não se marca como concluído; registra-se o bloqueio e para-se num ponto seguro. | guia-eai §5 |
 | **XAI** | Explicação por *drivers* em linguagem natural + lacunas + proveniência, em vez do score bruto. | guia-eai §6 |
 | **MCP (Model Context Protocol)** | Protocolo padronizado que dá ao agente "mãos e olhos" controlados; declara quais ferramentas pode usar (fronteira de segurança). | [`guia-agent-driven-development.md`](../../../references/guia-agent-driven-development.md) §2 |
@@ -74,8 +74,8 @@ Vocabulário de engenharia preferido ao de marketing (ver tom em 06 §1):
 | Template de spec / SDD | [`docs/specs/PAGE_SPEC_TEMPLATE.md`](../../PAGE_SPEC_TEMPLATE.md) |
 | DoR / DoD | [`docs/governance/dor-dod-eai.md`](../../../governance/dor-dod-eai.md) |
 | ADRs (decisões de arquitetura) | [`docs/decisions/`](../../../decisions/) |
-| Skills reutilizáveis | [`.agents/skills/`](../../../../.agents/skills/) |
-| Estado cognitivo / progresso | [`.ai/state/PROGRESS.md`](../../../../.ai/state/PROGRESS.md) |
+| Skills reutilizáveis | [`.claude/skills/`](../../../../.claude/skills/) |
+| Estado cognitivo / progresso | [`docs/arquivo/eai-build/PROGRESS.md`](../../../arquivo/eai-build/PROGRESS.md) |
 | Estilo e tom do site | [`docs/specs/STYLE_GUIDE.md`](../../STYLE_GUIDE.md) |
 | Protocolo do agente / convenções | [`AGENTS.md`](../../../../AGENTS.md) |
 

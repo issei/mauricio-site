@@ -25,7 +25,7 @@ relacionado: [accessibility-audit.md, testing-strategy.md, implementation-plan.m
 | Instruções de agente | `AGENTS.md` (+ `CLAUDE.md` → `@AGENTS.md`), `.claude/CLAUDE.md` (Repowise), skills em `.claude/skills/` |
 | Componentes reutilizáveis | `eco-nav.js`, `cookie-consent.js`, EAI (`eai-*.js`), `src/js/<pagina>/` |
 | Design system | tokens Dark Tech (STYLE_GUIDE); exceções `ap-` e `pf-` com ADR |
-| A11y existente | `docs/specs/11-a11y/ACC-01` (safe-mode do jogo), `axe.js`, `axe-aaa.js`, `contrast.mjs`, agente `a11y-design-reviewer` |
+| A11y existente | `docs/specs/lifeos/11-a11y/ACC-01` (safe-mode do jogo), `axe.js`, `axe-aaa.js`, `contrast.mjs`, agente `a11y-design-reviewer` |
 
 Restrições que o plano **respeita** (não negocia): não editar `src/en/**`; todo ativo PT-BR editado exige `sync-i18n`;
 `gen-portfolio` regenera `index`/`curriculo` (corrigir na **fonte**, não no HTML gerado); `guard-ap-tokens` (nenhum hex fora de `apresentacao.css`);

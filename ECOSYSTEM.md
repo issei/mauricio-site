@@ -44,13 +44,13 @@ Blurbs ≤ 60 caracteres, afirmativos. Proibido jargão de marketing vazio
 
 ## Fronteiras para agentes (governança SPEC §4.4)
 
-1. Agentes que editam **uma página individual** NÃO alteram `ecosystem.nav.yaml`, a ordem dos pilares, nem o glossário — sem **bump de versão** e **aprovação humana**.
+1. Agentes que editam **uma página individual** NÃO alteram `ecosystem.nav.yaml`, a ordem dos pilares, nem o glossário — sem **bump de versão** e **aprovação humana**. O pedido do Issei para publicar uma página já aprova o nó dela; não aprova mudar pilar, tema ou glossário.
 2. Qualquer alteração de grafo (adicionar/remover nó, mudar pilar, novo crosslink) exige editar a SSOT, rodar `node scripts/gen-catalogo.mjs` e fazer bump de `meta.version`.
 3. O `<title>` autoral de cada página é soberano; o `title`/`label` no YAML é apenas o rótulo de **menu**.
 
 ## Receitas
 
-**Adicionar um nó:** 1) crie `src/<slug>.html`; 2) em `ecosystem.nav.yaml` adicione a entrada em `nodes:` (com `pillar`, `kind`, `natureza`, `temas`, `descricao`) e o slug em `pillars[].nodes`; 3) bump `meta.version`; 4) rode `node scripts/gen-catalogo.mjs`; 5) ponha os marcadores `SITE-HEADER` na página e rode `node scripts/gen-cabecalho.mjs`; 6) rode `npm run i18n:sync` e `npm run gate`.
+**Adicionar um nó:** siga a skill [`new-page`](.claude/skills/new-page/SKILL.md). Nela estão os campos do nó, os marcadores da página e a ordem dos geradores.
 
 **Adicionar um crosslink:** adicione em `crosslinks:` (YAML) com `from`/`to`/`rationale` e rode o gerador; se `status: proposed` for aprovado, materialize o link real no corpo da página de origem. O selo do cartão no catálogo é o campo `selo` do nó.
 
@@ -59,11 +59,12 @@ Blurbs ≤ 60 caracteres, afirmativos. Proibido jargão de marketing vazio
 `INV-1` a `INV-8` do esquema 2.0.0 (cabeçalho do YAML e SDD-F1-F1b §3.2), aplicados por
 `tests/ecosystem.schema.test.mjs` e `tests/catalogo.gen.test.mjs`.
 
-## Estado atual (v2.0.0)
+## Estado atual
 
-- 4 pilares, 29 nós neles (28 com cartão; `aprendizagem-autorregulada-artigo` é par, sem cartão),
-  3 narrativas na trajetória e 4 entradas.
+A versão, os nós e as contagens estão no [`specs/ecosystem.nav.yaml`](specs/ecosystem.nav.yaml), em `meta` e `nodes`. Não os repita aqui.
+
+- `aprendizagem-autorregulada-artigo` é par de outra página: está no grafo, mas não tem cartão.
 - `lifeos` fica fora do YAML por decisão do autor (2026-11-10).
-- O `<eco-nav>` (botão flutuante "Ecossistema") saiu no lote L5 da F1b (2026-11-11). A navegação entre páginas é o cabeçalho comum e o catálogo.
-- A seção `entradas` também alimenta o cabeçalho comum (`scripts/gen-cabecalho.mjs`): `label` no PT, `label_en` no `/en/`. Mudar um rótulo ou a ordem das entradas exige rodar `node scripts/gen-cabecalho.mjs`.
-- Crosslinks materializados: `knowledge-os-presentation → proposta-engenharia-reversa`, `devin → salesforce-agentic-quickstart`. `engenharia-agentes-ia → socialselling` já existia.
+- A navegação entre páginas é o cabeçalho comum e o catálogo. O botão flutuante `<eco-nav>` saiu em 2026-11-11.
+- A seção `entradas` também alimenta o cabeçalho comum: `label` no PT, `label_en` no `/en/`. Mudar um rótulo ou a ordem exige rodar `node scripts/gen-cabecalho.mjs`.
+- Links entre páginas (`crosslinks`): o campo `status` de cada um diz se já existe na página de origem.

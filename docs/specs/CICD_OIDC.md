@@ -113,6 +113,7 @@ Leia a causa e use **Re-run failed jobs**, ou volte para a release anterior.
 
 Sempre que uma alteração na infraestrutura for necessária fora do fluxo automático do GitHub Actions (ou para ajustes finos iniciais) que não seja para publicação de recurso estático e limpeza do cache do cloudfront (que o github actions já faz):
 
+O bucket tem versionamento desde 24/12/2026 (`infra/scripts/ligar-versionamento.sh`): versão sobrescrita ou apagada fica 90 dias, e a role de deploy não pode apagá-la.
 O inventário de recuperação (versionamento, retenção e permissões da role) sai de `infra/scripts/inventario-recuperacao.sh`, que só lê.
 
 1. **Scripts Prontos**: O Agent deve fornecer um script shell (`.sh`) completo.

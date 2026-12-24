@@ -100,7 +100,9 @@ Gerado por `scripts/gen-cabecalho.mjs` (SDD-F1-F1b, Parte 2) entre os marcadores
 
 ## Migração e Manutenção
 
-O projeto utiliza **Tailwind CSS** via CDN (Play/Build) mas com customizações pesadas via `<style>` block no `index.html` para efeitos específicos (glow, animations, scrollbars).
+O Tailwind v4 roda no build, por página: cada página importa a própria folha. Não há CDN de CSS (`scripts/perf-budget.mjs` reprova).
+
+Três páginas têm paleta própria por decisão registrada: home, Carreira e Apresentação. Veja [`AGENTS.md`](../../AGENTS.md), "Famílias visuais".
 
 Para manter a consistência:
 1.  **NÃO** altere as cores de fundo para tons claros.

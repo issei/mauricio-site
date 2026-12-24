@@ -1,3 +1,5 @@
+> **Histórico.** Não use como instrução. O que vale hoje está em [`docs/arquivo/README.md`](../README.md).
+
 # PROGRESS — Construção autônoma `engenharia-agentes-ia`
 
 > Âncora de estado (doc 10 / BUILD_PLAN §6). Lido no início e atualizado no fim de cada iteração.

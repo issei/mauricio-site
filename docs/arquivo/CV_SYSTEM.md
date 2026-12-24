@@ -1,3 +1,5 @@
+> **Histórico.** Não use como instrução. O que vale hoje está em [`docs/arquivo/README.md`](README.md).
+
 # Sistema de CV Dinâmico - Especificação Técnica
 
 **Versão**: 1.0  

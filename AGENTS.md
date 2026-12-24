@@ -1,225 +1,145 @@
-# 🤖 Maurício Site — Agent Protocol
+# Protocolo do agente — mauricio.issei.com.br
 
-Welcome, Agent. This file serves as your primary operating directive for the **Maurício Yokoyama Issei** portfolio repository. You are expected to maintain the high standards of technical excellence, "Dark Tech" aesthetics, and architectural consistency defined here.
+Este arquivo é a entrada para qualquer agente que trabalha neste repositório.
+O `CLAUDE.md` e o `.antigravity/rules.md` só apontam para cá.
 
----
-
-## 🏛️ Project Philosophy
-
-This is a **Multi-Page Application (MPA)** optimized for performance, SEO, and developer-centric aesthetics. We avoid the overhead of heavy SPA frameworks, favoring native web standards.
-
-- **Tech Stack**: Vite 6, Tailwind CSS v4 (native imports), Vanilla JS (ES6 Modules).
-- **CMS Pattern**: GitHub-as-a-CMS via dynamic `cv.json` fetching.
-- **Architectural Anchor**: Every feature/landing page is a standalone `.html` file in `src/`.
+O site é um **MPA** (várias páginas, sem SPA): Vite 6, Tailwind CSS v4 e JavaScript puro em módulos ES6.
+Cada página autoral é um `.html` em `src/`. O conteúdo fica no HTML antes do build: nenhuma página busca o currículo em tempo de execução.
 
 ---
 
-## 🛠️ Agent Capabilities & Skills
+## 1. Quem manda em quê
 
-You have access to specialized skills and patterns located in `.claude/skills/`. Before performing any significant task, you **MUST** read:
+Quando duas fontes discordam, vale a de cima. Se as duas são da mesma linha, **não escolha sozinho**: aponte o conflito no PR.
 
-1.  **[mauricio-site-patterns](file:///.claude/skills/mauricio-site-patterns/SKILL.md)**: The "Source of Truth" for coding conventions, workflows, and the design system.
+| Ordem | Fonte | Define |
+| :-- | :-- | :-- |
+| 1 | Pedido do Issei e decisões registradas (ADR, spec aceita) | O que fazer |
+| 2 | Este arquivo | Limites, fluxo e aprovações |
+| 3 | Contratos: [`specs/ecosystem.nav.yaml`](specs/ecosystem.nav.yaml), [`docs/a11y/A11Y.md`](docs/a11y/A11Y.md), [`docs/specs/STYLE_GUIDE.md`](docs/specs/STYLE_GUIDE.md), specs em [`docs/specs/`](docs/README.md) | Regras de cada domínio |
+| 4 | Skills em `.claude/skills/` | O passo a passo |
+| 5 | [`knowledge/`](knowledge/index.md) | Contexto e história. **Não é norma** |
+| — | [`docs/arquivo/`](docs/arquivo/README.md) | Histórico. Não siga |
 
-### 🌐 i18n — o gêmeo `/en/` é obrigação, não opcional
+O índice de toda a documentação é [`docs/README.md`](docs/README.md).
 
-O site publica duas línguas a partir de uma fonte só: PT-BR na raiz, e um gêmeo
-**gerado** em `/en/`. Toda edição em ativo público PT-BR (`src/*.html`,
-`public/*.md`, `cv.json`, `star.json`, `llms*.txt`, `cv-for-ai.md`) deixa o
-espelho em inglês velho — e um espelho velho está publicado e indexado,
-mentindo sobre o conteúdo atual.
+## 2. Limites
 
-Depois de qualquer edição desse tipo, rode a skill
-[`sync-i18n`](.claude/skills/sync-i18n/SKILL.md) — ou, no mínimo,
-`npm run i18n:sync && npm run i18n:check`.
+1. **Trabalhe em branch e abra PR.** Não envie direto para a `main`: o merge na `main` publica o site. O merge é do Issei.
+2. **Não edite arquivo gerado.** Mude a fonte e rode o gerador. A lista está em [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
+3. **Não traduza com LLM.** O `/en/` sai do Argos (seção 5).
+4. **Não pule, desligue nem afrouxe teste** para o gate ficar verde. A catraca de acessibilidade só desce.
+5. **Não invente** número, data, fonte ou resultado. O que você não verificou fica escrito como não verificado.
+6. **O repositório é público.** Nada de segredo, ID de conta AWS ou ARN.
+7. **Peça autorização antes** de mudança de risco R3 (seção 6), de mudar pilares, temas ou glossário, e de criar um padrão visual novo.
 
-- A tradução é **local** (Argos Translate, `scripts/i18n/`). **Não use LLM para
-  traduzir**: custo de token zero é o ponto da arquitetura.
-- **Nunca edite `src/en/**` nem `public/en/**` à mão** — são gerados e
-  sobrescritos. Corrija o português.
-- `npm run gate` já cobra que os espelhos estejam em dia.
+## 3. Antes de começar
 
-### ♿ Acessibilidade — protocolo A11Y.md (WCAG 2.2 AA, perfil Standard)
+| Tarefa | Leia |
+| :-- | :-- |
+| Qualquer mudança | skill [`mauricio-site-patterns`](.claude/skills/mauricio-site-patterns/SKILL.md) |
+| Página nova | skill [`new-page`](.claude/skills/new-page/SKILL.md) |
+| Conferir e abrir o PR | skill [`ship-page`](.claude/skills/ship-page/SKILL.md) |
+| Editar ativo público em português | skill [`sync-i18n`](.claude/skills/sync-i18n/SKILL.md) |
+| Interpretar o gate | skill [`run-quality-gate`](.claude/skills/run-quality-gate/SKILL.md) |
+| Página `engenharia-agentes-ia` | skill [`build-eai-section`](.claude/skills/build-eai-section/SKILL.md) |
+| Artigo a partir de vídeo | skill [`video-artigo`](.claude/skills/video-artigo/SKILL.md) |
+| Menu, catálogo, temas | [`ECOSYSTEM.md`](ECOSYSTEM.md) |
+| Interface | [`docs/a11y/A11Y.md`](docs/a11y/A11Y.md) e só o guia do componente em `docs/a11y/references/`; [`A11Y-DECISIONS.md`](A11Y-DECISIONS.md); [`EXCEPTIONS.md`](EXCEPTIONS.md) |
+| Deploy e AWS | [`docs/specs/CICD_OIDC.md`](docs/specs/CICD_OIDC.md) |
 
-Ao criar ou editar UI (`src/**/*.html|css`, `src/js/**`), aplique
-[`docs/a11y/A11Y.md`](docs/a11y/A11Y.md) e carregue **só** o guia do componente
-em `docs/a11y/references/` — não o diretório inteiro. Consulte
-[`A11Y-DECISIONS.md`](A11Y-DECISIONS.md) antes de criar um padrão interativo e
-[`EXCEPTIONS.md`](EXCEPTIONS.md) antes de "corrigir" uma página listada lá.
-`npm run gate` roda a catraca (`tests/a11y/baseline.json`): a dívida só desce.
-Plano e auditoria: `docs/specs/a11y-first/`.
+**Spec antes do código.** Página ou recurso novo tem spec em `docs/specs/` (modelo: [`PAGE_SPEC_TEMPLATE.md`](docs/specs/PAGE_SPEC_TEMPLATE.md)).
+Se o requisito mudar, mude a spec primeiro, no mesmo PR.
+Correção pequena não precisa de spec nova: cite no PR a regra que ela atende.
 
-### 🕸️ CodeGraph — indexed code graph
+## 4. Famílias visuais
 
-This repo is indexed by [CodeGraph](https://github.com/colbymchenry/codegraph)
-(`.codegraph/` at the repo root — local runtime data only, gitignored except
-`.gitignore` itself). Reach for it **before** grep/find or reading files when
-you need to understand or locate code:
+O padrão é o **Dark Tech** ([`STYLE_GUIDE.md`](docs/specs/STYLE_GUIDE.md)). Todas as páginas têm fundo escuro e usam a fonte Inter.
+As exceções abaixo são decisões do Issei. **Não as "corrija"** para o padrão e não crie outra sem ADR.
 
-- **MCP tool** (when available): `codegraph_explore` answers most code
-  questions in one call — verbatim source of the relevant symbols plus the
-  call paths between them, including dynamic-dispatch hops grep can't follow.
-- **Shell** (always works): `codegraph explore "<symbol names or question>"`
-  prints the same output.
+| Família | Onde vale | O que muda | Decisão |
+| :-- | :-- | :-- | :-- |
+| Dark Tech | todas as outras páginas | fundo `#0d1117`, acentos `#007bff` e `#8a2be2` | `STYLE_GUIDE.md` |
+| `hm-` Aizome + Kin | `src/index.html`, `src/home.css` | um só dourado por quadro; cores só no `:root` de `src/home.css` (`tests/home.tokens.test.mjs`) | [`SDD-nova-home`](docs/specs/pages/portfolio/SDD-nova-home.md) §13 e §14 |
+| `pf-` Mapa de Linhas | `src/curriculo.html`, `src/index.css` | 7 cores de categoria `--pf-l-*`, com contraste ≥ 4,5:1 (`tests/portfolio.tokens.test.mjs`) | [`ADR-pf-001`](docs/specs/pages/portfolio/ADR-pf-001-paleta-de-linhas.md) |
+| `ap-` Apresentação | `src/apresentacao.html`, `src/apresentacao.css`, `src/js/apresentacao/` | paleta própria e contraste 7:1 na Camada 3; nenhum hexadecimal fora do CSS (`scripts/guard-ap-tokens.mjs`, `tests/apresentacao.tokens.test.mjs`) | [`ADR-ap-001`](docs/specs/pages/apresentação/ADR-ap-001-namespace-e-excecao-dark-tech.md) |
 
-**Gap: no HTML support.** CodeGraph has no HTML parser, so the 36
-`src/*.html` pages — this repo's actual feature units, each with inline
-`<script type="module">` — have zero nodes in the index. For logic that
-lives inside `.html` files, fall back to grep/Read; CodeGraph only covers
-`.js`/`.mjs`/`.cjs`/`.py`.
+Cada página usa um prefixo de classe próprio (por exemplo `.ra-`), para o estilo não vazar.
 
-If `.codegraph/` is missing (fresh clone, another machine), skip it and fall
-back to grep/Read — indexing is a local, per-machine decision.
+**Páginas com corpo gerado.** Não edite entre os marcadores:
 
----
+- `src/index.html` (bloco `HM:*`) e `public/index.md`: saem de `scripts/home/gen-home.mjs`, a partir do `cv.json`, do YAML e de `scripts/home/home.data.mjs`. As imagens são capturas do próprio site (`scripts/home/capturas.mjs`). Nenhuma é gerada por IA.
+- `src/curriculo.html` (bloco `PF:*`): sai de `scripts/gen-portfolio.mjs`, a partir de `public/cv.json`.
 
-## 📐 Spec-Driven Development (SDD)
+## 5. O gêmeo `/en/`
 
-This repository follows a strict **Spec-Driven Development** approach. Before implementing any feature or page, a technical specification must exist or be created.
+Toda edição em ativo público em português (`src/*.html`, `public/*.md`, `cv.json`, `star.json`, `llms*.txt`, `cv-for-ai.md`) deixa o espelho em inglês velho. Espelho velho está publicado e engana o leitor.
 
-1.  **Requirement Capture**: Use `docs/specs/PAGE_SPEC_TEMPLATE.md` as a starting point.
-2.  **Location**: Store technical specifications in `docs/specs/`.
-3.  **Validation**: Before coding, ensure the spec complies with `STYLE_GUIDE.md` and `ARCHITECTURE.md`.
-4.  **Consistency**: Code changes must match the specification. If requirements evolve, update the spec *before* the code.
+- **Com o Argos na máquina:** `npm run i18n:sync && npm run i18n:check`.
+- **Sem o Argos (nuvem):** ponha `[i18n-sync]` na mensagem do último commit, envie a branch `claude/**`, espere o workflow [`i18n-sync.yml`](.github/workflows/i18n-sync.yml) e rode `git pull`. **Só depois abra o PR**: o commit do robô não dispara o gate.
+- **Se o PR abrir com espelho pendente**, diga isso no PR.
 
----
+Nunca edite `src/en/` nem `public/en/`. Corrija o português.
 
-## 🚀 Critical Workflows
+## 6. Validar, publicar e voltar atrás
 
-### 1. Adding a New Landing Page/Proposal
-When asked to create a new page:
-1.  **Reference**: Use `src/service-operations-2-0.html` or `src/devops-salesforce.html` as the visual and structural benchmark.
-2.  **Implementation**: Create `src/<new-page>.html`. Vite will auto-discover it.
-3.  **Styling**: Use Tailwind CSS v4 utilities and the "Dark Tech" design tokens (Background: `#0d1117`, Accent: `#007bff`/`#8a2be2`).
-4.  **SEO**: Implement the SEO Checklist (Title, Meta Description, OG Tags, Canonical Link).
-5.  **Testing**: Create a Playwright smoke test in `tests/<new-page>.spec.js`.
+```bash
+npm run gate                      # só as páginas alteradas; escala sozinho se mudar arquivo compartilhado
+npm run gate -- --no-e2e          # tudo menos o Playwright
+npm run gate -- --full            # suíte inteira
+```
 
-### 2. Updating CV Content
-- **Content updates**: Modify `public/cv.json` (local fallback) and ensure the remote `issei/curriculo` repo is considered if requested.
-- **Logic updates**: Edit `src/js/cv-renderer.js` to handle new JSON fields.
+- **O deploy não espera o Quality Gate completo** (decisão D3 da [evolução v2.0](docs/specs/evolucao-v2/ESPECIFICACAO.md)). O que impede a publicação é build quebrado, artefato inválido, segredo ou exclusão indevida. Falha de conteúdo ou de interface se corrige no PR seguinte.
+- **Isso não dispensa o gate.** Rode o que a máquina permitir e declare no PR o que não rodou.
+- **Voltar atrás:** Actions → Deploy → Run workflow, com o `sha` da release anterior.
 
-### 3. Infrastructure & AWS Modifications
-When proposing or implementing changes to AWS (S3, CloudFront, IAM, etc.):
-1.  **Specification**: Update the relevant file in `docs/specs/` (e.g., `ARCHITECTURE.md` or `CICD_OIDC.md`).
-2.  **Manual Scripting**: ALWAYS generate a standalone shell script (`.sh`) capable of being executed directly in **AWS CloudShell**.
-3.  **Content-Type Handling**: If modifying how files are served, ensure the script explicitly handles MIME types (e.g., `aws s3 cp ... --content-type "text/markdown"`).
-4.  **Verification**: Provide a clear check list for manual validation in the AWS Console.
+| Risco | Exemplo | Tratamento |
+| :-- | :-- | :-- |
+| R1 | página, estilo, gerador de conteúdo | PR comum |
+| R2 | workflow, deploy, função de borda, dependência | PR que diz como voltar atrás e o que foi testado |
+| R3 | IAM, OIDC, política ou versionamento de bucket, DNS, WAF, apagar versão ou backup | Separado do PR comum. **Só com autorização explícita do Issei** |
 
----
+Mudança na AWS: atualize a spec, escreva um `.sh` que rode no **AWS CloudShell** em `infra/scripts/`, declare o `Content-Type` quando enviar arquivo e deixe a lista de conferência. Não rode a mudança sem a autorização.
 
-## 🎨 Design System Guardrails
+O PR segue o modelo [`.github/pull_request_template.md`](.github/pull_request_template.md). Commits em Conventional Commits, em português.
 
-**DO NOT DEVIATE** from these aesthetics:
-- **Theme**: Pure Dark Mode. Never use light backgrounds.
-- **Typography**: `Inter` (Google Fonts) for everything.
-- **Accents**: High-contrast gradients (`#007bff` to `#8a2be2`).
-- **Micro-interactions**: Subtle hover elevations and neon glows (`box-shadow`).
+## 7. Texto
 
-### Exceção registrada: `apresentacao` (namespace `.ap-*`)
+PT-BR controlado: linguagem simples, frase direta, um termo por conceito, afirmação verificável.
+Tom de engenharia, não de marketing. O texto autoral é do Issei: proponha a mudança, não reescreva em silêncio.
 
-`src/apresentacao.html` e `src/apresentacao.css` implementam a especificação UX v3.0,
-que define uma paleta própria (`#0A0A0C` / `#101014` / `#17171C`, acentos cobalto/verde/âmbar)
-e um piso de contraste de **7:1** na Camada 3. **É a única exceção à paleta Dark Tech.**
+## 8. Memória do projeto
 
-- Escopo: apenas esses dois arquivos e `src/js/apresentacao/**`. Fora deles a exceção não vale.
-- Todo seletor e custom property usa o prefixo `ap-`, para impedir vazamento.
-- **Nenhum hexadecimal** pode ser escrito fora de `src/apresentacao.css` — aplicado
-  mecanicamente pelo hook `scripts/guard-ap-tokens.mjs` e por `tests/apresentacao.tokens.test.mjs`.
-- Decisão e contrastes calculados: [`ADR-ap-001`](docs/specs/pages/apresentação/ADR-ap-001-namespace-e-excecao-dark-tech.md).
+Fatos e decisões duráveis ficam em `knowledge/`, no formato OKF v0.2. Conversa e estado de tarefa não entram.
 
-Ao revisar essa página, **não** a reprove por usar cores fora da paleta Dark Tech.
+1. **Procure antes de escrever.** Leia as descrições em [`knowledge/index.md`](knowledge/index.md) e abra só o conceito que interessa. Prefira atualizar a criar.
+2. **Declare a origem:** `generated: { by: "<agente>", at: "<data ISO>" }`. Nunca escreva `verified:` no lugar de uma pessoa.
+3. **Ao criar ou mudar um conceito,** atualize `knowledge/index.md` e `knowledge/log.md`.
+4. **Norma não mora aqui.** Se a lição virou regra, ela vai para a spec ou para este arquivo, e o conceito aponta para lá.
 
-### Exceção registrada: Carreira "Mapa de Linhas" (namespace `pf-`)
+## Ferramentas opcionais
 
-`src/curriculo.html` e `src/index.css` mantêm a base Dark Tech e acrescentam **7 cores
-categóricas** (`--pf-l-*`), uma por linha do mapa de competências. As cores existem só em
-`src/index.css`, cada uma com ≥ 4.5:1 sobre `#0d1117` (`tests/portfolio.tokens.test.mjs`).
-Decisão: [`ADR-pf-001`](docs/specs/pages/portfolio/ADR-pf-001-paleta-de-linhas.md).
+Nenhuma delas é requisito. Se a ferramenta não existir na máquina, use a alternativa e siga. **Não instale** só por causa desta lista.
 
-O conteúdo de `src/curriculo.html` é **gerado** a partir de `public/cv.json` por
-`scripts/gen-portfolio.mjs` (bloco `PF:*`). Não edite esse bloco à mão: edite o `cv.json` e rode o
-gerador. O `npm run gate` confere se está em dia.
+| Ferramenta | Para quê | Sem ela |
+| :-- | :-- | :-- |
+| `okf` | Buscar e validar `knowledge/` (`okf search "<termo>"`, `make validate`) | `knowledge/index.md` e `tests/governanca.test.mjs` |
+| CodeGraph (`codegraph explore "<pergunta>"` ou MCP `codegraph_explore`) | Achar símbolos e quem os chama. Não lê HTML | busca no texto e leitura do arquivo |
+| Graphicle (MCP `graphicle` ou `graphicle context "<pergunta>"`) | Achar o código de uma tarefa. Só existe na máquina do Issei | busca no texto e leitura do arquivo |
+| `rtk` | Encurtar a saída dos comandos | o comando sem o prefixo |
 
-### Exceção registrada: home "O pensamento em prática" (namespace `hm-`)
+## Mapa de pastas
 
-`src/index.html` e `src/home.css` usam a paleta **Aizome + Kin** (tokens `--hm-*`, tema escuro mantido, um só
-dourado por quadro). As cores existem só no `:root` de `src/home.css`; nenhum literal de cor fora dele
-(`tests/home.tokens.test.mjs`). Spec: [`SDD-nova-home`](docs/specs/pages/portfolio/SDD-nova-home.md) (§13, §14).
-
-O corpo de `src/index.html` (bloco `HM:*`) e o `public/index.md` são **gerados** por `scripts/home/gen-home.mjs`
-a partir do `cv.json`, do `ecosystem.nav.yaml` e de `scripts/home/home.data.mjs`. As imagens são capturas do
-próprio site (`scripts/home/capturas.mjs` → `assets-fonte/home/` → `gen-imagens`); nenhuma é gerada por IA.
-
----
-
-## ✅ Quality & Validation
-
-- **Testing**: Playwright is our guardian. All PRs/Changes must pass `npx playwright test`.
-- **Linting**: Follow the patterns in existing `.js` modules (clean, documentation-heavy, ES6+).
-- **Specs**: Refer to `docs/specs/` for deep-dives into Architecture, Style, and Testing.
-
----
-
-## 📂 Directory Map for Agents
-
-| Path | Purpose |
-| :--- | :--- |
-| `src/` | Active source code (HTML, CSS, JS). |
-| `src/en/`, `public/en/` | **Gerados.** Gêmeo em inglês — não editar à mão. |
-| `public/` | Assets and the `cv.json` local fallback. |
-| `public/llms.txt`, `public/llms-full.txt` | **Gerados** por `scripts/gen-llms.mjs` (de `cv.json`, do catálogo e dos `.md` de currículo). Não editar à mão; o gate confere. |
-| `.agents/` | **YOUR HOME**. Skills, commands, and workflows. |
-| `.codegraph/` | CodeGraph's local index (gitignored). See CodeGraph section above. |
-| `docs/specs/` | Detailed technical specifications. |
-| `tests/` | E2E Playwright specifications. |
-
----
-
-> [!IMPORTANT]
-> When in doubt, perform a `grep_search` across `src/*.html` to see how a similar component was implemented. Consistency is more important than innovation in this repository's structure.
-
-<!-- BEGIN OKF AGENT MEMORY -->
----
-
-## 🧠 Persistent Project Memory (OKF v0.2)
-
-> Powered by [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory) — Open Knowledge Format (OKF) v0.2 persistent project memory for AI agents.
-
-When working in this codebase, you must follow the memory conventions:
-
-1. **Persistent Knowledge Lives in `knowledge/`**:
-   - The `knowledge/` directory is an **Open Knowledge Format (OKF) v0.2** bundle.
-   - Store durable facts, architectural decisions, and project findings in `knowledge/`. Never store transient conversational noise.
-
-2. **Read Before Write (Search Before Create)**:
-   - Before authoring new knowledge or code, query existing memory: `okf search "<query>"` or inspect `knowledge/index.md`.
-   - Update existing concepts instead of creating duplicates.
-
-3. **Strict Context & Search-First Retrieval (No Blanket Scans)**:
-   - **DO NOT** use `list_dir`, `grep`, or scan `knowledge/` in bulk.
-   - Query knowledge via `okf search "<query>" --limit 3 --json` only when relevant or requested.
-   - Inspect concept descriptions first and load full concepts only on demand using `okf show <id>`.
-
-4. **Preserve Trust & Provenance**:
-   - Agent writes declare `generated: { by: "<agent>", at: "<timestamp>" }`. Never forge human verification (`verified:`).
-
-5. **Essential Memory Commands**:
-   - `okf search "<query>"` — Query memory using in-memory BM25
-   - `okf show <id>` — Inspect concept details and relationship graph
-   - `okf create <id> --type <type> --title "<title>" --desc "<desc>"` — Document new fact
-   - `okf update <id> --desc "<updated-desc>"` — Modify existing concept
-   - `okf relate <src> <tgt> --desc "<rel>"` — Link concepts together
-   - `okf validate knowledge --strict --drift` — Verify 100% OKF v0.2 conformance
-
-6. **End-of-Task Review Checklist**:
-   - Did I make an architectural decision? -> Record under `knowledge/architecture/`
-   - Did I add/update concepts? -> Ensure `knowledge/log.md` and parent `index.md` are updated.
-   - Did I validate? -> Ensure 0 errors, 0 broken links (`okf validate knowledge --strict`).
-<!-- END OKF AGENT MEMORY -->
-
-<!-- graphicle:start (added by graphicle setup; graphicle disconnect removes it) -->
-## Graphicle
-When you do not yet know where the code for a task is, who calls it or why it was written that way, ask the `graphicle` MCP server before searching files by hand: `query_graph` or `recall_project` with the question, then `get_node` and `get_neighbors` for one symbol; answers cite file and lines.
-Without the server, run `graphicle context "<question>"` in a terminal.
-<!-- graphicle:end -->
-
-> Graphicle é local: o servidor MCP `graphicle` e o comando `graphicle context` só existem na máquina do Issei. Se nenhum dos dois existir nesta máquina (por exemplo, numa sessão na nuvem), ignore a seção acima e use grep/Read.
+| Pasta | Conteúdo |
+| :-- | :-- |
+| `src/` | Páginas, estilos e módulos. `src/en/`, `src/videos/` e `src/temas/` são gerados |
+| `public/` | Arquivos servidos como estão. `public/en/`, `llms.txt`, `llms-full.txt` e outros são gerados |
+| `content/` | Fonte dos artigos, vídeos e temas |
+| `specs/` | YAML do ecossistema: fonte da lista de conteúdos |
+| `docs/` | Especificações, acessibilidade, decisões e arquivo |
+| `scripts/` | Geradores, gate, deploy, SEO e tradução |
+| `tests/` | Playwright (`*.spec.js`) e invariantes (`*.test.mjs`) |
+| `infra/` | Função de borda e scripts para o CloudShell |
+| `knowledge/` | Memória do projeto |
+| `.claude/` | Skills, subagentes, hooks e permissões do Claude Code |
+| `.agents/skills/` | Skill do OKF, no formato comum a outros agentes |

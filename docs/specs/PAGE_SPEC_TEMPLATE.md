@@ -1,51 +1,56 @@
-# Especificação de Nova Página - Template
+# Modelo de spec de página
 
-Para solicitar a criação de uma nova página, preencha este template e salve como `docs/specs/pages/NOME_DA_PAGINA.md`.
-
----
-
-## 1. Informações Básicas
-*   **Nome do Arquivo**: `exemplo.html` (deve ser em minúsculo, sem espaços)
-*   **URL Final**: `mauricio.issei.com.br/exemplo`
-*   **Título da Página (SEO)**: `Título Impactante | Maurício Yokoyama Issei`
-*   **Descrição (Meta Description)**: `Resumo curto e persuasivo do conteúdo da página para aparecer no Google (max 160 caracteres).`
-
-## 2. Estrutura e Layout
-
-### Header
-*   [ ] Padrão (Logo + Menu)
-*   [ ] Minimalista (Apenas Logo)
-*   [ ] Outro: __________________
-
-### Seções de Conteúdo
-descreva a ordem e o objetivo de cada bloco.
-
-1.  **Hero Section**:
-    *   **Headline (H1)**: "Texto principal de impacto"
-    *   **Subheadline**: "Texto de apoio"
-    *   **CTA (Botão)**: "Texto do Botão" -> Link para: `/destino`
-    *   **Imagem de Fundo/Contexto**: (Descreva a imagem desejada)
-
-2.  **Bloco de Conteúdo 1**:
-    *   **Tipo**: (Texto corrido / Lista de Benefícios / Grid de Cards / Depoimento)
-    *   **Conteúdo Chave**: O que deve ser comunicado aqui?
-
-3.  **Bloco de Conteúdo 2**:
-    ...
-
-### Footer
-*   [ ] Padrão Completo
-*   [ ] Simples (Copyright apenas)
-
-## 3. Assets e Recursos
-*   **Imagens Necessárias**: Liste imagens que precisam ser criadas ou buscadas.
-*   **Scripts Específicos**: Precisa de algum comportamento JS especial? (ex: formulário, modal, slider).
-
-## 4. Estilo e Vibe
-*   **Paleta Dominante**: (Clara / Escura / Destaque)
-*   **Feeling**: (Autoridade / Urgência / Institucional / Vendas)
+Copie para `docs/specs/pages/<slug>/SPEC.md` e apague as instruções em itálico.
+Exemplo preenchido: [`rattle-verificacao-formal`](pages/rattle-verificacao-formal/SPEC.md).
 
 ---
 
-**Nota para o Desenvolvedor**:
-Ao implementar, lembre-se de registrar a nova página no `vite.config.js` se necessário (embora o script atual detecte `src/*.html` automaticamente) e verificar se o sitemap será atualizado.
+```yaml
+id: SPEC-<prefixo>-001
+titulo: Página "<título>"
+data: <AAAA-MM-DD>
+leitor: quem implementa ou revisa a página
+status: proposta   # proposta, aceita ou implementada, com a data e as palavras do Issei
+```
+
+## 1. Informações básicas
+
+| Item | Valor |
+| :-- | :-- |
+| Slug e URL | `<slug>`, `https://mauricio.issei.com.br/<slug>` |
+| Prefixo de classe | `.<xx>-`, que ainda não exista no site |
+| Título e descrição | *10 a 60 e 50 a 160 caracteres* |
+| Fonte do texto | *`content/artigos/<slug>.md` ou outra. Quem escreveu e quando* |
+| Pilar, natureza, temas | *valores do `specs/ecosystem.nav.yaml`; de 1 a 3 temas. Decisão do Issei* |
+| Texto do cartão | *o que a pessoa encontra, em uma frase* |
+| Data de publicação | *a real. Sem data, deixe "não informada"* |
+| Áudio, vídeo, documento | *arquivo, duração medida e origem* |
+| Listada? | *sim, ou não (`noindex`, fora do YAML)* |
+
+## 2. Para quem e para quê
+
+*Quem chega, por onde, e o que a pessoa consegue fazer depois de ler. Qual é o maior risco editorial?*
+
+## 3. Estrutura
+
+*Seções na ordem, com o objetivo de cada uma. Diga o que aparece no primeiro quadro no celular.*
+
+## 4. Visual
+
+*Família visual: Dark Tech, salvo decisão registrada (`AGENTS.md`, "Famílias visuais"). Fundo sempre escuro. Figuras em HTML, com texto real.*
+
+## 5. Requisitos e testes
+
+| Id | Requisito verificável | Teste |
+| :-- | :-- | :-- |
+| RF-<xx>-01 | | |
+
+*Inclua: funciona sem JavaScript, com teclado, com movimento reduzido e a 320 px de largura.*
+
+## 6. Evidências
+
+*Afirmação que precisa de fonte, a fonte e a data da consulta. O que não foi verificado.*
+
+## 7. Decisões pendentes do Issei
+
+*Uma por linha, com a sua recomendação.*

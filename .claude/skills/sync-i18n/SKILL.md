@@ -129,7 +129,7 @@ falha.
 3. **Commite fonte, espelho e manifesto juntos.** `scripts/i18n/i18n-manifest.json`
    é o que permite ao gate saber que o espelho corresponde à fonte; separá-los
    deixa a próxima sessão com um falso "está em dia".
-4. **Chave de JSON não se traduz.** `src/js/cv-renderer.js` lê `dado.Resumo`.
+4. **Chave de JSON não se traduz.** `scripts/gen-portfolio.mjs` lê `cv.Resumo`.
 
 ## Saída esperada
 

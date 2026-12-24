@@ -11,7 +11,7 @@ Fonte de alto nível: `docs/gdd-lifeos-terminal-evolutivo.md` (leitura HUMANA;
 agentes NUNCA recebem o GDD — só os docs desta árvore).
 Regras da árvore: docs ≤150 linhas (~1,5k tokens); autocontidos; comunicação
 entre módulos só por contratos (CTR-*). Templates em `01-templates/`.
-Obs.: a pasta `pages/` neste diretório pertence a outros projetos do site.
+Esta árvore é só do LifeOS e fica em `docs/specs/lifeos/` desde 24/12/2026. O índice do site é [`docs/README.md`](../../README.md).
 
 ## Estado da geração
 ✅ = gerado e validado · ⬜ = pendente (gerar com TPL-spec + dieta indicada)

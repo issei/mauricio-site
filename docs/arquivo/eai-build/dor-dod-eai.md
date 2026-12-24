@@ -1,3 +1,5 @@
+> **Histórico.** Não use como instrução. O que vale hoje está em [`docs/arquivo/README.md`](../README.md).
+
 # DoR / DoD — construção `engenharia-agentes-ia`
 
 Portões de governança por Work Unit (WU). Espelham o DoR/DoD do treinamento (P9, doc 10).

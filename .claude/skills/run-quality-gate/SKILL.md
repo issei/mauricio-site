@@ -1,34 +1,37 @@
 ---
 name: run-quality-gate
-description: Como rodar o quality gate da página engenharia-agentes-ia e interpretar falhas antes de commit/push.
-allowed-tools: [bash, read]
-triggers: ['rodar gate', 'quality gate', 'validar antes do push', 'testes eai']
+description: Use para rodar o quality gate do site ou quando uma etapa dele falhar, no terminal, no hook Stop ou no CI.
 ---
 
-# Quality Gate — engenharia-agentes-ia
+# run-quality-gate — rodar e entender o gate
 
-Gate único, offline e determinístico. **Verde obrigatório antes de qualquer push na `main`.**
+O gate é local, determinístico e para na primeira falha. No fim, ele lista o que **não** rodou: copie essa lista para o PR.
 
-## Comandos
-```bash
-node scripts/quality-gate.mjs                       # build + Playwright + axe (completo)
-node scripts/quality-gate.mjs --no-build            # só testes (iteração rápida)
-node scripts/quality-gate.mjs --grep "EAI" --project chromium   # foco em 1 navegador
-```
-Atalhos npm equivalentes: `npm run gate`, `npm test`.
+| Situação | Comando |
+| :-- | :-- |
+| Padrão: páginas alteradas | `npm run gate` |
+| Uma página | `npm run gate -- --paginas <slug>` |
+| Sem navegador ou máquina fraca | `npm run gate -- --no-e2e` |
+| Sem o Argos | `npm run gate -- --i18n-local` (espelho velho vira PENDENTE, não aprovado) |
+| Tudo, como no CI | `npm run gate -- --full` |
 
-## O que ele roda
-1. `vite build` — falha de build = vermelho (pega erro de markup/import).
-2. `playwright test` — smoke + comportamento por seção + acessibilidade (`@axe-core/playwright`,
-   bloqueia violações serious/critical), em chromium/firefox/webkit, com mobile e reduced-motion.
+## Falhou onde
 
-## Interpretando falhas
-- **Build falhou:** erro de import/HTML/CSS. Corrija o arquivo apontado.
-- **Teste de comportamento:** seletor/ID/âncora divergente do contrato da WU — alinhe markup ↔ teste.
-- **axe serious/critical:** ver resumo na mensagem (contraste, label, landmark, foco). Corrija o markup.
-- **overflow horizontal (mobile):** algum elemento estoura 375px — revise larguras/`overflow`.
+| Etapa | Causa comum | O que fazer |
+| :-- | :-- | :-- |
+| build | import ou HTML inválido | corrija o arquivo citado |
+| gêmeos `.md` | página do sitemap sem `public/<slug>.md` | `node scripts/seo/build-aeo.mjs <slug> --md` |
+| artefatos gerados | fonte mudou, saída não | rode o gerador que a mensagem cita |
+| espelhos `/en/` | português mudou | skill [`sync-i18n`](../sync-i18n/SKILL.md) |
+| coerência global | link quebrado, página órfã, título fora do tamanho | corrija a página ou o YAML |
+| invariantes | contrato quebrado | leia o comentário do topo do teste antes de mexer nele |
+| Playwright e axe | comportamento, contraste, rótulo, foco | rode só o teste que falhou |
+| varredura de acessibilidade | violação nova em relação a `tests/a11y/baseline.json` | corrija a página; o baseline só desce |
+| acessibilidade estática | interface mudou depois do `REPORT.md` | atualize o `REPORT.md` com o que foi verificado |
+| orçamento de performance | recurso de terceiro bloqueia a página | veja `scripts/perf-budget.mjs` |
 
-## Regra
-Máximo **3** idas ao gate por WU. Persistiu vermelho → registre `BLOCKED:` em
-`.ai/state/PROGRESS.md` e pare num ponto seguro (fail-closed). Nunca commitar com gate vermelho;
-nunca `--force`.
+## Regras
+
+- Depois de corrigir, rode só o que falhou.
+- Três tentativas na mesma falha: pare e relate com a saída do erro.
+- Não pule teste, não suba o baseline e não mude a asserção só para passar.
