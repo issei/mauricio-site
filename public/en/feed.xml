@@ -5,9 +5,44 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>04 - The Illusion of Thought Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Fourth episode of the series Architecture of Cognition. The video argues that processing is not thinking: AI operates by statistics, without anchoring symbols or...</description>
+    </item>
+    <item>
+      <title>LEARNING TO LEARN: The Definitive Guide to Metacognition and Computational Thinking  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video presents a strategy for learning to learn that unites metacognition (plan, regulate and evaluate your own learning) and thinking...</description>
+    </item>
+    <item>
+      <title>Price Collapse in the Age of AI Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video analyzes why billing per hour and per user comes into crisis with agentic AI: the time and material models, closed scope and SaaS for...</description>
+    </item>
+    <item>
+      <title>The Philosophical Secret of the Dark series: From Hermetism to Transhumanism  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video reads the German Dark series as a philosophical puzzle: the alchemical symbols and hermetism behind the motto Sic Mundus Creatus Est, o...</description>
+    </item>
+    <item>
+      <title>Why is Go the ideal language for the AI era? Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video summarizes Google&apos;s analysis of why Go combines with AI-assisted software engineering: the bottleneck goes from writing to reviewing, and...</description>
+    </item>
     <item>
       <title>Rattle: what formal verification proves and what it does not prove</title>
       <link>https://mauricio.issei.com.br/en/rattle-verificacao-formal</link>
@@ -167,14 +202,14 @@
       <link>https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: each change scans the code, remakes...</description>
+      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: every change, scans the code, remakes...</description>
     </item>
     <item>
-      <title>How to Map Any Legacy Code Base in Seconds! (Understand Anything)  Maurício Yokoyama Issei</title>
+      <title>How to Map Any Legacy Code Base in Seconds! Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features the Understand Anything, an open source plugin that combines language models and static analysis to mount an interactive map of...</description>
+      <description>The video features Understand Anything, an open source plugin that combines language models and static analysis to assemble an interactive map of...</description>
     </item>
     <item>
       <title>Like the AI agents. They broke Git in Anthropic  Maurício Yokoyama Issei</title>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>The video features Amazon Nova Act, the AWS service to create and manage fleets of AI agents that automate browser interface flows....</description>
-    </item>
-    <item>
-      <title>The Pipeline of the Decision: How to Transform Confusion in Mathematical Models and AI  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video travels the path of computational decision, from the ill-defined problem to the evaluation of the model. It deals with the solutionism, the formalization of...</description>
-    </item>
-    <item>
-      <title>What does a Forward-Deployed Engineer (FDE) do?  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-que-faz-um-forward-deployed-engineer-fde</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-que-faz-um-forward-deployed-engineer-fde</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what a Forward-Deployed Engineer (FDE), the front-line AI engineer does. It shows why so many corporate AI projects...</description>
-    </item>
-    <item>
-      <title>The Galatia Training: The Definitive Guide to Molding Your Own Potential  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains how expectations shape performance, the effects of Pigmalion and Golem and the self-efficacy of Albert Bandura, and shows how the...</description>
-    </item>
-    <item>
-      <title>OpenSRE: The Open-Source AI Agent for SRE and Incident Resolution Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features OpenSRE, an open source framework to create reliability engineering AI (SRE) agents. The agent investigates failures of...</description>
-    </item>
-    <item>
-      <title>Saga Standard and Transactional Outbox in Microservices Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/padrao-saga-e-transactional-outbox-em-microsservicos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains two patterns to keep data consistent between microservices. Saga standard breaks an operation in local transactions, with...</description>
     </item>
   </channel>
 </rss>
