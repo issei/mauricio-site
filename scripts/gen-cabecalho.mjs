@@ -118,7 +118,7 @@ export const CSS = [
   '.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}',
   '.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}',
   // No celular o título já vem logo abaixo, no h1.
-  '@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}.sh-trilha ol a{min-height:2.25rem}}',
+  '@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}',
 ].join('');
 
 // Classic script (não module): roda assim que o cabeçalho é lido, sem esperar o resto.

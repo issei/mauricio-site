@@ -213,7 +213,10 @@ for (const largura of [320, 1280]) {
         test.skip(javaScriptEnabled === false, 'a medição usa JavaScript');
         await page.goto(`/${pagina}.html`);
         const caminho = page.getByRole('navigation', { name: 'Você está aqui' });
-        for (const link of await caminho.getByRole('link').all()) await link.click({ trial: true });
+        for (const link of await caminho.getByRole('link').all()) {
+          await link.click({ trial: true });
+          expect((await link.boundingBox()).height, 'alvo de toque com ao menos 44 px').toBeGreaterThanOrEqual(44);
+        }
         const topo = await page.locator('header.sh').boundingBox();
         const c = await caminho.boundingBox();
         expect(c.y).toBeGreaterThanOrEqual(topo.y + topo.height - 1);

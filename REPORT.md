@@ -363,6 +363,7 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Barras de página:** 8 páginas tinham uma barra `fixed` que cobria o caminho. A barra passa a grudar abaixo do cabeçalho, sem cobrir nada.
   - **Foco:** ao fechar a faixa ou salvar as preferências, o foco vai ao `<main>` e a página não rola. Antes, abrir o diálogo já rolava a página de trás.
   - **Testes (Chromium):** 307 passam e 1 é pulado em 17 grupos de testes. Três falham só na máquina da nuvem, que bloqueia a CDN do Alpine e serve o build em vez dos módulos (`independent.spec.js`, menus de `salesforce-agentic-*` e painel do OCC). axe em 4 páginas, a 390 e 1280 px: nenhuma violação séria.
+  - **Alvo de toque:** os links do caminho têm 44 px de altura também no celular. O CI apontou 36 px na primeira versão.
   - **Limite:** em `life` e `life3d`, que não rolam, o botão continua fixo no canto e encosta na barra de progresso a 320 px.
   - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
