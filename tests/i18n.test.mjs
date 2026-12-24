@@ -165,6 +165,17 @@ test('ativo compartilhado (css/js/img) continua resolvendo de dentro de en/', { 
   }
 });
 
+test('data numérica sai por extenso no espelho (07/05 é maio aqui e julho nos EUA)', { skip: !temPython }, () => {
+  const dir = gera('identity', ['src/catalogo.html']);
+  try {
+    const en = ler(dir, 'src/en/catalogo.html');
+    assert.doesNotMatch(en, /<time [^>]*>\d{2}\/\d{2}\/\d{4}<\/time>/);
+    assert.match(en, /<time datetime="\d{4}-\d{2}-\d{2}">\d{1,2} [A-Z][a-z]+ \d{4}<\/time>/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('bloco opaco (script, style, code, pre) sai byte a byte igual', { skip: !temPython }, () => {
   const dir = gera();
   try {

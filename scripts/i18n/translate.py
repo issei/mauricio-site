@@ -168,7 +168,8 @@ def main() -> int:
             print(f"[i18n] ERRO em {ativo.rel_source}: {exc}", file=sys.stderr)
             continue
         if not args.quiet:
-            print(f"[i18n] {ativo.rel_source} → {ativo.rel_target}")
+            print(f"[i18n] {ativo.rel_source} → {ativo.rel_target}", flush=True)
+        engine_mod.flush_cache()  # a cada arquivo: um job interrompido não perde o que já traduziu
 
     engine_mod.flush_cache()
     if not args.quiet:

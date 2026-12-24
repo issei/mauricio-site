@@ -64,7 +64,7 @@
   <meta property="twitter:url" content="https://mauricio.issei.com.br/en/salesforce-agentic-dev" />
   <meta property="twitter:title" content="Agent DevOps for Salesforce — Training Portal" />
   <meta property="twitter:description"
-    content="Definitive, practical and teaching guide on how to develop Salesforce with AI Agentic without generating technical debit. SDD + Devin + Flosum in a field-tested framework." />
+    content="Definitive, practical and teachable guide on how to develop Salesforce with AI Agentic without generating technical debit. SDD + Devin + Flosum in a field-tested framework." />
   <meta property="twitter:image" content="" />
 
   <!-- Favicon (SVG inline, com iniciais "AD" para Agentic DevOps) -->
@@ -393,7 +393,7 @@
           "name": "What is the Federated Development Model?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is an arrangement that gives autonomy to the squares to deliver quickly, maintaining central governance on quality and security (via Flosum CLI and common policies). Decentralizes execution without decentralising risk."
+            "text": "It is an arrangement that gives autonomy to squares to deliver quickly, maintaining central governance on quality and security (via Flosum CLI and common policies). Decentralizes execution without decentralising risk."
           }
         },
         {
@@ -595,7 +595,7 @@ a teaching framework step by step.</p>
               <path
                 d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.69-3.88-1.36-3.88-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.27-5.24-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.17a10.93 10.93 0 0 1 5.74 0c2.19-1.48 3.15-1.17 3.15-1.17.62 1.57.23 2.73.11 3.02.74.8 1.18 1.82 1.18 3.07 0 4.4-2.69 5.36-5.25 5.65.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56C20.21 21.39 23.5 17.07 23.5 12 23.5 5.65 18.35.5 12 .5z" />
             </svg>
-            github.com/isei/sf-repo
+            github.com/issei/sf-repo
           </a>
         </div>
 
@@ -637,9 +637,9 @@ a teaching framework step by step.</p>
   <nav class="ed-routes" aria-labelledby="ed-routes-label">
     <p class="ed-label" id="ed-routes-label">What you'll find</p>
     <ul>
-      <li><span class="ed-mode">Understand</span> <a href="#problema-solucao">Why it breaks in scale</a>, <a href="#agentic">What is Agent Development</a> and <a href="#sdd">Spec-Driven Development</a>: the problem, the paradigm change and the spec as a contract between team, agent and business.</li>
+      <li><span class="ed-mode">Understand</span> <a href="#problema-solucao">Why it breaks in scale</a>, <a href="#agentic">What is Agent Development</a> and <a href="#sdd">Spec-Driven Development</a>: the problem, the paradigm shift and the spec as a contract between team, agent and business.</li>
       <li><span class="ed-mode">Apply</span> <a href="#framework">The 6-step framework</a>, <a href="#exemplo">Example Apex + LWC</a> and <a href="#fluxo">The Workflow</a>: a cycle applicable in any feature, the same feature made in two ways and the sequence of spec to deploy.</li>
-      <li><span class="ed-mode">Deepen</span> <a href="#arquitetura">Four pillars</a>, <a href="#devin">Orchestrating Devin</a> and <a href="#acu">Costs (AUCs)</a>: the role of each piece, Web and CLI, and how better specs save ACUs.</li>
+      <li><span class="ed-mode">Deepen</span> <a href="#arquitetura">Four pillars</a>, <a href="#devin">Orchestrating Devin</a> and <a href="#acu">Costs (ACUs)</a>: the role of each piece, Web and CLI, and how better specs save ACUs.</li>
       <li><span class="ed-mode">Consult</span> <a href="#repo">Repository structure</a> and <a href="#governanca">Ownership and checklist</a>: the reference template and metadata boundaries per team.</li>
     </ul>
   </nav>
@@ -710,7 +710,7 @@ central points of the framework — Agentic, SDD and Flosum pipeline — in dire
             Why IA + Salesforce, in the traditional way, <span class="text-rose-300">scale break</span>
           </h2>
           <p class="mt-4 text-slate-300">
-            There are two overlapping problems: the naive use of generative AI in the code <em>and</em> traps
+            There are two overlapping problems: the naive use of generating AI in the code <em>and</em> traps
 intrinsic Salesforce (sharedorgs, implicit rules, legacy integration).
 When these two worlds collide without method, the result is exponential technical output.
           </p>
@@ -743,7 +743,7 @@ Ownership or the legacy of the team.</div>
                   exist but do not exist in org.</div>
               </li>
               <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-purple-400 shrink-0"></span>
-                <div><strong class="text-white">Accelerated technical debt</strong> — code accepted without critical review
+                <div><strong class="text-white">Accelerated technical debt</strong> — code accepted without critical revision
 It becomes a legacy in weeks.</div>
               </li>
               <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-purple-400 shrink-0"></span>
@@ -798,7 +798,7 @@ What's the truth?</div>
 Agent</span>
           </h3>
           <p class="mt-3 text-slate-300">
-            Multiple teams working on the same orgs of QA, PreProd and Prod — in a single repository — generate
+            Multiple teams working on the same orgs as QA, PreProd and Prod — in a single repository — generate
 conflicts
 daily, broken deploys and <em>methadata trampling</em>. The Federated Agent Model is the approach
 structured adopted to deal with this, combining isolation, AI and governance.
@@ -851,7 +851,7 @@ context = generic code, rework and high cost.</li>
             </div>
             <ul class="mt-6 space-y-3 text-sm text-slate-300">
               <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span> Each
-team in <strong class="text-white">your own GitHub repo</strong> isolated.</li>
+team in <strong class="text-white">your own repo GitHub</strong> isolated.</li>
               <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span>
                 Ownership by domain + automatic border validation.</li>
               <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span> Devin
@@ -883,9 +883,9 @@ Flosum merge solves team conflicts.</li>
 Development</span>
           </h2>
           <p class="mt-4 text-slate-300">
-            Before talking about SDD, you need to understand the paradigm shift. <strong class="text-white">AI as
+            Before talking about SDD, you need to understand the paradigm shift. <strong class="text-white">IA as
 tool</strong>
-            is the copylot autocompleting lines; <strong class="text-white">AI as an agent</strong> is a collaborator
+            is the copylot autocompleting lines; <strong class="text-white">AI as agent</strong> is a collaborator
 autonomous that
 reads specs, performs tasks, validates and itera within clear borders. Both worlds require techniques
 distinct.
@@ -950,7 +950,7 @@ clear borders.</li>
 
         <!-- Como agentes atuam no ciclo -->
         <div class="mt-10 glass rounded-2xl p-7">
-          <h3 class="text-lg font-semibold">How the agent acts in the development cycle</h3>
+          <h3 class="text-lg font-semibold">How the agent works in the development cycle</h3>
           <p class="mt-2 text-sm text-slate-400 max-w-3xl">
             Agents aren't "IA with more tokens." They are. <strong class="text-white">reasoning loops</strong> with access
 tools
@@ -963,11 +963,11 @@ tools
             </div>
             <div class="rounded-xl border border-white/10 bg-white/5 p-4">
               <p class="text-xs uppercase tracking-wider text-purple-300 font-semibold">Act</p>
-              <p class="mt-1 text-slate-300">Run: Creates files, CLI wheel, modifies code, calls tests.</p>
+              <p class="mt-1 text-slate-300">Runs: creates files, CLI wheel, modifies code, calls tests.</p>
             </div>
             <div class="rounded-xl border border-white/10 bg-white/5 p-4">
               <p class="text-xs uppercase tracking-wider text-purple-300 font-semibold">Watch</p>
-              <p class="mt-1 text-slate-300">Reads stdout, logs, validation failures and human feedback.</p>
+              <p class="mt-1 text-slate-300">Reads stdout, logs, validation flaws and human feedback.</p>
             </div>
             <div class="rounded-xl border border-white/10 bg-white/5 p-4">
               <p class="text-xs uppercase tracking-wider text-purple-300 font-semibold">Reflect</p>
@@ -1115,7 +1115,7 @@ promotion.</p>
           <p class="mt-2 text-sm text-slate-400 max-w-3xl">
             GitHub captures the <em>intention</em>, Devin <em>executes</em>, Flosum <em>governs promotion</em> and
 Salesforce
-is the <em>rantime</em>. Arrows show the real direction of the flow — not desire, which actually happens.
+is the <em>rantime</em>. The arrows show the real direction of the flow — not desire, which actually happens.
           </p>
 
           <div class="mt-8 overflow-x-auto">
@@ -1264,7 +1264,7 @@ is the <em>rantime</em>. Arrows show the real direction of the flow — not desi
               <p class="text-slate-400 mt-0.5">local validation (does not promote)</p>
             </div>
             <div class="rounded-lg border border-brand-500/30 bg-brand-500/5 p-3">
-              <p class="font-semibold text-brand-200">Flosum highlighted</p>
+              <p class="font-semibold text-brand-200">Flosum featured</p>
               <p class="text-slate-400 mt-0.5">single deployer for shared environments</p>
             </div>
             <div class="rounded-lg border border-white/10 bg-white/5 p-3">
@@ -1333,7 +1333,7 @@ documentation that survives the reactor. Versioned at <code
               <li class="flex gap-2"><span class="text-emerald-300">●</span><strong
                   class="text-white">Alignment</strong> — human and agent read the same contract.</li>
               <li class="flex gap-2"><span class="text-emerald-300">●</span><strong class="text-white">Cost
-minor</strong> — less rework and spent ACUs.</li>
+smaller</strong> — less rework and spent ACUs.</li>
               <li class="flex gap-2"><span class="text-emerald-300">●</span><strong
                   class="text-white">Auditability</strong> — who decided what, when, why.</li>
             </ul>
@@ -1374,7 +1374,7 @@ minor</strong> — less rework and spent ACUs.</li>
               </li>
               <li class="glass rounded-xl p-4">
                 <div class="flex items-center gap-2"><span
-                    class="text-xs font-semibold text-brand-300">06</span><strong>Safety guards</strong></div>
+                    class="text-xs font-semibold text-brand-300">06</span><strong>Security guards</strong></div>
                 <p class="mt-1 text-slate-400">No direct deploy, no destructivechanges, no JWT, respected ownership.
                 </p>
               </li>
@@ -1505,7 +1505,7 @@ Ownership, org-inventory, pipeline-map.</dd>
               <span class="text-[10px] uppercase tracking-wider text-slate-400">Step 02</span>
             </div>
             <h3 class="mt-4 text-lg font-semibold">Creation of specification</h3>
-            <p class="mt-1 text-sm text-slate-400">The contract becomes artifact.</p>
+            <p class="mt-1 text-sm text-slate-400">The contract becomes an artifact.</p>
             <dl class="mt-4 space-y-2 text-sm">
               <div>
                 <dt class="text-xs uppercase tracking-wider text-emerald-300 font-semibold">Objective</dt>
@@ -1597,7 +1597,7 @@ code + tests.</dd>
               </div>
               <div>
                 <dt class="text-xs uppercase tracking-wider text-emerald-300 font-semibold">Result</dt>
-                <dd class="text-slate-300">Convergence in few iterations, no burning of ACUs.</dd>
+                <dd class="text-slate-300">Convergence in a few iterations, no burning of ACUs.</dd>
               </div>
             </dl>
           </article>
@@ -1854,9 +1854,9 @@ o status, e arruma o que precisar pra funcionar."</pre>
 
             <p class="mt-4 text-xs uppercase tracking-wider text-slate-400 font-semibold">What happens</p>
             <ul class="mt-2 space-y-2 text-sm text-slate-300">
-              <li class="flex gap-2"><span class="text-rose-300">●</span>Agent creates a new object <code
+              <li class="flex gap-2"><span class="text-rose-300">●</span>Agent Creates New Object <code
                   class="font-mono">Approval__c</code> (There was already a pattern!).</li>
-              <li class="flex gap-2"><span class="text-rose-300">●</span>Stirs Profile and Layout Without Ownership — Break
+              <li class="flex gap-2"><span class="text-rose-300">●</span>Stirs in Profile and Layout Without Ownership — Break
 Another team.</li>
               <li class="flex gap-2"><span class="text-rose-300">●</span>"Big discount" was interpreted as &gt;
 50%, not &gt; 30%.</li>
@@ -1953,7 +1953,7 @@ Prompt lines.</p>
           </div>
           <div class="rounded-xl border border-white/10 bg-white/5 p-5">
             <p class="text-xs uppercase tracking-wider text-brand-300 font-semibold">Lesson 3</p>
-            <p class="mt-1 text-sm text-slate-300">Explicit limits protect neighboring teams — ownership is not
+            <p class="mt-1 text-sm text-slate-300">Explicit Limits Protect Neighboring Teams — Ownership Is Not
 bureaucracy, it's security.</p>
           </div>
         </div>
@@ -2045,7 +2045,7 @@ credentials (JWT, refresh tokens) in any file.</li>
           <strong class="text-sky-300">Why Web Login (and not JWT):</strong>
           authentication via <code class="font-mono text-sky-200">sf org login web</code> It's deliberately adopted.
 In Salesforce sandwiches, each dev log in individually, and <strong class="text-white">Individual JWT by
-developer is operationally unfeasible</strong>. Centering on a systemic user of CI/CD would eliminate
+developer is operationally unviable</strong>. Centering on a systemic user of CI/CD would eliminate
 traceability of changes by author — critical audit information and Smart Merge. The Web Login
 preserves identity without compromising the pipeline.
         </div>
@@ -2084,7 +2084,7 @@ Faz deploy direto na QA pra ver se funciona.</pre>
         <div class="grid lg:grid-cols-12 gap-10">
           <div class="lg:col-span-5">
             <p class="section-eyebrow">Efficiency</p>
-            <h2 class="mt-2 text-3xl lg:text-4xl font-bold tracking-tight">Cost optimization (AUCs)</h2>
+            <h2 class="mt-2 text-3xl lg:text-4xl font-bold tracking-tight">Cost optimization (ACUs)</h2>
             <p class="mt-4 text-slate-300">
               Each cycle of Devin consumes ACUs. Experienced engineers save dozens
 ACUs just writing Better specs and validation locally before delegating.
@@ -2193,7 +2193,7 @@ code in <code class="font-mono">force-app/</code>.</p>
               class="absolute left-0 top-0 inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-500 text-white font-semibold">4</span>
             <div class="glass rounded-xl p-5">
               <h3 class="font-semibold">Validation & testing</h3>
-              <p class="mt-1 text-sm text-slate-300">Check-only in sandbox + ownership and destructive validations
+              <p class="mt-1 text-sm text-slate-300">Check-only on sandbox + ownership and destructive validations
 change.</p>
               <pre class="code mt-3 p-4">python scripts/validation/check-metadata-ownership.py
 python scripts/validation/check-destructive-changes.py
@@ -2236,7 +2236,7 @@ Officer.
           </h2>
           <p class="mt-4 text-slate-300">
             The repository <a href="https://github.com/issei/sf-repo" class="text-brand-300 hover:underline"
-              target="_blank" rel="noopener">github.com/isei/sf-repo</a>
+              target="_blank" rel="noopener">github.com/issei/sf-repo</a>
             It's the official template. Use it as a starting point (fork or clone) — so playbooks and essential skills
 They're already preconfigured to orchestrate Devin immediately.
           </p>
@@ -2306,7 +2306,7 @@ generate Apex tests, validate package, generate report).</p>
 Team.</li>
                 <li>Configure orgs in <code class="font-mono">org-inventory.md</code> and pipeline in <code
                     class="font-mono">flosum-pipeline-map.md</code>.</li>
-                <li>There you go: Devin has already understood its context since the first session.</li>
+                <li>Ready: Devin has already understood its context since the first session.</li>
               </ol>
             </div>
           </div>
@@ -2478,7 +2478,7 @@ opening PRs.</div>
               </li>
               <li class="flex gap-3"><span class="text-purple-300 mt-0.5">▸</span>
                 <div><strong class="text-white">Flosum as SoT</strong>, with Smart Merge solving overlaps between
-Teams.</div>
+teams.</div>
               </li>
             </ul>
           </article>
@@ -2498,7 +2498,7 @@ Teams.</div>
                 <div>Blindly trusting the agent costs double: in ACUs and rollback.</div>
               </li>
               <li class="flex gap-3"><span class="text-emerald-300 mt-0.5">✓</span>
-                <div>Rich knowledge-base reduces average number of iterations from 5 to 1–2.</div>
+                <div>Rich knowledge-base reduces the average number of iterations from 5 to 1–2.</div>
               </li>
               <li class="flex gap-3"><span class="text-emerald-300 mt-0.5">✓</span>
                 <div>Flosum is the promoter. Always. No exceptions.</div>
@@ -2594,7 +2594,7 @@ business value with real governance. The tooling is ready. The next choice is yo
             class="glass rounded-xl p-5 transition hover:-translate-y-0.5 hover:shadow-glow ring-1 ring-brand-500/30">
             <p class="text-xs uppercase tracking-wider text-brand-300">Template</p>
             <p class="mt-2 font-semibold">issei/sf-repo (reference)</p>
-            <p class="mt-1 text-xs text-slate-400 break-all">github.com/isei/sf-repo</p>
+            <p class="mt-1 text-xs text-slate-400 break-all">github.com/issei/sf-repo</p>
           </a>
         </div>
       </div>
@@ -2618,7 +2618,7 @@ transition to orchestrator of AI agents</span>
           </h2>
           <p class="mt-4 text-slate-300">
             A 22-minute debate that strengthens and deepens the whole idea presented in this material —
-the change of mentality from "who type code" to "who orchestra agents", applied to the
+the change of mentality from "who type code" to "who orchestra agents", applied to
 Salesforce context with SDD, Devin and Flosum.
           </p>
         </div>
@@ -2711,14 +2711,14 @@ active review of the framework.
   <div class="aeo-tldr" id="em-sintese">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">Develop Salesforce with agentic AI without technical debit</h2>
-    <p class="aeo-tldr__lede">Useagentic AI in Salesforce <strong>without accumulating technical debt</strong> requires method: AI implements against a <strong>versioned specification</strong>, not against loose prompts, and each change goes through governance and automatic validation before deploy.</p>
+    <p class="aeo-tldr__lede">Useagentic AI in Salesforce <strong>without accumulating technical debt</strong> requires method: the AI implements against a <strong>Versioned specification</strong>, not against loose prompts, and each change goes through governance and automatic validation before deploy.</p>
     <ul class="aeo-tldr__points">
-      <li><strong>Spec-Driven Development</strong> — the spec is the source of the truth; Devin implements against her.</li>
+      <li><strong>Spec-Driven Development</strong> — the spec is the source of truth; Devin implements against her.</li>
       <li><strong>Federated Model</strong> — autonomy of squares with central governance via Flosum CLI.</li>
-      <li><strong>Automatic validation</strong> — Apex Tests and gates prove intention before promoting.</li>
+      <li><strong>Automatic validation</strong> — Apex Tests and Gates prove intention before promoting.</li>
       <li><strong>Salesforce CLI + Git</strong> — the state of a versed and auditable metadata.</li>
     </ul>
-    <p class="aeo-tldr__foot">Operationalizes the principles of <a href="/en/engenharia-agentes-ia">AI Agent Engineering</a>.</p>
+    <p class="aeo-tldr__foot">It operates the principles of <a href="/en/engenharia-agentes-ia">AI Agent Engineering</a>.</p>
   </div>
   <div class="aeo-faq">
     <p class="aeo-eyebrow">Frequently Asked Questions</p>
@@ -2729,7 +2729,7 @@ active review of the framework.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the Federated Development Model?</summary>
-      <div class="aeo-faq__a"><p>It is an arrangement that gives autonomy to the squares to deliver quickly, maintaining central governance on quality and security (via Flosum CLI and common policies). Decentralizes execution without decentralising risk.</p></div>
+      <div class="aeo-faq__a"><p>It is an arrangement that gives autonomy to squares to deliver quickly, maintaining central governance on quality and security (via Flosum CLI and common policies). Decentralizes execution without decentralising risk.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What's Devin's role in this flow?</summary>
@@ -2788,7 +2788,7 @@ Model first clippings Federated up to the governance criteria applied to the pip
             <p class="mt-2 text-sm text-slate-300 max-w-3xl">
               A special thank you to <strong class="text-white">Phillip</strong>The first to teach me about the
 Devin
-and opening the door to this whole orchestration universe of agents — without that first conversation,
+and opening the door to this whole universe of orchestration of agents — without that first conversation,
 probably this portal wouldn't exist.
             </p>
             <div class="mt-4 flex flex-wrap gap-3">
@@ -2864,13 +2864,13 @@ repository configured with Devin, Flosum CLI and Salesforce CLI.
           <div class="flex items-center gap-4">
             <a href="#hero" class="hover:text-slate-300">Return to top ↑</a>
             <a href="https://github.com/issei/sf-repo" target="_blank" rel="noopener"
-              class="hover:text-slate-300">github.com/isei/sf-repo</a>
+              class="hover:text-slate-300">github.com/issei/sf-repo</a>
           </div>
         </div>
       </div>
     </footer>
 
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./devops-salesforce.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">DevOps Salesforce</a> <span style="display:block;font-size:.88rem">Also in Salesforce and sales.</span></li><li><a href="./proposta-engenharia-reversa.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Reverse Engineering Assisted by AI</a> <span style="display:block;font-size:.88rem">Also in Salesforce and sales.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./salesforce-agentic-quickstart.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Quick Start: Salesforce + Devin + Flosum</a> <span style="display:block;font-size:.88rem">Also in Salesforce and sales.</span></li><li><a href="./devops-salesforce.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">DevOps Salesforce</a> <span style="display:block;font-size:.88rem">Also in Salesforce and sales.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 
   <!-- =========================================================

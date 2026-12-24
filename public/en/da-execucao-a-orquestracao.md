@@ -232,7 +232,7 @@ The audit of the 56 statements, with the evidence matrix, the commented bibliogr
 If this theme interests you
 
 - [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation) Also in Agentic engineering and Management and Strategy.
-- [Agentic Digital Workplace](https://mauricio.issei.com.br/en/digital-workplace-agentico) Also in Agentic engineering and Management and Strategy.
+- [Delegate to AI](https://mauricio.issei.com.br/en/a-quem-a-empresa-delega) Also in Agentic engineering and Management and Strategy.
 
 
 ## Frequently Asked Questions

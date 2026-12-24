@@ -231,7 +231,7 @@ A auditoria das 56 afirmações, com a matriz de evidências, a bibliografia com
 Se este tema interessa a você
 
 - [Knowledge OS Enterprise](https://mauricio.issei.com.br/knowledge-os-presentation) Também em Engenharia agêntica e Gestão e estratégia.
-- [Digital Workplace agêntico](https://mauricio.issei.com.br/digital-workplace-agentico) Também em Engenharia agêntica e Gestão e estratégia.
+- [Delegar à IA](https://mauricio.issei.com.br/a-quem-a-empresa-delega) Também em Engenharia agêntica e Gestão e estratégia.
 
 
 ## Perguntas frequentes

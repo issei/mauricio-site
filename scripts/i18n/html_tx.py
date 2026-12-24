@@ -352,9 +352,21 @@ class TradutorHTML(HTMLParser):
         self._emite(f"<?{data}>")
 
 
+MESES = "January February March April May June July August September October November December".split()
+
+
+def _data_em_ingles(m: re.Match) -> str:
+    """07/05/2026 é 7 de maio aqui e 5 de julho para quem lê em inglês dos EUA: escreve o mês por extenso."""
+    ano, mes, dia = m[2].split("-")
+    return f"{m[1]}{int(dia)} {MESES[int(mes) - 1]} {ano}</time>"
+
+
+_TIME = re.compile(r'(<time datetime="(\d{4}-\d{2}-\d{2})"[^>]*>)\d{2}/\d{2}/\d{4}</time>')
+
+
 def translate_html(texto: str, engine, route_pt: str, route_en: str) -> str:
     p = TradutorHTML(engine, route_pt, route_en)
     p.feed(texto)
     p.close()
     p._descarrega()  # texto após a última tag
-    return "".join(p.saida)
+    return _TIME.sub(_data_em_ingles, "".join(p.saida))

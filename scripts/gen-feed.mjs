@@ -17,6 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { loadContent, dataPt } from './gen-videos.mjs';
 import { loadEcossistema, publicUrl, NATUREZAS } from './catalogo/dados.mjs';
+import { dataNoJsonLd } from './catalogo/metadados.mjs';
 import { tituloEDescricao } from './gen-busca.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,27 +60,7 @@ export function xmlEscape(s) {
 // Leitura do datePublished do JSON-LD
 // ---------------------------------------------------------------------------
 
-/** RF-FD-10/D3: extrai datePublished do primeiro WebPage em um JSON-LD (top-level ou @graph). */
-function extrairDatePublished(html) {
-  const blocos = [];
-  const re = /<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/gi;
-  let m;
-  while ((m = re.exec(html)) !== null) blocos.push(m[1]);
-
-  for (const bloco of blocos) {
-    let obj;
-    try { obj = JSON.parse(bloco); } catch { continue; }
-    if (Array.isArray(obj['@graph'])) {
-      const wp = obj['@graph'].find((n) => {
-        const t = n['@type'];
-        return t === 'WebPage' || (Array.isArray(t) && t.includes('WebPage'));
-      });
-      if (wp?.datePublished) return String(wp.datePublished).slice(0, 10);
-    }
-    if (obj.datePublished) return String(obj.datePublished).slice(0, 10);
-  }
-  return null;
-}
+// RF-FD-10/D3: dataNoJsonLd (catalogo/metadados.mjs), a mesma dos cartões e dos recentes.
 
 /** RF-FD-04: verifica se HTML tem meta robots noindex. */
 function temNoindex(html) {
@@ -155,7 +136,7 @@ export function montaFeed(videos, temas, eco, { lerSrc = null, lerEnHtml = null 
     if (temNoindex(html)) continue;
 
     // RF-FD-10: data via datePublished do JSON-LD
-    const dp = extrairDatePublished(html);
+    const dp = dataNoJsonLd(html);
     if (!validarData(dp)) {
       throw new Error(`gen-feed: página "${slug}" sem datePublished válido no JSON-LD`);
     }

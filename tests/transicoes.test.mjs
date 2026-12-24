@@ -250,9 +250,10 @@ test('mergulho no play: fundo e triângulo crescem com os mesmos fatores, cada v
 
 // ── Família destinos da home nova (SDD-destinos-da-home, RF-VT-38, RF-VT-39) ──────────────────────
 import { ROTAS_DESTINO } from '../src/transicoes/familias.mjs';
+import { RECENTES } from '../scripts/home/destaques.mjs';
 
 test('família destinos: projetos do YAML e textos recentes, montados no build (RF-VT-38)', () => {
-  for (const r of ['/acessibilidade', '/case-agents', '/agent-ready', '/boutique-empresarial-showcase', '/a-quem-a-empresa-delega', '/curiosidade-e-investigacao']) {
+  for (const r of ['/acessibilidade', '/case-agents', '/agent-ready', '/boutique-empresarial-showcase', ...RECENTES.filter((x) => !x.video).map((x) => x.rota)]) {
     assert.ok(ROTAS_DESTINO.includes(r), r);
     assert.equal(familiaDe(r)?.nome, 'destinos', r);
   }
@@ -269,7 +270,7 @@ test('tipoDeTransicao: home → destino é avanço, destino → home é retorno,
 });
 
 test('o plugin injeta a camada nos destinos; a pré-busca da home inclui os destinos e nunca prerender (RF-VT-38, RF-VT-39, CA-52)', () => {
-  for (const f of ['/repo/src/acessibilidade.html', '/repo/src/boutique-empresarial-showcase.html', '/repo/src/a-quem-a-empresa-delega.html']) {
+  for (const f of ['/repo/src/acessibilidade.html', '/repo/src/boutique-empresarial-showcase.html', ...RECENTES.filter((x) => !x.video).map((x) => `/repo/src${x.rota}.html`)]) {
     assert.deepEqual(injetar(f).map((x) => x.tag), ['style', 'script', 'script'], f);
   }
   for (const f of ['/repo/src/en/acessibilidade.html', '/repo/src/cookies.html']) assert.equal(injetar(f), undefined, f);

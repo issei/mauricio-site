@@ -230,10 +230,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does that replace the TDD or acceptance tests?",
+          "name": "Does that replace TDD or acceptance tests?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nope. They act at different levels: the specification defines which problem to solve, for whom and with what criteria; the TDD verifies the next code increment. The TDD makes feedback cheap, but does not make acceptance criteria correct. When the same model writes the specification and tests, a green test can only confirm the error of the model itself. Therefore, the expected result is defined or validated by people."
+            "text": "Nope. They act at different levels: the specification defines which problem to solve, for whom and with what criteria; the TDD verifies the next code increment. The TDD makes feedback cheap, but does not make the acceptance criteria correct. When the same model writes the specification and tests, a green test can only confirm the error of the model itself. Therefore, the expected result is defined or validated by people."
           }
         },
         {
@@ -306,7 +306,7 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/especificacao-conversacional#g-spec-retrospectiva",
           "name": "Spec-retrospective",
-          "description": "Mode in which intent is rebuilt from code, logs and incidents. The risk is to give consistency to what was accidental."
+          "description": "Mode in which intention is rebuilt from code, logs and incidents. The risk is to give consistency to what was accidental."
         }
       ]
     }
@@ -371,7 +371,7 @@ and the differences between documentation, testing and code are traceable.
         </p>
         <p class="ecs-aviso">
           <span class="ecs-selo ecs-selo--proposta">Proposal</span>
-          <strong>Developmental framework.</strong> The complete workflow has not yet been
+          <strong>Developmental framework.</strong> The full workflow has not yet been
 compared to a baseline; components have partial evidence.
         </p>
         <p class="ecs-byline">
@@ -388,7 +388,7 @@ compared to a baseline; components have partial evidence.
         <figure class="ecs-figure" aria-labelledby="v1-cap">
           <p class="ecs-figure__label">Figure 1 · The Conflict Crossing the Page <span class="ecs-selo ecs-selo--cenario">illustrative scenario</span></p>
           <svg viewBox="0 0 520 340" role="img"
-            aria-label="Triangle with three nodes connected: documentation, characterization test and new code. At the center, the question: who decides?">
+            aria-label="Triangle with three nodes connected to each other: documentation, characterization test and new code. In the center, the question: who decides?">
             <line x1="260" y1="86" x2="123" y2="236" class="ecs-svg-edge" />
             <line x1="260" y1="86" x2="397" y2="236" class="ecs-svg-edge" />
             <line x1="238" y1="282" x2="282" y2="282" class="ecs-svg-edge" />
@@ -446,7 +446,7 @@ It does today, without judging if this behavior is correct. The figure returns r
   <dl class="ed-facts">
     <div class="ed-fact"><dt>Nature</dt><dd>Proposal</dd></div>
     <div class="ed-fact"><dt>Format</dt><dd>Essay</dd></div>
-    <div class="ed-fact"><dt>Depth</dt><dd>In-depth reading · ~9 min for central idea · ~23 min complete</dd></div>
+    <div class="ed-fact"><dt>Depth</dt><dd>In-depth reading · ~9 min for central idea · ~21 min complete</dd></div>
   </dl>
   <p class="ed-shortcut">You prefer the essentials first? <a href="#em-sintese">Read synthesis (~1 min)</a></p>
 </div>
@@ -497,7 +497,7 @@ The solution corresponds to the problem that should be solved.
 Artifacts before anyone could see it. The risk is not just the wrong code: it is a
 interpretation not yet validated to become an apparently consistent implementation.
 In legacy systems (old systems that follow in production),
-business is spread between code, integrations, outdated documentation and the
+business is spread between code, integrations, outdated documentation and
 memory of few people.
           </p>
           <p>
@@ -524,7 +524,7 @@ What's lost between the conversation and the code.
           <figcaption id="v2-cap">In each passage between two stages, three things can happen:</figcaption>
           <ul class="ecs-losses">
             <li><strong>Lose context:</strong> the summary discards what seemed detail.</li>
-            <li><strong>Introduce:</strong> the model fills a gap with something plausible.</li>
+            <li><strong>Enter inference:</strong> the model fills a gap with something plausible.</li>
             <li><strong>Create contradiction:</strong> two artifacts start saying different things.</li>
           </ul>
         </figure>
@@ -566,7 +566,7 @@ solution already chosen, and each category requires a different treatment.
 
         <div class="ecs-scroll" tabindex="0" role="region" aria-label="Table: the four categories of the application">
           <table class="ecs-table ecs-table--stack">
-            <caption>Figure 3 · Order noted. The literal phrase contains only objectives and a solution; the need does not appear in it.</caption>
+            <caption>Figure 3 · Order noted. The literal phrase contains only goals and a solution; the need does not appear in it.</caption>
             <thead>
               <tr><th scope="col">Category</th><th scope="col">In the scenario</th><th scope="col">Treatment</th></tr>
             </thead>
@@ -594,7 +594,7 @@ help and another in which it can distort, mapped into <a href="#etapas">Step by 
         <p class="ecs-small">
           See also: <a href="./formulacao-de-problemas.html#tese">formulate the problem before compromising the solution</a>
           and <a href="./proposta-engenharia-reversa.html#inventario">the survey of the current state (As-Is) in Salesforce legacy</a>.
-Base: ISO/IEC/IEEE 29148:2018 (checking and validation are distinct); NASA <em>Systems Engineering Handbook</em> (needs do not prescribe solution); Ferrari et al. (2016) and Burnay et al. (2014) (ambiguities and omissions reveal tacit knowledge; so it is worth talking to operation, support and integrations, and not just reading the code).
+Base: ISO/IEC/IEEE 29148:2018 (checking and validation are distinct); NASA <em>Systems Engineering Handbook</em> (needs do not prescribe solution); Ferrari et al. (2016) and Burnay et al. (2014) (ambiguities and omissions reveal tacit knowledge; so it is worth talking with operation, support and integrations, and not just reading the code).
         </p>
       </div>
     </section>
@@ -630,7 +630,7 @@ Society). The proposal explores how the AI can support these activities without 
               <tr><th scope="col">Talk to AI</th><th scope="col">Structured conversational specification</th></tr>
             </thead>
             <tbody>
-              <tr><td>Free history, no state governed</td><td>Versified artifacts, with ID, responsible and change policy</td></tr>
+              <tr><td>Free history, no state governed</td><td>Versified artifacts, ID, responsible and change policy</td></tr>
               <tr><td>The goal changes without registration</td><td>Problem, criterion of success, scope and out of explicit scope</td></tr>
               <tr><td>The decision is implicit in the answer</td><td>Decisions, rejected alternatives and open questions recorded</td></tr>
               <tr><td>Fluency is the perceived criterion</td><td>Acceptable and auditable criteria</td></tr>
@@ -691,7 +691,7 @@ Of agents' logs.
         <p class="ecs-small" style="margin-top:1.2rem">
           Related practice: <a href="./devin.html">Vibe Coding with Devin</a>, which this proposal complements, and
           <a href="./engenharia-agentes-ia.html#governanca">Agent-driven governance</a>.
-Base: SWEBOK Guide v4.0a (Requirement Area) as disciplinary reference. Böckeler/Thoughtworks (2025) describes “spec-driven development” as an unstable label (spec-first, spec-anchored, spec-as-source); informal uses (marmelab, Bechtel, McGuinness) are use, not evidence.
+Base: SWEBOK Guide v4.0a (Requirement Area) as disciplinary reference. Böckeler/Thoughtworks (2025) describes “spec-driven development” as unstable label (spec-first, spec-anchored, spec-as-source); informal uses (marmelab, Bechtel, McGuinness) are use, not evidence.
         </p>
       </div>
     </section>
@@ -749,7 +749,7 @@ Thinking serves as a map; it is not presented as proof of anything.
               <tr>
                 <th scope="row">Test and validate</th>
                 <td data-label="Onde a IA ajuda">translate criteria into tests and support characterization tests</td>
-                <td data-label="O que pode distorcer">Green test against wrong acceptance criteria, written by the AI itself</td>
+                <td data-label="O que pode distorcer">green test against wrong acceptance criteria, written by the AI itself</td>
                 <td data-label="Controle">acceptance criteria defined by persons; independent tests</td>
                 <td data-label="Seção"><a href="#tdd">TDD</a></td>
               </tr>
@@ -763,7 +763,7 @@ Thinking serves as a map; it is not presented as proof of anything.
     <section id="protocolo" class="ecs-section" aria-labelledby="protocolo-titulo">
       <div class="ecs-container">
         <p class="ecs-eyebrow">Protocol <span class="ecs-selo ecs-selo--proposta">Proposal</span> <span class="ecs-selo ecs-selo--cenario">illustrative scenario</span></p>
-        <h2 id="protocolo-titulo" class="ecs-title">Five practices for AI exit to be challenged</h2>
+        <h2 id="protocolo-titulo" class="ecs-title">Five practices so that exit from the AI can be challenged</h2>
         <div class="ecs-prose">
           <p>
             In this proposal, the contribution of the model only counts when its outputs can be
@@ -773,20 +773,20 @@ the approval of a proposal with exceptional discount.
         </div>
         <ol class="ecs-steps">
           <li><strong>Record the origin of each statement.</strong>
-            <p>Interview, document, code inspection, operational observation, inference or formal decision. The conversation with the model does not replace observing the operation or inspecting the legacy: the sources confer on each other.</p></li>
+            <p>Interview, document, code inspection, operational observation, inference or formal decision. The conversation with the model does not replace observing the operation or inspecting the legacy: the sources give each other.</p></li>
           <li><strong>Separate facts, hypotheses and proposals.</strong>
             <p>A plausible response from the model is not evidence that the rule exists.</p></li>
           <li><strong>Keep to-dos visible.</strong>
             <p>Relevant uncertainty remains open, responsible, until it is resolved or accepted as a risk.</p></li>
           <li><strong>Use examples and counterexamples.</strong>
-            <p>Normal situation, limit and exception. In the scenario: within the limit, automatic approval; above, authorized person and justification; incomplete data, the proposal does not advance; altered value after approval, may require further evaluation. They're hypotheses until confirmation. The model suggests cases; it does not promote the approved rule.</p></li>
+            <p>Normal situation, limit and exception. In the scenario: within the limit, automatic approval; above, authorized person and justification; incomplete data, the proposal does not advance; value changed after approval, may require further evaluation. They're hypotheses until confirmation. The model suggests cases; it does not promote the approved rule.</p></li>
           <li><strong>Review in proportion to the risk.</strong>
             <p>Commercial, regulatory and critical integration decisions go through those with authority.</p></li>
         </ol>
         <div class="ecs-prose" style="margin-top:1.2rem">
           <p>
             It is not bureaucracy for every sentence: it is to be able to distinguish what is known, what is supposed to be
-and what you've decided. And validating understanding is not validating the result. The conversation
+And what you've decided. And validating understanding is not validating the result. The conversation
 can reveal if people understand the rule in different ways, not that the
 modernization will reduce incidents.
           </p>
@@ -818,7 +818,7 @@ pendencia: aberta</code></pre>
             <li>[2] <code>status</code>: fact, hypothesis, proposal or decision.</li>
             <li>[3] <code>nao_conhecido</code>: the to-do is visible.</li>
             <li>[4] <code>exemplos</code> and <code>sugerido_pela_ia</code>: normal cases, limit and exception; the suggestion is not a rule.</li>
-            <li>[5] <code>risco</code> and <code>decide</code>: the review required and who decides.</li>
+            <li>[5] <code>risco</code> and <code>decide</code>: the revision required and who decides.</li>
           </ol>
         </figure>
 
@@ -826,7 +826,7 @@ pendencia: aberta</code></pre>
           See also: <a href="./engenharia-confianca.html#modulo-1">Reveal Implicit</a> (invented current state),
           <a href="./formulacao-de-problemas.html#parada">when you stop investigating</a> and
           <a href="./knowledge-os-presentation.html#tipologia">typed and addressable knowledge</a>.
-Base: NIST AI 600-1 treats confabulation (possible and false responses) as a risk to manage; W3C PROV-DM offers a provenance model; Parasuraman &amp; Manzey (2010) and Buçinca et al. (2021) document the automation bias, and cognitive strength function reduced dependence on AI in an experiment; SWEBOK lists the sources of requirements that underpin practice 1.
+Base: NIST AI 600-1 treats confabulation (possible and false responses) as a risk to manage; W3C PROV-DM offers a provenance model; Parasuraman &amp; Manzey (2010) and Buçinca et al. (2021) document the automation bias, and cognitive strength function reduced the dependence of AI in experiment; SWEBOK lists the sources of requirements that underpin practice 1.
         </p>
       </div>
     </section>
@@ -897,7 +897,7 @@ The decision is registered.
             Each artifact has a responsibility and a limit. Business rules register
 adopted policies, but do not guarantee implementation. The characterization tests
 record the legacy, including defects and obsolete rules. The code implements a
-version, but does not prove adherence to intent. There is no universal source of truth.
+version, but does not prove adherence to intention. There is no universal source of truth.
           </p>
           <p>
             The divergence (in English, <em>drift</em>) is the situation in which artifacts should
@@ -949,7 +949,7 @@ commercial; the model may have detected the conflict, but it did not solve it.
 
         <div class="ecs-prose" style="margin-top:1.6rem">
           <p>
-            The reverse: if the new code does not meet an approved criterion, change the criterion
+            The reverse case: if the new code does not meet an approved criterion, change the criterion
 requires explicit decision. Editing the test for him to pass is a decision without registration. A
 traceability is valid in both directions (decision → criterion → test → component; failure
 → rule to review), with depth proportional to criticality and the requirement of
@@ -1012,7 +1012,7 @@ Explicable and treatable.
               <li><code>bloqueado</code></li>
               <li><code>resolvido</code></li>
             </ul>
-            <p class="ecs-small">In the proposed workflow, the agent does not quietly harmonize conflicting versions: if it cannot demonstrate the relationship, record “unknown”.</p>
+            <p class="ecs-small">In the proposed workflow, the agent does not quietly harmonize conflicting versions: if it cannot demonstrate the relationship, register “unknown”.</p>
           </div>
         </details>
 
@@ -1026,7 +1026,7 @@ Explicable and treatable.
           <a href="./develop-engineering.html#cena-01">Five sources of truth, each with limited authority</a>
           and <a href="./develop-engineering.html#cena-07">Evidence Record: the receipt of each validation</a>.
 For auditable architecture, see <a href="./apresentacao.html">Auditable AI architecture</a>.
-Base: Gotel &amp; Finkelstein (1994) on traceability before and after specification; Rempel &amp; Mäder (2017) associate more complete traceability with fewer defects in 24 open source projects (association, not cause); Fucci et al. (2022) show that missing links between requirements and tests prevented the evaluation of a quality intervention.
+Base: Gotel &amp; Finkelstein (1994) on traceability before and after specification; Rempel &amp; Mäder (2017) associate more complete traceability with fewer defects in 24 open source projects (association, not cause); Fucci et al. (2022) show that missing links between requirements and tests prevented evaluating a quality intervention.
         </p>
       </div>
     </section>
@@ -1038,14 +1038,14 @@ Base: Gotel &amp; Finkelstein (1994) on traceability before and after specificat
         <h2 id="tdd-titulo" class="ecs-title">The specification decides what to check; the TDD checks</h2>
         <div class="ecs-prose">
           <p>
-            A term before following: <strong>acceptance criteria</strong> are the source of the expected result with
+            A term before following: <strong>criteria for acceptance</strong> are the source of the expected result with
 which the test compares the observed behavior.
           </p>
           <p>
             The difference between approaches is the control unit. The TDD (write a test that
-failure, minimum code for it to pass, and then refactor) answers “what’s next
+failure, minimum code for it to pass, and then refactor) answers “what is next
 smaller increment and how do I find that it continues to work?”. The specification
-answers “what problem, for whom, with what rules, restrictions and criteria?”. The TDD
+responds “what problem, for whom, with what rules, restrictions and criteria?”. The TDD
 makes feedback cheap; does not make the acceptance criteria correct. Without intention and scope, TDD can
 test the wrong thing efficiently. No executable acceptance criteria, the specification can
 document a wrong intention.
@@ -1099,9 +1099,9 @@ coexist: the first is evidence, the second is criterion.
                 </thead>
                 <tbody>
                   <tr><th scope="row">Purpose</th><td>Reduce loss of intent between conversation, requirements, code and testing</td><td>Guide incremental design and implementation by executable tests with quick feedback</td></tr>
-                  <tr><th scope="row">Control unit</th><td>Product intent, rules, restrictions and criteria</td><td>Observable code behaviour, in general function, class or module</td></tr>
+                  <tr><th scope="row">Control unit</th><td>Product intent, rules, restrictions and criteria</td><td>observable code behavior, in general function, class or module</td></tr>
                   <tr><th scope="row">Acceptance criteria</th><td>It is only verifiable if each requirement has observable condition, limits and procedure; fluent text or human approval is not enough</td><td>A green test only ensures that the exercised behavior meets the accepted criteria encoded in that environment</td></tr>
-                  <tr><th scope="row">Divergence</th><td>High risk of drift spec; requires explicit policy, versioning and detection</td><td>Detects regression in what is exercised; tests can become obsolete or be changed to accommodate code</td></tr>
+                  <tr><th scope="row">Divergence</th><td>High risk of drift spec; requires explicit policy, versioning and detection</td><td>Detects regression in what is exercised; tests may become obsolete or be changed to accommodate the code</td></tr>
                   <tr><th scope="row">Evidence</th><td>Components with isolated studies; complete workflow without localized study</td><td>Small and contextual effect (see below)</td></tr>
                 </tbody>
               </table>
@@ -1120,7 +1120,7 @@ and Microsoft, observed defects density 40–90% lower and 15–35% longer
 development, with threats to validity declared by the authors. Liu et al. (2023),
 EvalPlus) showed that expanded tests find errors that the original tests
 Let them through. The conclusion is that the proposal does not claim superiority over the TDD
-nor replaces it: provides context and decisions; TDD provides local feedback and protection
+nor replaces: provides context and decisions; TDD provides local feedback and protection
 against regression.
           </p>
         </div>
@@ -1146,8 +1146,8 @@ Base: Beck (2002), TDD; Feathers (2004), legacy code characterization tests.
             Modernisation is not complete because the code has been rewritten. Indicators
 below need operational definition, baseline and observation period; more
 documents or tests do not prove, alone, that the system has become more sustainable. As
-complete definitions (recall of requirements, residual ambiguity per 100 requirements,
-precision and recall of links, DORA metrics) are in the kit.
+full definitions (recall of requirements, residual ambiguity per 100 requirements,
+accuracy and recall of links, DORA metrics) are in the kit.
           </p>
         </div>
 
@@ -1167,7 +1167,7 @@ precision and recall of links, DORA metrics) are in the kit.
             <ul>
               <li>Time to understand and implement a rule change.</li>
               <li>Incidents, regressions and emergency corrections after release.</li>
-              <li>Rework attributed to the divergence between intention and implementation, measurable because the divergence policy classifies the cause.</li>
+              <li>Rework attributed to the divergence between intention and implementation, measurable because divergence policy classifies the cause.</li>
             </ul>
           </div>
         </div>
@@ -1191,7 +1191,7 @@ precision and recall of links, DORA metrics) are in the kit.
 specification and detection of ambiguity, with flaws in domain terminology,
 interfaces and restrictions. The research is mostly laboratory, and LLMs as
 requirements reviewers had inconsistent results. No study was found
-controlled or longitudinal workflow complete against a baseline aligned to
+controlled or longitudinal of the complete workflow facing a baseline aligned to
 ISO/IEC/IEEE 29148 and SWEBOK.
           </p>
         </div>
@@ -1201,7 +1201,7 @@ ISO/IEC/IEEE 29148 and SWEBOK.
         <ol class="ecs-steps">
           <li><strong>Set up an independent reference package</strong>
             <p>Needs, rules, restrictions and border cases, before or in parallel to solicitation.</p></li>
-          <li><strong>Conduct IA-elication by registering source</strong>
+          <li><strong>Drive IA-elication by registering source</strong>
             <p>Separating fact, inference and proposition.</p></li>
           <li><strong>Independent review</strong>
             <p>By at least two people in the domain.</p></li>
@@ -1217,9 +1217,9 @@ ISO/IEC/IEEE 29148 and SWEBOK.
         <p class="ecs-small" style="margin-top:1rem">
           See also: <a href="./formulacao-de-problemas.html#falseabilidade">how to refute a hypothesis</a>,
           <a href="./develop-engineering.html#cena-09">what an article does not yet prove</a>,
-          <a href="./sustentacao.html">support</a>, for incidents and emergency corrections as indicator, and
+          <a href="./sustentacao.html">support</a>, for emergency incidents and corrections as indicator, and
           <a href="./operacao-capital-cognitivo.html">the total cost of the AI</a>, including inference and review.
-Base: ISO/IEC/IEEE 15939:2017 (baseline measurement) and ISO/IEC 25010:2023 (product quality) serve as a reference for defining indicators; DORA (delivery time, change failure, recovery) enters as operational indicator. The LLM studies on requirements are in Group 2 of the References.
+Base: ISO/IEC/IEEE 15939:2017 (baseline measurement) and ISO/IEC 25010:2023 (product quality) serve as a reference to define indicators; DORA (delivery time, change failure, recovery) enters as operational indicator. The LLM studies on requirements are in Group 2 of the References.
         </p>
       </div>
     </section>
@@ -1228,7 +1228,7 @@ Base: ISO/IEC/IEEE 15939:2017 (baseline measurement) and ISO/IEC 25010:2023 (pro
     <section id="comece" class="ecs-section" aria-labelledby="comece-titulo">
       <div class="ecs-container">
         <p class="ecs-eyebrow">Where to start</p>
-        <h2 id="comece-titulo" class="ecs-title">Start with a flow, not the entire system.</h2>
+        <h2 id="comece-titulo" class="ecs-title">Start with a flow, not the whole system.</h2>
         <div class="ecs-prose">
           <p>
             Choose a representative flow, apply the five practices, register the first
@@ -1279,7 +1279,7 @@ which may be examined and contested.
         <h2 id="referencias-titulo" class="ecs-title">References and origin</h2>
         <div class="ecs-prose">
           <p>
-            Standards and guides are the foundation of the design, not experiment: none of them validates this
+            Norms and guides are the foundation of the design, not experiment: none of them validates this
 workflow. References are grouped by the type of evidence.
           </p>
         </div>
@@ -1309,7 +1309,7 @@ workflow. References are grouped by the type of evidence.
               <li><a href="https://doi.org/10.1109/TSE.2012.28" target="_blank" rel="noopener">Rafique &amp; Mišić (2013) — Meta-analysis of TDD</a></li>
               <li><a href="https://doi.org/10.1007/s10664-016-9490-0" target="_blank" rel="noopener">Tosun et al. (2017) — Industry experiment on TDD</a></li>
               <li><a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Realizing-Quality-Improvement-Through-Test-Driven-Development-Results-and-Experiences-of-Four-Industrial-Teams-nagappan_tdd.pdf" target="_blank" rel="noopener">Nagappan et al. (2008) — TDD in four industrial teams</a></li>
-              <li><a href="https://arxiv.org/abs/2307.07381" target="_blank" rel="noopener">Ronanki et al. (2023) — ChatGPT and requirement elicitation</a></li>
+              <li><a href="https://arxiv.org/abs/2307.07381" target="_blank" rel="noopener">Ronanki et al. (2023) — ChatGPT and request</a></li>
               <li><a href="https://arxiv.org/abs/2404.17842" target="_blank" rel="noopener">Krishna et al. (2024) — LLMs in requirements specifications</a></li>
               <li><a href="https://www.ipr.mdu.se/pdf_publications/7221.pdf" target="_blank" rel="noopener">Bashir et al. (2025) — Detection of ambiguity with LLMs</a></li>
               <li><a href="https://arxiv.org/abs/2509.11446" target="_blank" rel="noopener">Zadenoori et al. (2025, preprint) — LLMs for requirements engineering</a></li>
@@ -1352,13 +1352,13 @@ workflow. References are grouped by the type of evidence.
           </div>
         </div>
         <p class="ecs-small" style="margin-top:1.6rem">
-          Origin: synthesis of research documents of the author (2026), conferred against
+          Origin: synthesis of research documents of the author (2026), conferred against the
 sources above.
         </p>
       </div>
     </section>
 
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="../boutique-empresarial-showcase.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Boutique Empresarial</a> <span style="display:block;font-size:.88rem">Also in Specification and development and Agentic engineering.</span></li><li><a href="./apresentacao.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Auditable AI architecture</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="../boutique-empresarial-showcase.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Boutique Empresarial</a> <span style="display:block;font-size:.88rem">Also in Specification and development and Agentic engineering.</span></li><li><a href="./develop-engineering.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Deterministic Grounding</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 
   <!-- AEO-BODY:START — gerado por scripts/seo/build-aeo.mjs -->
@@ -1366,14 +1366,14 @@ sources above.
   <div class="aeo-tldr" id="em-sintese">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">What is Structured Conversational Specification</h2>
-    <p class="aeo-tldr__lede">Structured Conversational Specification is a <strong>workflow proposal</strong> where the AI helps to elicit and register requirements: it asks questions, compares interpretations and suggests examples. It's up to you. <strong>persons with authority</strong>. Each statement has origin and status, and differences between documentation, testing and code follow an explicit policy. The efficacy of complete workflow has not yet been evaluated.</p>
+    <p class="aeo-tldr__lede">Structured Conversational Specification is a <strong>workflow proposal</strong> where the AI helps to elicit and register requirements: asks questions, compares interpretations and suggests examples. It's up to you. <strong>persons with authority</strong>. Each statement has origin and status, and the divergences between documentation, testing and code follow an explicit policy. The efficacy of complete workflow has not yet been evaluated.</p>
     <ul class="aeo-tldr__points">
       <li><strong>The AI proposes; people decide</strong> — the authority matrix separates who decides who it supports; the model has no substantive authority by default.</li>
       <li><strong>Five Practices</strong> — record the origin, separate fact of hypothesis, keep to-dos visible, use examples and counterexamples and review in proportion to the risk.</li>
-      <li><strong>Governmentd Divergence</strong> — documentation, testing and code tend to differ; policy defines who resolves, how and where the decision is recorded.</li>
+      <li><strong>Governmentd Divergence</strong> — documentation, testing and code tend to differ; policy defines who resolves, how and where the decision is registered.</li>
       <li><strong>Complements TDD, does not replace it</strong> — the specification decides what to verify; the TDD checks. Acceptance criteria (the expected result) come from people.</li>
     </ul>
-    <p class="aeo-tldr__foot">Part of the same method of <a href="/en/engenharia-confianca">Trust Engineering</a> and practice of <a href="/en/devin">Vibe Coding with Devin</a>: the registered intention, with human authority, before or after the code.</p>
+    <p class="aeo-tldr__foot">Part of the same method of <a href="/en/engenharia-confianca">Trust Engineering</a> and practice of <a href="/en/devin">Vibe Coding with Devin</a>: the recorded intention, with human authority, before or after the code.</p>
   </div>
   <div class="aeo-faq">
     <p class="aeo-eyebrow">Frequently Asked Questions</p>
@@ -1384,15 +1384,15 @@ sources above.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the difference between this proposal, Vibe Spec-ing and Spec-Driven Development?</summary>
-      <div class="aeo-faq__a"><p>Vibe Spec-ing was the previous name of this framework. It changed because &quot;vibe&quot; suggests the opposite of what the proposal requires: registration, authority and verification. Spec-Driven Development is an unstable label for practices where the specification comes before the code (spec-first, spec-anchored, spec-as-source). The Structured Conversational Specification is a specific workflow within this space, with explicit human authority and policy of divergence.</p></div>
+      <div class="aeo-faq__a"><p>Vibe Spec-ing was the previous name of this framework. Changed because &quot;vibe&quot; suggests the opposite of what the proposal requires: registration, authority and verification. Spec-Driven Development is an unstable label for practices where the specification comes before the code (spec-first, spec-anchored, spec-as-source). The Structured Conversational Specification is a specific workflow within this space, with explicit human authority and policy of divergence.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Can the AI approve business requirements or rules?</summary>
       <div class="aeo-faq__a"><p>No, by default. The model may ask, summarize, propose scenarios, point out contradictions and prepare changes, but does not receive authority to decide value, risk, compliance, acceptance or truth of domain. The authority matrix shall assign each decision to designated persons. It is a proposed governance policy, to be adjusted to each organization.</p></div>
     </details>
     <details class="aeo-faq__item">
-      <summary class="aeo-faq__q">Does that replace the TDD or acceptance tests?</summary>
-      <div class="aeo-faq__a"><p>Nope. They act at different levels: the specification defines which problem to solve, for whom and with what criteria; the TDD verifies the next code increment. The TDD makes feedback cheap, but does not make acceptance criteria correct. When the same model writes the specification and tests, a green test can only confirm the error of the model itself. Therefore, the expected result is defined or validated by people.</p></div>
+      <summary class="aeo-faq__q">Does that replace TDD or acceptance tests?</summary>
+      <div class="aeo-faq__a"><p>Nope. They act at different levels: the specification defines which problem to solve, for whom and with what criteria; the TDD verifies the next code increment. The TDD makes feedback cheap, but does not make the acceptance criteria correct. When the same model writes the specification and tests, a green test can only confirm the error of the model itself. Therefore, the expected result is defined or validated by people.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Does it work for legacy systems?</summary>
@@ -1410,7 +1410,7 @@ sources above.
     <div class="ecs-container">
       <p class="ecs-footer__brand">Structured Conversational Specification</p>
       <p>
-        Workflow proposal in evaluation · Maurício Yokoyama Issei · © <span>2026</span>.
+        Workflow proposal under evaluation · Maurício Yokoyama Issei · © <span>2026</span>.
 The external works cited belong to their authors and editors, referenced for purposes
 educational and traceability, no bond or endorsement.
       </p>

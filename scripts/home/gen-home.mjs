@@ -7,7 +7,7 @@
  *   public/index.md → gêmeo Markdown da home (arquivo inteiro)
  *
  * Fontes: public/cv.json (nome, contato), specs/ecosystem.nav.yaml (projetos com
- * natureza "experiencia", na ordem do YAML), scripts/home/destaques.mjs (recentes) e
+ * natureza "experiencia", na ordem do YAML), scripts/home/destaques.mjs (recentes, por data) e
  * scripts/home/home.data.mjs (textos aprovados). Nenhum JavaScript insere texto na página.
  *
  * Uso: node scripts/home/gen-home.mjs [--check]
