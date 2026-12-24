@@ -61,6 +61,14 @@
       <category>Engenharia agêntica</category>
     </item>
     <item>
+      <title>Como o Reef Treina Agentes de IA Autônomos em Tempo Real!</title>
+      <link>https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o Reef, infraestrutura de código aberto para agentes que melhoram com o uso: o agente como modelo mais harness, o ciclo servir, observar, crescer e consolidar, o treino dos pesos com GPU, a evolução do harness sem GPU local, as receitas prontas e a publicação de versões sem parar o serviço. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
       <title>DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel</title>
       <link>https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</guid>
@@ -68,6 +76,15 @@
       <description>O vídeo apresenta o DA11Y.md, de Felipe A. Carriço, protocolo que ensina o agente de IA do Figma a criar, analisar e entregar telas acessíveis antes do código: contraste e áreas de toque calculados, anotações no próprio arquivo, ordem de leitura aprovada por uma pessoa e as mesmas réguas do A11Y.md. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
       <category>Acessibilidade e design</category>
       <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>DANDO VOZ À TECNOLOGIA: A Revolução do Text-to-Speech com Inteligência Artificial</title>
+      <link>https://mauricio.issei.com.br/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica como a conversão de texto em fala (TTS) com deep learning trocou as vozes robóticas por vozes naturais: o motor em duas partes, a arquitetura com serviços de nuvem e API, a personalização com SSML, o uso em acessibilidade e os riscos dos deepfakes de áudio. Vídeo publicado no YouTube em 15 de dezembro de 2025.</description>
+      <category>Ferramentas de IA</category>
+      <category>Acessibilidade e design</category>
     </item>
     <item>
       <title>Datadog  Do Caos à Clareza</title>
@@ -78,6 +95,15 @@
       <category>Cloud e confiabilidade</category>
     </item>
     <item>
+      <title>Desbloqueando a IA com MCP</title>
+      <link>https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Model Context Protocol (MCP), padrão aberto que liga aplicações de IA a dados e ferramentas externas, como um USB-C para a IA: o problema N por M, a arquitetura de host, cliente e servidor, exemplos na AWS e na Salesforce, segurança e adoção. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
+      <category>Engenharia agêntica</category>
+      <category>Ferramentas de IA</category>
+    </item>
+    <item>
       <title>Desvendando o AHP: O Novo Protocolo para Agentes de IA</title>
       <link>https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</guid>
@@ -85,6 +111,23 @@
       <description>O vídeo explica o Agent Host Protocol (AHP), especificação da Microsoft para vários clientes verem a mesma sessão de agente de IA: árvore de estado imutável por canal, reconciliação otimista, JSON-RPC 2.0, canais por URI, autenticação fora do estado, reconexão e negociação de versão. Vídeo publicado no YouTube em 24 de maio de 2026.</description>
       <category>Engenharia agêntica</category>
       <category>Especificação e desenvolvimento</category>
+    </item>
+    <item>
+      <title>IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)</title>
+      <link>https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra como IA e machine learning levam a engenharia de confiabilidade (SRE) do reativo ao proativo: os pilares técnicos, um caso de mineração em que um alerta de vibração evitou uma falha cara, a inconsistência entre modelos de visão e a governança com explicabilidade para uma IA confiável. Vídeo publicado no YouTube em 5 de dezembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!</title>
+      <link>https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o NVIDIA SkillSpector, scanner que responde se uma skill de agente de IA é segura para instalar: análise estática rápida, avaliação semântica opcional por LLM, 71 padrões de vulnerabilidade em 17 categorias, nota de risco de 0 a 100 e uso pela linha de comando ou como servidor MCP. Vídeo publicado no YouTube em 7 de outubro de 2026.</description>
+      <category>Engenharia agêntica</category>
     </item>
     <item>
       <title>O Algoritmo da Consistência</title>
@@ -407,48 +450,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo resume a engenharia de agentes de IA: tratar o modelo de linguagem como um componente, e não como o piloto, num pipeline determinístico. Passa pelo resíduo interpretativo, pela separação entre cérebro e vitrine, pelos contratos rígidos, pela hipótese do mundo aberto, pelo FinOps e pela governança com BDD e IA explicável. Vídeo publicado no YouTube em 19 de junho de 2026.</description>
       <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o lançamento do Google Antigravity, uma plataforma experimental que propõe passar a IA de copiloto a agente. Explica o modelo agent-first, os artefatos verificáveis e a Manager Surface, a recepção mista do lançamento e o novo papel de quem desenvolve: definir metas, revisar planos e orientar agentes. Vídeo publicado no YouTube em 19 de novembro de 2025.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Google OKF na Prática: Memória Persistente e Padrões de Conhecimento para Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Open Knowledge Format (OKF) 0.2, um formato aberto em texto simples para guardar conhecimento, e o projeto OKF Agent Memory, que usa o formato como memória persistente para agentes de IA. Explica a arquitetura em cinco camadas, as regras do agente e os comandos para usar no dia a dia. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>IA e o Fator Humano: Neurociência, Acessibilidade Radical (A11Y.md) e Comunidade</title>
-      <link>https://mauricio.issei.com.br/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o trabalho do designer Felipe A. Carriço: a IA acelera a produção de interfaces, mas a cognição humana continua a mesma. Mostra o A11Y.md, um protocolo aberto que faz agentes de código seguirem a WCAG 2.2 AA desde a primeira linha, e a comunidade AmigUX, feita de conversas horizontais e mentoria. Vídeo publicado no YouTube em 30 de setembro de 2026.</description>
-      <category>Acessibilidade e design</category>
-      <category>Tecnologia e cultura</category>
-    </item>
-    <item>
-      <title>Inferência Causal</title>
-      <link>https://mauricio.issei.com.br/videos/inferencia-causal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/inferencia-causal</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a diferença entre correlação e causalidade com o enigma do sorvete e dos afogamentos. Mostra o que é inferência causal, o raciocínio contrafactual e a variável de confusão, dá exemplos de uso na saúde pública e nos negócios e propõe um kit de três passos de pensamento causal. Vídeo publicado no YouTube em 5 de novembro de 2025.</description>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>Inversão de Controle (IoC) explicada de forma simples e prática</title>
-      <link>https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a inversão de controle (IoC): o componente deixa de criar as próprias dependências e passa a recebê-las de fora. Mostra a injeção de dependência via construtor, o uso de mocks nos testes e os contêineres de IoC que montam as dependências em sistemas grandes. Vídeo publicado no YouTube em 23 de janeiro de 2026.</description>
       <category>Especificação e desenvolvimento</category>
     </item>
   </channel>

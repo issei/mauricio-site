@@ -1,7 +1,83 @@
 # Como o Reef Treina Agentes de IA Autônomos em Tempo Real!
 
+O vídeo explica o Reef, infraestrutura de código aberto para agentes que melhoram com o uso: o agente como modelo mais harness, o ciclo servir, observar, crescer e consolidar, o treino dos pesos com GPU, a evolução do harness sem GPU local, as receitas prontas e a publicação de versões sem parar o serviço.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 11 de setembro de 2026 (7 min 24 s).
 Assistir: https://www.youtube.com/watch?v=UzAft6Vtytw
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## Agentes que melhoram a cada execução
+
+O vídeo explica como o Reef treina agentes de IA que não são estáticos: evoluem e aprendem com o tempo [00:00]. O roteiro tem cinco partes: o que é o Reef, o ciclo principal de aprendizado, o treino dos pesos do modelo, a evolução do harness e o lançamento contínuo [00:21].
+
+## O que é o Reef
+
+O Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente [00:42]. Ele une num fluxo contínuo a inferência do agente, o recebimento de feedback, o aprendizado e a entrega da nova versão [00:42].
+
+No Reef, o agente não é só o modelo de linguagem: é o sistema completo [01:03]. Ele tem duas partes [01:03]:
+
+- O modelo, com os pesos da rede neural [01:03].
+- O harness: o ciclo de controle, as ferramentas, as regras e os prompts [01:03].
+
+Essa divisão explica como o aprendizado acontece [01:25].
+
+## O ciclo principal
+
+Tudo gira em torno de quatro passos: servir, observar, crescer e consolidar (*commit*) [01:45]. O vídeo usa a analogia de uma escola [01:45]:
+
+1. Servir é o aluno fazendo a prova: o agente atende a requisição, e o sistema grava a interação como se emitisse um recibo [02:08].
+2. Observar é o professor corrigindo: o sistema recebe o feedback, de uma pessoa ou de uma validação automática, e o associa ao recibo [02:08].
+3. Crescer é o aluno estudando onde errou: o Reef usa os dados com nota para gerar uma atualização do sistema [02:29].
+4. Consolidar é o teste final: o sistema avalia a atualização e, se ela for aprovada, publica a nova versão [02:29].
+
+O aprendizado segue dois caminhos, um para cada parte do agente [02:50]. O treino dos pesos do modelo exige GPU [02:50]. A evolução do harness não precisa de GPU local: usa modelos hospedados para atualizar as habilidades e os prompts [03:11].
+
+## Treinar os pesos
+
+Em vez de bases de dados estáticas, o que alimenta o otimizador é o tráfego real, o feedback que acabou de chegar [03:33]. O Reef orquestra uma infraestrutura com GPU, integrada ao Slime, para atualizar os pesos com a experiência do próprio agente [03:33].
+
+Há receitas prontas [03:55]:
+
+- SAO: aprende com execuções individuais que receberam nota [03:55].
+- TTT-Discover: treina com tentativas repetidas na mesma tarefa difícil [03:55].
+- OpenClaw-RL: aprende com as conversas do agente, sem relatório manual [03:55].
+
+## Evoluir o harness
+
+Se faltar GPU, ou se a intenção for mudar o ambiente e não o modelo, o caminho é o harness [04:15]. Segundo o vídeo, um propositor olha o histórico de erros e sugere mudanças nas regras ou nas habilidades do agente [04:15]. Depois, um avaliador roda episódios simulados em ambientes isolados e descartáveis, para ver se a mudança melhora a pontuação antes de aprová-la [04:36].
+
+O harness também tem receitas [04:57]. Segundo o vídeo, o SkillClaw usa os erros operacionais para melhorar as ferramentas do agente [04:57]. O GEPA examina pontuações e transcrições para otimizar as instruções e os prompts [04:57]. Tudo isso usa APIs de modelos comuns, sem cluster de GPU local [05:18].
+
+## Lançamento e melhoria contínua
+
+Segundo o vídeo, os quatro passos correspondem a pacotes do software, cada um responsável por uma etapa [05:38].
+
+As versões aceitas entram no serviço sem tempo de parada: o agente continua respondendo, e as requisições seguintes usam a versão nova [06:00]. Segundo o vídeo, uma interação que começou na versão antiga termina nela, para não quebrar o contexto [06:21]. A documentação diz que o Reef guarda toda versão como artefato, o que permite voltar a uma anterior.
+
+Segundo o vídeo, quem desenvolve controla o ritmo com modos de treinamento automático, manual e híbrido. Dá para deixar o sistema evoluir sozinho ou exigir que uma equipe revise e aprove antes de publicar [06:21].
+
+A pergunta final: com essa infraestrutura aberta, quão rápido os agentes vão se aperfeiçoar sozinhos no mundo real [07:03]?
+
+## Perguntas frequentes
+
+### O que é o harness de um agente?
+
+É tudo o que roda a tarefa em volta do modelo: o ciclo de controle, as ferramentas, as regras e os prompts. No Reef, o agente é o modelo mais o harness [01:03].
+
+### Dá para usar o Reef sem GPU?
+
+Sim, no caminho de evolução do harness. Ele usa modelos hospedados por API para mudar prompts, regras e habilidades, sem cluster de GPU local [03:11].
+
+## Fontes
+
+- [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef): Repositório do projeto (licença Apache-2.0). Sustenta que o Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente, o ciclo em quatro passos (servir e registrar as interações com um recibo; associar o feedback ao registro; produzir uma atualização; avaliar e publicar a versão aceita), os dois caminhos de aprendizado (treino de pesos com GPU e Slime; otimização do harness com um endpoint de modelo, tarefas e um avaliador, sem GPU local) e as receitas SAO, TTT-Discover e GEPA.
+- [Reef — documentação](https://reefinfra.ai/docs/): Documentação oficial. Sustenta o Reef como servidor entre o agente e o modelo, que registra as chamadas e o feedback, treina uma nova versão do modelo ou do harness e a serve no mesmo endpoint; a definição de harness como o código, os prompts, as regras, as skills e as ferramentas que executam a tarefa; o uso da versão atual pelas requisições seguintes sem reiniciar; e a guarda de toda versão como artefato, o que permite voltar a uma anterior.
+- [Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning](https://arxiv.org/abs/2607.07508): Artigo de Hou et al. (julho de 2026). Sustenta o SAO, que troca a amostragem em grupo por uma única execução por prompt.
+- [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175): Artigo de Yuksekgonul et al. (janeiro de 2026). Sustenta o TTT-Discover, treino em tempo de teste para descoberta em problemas difíceis.
+- [OpenClaw-RL: Train Any Agent Simply by Talking](https://arxiv.org/abs/2603.10165): Artigo de Wang et al. (março de 2026). Sustenta que o OpenClaw-RL faz o agente melhorar só por ser usado, a partir das respostas, correções e feedback dos usuários.
+
+Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
 
