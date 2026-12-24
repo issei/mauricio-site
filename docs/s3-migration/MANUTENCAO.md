@@ -1,10 +1,9 @@
 # Manutenção de `s3://mauricio.issei.com.br/static/`
 
 Esta pasta guarda arquivos > 3MB (áudios, PDFs, imagens grandes) referenciados pelo site,
-mas **não versionados no GitHub**. O deploy (`.github/workflows/deploy.yml`) roda
-`aws s3 sync dist/ s3://mauricio.issei.com.br --delete --exclude "static/*"` — o
-`--exclude` garante que esta pasta nunca é tocada pelo CI/CD. Toda manutenção é manual,
-via AWS Console ou AWS CLI.
+mas **não versionados no GitHub**. O deploy (`.github/workflows/deploy.yml`) exclui
+`static/*` do envio e da remoção, e para se o plano de exclusão alcançar a pasta
+(`scripts/deploy/exclusoes.mjs`). Toda manutenção é manual, via AWS Console ou AWS CLI.
 
 ## Adicionar um novo arquivo
 

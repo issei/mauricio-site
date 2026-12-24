@@ -55,7 +55,10 @@ export function classificar(arquivo, slugs) {
   }
 
   let m;
-  if ((m = f.match(/^src\/(?:en\/)?([^/]+)\.html$/))) return { tipo: 'paginas', paginas: [m[1]] };
+  if ((m = f.match(/^src\/(?:en\/)?([^/]+)\.html$/))) {
+    // Página removida ou renomeada: quem aponta para ela pode ser qualquer outra.
+    return slugs.includes(m[1]) ? { tipo: 'paginas', paginas: [m[1]] } : { tipo: 'tudo', motivo: `página removida: ${f}` };
+  }
   if ((m = f.match(/^public\/(?:en\/)?([^/]+)\.md$/)) && slugs.includes(m[1])) return { tipo: 'paginas', paginas: [m[1]] };
   if ((m = f.match(/^public\/downloads\/(?:kit-)?([^/]+)\.[^./]+$/))) {
     const ps = paginasDoNome(m[1], slugs);

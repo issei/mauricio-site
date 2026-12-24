@@ -576,7 +576,7 @@ export default defineConfig({
    └─ Cache npm dependencies
    
 3. Install Dependencies
-   └─ npm install
+   └─ npm ci
    
 4. Build Project
    └─ npm run build → dist/
@@ -587,7 +587,7 @@ export default defineConfig({
    └─ Region: ${{ secrets.AWS_REGION }}
    
 6. Deploy to S3
-   └─ aws s3 sync dist/ s3://${{ secrets.S3_BUCKET_NAME }} --delete
+   └─ scripts/deploy/publicar.sh (envia, publica a função, apaga só o recuperável — ver CICD_OIDC.md)
    
 7. Invalidate CloudFront Cache
    └─ aws cloudfront create-invalidation --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} --paths "/*"
