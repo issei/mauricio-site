@@ -123,8 +123,9 @@ const gitDe = (d) => (...a) => {
 };
 function historico(...passos) {
   const { d, git, grava } = repo();
-  passos.forEach((f, i) => {
-    grava(f, `${i}`); git('add', '.');
+  passos.forEach((passo, i) => {
+    const [f, conteudo] = [passo].flat();
+    grava(f, conteudo ?? `${i}`); git('add', '.');
     const data = `2026-12-0${i + 1}T10:00:00+00:00`;
     const r = spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', '-c', 'commit.gpgsign=false', 'commit', '-qm', f],
       { cwd: d, env: { ...process.env, GIT_COMMITTER_DATE: data, GIT_AUTHOR_DATE: data } });
@@ -148,6 +149,22 @@ test('atualidade: artigo de vídeo novo, que regrava a ficha, o índice e o tema
 test('atualidade: interface autoral mais nova que o relatório continua reprovando', () => {
   const d = historico('REPORT.md', 'src/a.html', 'src/en/a.html');
   assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 0);
+});
+
+const catalogo = (bloco, fora = 'Conteúdos') => ['src/catalogo.html', `<h1>${fora}</h1><!-- CATALOGO:START -->${bloco}<!-- CATALOGO:END -->`];
+
+test('atualidade: no catálogo, só a contagem gerada mudar não envelhece o relatório', () => {
+  const d = historico('src/a.html', catalogo('<p>65 vídeos, 50 com artigo</p>'), 'REPORT.md', catalogo('<p>65 vídeos, 51 com artigo</p>'), 'src/videos/v.html');
+  assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 2);
+});
+
+test('atualidade: texto, marcação ou número fora do bloco do catálogo continua reprovando', () => {
+  const antes = catalogo('<p>65 vídeos</p>', 'Conteúdos 1');
+  for (const depois of [catalogo('<p>65 textos</p>', 'Conteúdos 1'), catalogo('<b>65 vídeos</b>', 'Conteúdos 1'), catalogo('<p>65 vídeos</p>', 'Conteúdos 2')]) {
+    // A contagem que muda depois não esconde a mudança autoral anterior.
+    const d = historico('src/a.html', antes, 'REPORT.md', depois, [depois[0], depois[1].replace('65', '66')]);
+    assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 0, depois[1]);
+  }
 });
 
 test('atualidade: clone raso informa NÃO VERIFICADA', () => {

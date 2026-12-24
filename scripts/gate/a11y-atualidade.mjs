@@ -12,8 +12,36 @@ const ultimo = (git, ...caminhos) => {
 };
 
 /**
+ * O bloco de temas do catálogo também é gerado e mostra contagens ("65 vídeos, 51 com artigo"), que
+ * mudam a cada artigo publicado. Commit que, no catálogo, só muda esses números não é mudança de
+ * interface. Mudança de texto, marcação ou qualquer coisa fora do bloco continua sendo.
+ */
+const CATALOGO = 'src/catalogo.html';
+const semContagens = (html) => html.replace(/<!-- CATALOGO:START -->[\s\S]*?<!-- CATALOGO:END -->/, (b) => b.replace(/\d+/g, '#'));
+const soContagem = (git, sha) => {
+  const antes = git('show', `${sha}^:${CATALOGO}`);
+  const depois = git('show', `${sha}:${CATALOGO}`);
+  return Boolean(antes && depois) && semContagens(antes) === semContagens(depois);
+};
+
+/** Último commit com mudança autoral em src/. */
+function ultimaInterface(git) {
+  const fora = GERADOS.map((g) => `:(exclude)${g}`);
+  const resto = ultimo(git, 'src', ...fora, `:(exclude)${CATALOGO}`);
+  // Só interessam os commits do catálogo mais novos que o último commit do resto da interface.
+  const desde = resto ? [`${resto.sha}..HEAD`] : ['HEAD'];
+  const shas = (git('log', '--format=%H %cI', ...desde, '--', CATALOGO) || '').split('\n').filter(Boolean);
+  const autoral = shas.map((l) => l.split(' ')).find(([sha]) => !soContagem(git, sha));
+  if (!autoral) return resto;
+  // Branches paralelas: vale a data mais nova, não a ordem do histórico.
+  if (resto && new Date(resto.data) > new Date(autoral[1])) return resto;
+  return { sha: autoral[0], data: autoral[1] };
+}
+
+/**
  * Refaz o critério de atualidade do REPORT.md.
  * - commits que só tocam arquivos gerados (GERADOS) não contam como mudança de interface;
+ * - no catálogo, commit que só muda as contagens do bloco gerado também não conta;
  * - num clone raso, um commit de fronteira parece tocar todos os arquivos: se a resposta
  *   depende dele, o resultado é NÃO VERIFICADO (aviso), nunca aprovado nem reprovado.
  * @param {string} texto  saída do verify-a11y.py
@@ -29,7 +57,7 @@ export function reavaliarAtualidade(texto, git) {
   // Sem o freshness, o "declara PASS mas achou N" só continua verdadeiro se sobrar outro erro.
   const descontarFresh = temFresh ? 1 + (declarouPass && outros === 0 ? 1 : 0) : 0;
 
-  const ui = ultimo(git, 'src', ...GERADOS.map((g) => `:(exclude)${g}`));
+  const ui = ultimaInterface(git);
   const rep = ultimo(git, 'REPORT.md');
   if (!ui || !rep) return { descontar: 0, aviso: null }; // sem git: vale o veredito do script
 
