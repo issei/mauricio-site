@@ -35,6 +35,14 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
+      <title>AWS Transit Gateway</title>
+      <link>https://mauricio.issei.com.br/videos/aws-transit-gateway</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-transit-gateway</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o AWS Transit Gateway, o roteador regional que troca a teia de conexões ponto a ponto entre VPCs por um modelo hub-and-spoke: anexos como portas, tabelas de rotas como controle central e um exemplo de saída para a internet por uma VPC de inspeção. Vídeo publicado no YouTube em 4 de novembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
       <title>Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira</title>
       <link>https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua</guid>
@@ -51,6 +59,32 @@
       <description>O vídeo analisa por que a cobrança por hora e por usuário entra em crise com a IA agêntica: os modelos time and material, escopo fechado e SaaS por assento, o paradoxo de cobrar por humano numa ferramenta que tira o humano do processo, o risco moral entre cliente e fornecedor, os contratos por resultado e os números de unit economics que pressionam a mudança. Vídeo publicado no YouTube em 21 de maio de 2026.</description>
       <category>Gestão e estratégia</category>
       <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel</title>
+      <link>https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o DA11Y.md, de Felipe A. Carriço, protocolo que ensina o agente de IA do Figma a criar, analisar e entregar telas acessíveis antes do código: contraste e áreas de toque calculados, anotações no próprio arquivo, ordem de leitura aprovada por uma pessoa e as mesmas réguas do A11Y.md. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
+      <category>Acessibilidade e design</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Datadog  Do Caos à Clareza</title>
+      <link>https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra como a observabilidade unificada do Datadog enfrenta a complexidade dos microsserviços: monitoramento de infraestrutura, APM e logs correlacionados, táticas contra a fadiga de alertas, SLOs ligados à experiência do cliente e uso de IA para anomalias e custos de nuvem. Vídeo publicado no YouTube em 31 de outubro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Desvendando o AHP: O Novo Protocolo para Agentes de IA</title>
+      <link>https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o Agent Host Protocol (AHP), especificação da Microsoft para vários clientes verem a mesma sessão de agente de IA: árvore de estado imutável por canal, reconciliação otimista, JSON-RPC 2.0, canais por URI, autenticação fora do estado, reconexão e negociação de versão. Vídeo publicado no YouTube em 24 de maio de 2026.</description>
+      <category>Engenharia agêntica</category>
+      <category>Especificação e desenvolvimento</category>
     </item>
     <item>
       <title>O Algoritmo da Consistência</title>
@@ -94,6 +128,15 @@
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código. Vídeo publicado no YouTube em 18 de agosto de 2026.</description>
       <category>Especificação e desenvolvimento</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Primeiro ano do canal no Youtube @MauricioIssei</title>
+      <link>https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Retrospectiva do primeiro ano do canal @MauricioIssei: do Transformer aos agentes autônomos, a fadiga de decisão que a IA trouxe, a diferença entre processar dados e pensar, a orquestração em quatro camadas e as habilidades humanas que continuam no comando. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
+      <category>Tecnologia e cultura</category>
       <category>Engenharia agêntica</category>
     </item>
     <item>
@@ -407,49 +450,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo explica a inversão de controle (IoC): o componente deixa de criar as próprias dependências e passa a recebê-las de fora. Mostra a injeção de dependência via construtor, o uso de mocks nos testes e os contêineres de IoC que montam as dependências em sistemas grandes. Vídeo publicado no YouTube em 23 de janeiro de 2026.</description>
       <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>Jev — O Fuzzy If para Decisões Tipadas e Rápidas em Software e Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Jev, da TypeSafe AI, um modelo que devolve decisões tipadas em vez de texto livre. Funciona como um &quot;fuzzy if&quot; para aplicações e agentes: três primitivas (choice, score e noul), endpoints prontos para triagem, risco de agentes e roteamento de modelos, e integrações com ferramentas de código. Vídeo publicado no YouTube em 27 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>MCP DO NOTION: Briefing de Arquitetura para Automação e Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo é um briefing técnico sobre o servidor MCP do Notion: como ele traduz pedidos em linguagem natural em ações no workspace, quais ferramentas oferece, a escolha entre a versão hospedada e a auto-hospedada, e os cuidados de segurança e de limite de requisições numa implantação corporativa. Vídeo publicado no YouTube em 15 de dezembro de 2025.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Minigraf: O Banco de Dados de Grafo Bitemporal Incorporado para IA e Web</title>
-      <link>https://mauricio.issei.com.br/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Minigraf, um banco de dados de grafos embutido, de arquivo único, escrito em Rust, com consultas em Datalog e modelo bitemporal. Explica a diferença entre tempo de transação e tempo válido, os usos em agentes de IA, aplicativos móveis e navegador, e os limites do projeto. Vídeo publicado no YouTube em 10 de outubro de 2026.</description>
-      <category>Dados e decisão</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Ciclo ReAct em Agentes de IA: Como os Agentes Pensam, Agem e Observam</title>
-      <link>https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o ciclo ReAct, que faz um agente de IA raciocinar e agir em ciclos de pensar, agir e observar. Mostra a anatomia do agente (modelo, contexto e ferramentas), como a trajetória se acumula e é reenviada ao modelo a cada ciclo e quais condições encerram o loop. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Efeito Pigmaleão  Como Expectativas Moldam Resultados</title>
-      <link>https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o efeito Pigmaleão com o exemplo de um professor que trata um aluno mediano como um gênio. Mostra como a expectativa muda o comportamento do professor, cria autoeficácia no aluno (o efeito Galateia) e fecha um ciclo que confirma a expectativa inicial. Vídeo publicado no YouTube em 3 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
     </item>
   </channel>
 </rss>
