@@ -307,12 +307,6 @@
       "engine": "argos",
       "at": "2026-12-19T13:54:43.192Z"
     },
-    "public/llms-full.txt": {
-      "sha": "13d63b4c62b5ebf81956ffe15184b4a36e79854bc7b0fa187d132a2e90c71c44",
-      "target": "public/en/llms-full.txt",
-      "engine": "argos",
-      "at": "2026-12-24T17:51:18.234Z"
-    },
     "public/cv.json": {
       "sha": "fc49943c8e1585b97b00a91b8ad34746c9c602b9178282a4d0074a4dad08dc4b",
       "target": "public/en/cv.json",
@@ -336,12 +330,6 @@
       "target": "public/en/curiosidade-e-investigacao.md",
       "engine": "argos",
       "at": "2026-11-13T12:28:58.566Z"
-    },
-    "public/catalogo.md": {
-      "sha": "51fbe06edd25521c2124b54b06103d2983edcb1444c12aeae7486886d6e6d0fc",
-      "target": "public/en/catalogo.md",
-      "engine": "argos",
-      "at": "2026-12-24T17:51:18.233Z"
     },
     "public/cookies.md": {
       "sha": "c444540851daf4b9690e2c50697b14433bd6fd2d8797005ad06964239c467454",
@@ -1104,12 +1092,6 @@
       "target": "public/en/videos/primeiro-ano-do-canal-no-youtube-mauricioissei.md",
       "engine": "argos",
       "at": "2026-12-24T15:22:32.787Z"
-    },
-    "src/catalogo.html": {
-      "sha": "de42935fc1aafc073e820684018c0ccc83d523c97a96cd47776cebfa9c7582a7",
-      "target": "src/en/catalogo.html",
-      "engine": "argos",
-      "at": "2026-12-24T17:51:18.233Z"
     },
     "src/videos/04-a-ilusao-do-pensamento.html": {
       "sha": "207a2fc39641d204607fb3d294113a503833512375effd5d823a4aa49a94790a",

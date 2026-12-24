@@ -1,5 +1,5 @@
 /*
- * Busca no site — SDD-catalogo-videos-e-busca.md §4 (RF-BU-01 a RF-BU-14).
+ * Busca no site — SDD-catalogo-videos-e-busca.md §4 (RF-BU-01 a RF-BU-14) e evolução v2.0 (BUS-01 a BUS-08).
  *
  * Roda inteira no navegador: baixa o índice (/busca/pt.json ou /busca/en.json,
  * gerado por scripts/gen-busca.mjs) só na primeira vez que a busca abre, e nada do
@@ -18,8 +18,11 @@ const TEXTOS = {
     total: (n, q) => `${n} ${n === 1 ? 'resultado' : 'resultados'} para “${q}”`,
     grupos: { video: 'Vídeos', pagina: 'Artigos e páginas', assunto: 'Assuntos' },
     tipos: { video: 'Vídeo', videoArtigo: 'Vídeo com artigo', pagina: 'Página', assunto: 'Assunto' },
-    links: [['Conteúdos', '/catalogo.html'], ['Vídeos', '/videos']],
+    links: [['Temas', '/catalogo.html#temas'], ['Lista completa de conteúdos', '/catalogo.html#lista'], ['Vídeos', '/videos']],
     emPt: ' (em português)',
+    trata: 'Trata de: ',
+    todos: (n, g) => `Ver todos os ${n} em ${g}`,
+    abertos: (n, g) => `${n} resultados em ${g}`,
   },
   en: {
     titulo: 'Search the site', rotulo: 'Search the site', fechar: 'Close', dica: 'Type a word: topic, tool, video title.',
@@ -28,8 +31,11 @@ const TEXTOS = {
     total: (n, q) => `${n} ${n === 1 ? 'result' : 'results'} for “${q}”`,
     grupos: { video: 'Videos', pagina: 'Articles and pages', assunto: 'Topics' },
     tipos: { video: 'Video', videoArtigo: 'Video with article', pagina: 'Page', assunto: 'Topic' },
-    links: [['Content', '/en/catalogo.html'], ['Videos', '/videos']],
+    links: [['Topics', '/en/catalogo.html#temas'], ['Full content list', '/en/catalogo.html#lista'], ['Videos', '/videos']],
     emPt: ' (in Portuguese)',
+    trata: 'Covers: ',
+    todos: (n, g) => `See all ${n} in ${g}`,
+    abertos: (n, g) => `${n} results in ${g}`,
   },
 };
 
@@ -44,6 +50,25 @@ export const normaliza = (s) =>
 
 const palavras = (q) => normaliza(q).split(/[^a-z0-9]+/).filter(Boolean);
 
+/** A palavra e o singular provável: "agentes" → agente, "padroes" → padrao, "linguagens" → linguagem (BUS-02). */
+export function formas(p) {
+  if (p.length < 5 || !p.endsWith('s') || p.endsWith('ss')) return [p];
+  for (const [fim, troca] of [['oes', 'ao'], ['ais', 'al'], ['eis', 'el'], ['ns', 'm'], ['res', 'r'], ['zes', 'z']]) {
+    if (p.endsWith(fim)) return [p, p.slice(0, -fim.length) + troca];
+  }
+  return [p, p.slice(0, -1)];
+}
+
+/** Posições de `p` em `texto` já normalizado. Palavra de até 3 letras só conta no começo: "ia" não acha "experiência". */
+function posicoes(texto, p) {
+  const saida = [];
+  for (let i = texto.indexOf(p); i >= 0; i = texto.indexOf(p, i + p.length)) {
+    if (p.length > 3 || i === 0 || !/[a-z0-9]/.test(texto[i - 1])) saida.push(i);
+  }
+  return saida;
+}
+const tem = (texto, p) => formas(p).some((f) => posicoes(texto, f).length > 0);
+
 /** Índice → itens com os campos já normalizados (feito uma vez, na carga). */
 export function prepara(dados) {
   const nomes = dados.temas ?? {};
@@ -52,26 +77,32 @@ export function prepara(dados) {
     _t: normaliza(it.t),
     _a: normaliza((it.a ?? []).map((k) => nomes[k] ?? k).join(' ')),
     _d: normaliza(it.d),
+    _s: (it.s ?? []).map(normaliza),
+    _k: it.k === 'video' ? 'video videos' : '',
   }));
 }
 
 /**
- * Todas as palavras precisam aparecer (E lógico). Peso: título 3, assunto 2, resumo 1.
+ * Todas as palavras precisam aparecer (E lógico). Peso de cada palavra: título 3, assunto 2,
+ * seção ou termo da página 2, resumo 1, tipo ("vídeo") 1. A consulta inteira no título, ou igual a
+ * uma seção ou termo, soma 2.
  * Empate: com artigo antes, depois o mais recente (RF-BU-06).
  */
 export function buscar(itens, consulta) {
   const ps = palavras(consulta);
   if (!ps.length) return [];
+  const frase = normaliza(consulta).trim();
   const achados = [];
   for (const it of itens) {
     let pontos = 0;
     let todas = true;
     for (const p of ps) {
-      const s = (it._t.includes(p) ? 3 : 0) + (it._a.includes(p) ? 2 : 0) + (it._d.includes(p) ? 1 : 0);
+      const s = (tem(it._t, p) ? 3 : 0) + (tem(it._a, p) ? 2 : 0) + (it._s.some((x) => tem(x, p)) ? 2 : 0)
+        + (tem(it._d, p) ? 1 : 0) + (tem(it._k, p) ? 1 : 0);
       if (!s) { todas = false; break; }
       pontos += s;
     }
-    if (todas) achados.push({ it, pontos });
+    if (todas) achados.push({ it, pontos: pontos + (posicoes(it._t, frase).length || it._s.includes(frase) ? 2 : 0) });
   }
   achados.sort((a, b) =>
     b.pontos - a.pontos
@@ -79,6 +110,27 @@ export function buscar(itens, consulta) {
     || String(b.it.dt ?? '').localeCompare(String(a.it.dt ?? ''))
     || a.it.t.localeCompare(b.it.t));
   return achados.map((x) => x.it);
+}
+
+/**
+ * Resultados por grupo, na ordem de exibição (BUS-03): páginas, vídeos, assuntos. Os vídeos vêm
+ * primeiro só quando a consulta pede vídeo, ou quando um vídeo tem todas as palavras no título e
+ * nenhuma página tem.
+ */
+export function agrupar(achados, consulta) {
+  const ps = palavras(consulta);
+  const noTitulo = (k) => achados.some((it) => it.k === k && ps.every((p) => tem(it._t, p)));
+  const pedeVideo = ps.some((p) => p === 'video' || p === 'videos');
+  const ordem = pedeVideo || (noTitulo('video') && !noTitulo('pagina')) ? ['video', 'pagina', 'assunto'] : ['pagina', 'video', 'assunto'];
+  return ordem.map((k) => [k, achados.filter((it) => it.k === k)]).filter(([, l]) => l.length);
+}
+
+/** A seção ou termo que explica o resultado, quando o título e o resumo não mostram a consulta toda. */
+export function secaoAchada(it, consulta) {
+  const falta = palavras(consulta).filter((p) => !tem(it._t, p) && !tem(it._d, p));
+  if (!falta.length) return '';
+  const i = it._s.findIndex((x) => falta.every((p) => tem(x, p)));
+  return it.s?.[i >= 0 ? i : it._s.findIndex((x) => falta.some((p) => tem(x, p)))] ?? '';
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -94,9 +146,9 @@ export function marcar(texto, consulta) {
   }
   const faixas = [];
   for (const p of palavras(consulta)) {
-    for (let ini = norm.indexOf(p); ini >= 0; ini = norm.indexOf(p, ini + p.length)) {
-      faixas.push([mapa[ini], mapa[ini + p.length - 1] + 1]);
-    }
+    // Marca a palavra como foi digitada; só sem ela, o singular.
+    const f = formas(p).find((x) => posicoes(norm, x).length);
+    if (f) for (const ini of posicoes(norm, f)) faixas.push([mapa[ini], mapa[ini + f.length - 1] + 1]);
   }
   faixas.sort((a, b) => a[0] - b[0]);
   const fundidas = [];
@@ -126,7 +178,7 @@ const CSS = `
 .bs-fechar:hover{border-color:#58a6ff}
 .bs label{display:block;margin:12px 0 4px;font-size:.92rem;color:#c9d1d9}
 .bs-campo{width:100%;box-sizing:border-box;min-height:44px;padding:8px 12px;border:1px solid #30363d;border-radius:8px;background:#161b22;color:#fff;font:inherit;font-size:1rem}
-.bs-campo:focus-visible,.bs a:focus-visible,.bs-fechar:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
+.bs-campo:focus-visible,.bs a:focus-visible,.bs-fechar:focus-visible,.bs-mais:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
 .bs-status{margin:10px 0 0;font-size:.9rem;color:#8b949e;min-height:1.3em}
 .bs-res{margin-top:6px;overflow-y:auto;max-height:min(24rem,50vh)}
 .bs-res h3{margin:14px 0 6px;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:#8b949e}
@@ -135,6 +187,8 @@ const CSS = `
 .bs-res a:hover{background:#161b22}
 .bs-ctx{display:block;margin-top:2px;font-size:.85rem;color:#8b949e}
 .bs-res mark{background:#264f78;color:#fff;border-radius:3px;padding:0 1px}
+.bs-mais{min-height:44px;margin:4px 0 0 10px;padding:0 14px;border:1px solid #58a6ff;border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.92rem;cursor:pointer}
+.bs-mais:hover{background:#161b22}
 .bs-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
 .bs-links a{display:inline-block;padding:8px 14px;border:1px solid #30363d;border-radius:999px;color:#58a6ff}
 .bs-pagina .bs-res{max-height:none;overflow:visible}
@@ -182,7 +236,8 @@ export function montaBusca(host, { lang = idiomaDaPagina(), consultaInicial = ''
   const tipo = (it) => (it.k === 'video' && it.p ? t.tipos.videoArtigo : t.tipos[it.k] ?? '');
   const item = (it, q) => {
     const ctx = [tipo(it), it.d ? marcar(it.d.length > 150 ? `${it.d.slice(0, 149).replace(/\s+\S*$/, '')}…` : it.d, q) : ''].filter(Boolean);
-    return `<li><a href="${esc(it.u)}"${it.en === 0 ? ' lang="pt-BR"' : ''}>${marcar(it.t, q)}${it.en === 0 ? esc(t.emPt) : ''}<span class="bs-ctx">${ctx.join(' · ')}</span></a></li>`;
+    const secao = secaoAchada(it, q);
+    return `<li><a href="${esc(it.u)}"${it.en === 0 ? ' lang="pt-BR"' : ''}>${marcar(it.t, q)}${it.en === 0 ? esc(t.emPt) : ''}<span class="bs-ctx">${ctx.join(' · ')}</span>${secao ? `<span class="bs-ctx">${esc(t.trata)}${marcar(secao, q)}</span>` : ''}</a></li>`;
   };
 
   async function executa() {
@@ -195,12 +250,23 @@ export function montaBusca(host, { lang = idiomaDaPagina(), consultaInicial = ''
     const achados = buscar(indice, q);
     status.textContent = achados.length ? t.total(achados.length, q) : t.nenhum(q);
     if (!achados.length) { res.innerHTML = links(); return; }
-    res.innerHTML = ['video', 'pagina', 'assunto']
-      .map((g) => {
-        const lista = achados.filter((it) => it.k === g);
-        if (!lista.length) return '';
-        return `<section aria-labelledby="${id}-${g}"><h3 id="${id}-${g}">${esc(t.grupos[g])}</h3><ul>${lista.slice(0, LIMITE_GRUPO).map((it) => item(it, q)).join('')}</ul></section>`;
-      }).join('');
+    const grupos = agrupar(achados, q);
+    res.innerHTML = grupos.map(([g, lista]) => {
+      const nome = t.grupos[g];
+      const mais = lista.length > LIMITE_GRUPO ? `<button type="button" class="bs-mais" data-grupo="${g}">${esc(t.todos(lista.length, nome))}</button>` : '';
+      return `<section aria-labelledby="${id}-${g}"><h3 id="${id}-${g}">${esc(nome)} (${lista.length})</h3><ul>${lista.slice(0, LIMITE_GRUPO).map((it) => item(it, q)).join('')}</ul>${mais}</section>`;
+    }).join('');
+    // "Ver todos" (BUS-04): completa a lista no lugar e põe o foco no primeiro resultado novo.
+    for (const b of res.querySelectorAll('.bs-mais')) {
+      b.addEventListener('click', () => {
+        const lista = grupos.find(([g]) => g === b.dataset.grupo)[1];
+        const ul = b.previousElementSibling;
+        ul.insertAdjacentHTML('beforeend', lista.slice(LIMITE_GRUPO).map((it) => item(it, q)).join(''));
+        status.textContent = t.abertos(lista.length, t.grupos[b.dataset.grupo]);
+        ul.children[LIMITE_GRUPO].querySelector('a').focus();
+        b.remove();
+      });
+    }
   }
 
   let espera;
