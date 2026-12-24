@@ -29,6 +29,7 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — 17 de julho de 2026
 - [A Alquimia do Poder](https://mauricio.issei.com.br/videos/a-alquimia-do-poder) — 10 de junho de 2026
 - [Colapso do Preço na Era da IA](https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia) — 21 de maio de 2026
+- [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — 18 de maio de 2026
 - [08 - Trabalho na Era da IA](https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia) — 18 de maio de 2026
 - [Arquitetura Hexagonal  ROI](https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi) — 4 de maio de 2026
 - [Mitos da Gestão: Por que as práticas tradicionais estão sabotando sua empresa?](https://mauricio.issei.com.br/videos/mitos-da-gestao-por-que-as-praticas-tradicionais-estao) — 13 de abril de 2026

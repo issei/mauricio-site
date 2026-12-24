@@ -5,9 +5,53 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>04 - A Ilusão do Pensamento</title>
+      <link>https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Quarto episódio da série Arquitetura da Cognição. O vídeo argumenta que processar não é pensar: a IA opera por estatística, sem ancoragem de símbolos nem senso de contexto, enquanto a mente humana é corporificada, contextual e guarda conhecimento tácito. A proposta é usar a máquina como amortecedor cognitivo, sem terceirizar o julgamento, e valorizar a liderança humana. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Aprendizagem e mente</category>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
+      <title>APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional</title>
+      <link>https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta uma estratégia para aprender a aprender que une metacognição (planejar, regular e avaliar o próprio aprendizado) e pensamento computacional (decompor, reconhecer padrões, abstrair e criar algoritmos). A pesquisa que ele resume chama a união de EMPPC e a testou no treino de alunos do ensino fundamental para a Olimpíada Brasileira de Robótica. Vídeo publicado no YouTube em 18 de novembro de 2025.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>Colapso do Preço na Era da IA</title>
+      <link>https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo analisa por que a cobrança por hora e por usuário entra em crise com a IA agêntica: os modelos time and material, escopo fechado e SaaS por assento, o paradoxo de cobrar por humano numa ferramenta que tira o humano do processo, o risco moral entre cliente e fornecedor, os contratos por resultado e os números de unit economics que pressionam a mudança. Vídeo publicado no YouTube em 21 de maio de 2026.</description>
+      <category>Gestão e estratégia</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo</title>
+      <link>https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo lê a série alemã Dark como um quebra-cabeça filosófico: os símbolos alquímicos e o hermetismo por trás do lema Sic Mundus Creatus Est, o princípio do macrocosmo e do microcosmo, o herói que aprende a lição na tradição da ficção científica e o paralelo com o transumanismo, que busca superar os limites humanos pela tecnologia. Vídeo publicado no YouTube em 7 de janeiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>Por que Go é a linguagem ideal para a era da IA? (Visão do Google)</title>
+      <link>https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código. Vídeo publicado no YouTube em 18 de agosto de 2026.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Engenharia agêntica</category>
+    </item>
     <item>
       <title>Rattle: da especificação formal aos bytes de um executável</title>
       <link>https://mauricio.issei.com.br/rattle-verificacao-formal</link>
@@ -405,49 +449,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o Amazon Nova Act, o serviço da AWS para criar e gerenciar frotas de agentes de IA que automatizam fluxos de interface no navegador. Explica por que os scripts tradicionais quebram, o ciclo de desenvolvimento, a intervenção humana com aprovação ou assunção de controle e o preço por hora de agente, que não conta o tempo de espera humana. Vídeo publicado no YouTube em 18 de outubro de 2026.</description>
       <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>O Pipeline da Decisão: Como Transformar Confusão em Modelos Matemáticos e IA</title>
-      <link>https://mauricio.issei.com.br/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-pipeline-da-decisao-como-transformar-confusao-em-modelos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo percorre o caminho da decisão computacional, do problema mal definido até a avaliação do modelo. Trata do solucionismo, da formalização do problema, das seis dimensões da qualidade de dados, da escolha de métricas de machine learning e do limite entre a decisão da máquina e o julgamento humano. Vídeo publicado no YouTube em 19 de agosto de 2026.</description>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>O que faz um Forward-Deployed Engineer (FDE)?</title>
-      <link>https://mauricio.issei.com.br/videos/o-que-faz-um-forward-deployed-engineer-fde</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-que-faz-um-forward-deployed-engineer-fde</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o que faz um Forward-Deployed Engineer (FDE), o engenheiro de IA de linha de frente. Mostra por que tantos projetos corporativos de IA não geram valor, a origem da função na Palantir, como o FDE trabalha dentro do cliente e exemplos de resultado. Vídeo publicado no YouTube em 13 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>O Treinamento Galateia: O Guia Definitivo para Moldar o Seu Próprio Potencial</title>
-      <link>https://mauricio.issei.com.br/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica como as expectativas moldam o desempenho, pelos efeitos Pigmalião e Golem e pela autoeficácia de Albert Bandura, e mostra como o sabotador interno trava a realização. Propõe o Treinamento Galateia, com quatro pilares: autoconsciência radical, esforço estratégico, diálogo interno construtivo e engenharia de maestria. Vídeo publicado no YouTube em 7 de dezembro de 2025.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes</title>
-      <link>https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o OpenSRE, um framework de código aberto para criar agentes de IA de engenharia de confiabilidade (SRE). O agente investiga falhas de CI/CD e alertas de produção, cruza logs e métricas, mascara dados sensíveis e propõe a correção. Mostra o fluxo em cinco passos, as integrações e as formas de implantar. Vídeo publicado no YouTube em 7 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>Padrão Saga e Transactional Outbox em Microsserviços</title>
-      <link>https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica dois padrões para manter os dados consistentes entre microsserviços. O padrão Saga quebra uma operação em transações locais, com compensação em caso de falha. O Transactional Outbox resolve o problema da escrita dupla. Juntos, dão consistência eventual confiável. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
       <category>Cloud e confiabilidade</category>
     </item>
   </channel>
