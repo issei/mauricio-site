@@ -15,6 +15,34 @@ By theme, the theme with more content for the less. Each content appears once, i
 - [AWS Transit Gateway](https://mauricio.issei.com.br/en/videos/aws-transit-gateway) — Video with article · published on 24/12/2026 · estimated reading: 3 min
 - [Blue Lock: The Philosophy of Success and How to Apply It in Your Career](https://mauricio.issei.com.br/en/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — Video with article · published on 24/12/2026 · estimated reading: 4 min
 
+## Tracks
+
+**Putting agents in production** (estimated reading: 1 h 52 min)
+
+1. [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia)
+2. [Deterministic Grounding](https://mauricio.issei.com.br/en/develop-engineering)
+3. [Case Agents](https://mauricio.issei.com.br/en/case-agents)
+4. [Delegate to AI](https://mauricio.issei.com.br/en/a-quem-a-empresa-delega)
+
+**Delivering Salesforce with Governance** (estimated reading: 47 min)
+
+1. [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart)
+2. [DevOps Salesforce](https://mauricio.issei.com.br/en/devops-salesforce)
+3. [Agent DevOps for Salesforce](https://mauricio.issei.com.br/en/salesforce-agentic-dev)
+4. [Reverse Engineering Assisted by AI](https://mauricio.issei.com.br/en/proposta-engenharia-reversa)
+
+**Operate and sustain** (estimated reading: 16 min)
+
+1. [From Chaos to Resilience](https://mauricio.issei.com.br/en/sustentacao)
+2. [Service Operations 2.0](https://mauricio.issei.com.br/en/service-operations-2-0)
+3. [RES Observation for Mobility](https://mauricio.issei.com.br/en/proposta-observabilidade-mobile)
+
+**Learn from AI** (estimated reading: 1 h 3 min)
+
+1. [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada)
+2. [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao)
+3. [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia)
+
 ## Agentic engineering
 
 How to design, orchestrate and take to production AI agents: protocols, memory, tools and the engineer's work next to them.
