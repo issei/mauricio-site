@@ -371,3 +371,7 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Em `src/catalogo.html` só muda o texto da contagem de cada tema ("65 vídeos, 51 com artigo").
   - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório: `src/catalogo.html` não está na lista de gerados de `scripts/gate/a11y-atualidade.mjs`, porque só o bloco de temas é gerado. Testes `videos.*` (45) e `node scripts/gerar.mjs --check` passam. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
   - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
+- **Nota 48 — Artigos de vídeo, lote 3N (24/12/2026).** Só conteúdo gerado: 5 fichas de `content/videos/` passam a artigo publicado. `npm run gen` regenera as páginas em `src/videos/`, as páginas de tema, `src/videos.html`, o bloco de temas e a lista "Recentes" de `src/catalogo.html` e o bloco `HM:*` de `src/index.html`.
+  - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Nas listas geradas só muda o texto: as contagens por tema e quais vídeos aparecem entre os recentes.
+  - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório, porque a regra da Nota 47 ainda não cobre a lista "Recentes" do catálogo nem o bloco da página inicial (o PR 273 da evolução v2.0 cobre). Testes `videos.*` (45) e `npm run gen` em sincronia. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
+  - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
