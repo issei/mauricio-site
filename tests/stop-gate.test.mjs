@@ -167,6 +167,25 @@ test('atualidade: texto, marcação ou número fora do bloco do catálogo contin
   }
 });
 
+const item = (slug, meta, marca = 'li') => `<${marca} class="ct-item"><a href="/videos/${slug}" class="ct-link">${slug}</a><span class="ct-meta">${meta}</span></${marca}>`;
+const recentes = (...itens) => catalogo(`<section id="recentes"><h2>Recentes</h2><ul class="ct-lista">${itens.join('')}</ul></section><p>65 vídeos</p>`);
+const inicial = (itens, resto = 'Olá') => ['src/index.html', `<!-- HM:START — gerado --><h1>${resto}</h1><ul class="recentes">${itens}</ul><!-- HM:END -->`];
+
+test('atualidade: item novo em "Recentes", no catálogo e na página inicial, não envelhece o relatório', () => {
+  const d = historico('src/a.html', recentes(item('a', 'Vídeo · 5 min')), inicial('<li><a href="/a">A</a></li>'), 'REPORT.md',
+    recentes(item('b', 'Página · 4 min')), inicial('<li><a href="/b">B</a></li>'));
+  assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 2);
+});
+
+test('atualidade: estrutura de "Recentes" e o resto do bloco continuam reprovando', () => {
+  const cat = recentes(item('a', 'x'));
+  const ini = inicial('<li><a href="/a">A</a></li>');
+  for (const depois of [recentes(item('a', 'x', 'div')), recentes(item('a', 'x'), item('b', 'x')), inicial('<li><b>A</b></li>'), inicial('<li><a href="/a">A</a></li>', 'Oi')]) {
+    const d = historico('src/a.html', cat, ini, 'REPORT.md', depois);
+    assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 0, depois[1]);
+  }
+});
+
 test('atualidade: clone raso informa NÃO VERIFICADA', () => {
   const d = historico('REPORT.md', 'src/a.html');
   const raso = mkdtempSync(join(tmpdir(), 'raso-'));
