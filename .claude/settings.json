@@ -3,6 +3,9 @@
   "permissions": {
     "allow": [
       "Bash(npm run gate:*)",
+      "Bash(npm run gen:*)",
+      "Bash(npm run gen:check:*)",
+      "Bash(npm run nova-pagina:*)",
       "Bash(npm run test:*)",
       "Bash(npm test:*)",
       "Bash(npx playwright test:*)",
@@ -25,6 +28,7 @@
       "Bash(node scripts/gen-natureza.mjs:*)",
       "Bash(node scripts/gen-portfolio.mjs:*)",
       "Bash(node scripts/gen-videos.mjs:*)",
+      "Bash(node scripts/gerar.mjs:*)",
       "Bash(node scripts/home/gen-home.mjs:*)",
       "Bash(node scripts/optimize-critical-path.mjs:*)",
       "Bash(node scripts/perf-budget.mjs:*)",

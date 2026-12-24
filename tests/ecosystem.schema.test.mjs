@@ -4,7 +4,7 @@
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { loadEcossistema, validar, ROOT } from '../scripts/catalogo/dados.mjs';
@@ -14,9 +14,20 @@ import { PAGES } from '../scripts/seo/pages.mjs';
 const dados = loadEcossistema();
 const { eco } = dados;
 
-test('versão 2.3.0 e esquema válido (INV-1, 2, 4, 5, 6)', () => {
-  assert.equal(eco.meta.version, '2.3.0');
+test('esquema válido (INV-1, 2, 4, 5, 6)', () => {
   assert.deepEqual(validar(dados), []);
+});
+
+test('a versão do YAML é semver, sobe a cada mudança e tem registro no histórico', () => {
+  const texto = readFileSync(join(ROOT, 'specs/ecosystem.nav.yaml'), 'utf8');
+  const historico = [...texto.matchAll(/^ {2}# (\d+)\.(\d+)\.(\d+) — /gm)].map((m) => m.slice(1).map(Number));
+  assert.equal(eco.meta.version, historico[0]?.join('.'), 'a entrada mais nova do histórico é a versão atual');
+  for (let i = 1; i < historico.length; i++) {
+    const [a, b] = [historico[i - 1], historico[i]];
+    const d = a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+    assert.ok(d > 0, `histórico fora de ordem ou repetido: ${a.join('.')} e ${b.join('.')}`);
+  }
+  assert.match(eco.meta.updated, /^\d{4}-\d{2}-\d{2}$/);
 });
 
 test('INV-3 · todo file corresponde a um arquivo real em src/', () => {

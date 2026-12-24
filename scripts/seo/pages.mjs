@@ -4,7 +4,8 @@
 // section, tags[], keywords[], about[], mentions[], teaches[], audience,
 // citation[], tldr{heading,lede,points[],foot}, faq[{q,a}], terms[{slug,name,def}],
 // mdSections[{h,body}], og{eyebrow,title('{x}'=gradiente),subtitle,thesis,chips[]},
-// hasMd, ogType, ogTitle, ogDescription, video, extraGraph[] (nós JSON-LD prontos).
+// hasMd, ogType, ogTitle, ogDescription, video, extraGraph[] (nós JSON-LD prontos),
+// consentNoGtag (consentimento padrão dentro do bloco AEO, só em apresentacao).
 import { readFileSync } from 'node:fs';
 import { CERTIFICATIONS } from './identity.mjs';
 import { catalogoMdSections } from '../catalogo/dados.mjs';
@@ -1228,7 +1229,7 @@ export const PAGES = [
     // themeColor acompanha --ap-l1-bg: o padrão do site (#0d1117) pintaria a
     // barra do navegador móvel com a paleta Dark Tech, que não é a desta página.
     slug: 'apresentacao', type: 'WebPage', tier: 'S', hasMd: true, ogType: 'website',
-    aeoCss: false, themeColor: '#0A0A0C',
+    aeoCss: false, themeColor: '#0A0A0C', consentNoGtag: true,
     title: 'Arquitetura de IA auditável',
     headline: 'Complexidade de IA estruturada em decisões auditáveis',
     description: 'Governança de IA corporativa, arquitetura de software e sistemas de agentes: complexidade técnica traduzida em decisões que sua empresa pode auditar.',

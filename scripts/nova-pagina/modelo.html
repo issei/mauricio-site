@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>{{titulo}}</title>
+  <meta name="description"
+    content="{{descricao}}" />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' rx='15' fill='%23192A56'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter, sans-serif' font-size='50' font-weight='bold' fill='white'%3EMI%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" data-async-css media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="./{{slug}}.css" />
+<!-- consent-default-inline: Consent Mode v2 com tudo negado ANTES do GTM, do gtag.js e do Clarity.
+     Repete o mapeamento de cookie-consent.js (CONSENT_VERSION 2.0) para reaplicar a escolha já gravada. -->
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+    window.__consentDefault = true;
+    try {
+        var cc = JSON.parse(localStorage.getItem('consent_v') || 'null');
+        if (cc && cc.v === '2.0' && cc.categories) {
+            var mk = cc.categories.marketing ? 'granted' : 'denied';
+            gtag('consent', 'update', { ad_storage: mk, ad_user_data: mk, ad_personalization: cc.categories.personalization ? 'granted' : 'denied', analytics_storage: cc.categories.analytics ? 'granted' : 'denied' });
+        }
+    } catch (e) { }
+</script>
+<!-- SITE-HEADER-CSS:START -->
+<!-- SITE-HEADER-CSS:END -->
+</head>
+
+<body class="{{px}}-body">
+  <a class="a11y-skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- SITE-HEADER:START -->
+<!-- SITE-HEADER:END -->
+  <main id="conteudo">
+
+    <section class="{{px}}-hero" aria-labelledby="hero-titulo">
+      <div class="{{px}}-wrap">
+        <p class="{{px}}-eyebrow">{{assunto}} · {{formato}}</p>
+        <!-- NATUREZA:START --><!-- NATUREZA:END -->
+        <h1 id="hero-titulo" class="{{px}}-hero__title">{{h1}}</h1>
+        <p class="{{px}}-hero__sub">{{descricao}}</p>
+      </div>
+    </section>
+
+    <section class="{{px}}-section" aria-labelledby="secao-1">
+      <div class="{{px}}-wrap {{px}}-prose">
+        <h2 id="secao-1" class="{{px}}-h2">[ESCREVER: título da seção]</h2>
+        <p>[ESCREVER: texto da seção]</p>
+      </div>
+    </section>
+
+  <!-- CONTINUACAO:START --><!-- CONTINUACAO:END -->
+  </main>
+
+  <footer class="{{px}}-footer">
+    <div class="{{px}}-wrap">
+      <p>© {{ano}} Maurício Yokoyama Issei. A versão integral também está em <a href="/{{slug}}.md">formato Markdown</a>.</p>
+      <p><a href="./catalogo.html">Conteúdos</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/cookie-consent.js"></script>
+</body>
+
+</html>

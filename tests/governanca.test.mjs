@@ -80,10 +80,10 @@ test('nenhuma skill manda dar push na main, forçar push ou assinar com modelo f
   assert.deepEqual(achados, []);
 });
 
-test('new-page parte do YAML e dos geradores, não da edição do catálogo', () => {
+test('new-page parte da spec aceita e dos comandos, não da edição do catálogo', () => {
   const s = ler('.claude/skills/new-page/SKILL.md');
   assert.match(s, /specs\/ecosystem\.nav\.yaml/);
-  assert.match(s, /gen-catalogo\.mjs/);
+  assert.match(s, /npm run nova-pagina[\s\S]*npm run gen\b/);
   assert.match(s, /\[i18n-sync\]/);
   assert.doesNotMatch(s, /(adicione|insira)[^\n]*<a [^\n]*card/i);
 });

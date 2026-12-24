@@ -22,7 +22,7 @@ Entrada e limites: `AGENTS.md`. Índice da documentação: `docs/README.md`.
 | Vídeos e temas | `content/videos/`, `content/temas.yml` | `src/videos/`, `src/temas/` |
 | Artigos | `content/artigos/` | página do artigo; o teste compara o texto |
 
-- **Gerado não se edita.** Todo gerador tem `--check`. Lista: `docs/ARTEFATOS-GERADOS.md`.
+- **Gerado não se edita.** Mude a fonte e rode `npm run gen`. Lista: `docs/ARTEFATOS-GERADOS.md`.
 - **Dois idiomas.** Português é a fonte. `/en/` é gerado por tradutor local, sem LLM.
 - **Borda.** Uma CloudFront Function (`infra/cloudfront-functions/viewer-request.js`) resolve URL sem `.html` e serve o gêmeo `.md` para `Accept: text/markdown`.
 
@@ -63,7 +63,7 @@ Derive a expectativa da fonte (YAML, `cv.json`), não de um número fixo. Detalh
 | Mudança | Também |
 | :-- | :-- |
 | `src/<slug>.html` | teste da página, gêmeo `.md`, espelho `/en/`, `REPORT.md` se a interface mudou |
-| `specs/ecosystem.nav.yaml` | `meta.version` e os geradores (skill `new-page`, passo 4) |
+| `specs/ecosystem.nav.yaml` | `meta.version` e `npm run gen` |
 | `public/cv.json` | `node scripts/gen-portfolio.mjs`, `node scripts/home/gen-home.mjs`, `node scripts/gen-llms.mjs`, espelho `/en/` |
 | `scripts/deploy/`, `.github/workflows/deploy.yml` | `tests/deploy.test.mjs`, `docs/specs/CICD_OIDC.md` |
 | `infra/cloudfront-functions/viewer-request.js` | `tests/cloudfront-viewer-request.test.js` |

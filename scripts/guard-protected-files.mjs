@@ -59,8 +59,8 @@ const RULES = [
     msg: 'src/en/ e public/en/ são o gêmeo em inglês, gerado pelo Argos (npm run i18n:sync ou o workflow i18n-sync com [i18n-sync] no commit). Corrija o português; o espelho é sobrescrito.',
   },
   {
-    re: /(^|\/)public\/(llms\.txt|llms-full\.txt|feed\.xml|busca\/(pt|en)\.json|catalogo\.md|videos\.md|index\.md)$/,
-    msg: 'Arquivo 100% gerado (gen-llms, gen-feed, gen-busca, gen-catalogo, gen-videos ou home/gen-home). Edite a fonte (cv.json, specs/ecosystem.nav.yaml, content/) e rode o gerador.',
+    re: /(^|\/)public\/(llms\.txt|llms-full\.txt|feed\.xml|busca\/(pt|en)\.json|catalogo\.md|videos\.md|index\.md|curriculo\.md)$/,
+    msg: 'Arquivo 100% gerado (gen-llms, gen-feed, gen-busca, gen-catalogo, gen-videos, gen-portfolio ou home/gen-home). Edite a fonte (cv.json, specs/ecosystem.nav.yaml, content/) e rode o gerador.',
   },
   {
     re: /(^|\/)(src|public)\/(videos|temas)\//,
@@ -84,6 +84,17 @@ for (const rule of RULES) {
   if (rule.re.test(norm)) {
     console.error(`[guard] Edição bloqueada: ${filePath}\n${rule.msg}`);
     process.exit(2); // 2 = bloqueia a ferramenta e mostra stderr ao Claude
+  }
+}
+
+// Gêmeo Markdown de página: gerado quando a página está em scripts/seo/pages.mjs.
+const gemeo = /^public\/([a-z0-9-]+)\.md$/.exec(norm)?.[1];
+if (gemeo) {
+  let pages = '';
+  try { pages = readFileSync(new URL('./seo/pages.mjs', import.meta.url), 'utf8'); } catch { /* sem a lista, não bloqueia */ }
+  if (pages.includes(`slug: '${gemeo}'`)) {
+    console.error(`[guard] Edição bloqueada: ${filePath}\npublic/${gemeo}.md é gerado por scripts/seo/build-aeo.mjs, a partir de src/${gemeo}.html e de scripts/seo/pages.mjs. Edite a fonte e rode npm run gen.`);
+    process.exit(2);
   }
 }
 

@@ -8,8 +8,8 @@
 | Lote | Estado |
 | :-- | :-- |
 | 1. Segurança e guardrails | No ar desde 24/12/2026 (PR #260). Falta corrigir as permissões da role (abaixo) |
-| 2. Governança agêntica | Implementado |
-| 3. Automação | A fazer |
+| 2. Governança agêntica | Integrado em 24/12/2026 (PR #261) |
+| 3. Automação | Implementado |
 | 4. Metadados e cartões | A fazer |
 | 5. Temas e trilhas | A fazer. A curadoria das trilhas é do Issei |
 | 6. Busca | A fazer |
@@ -31,6 +31,20 @@
 | Critério | Evidência |
 | :-- | :-- |
 | CA-01 | `tests/governanca.test.mjs`: links, caminhos e comandos citados existem; nenhuma skill manda editar gerado nem dar push na `main`; ferramenta opcional tem alternativa. Página piloto criada só pela skill `new-page`, em cópia descartável: geradores em dia e `audit-site` sem erro nela. A imagem OG não foi gerada, porque faltava o navegador na máquina |
+
+## Lote 3: critério de aceite
+
+| Critério | Evidência |
+| :-- | :-- |
+| CA-03, guard | `tests/guard-protected-files.test.mjs`: gerado inteiro bloqueia, parcial e autoral passam. Agora cobre os gêmeos `public/<slug>.md` |
+| CA-03, `gen` estável | `tests/nova-pagina.test.mjs`: em uma cópia descartável, cria uma página pela spec aceita, roda `gen` de novo e nenhum arquivo muda |
+| Página piloto | No mesmo ensaio, os testes do catálogo e do esquema passam sem edição. O teste que o modelo cria passou no Chromium, em desktop e celular. Nada fictício entrou em `src/` |
+
+O que a unificação corrigiu:
+
+- `build-aeo.mjs` mudava mais de 30 páginas a cada execução completa. Ele empurrava o bloco para o fim do `<head>` e **apagaria o consentimento padrão de `apresentacao.html`**, que ligaria o Analytics antes do aceite. Agora regrava no lugar, e o consentimento sai da fonte.
+- Ele ficava fora do gate. Cinco gêmeos `.md` estavam velhos, sem as correções de texto já feitas nas páginas.
+- O catálogo regrava o feed, e o feed lê a data que o `build-aeo.mjs` escreve. A ordem antiga falhava em página nova.
 
 ## Inventário da AWS (24/12/2026, só leitura)
 

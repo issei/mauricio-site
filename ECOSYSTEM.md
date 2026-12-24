@@ -15,7 +15,7 @@
 | [`src/catalogo.html`](src/catalogo.html) | Hub do ecossistema (fora dos pilares; alvo da âncora L0). O bloco entre os marcadores é gerado. |
 | [`docs/specs/arquitetura-informacao/SDD-F1-F1b.md`](docs/specs/arquitetura-informacao/SDD-F1-F1b.md) | Esquema 2.0.0 do YAML (campos, invariantes INV-1 a INV-8). |
 
-> ⚠️ Desde a 2.0.0, **edite só o YAML** e rode `node scripts/gen-catalogo.mjs`. O gerador
+> ⚠️ Desde a 2.0.0, **edite só o YAML** e rode `npm run gen`. O gerador
 > escreve o catálogo e o `.md`. Toda mudança de grafo leva **bump de
 > `meta.version`** (semver). O `/en/` do catálogo sai do Argos (`npm run i18n:sync`).
 
@@ -45,7 +45,7 @@ Blurbs ≤ 60 caracteres, afirmativos. Proibido jargão de marketing vazio
 ## Fronteiras para agentes (governança SPEC §4.4)
 
 1. Agentes que editam **uma página individual** NÃO alteram `ecosystem.nav.yaml`, a ordem dos pilares, nem o glossário — sem **bump de versão** e **aprovação humana**. O pedido do Issei para publicar uma página já aprova o nó dela; não aprova mudar pilar, tema ou glossário.
-2. Qualquer alteração de grafo (adicionar/remover nó, mudar pilar, novo crosslink) exige editar a SSOT, rodar `node scripts/gen-catalogo.mjs` e fazer bump de `meta.version`.
+2. Qualquer alteração de grafo (adicionar/remover nó, mudar pilar, novo crosslink) exige editar a SSOT, rodar `npm run gen` e fazer bump de `meta.version`.
 3. O `<title>` autoral de cada página é soberano; o `title`/`label` no YAML é apenas o rótulo de **menu**.
 
 ## Receitas

@@ -1,31 +1,43 @@
 # Modelo de spec de página
 
-Copie para `docs/specs/pages/<slug>/SPEC.md` e apague as instruções em itálico.
+Rode `npm run nova-pagina -- <slug>`: ele cria `docs/specs/pages/<slug>/SPEC.md` a partir daqui. Apague as instruções em itálico.
+Com o status `aceita`, o mesmo comando cria a página com os dados do bloco `pagina`.
 Exemplo preenchido: [`rattle-verificacao-formal`](pages/rattle-verificacao-formal/SPEC.md).
 
 ---
 
 ```yaml
 id: SPEC-<prefixo>-001
-titulo: Página "<título>"
 data: <AAAA-MM-DD>
 leitor: quem implementa ou revisa a página
-status: proposta   # proposta, aceita ou implementada, com a data e as palavras do Issei
+status: proposta        # proposta; "aceita, <data>, <palavras do Issei>"; implementada
+pagina:                 # npm run nova-pagina lê daqui
+  prefixo: ""           # classe CSS, 2 ou 3 letras, que ainda não exista no site
+  titulo: ""            # <title>, 10 a 60 caracteres
+  h1: ""
+  descricao: ""         # meta description, 50 a 160 caracteres; abre a página
+  rotulo: ""            # opcional: nome curto, se o h1 for longo
+  menu: ""              # até 60 caracteres
+  cartao: ""            # catálogo: o que a pessoa encontra, em uma frase
+  assunto: ""
+  formato: ""           # KINDS em scripts/editorial/editorial.data.mjs
+  pilar: ""             # p1 a p4
+  natureza: ""          # experiencia, estudo, proposta, experimento ou referencia
+  temas: []             # 1 a 3 chaves de content/temas.yml; a primeira é o tema principal
+  publicado_em: ""      # AAAA-MM-DD, a data real
+  schema: Article       # Article, TechArticle ou ScholarlyArticle
 ```
 
 ## 1. Informações básicas
 
+Pilar, natureza e temas são decisão do Issei.
+
 | Item | Valor |
 | :-- | :-- |
-| Slug e URL | `<slug>`, `https://mauricio.issei.com.br/<slug>` |
-| Prefixo de classe | `.<xx>-`, que ainda não exista no site |
-| Título e descrição | *10 a 60 e 50 a 160 caracteres* |
+| URL | `https://mauricio.issei.com.br/<slug>` |
 | Fonte do texto | *`content/artigos/<slug>.md` ou outra. Quem escreveu e quando* |
-| Pilar, natureza, temas | *valores do `specs/ecosystem.nav.yaml`; de 1 a 3 temas. Decisão do Issei* |
-| Texto do cartão | *o que a pessoa encontra, em uma frase* |
-| Data de publicação | *a real. Sem data, deixe "não informada"* |
 | Áudio, vídeo, documento | *arquivo, duração medida e origem* |
-| Listada? | *sim, ou não (`noindex`, fora do YAML)* |
+| Listada? | *sim. Página não listada (`noindex`, fora do YAML) não usa o comando* |
 
 ## 2. Para quem e para quê
 

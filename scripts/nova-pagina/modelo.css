@@ -1,0 +1,50 @@
+/*
+ * {{h1}} — estilos da página.
+ * Spec: docs/specs/pages/{{slug}}/SPEC.md
+ * Base: docs/specs/STYLE_GUIDE.md ("Dark Tech"). Prefixo: .{{px}}-
+ * Todas as cores ficam no :root abaixo.
+ */
+
+:root {
+  --{{px}}-bg: #0d1117;
+  --{{px}}-surface: #161b22;
+  --{{px}}-border: #30363d;
+  --{{px}}-text: #c9d1d9;
+  --{{px}}-heading: #ffffff;
+  --{{px}}-muted: #9da7b3;
+  --{{px}}-link: #58a6ff;
+}
+
+html { background: var(--{{px}}-bg); }
+main#conteudo *, main#conteudo *::before, main#conteudo *::after { box-sizing: border-box; }
+body.{{px}}-body {
+  margin: 0;
+  background: var(--{{px}}-bg);
+  color: var(--{{px}}-text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.{{px}}-body a { color: var(--{{px}}-link); }
+.{{px}}-body a:focus-visible,
+.{{px}}-body button:focus-visible { outline: 3px solid var(--{{px}}-link); outline-offset: 3px; border-radius: 4px; }
+
+.{{px}}-wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
+.{{px}}-prose > * { max-width: 48rem; }
+.{{px}}-section { padding: 4rem 0; border-top: 1px solid var(--{{px}}-border); }
+.{{px}}-eyebrow { margin: 0 0 .75rem; font-size: .8125rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--{{px}}-muted); }
+.{{px}}-h2 { margin: 0 0 1rem; color: var(--{{px}}-heading); font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.2; font-weight: 800; }
+
+.{{px}}-hero { padding: 4.5rem 0 3.5rem; }
+.{{px}}-hero__title { margin: 0 0 1.25rem; color: var(--{{px}}-heading); font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.1; font-weight: 800; overflow-wrap: break-word; }
+.{{px}}-hero__sub { margin: 0; max-width: 46rem; font-size: 1.25rem; }
+
+.{{px}}-footer { padding: 2.5rem 0; border-top: 1px solid var(--{{px}}-border); font-size: .9375rem; color: var(--{{px}}-muted); }
+
+/* Link "Pular para o conteúdo" */
+.a11y-skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 2147483001; padding: .6rem 1rem;
+  border-radius: 8px; background: var(--{{px}}-surface); color: var(--{{px}}-heading);
+  font-weight: 600; text-decoration: none; border: 2px solid var(--{{px}}-link);
+}
+.a11y-skip:focus { top: 1rem; }
