@@ -226,6 +226,10 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Testes:** `tests/elementos-visuais.spec.js` (RF-EV-06 agora cobra a ausência) e `tests/index.spec.js` no Chromium. Independência: self-reported ⚠️.
 - **Nota 38 — Ajuste de texto em "A quem a empresa delega" (22/11/2026).** Só texto: manchete do caso, um parágrafo novo no card "Como terminou" (`.dl-desfecho p + p` com margem) e um aviso abaixo do lead do checklist, com a classe `.dl-fontes-caso` já existente (`#9da7b3`, acima de 4,5:1). Nenhum padrão interativo muda.
   - **Testes:** `tests/a-quem-a-empresa-delega.spec.js` no Chromium e no mobile: 7 passam, incluindo axe. `a11y-static`: 0 erros. Independência: self-reported ⚠️.
+- **Nota 42 — Datas, tempo de leitura e recentes (24/12/2026).** Evolução v2.0, lote 4. Os cartões do catálogo, dos temas e dos vídeos ganham uma linha com data (`<time>`) e leitura estimada. O catálogo ganha a seção "Recentes", com `h2` e lista. Os recentes da home saem por data. A continuação distribui melhor os destinos.
+  - **Padrões:** a data é texto, com `datetime` em ISO. No cartão de vídeo, "Publicado em" existe só para leitor de tela. Nenhuma cor nova: a linha usa o cinza da etiqueta que já existia.
+  - **Testes:** `tests/metadados.test.mjs`. Layout conferido no Chromium a 390 px e a 1280 px.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
 - **Nota 41 — Regeneração dos metadados (24/12/2026).** Evolução v2.0, lote 3. Em `src/`, só o `title` de um `<link rel="alternate">` no `<head>` de `src/catalogo.html` mudou.
   - **Interface:** nenhuma mudança visível, de estrutura, cor, foco ou componente. Os gêmeos `.md` de cinco páginas receberam o texto que as páginas já tinham.
   - **Modelo de página nova (`scripts/nova-pagina/`):** o teste que ele cria (um `h1`, 320 px sem rolagem horizontal, primeiro Tab no link de pular, axe sem violação séria) passou no Chromium, em desktop e celular, com uma página descartável.

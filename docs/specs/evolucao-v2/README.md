@@ -9,8 +9,8 @@
 | :-- | :-- |
 | 1. Segurança e guardrails | No ar desde 24/12/2026 (PR #260). Falta corrigir as permissões da role (abaixo) |
 | 2. Governança agêntica | Integrado em 24/12/2026 (PR #261) |
-| 3. Automação | Implementado |
-| 4. Metadados e cartões | A fazer |
+| 3. Automação | No ar desde 24/12/2026 (PR #262) |
+| 4. Metadados e cartões | Implementado |
 | 5. Temas e trilhas | A fazer. A curadoria das trilhas é do Issei |
 | 6. Busca | A fazer |
 | 7. Navegação transversal | A fazer |
@@ -45,6 +45,38 @@ O que a unificação corrigiu:
 - `build-aeo.mjs` mudava mais de 30 páginas a cada execução completa. Ele empurrava o bloco para o fim do `<head>` e **apagaria o consentimento padrão de `apresentacao.html`**, que ligaria o Analytics antes do aceite. Agora regrava no lugar, e o consentimento sai da fonte.
 - Ele ficava fora do gate. Cinco gêmeos `.md` estavam velhos, sem as correções de texto já feitas nas páginas.
 - O catálogo regrava o feed, e o feed lê a data que o `build-aeo.mjs` escreve. A ordem antiga falhava em página nova.
+
+## Lote 4: critério de aceite
+
+| Critério | Evidência |
+| :-- | :-- |
+| CA-11, recentes | A home e o catálogo leem a mesma função (`scripts/catalogo/metadados.mjs`). `tests/metadados.test.mjs`: publicação nova entra em primeiro sem edição manual |
+| CA-11, datas | Página: `datePublished`. Vídeo: data do YouTube; artigo do vídeo: `revisado_em`. São as datas do feed. Sem data, o campo não aparece |
+| CA-11, tempo | O cartão mostra o mesmo número da linha "Profundidade" da página, a 200 palavras por minuto |
+| NAV-06 | No empate de relevância, a continuação prefere o destino menos indicado e depois o mais recente. De 23 destinos, com até 8 indicações para um só, passou a 28, com até 4 |
+
+Limites da estimativa de leitura:
+
+- Referências, resumo em inglês e transcrição não contam. Código, simulador e vídeo também não.
+- "Simulador" e "Narrativa pessoal" ficam sem estimativa.
+- Quatro páginas têm um tempo escrito pelo autor no texto, que difere do calculado: `curiosidade-e-investigacao` (14 e 20 min), `engenharia-confianca` (25 e 38 min), `aprendizagem-autorregulada-artigo` (40 e 29 min, porque as referências comentadas não contam) e `aprendizagem-autorregulada` (6 e 5 min). O texto do autor não mudou.
+
+As trilhas, que fecham o CA-11, ficam no lote 5.
+
+## Medição de partida (24/12/2026, antes do lote 4)
+
+| Medida | Celular (390 × 844) | Computador (1440 × 900) |
+| :-- | --: | --: |
+| Altura do catálogo | 20,5 telas | 10,3 telas |
+| Altura do tema "Engenharia agêntica" | 27,2 telas | 7,1 telas |
+| Altura de `/videos` | 72,8 telas | 17,0 telas |
+
+| Busca | Resultados |
+| :-- | --: |
+| "wcag" | 0 |
+| "prompt" | 3 |
+| "agentes" | 52, com no máximo 8 por grupo na tela |
+| "snapshot capsule" (termo de um artigo) | 0 |
 
 ## Inventário da AWS (24/12/2026, só leitura)
 

@@ -148,8 +148,8 @@ Porque a sensação de compreensão é um mau indicador: julgamentos de compreen
 
 Se este tema interessa a você
 
-- [Capacidade Antes do Acesso](https://mauricio.issei.com.br/capacidade-antes-do-acesso) Também em Aprendizagem e mente.
 - [Curiosidade e Investigação](https://mauricio.issei.com.br/curiosidade-e-investigacao) Também em Aprendizagem e mente.
+- [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia) Também em Aprendizagem e mente.
 
 
 ## Perguntas frequentes

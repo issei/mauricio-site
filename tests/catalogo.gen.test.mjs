@@ -86,7 +86,9 @@ test('RF-F8-08 · nenhum nome de pilar no catálogo nem no .md', () => {
   const md = ler('public/catalogo.md');
   for (const p of eco.pillars) {
     for (const nome of [p.label, p.subtitle]) {
-      assert.ok(!bloco.includes(esc(nome)) && !md.includes(nome), `pilar visível: ${nome}`);
+      // Só o nome inteiro conta: "O Método BMad V7" é título de vídeo, não o pilar "O Método".
+      const inteiro = (s) => new RegExp(`${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?! \\p{Lu})`, 'u');
+      assert.ok(!inteiro(esc(nome)).test(bloco) && !inteiro(nome).test(md), `pilar visível: ${nome}`);
     }
   }
   assert.doesNotMatch(html, /Mentalidade → Método/);

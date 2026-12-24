@@ -415,8 +415,9 @@ testDoGate(test, 'index')('no celular, o primeiro toque num link parado da Sess�
   const link = page.locator('.recentes a').first();
   await expect(link).toBeInViewport();
   await expect.poll(async () => { const a = await link.boundingBox(); await page.waitForTimeout(150); const b = await link.boundingBox(); return a && b && a.y === b.y; }).toBe(true);
+  const destino = (await link.getAttribute('href')).replace(/\.html$/, ''); // o recente muda a cada publicação
   await link.click();
-  await page.waitForURL(/\/a-quem-a-empresa-delega/);
+  await page.waitForURL((u) => u.pathname.replace(/\.html$/, '') === destino);
 });
 
 testDoGate(test, 'index', 'curriculo', 'catalogo')('com movimento reduzido nenhuma transição roda nas três páginas (CA-31, CA-57)', async ({ page, browserName }) => {

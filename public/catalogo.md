@@ -6,6 +6,14 @@
 
 Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece uma vez, no seu tema principal, com a natureza (Experiência, Estudo, Proposta, Experimento ou Referência). No fim, a carreira do autor e os vídeos do canal.
 
+## Recentes
+
+- [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
+- [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
+- [Colapso do Preço na Era da IA](https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
+- [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
+- [Por que Go é a linguagem ideal para a era da IA? (Visão do Google)](https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
+
 ## Engenharia agêntica
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.

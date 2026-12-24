@@ -107,7 +107,7 @@ function processPage(p) {
   // Grava só o que mudou: regenerar uma página não toca as outras.
   gravar(file, original, crlf ? html.replace(/\n/g, '\r\n') : html);
 
-  if (p.hasMd) {
+  if (p.hasMd && p.slug !== 'catalogo') { // public/catalogo.md é do gen-catalogo.mjs (tem os recentes)
     const mdFile = path.join(PUB, `${p.slug}.md`);
     const antes = fs.existsSync(mdFile) ? fs.readFileSync(mdFile, 'utf8') : '';
     const md = buildMd(p);

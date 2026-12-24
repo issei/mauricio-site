@@ -11,8 +11,9 @@
  * (`toString()`) para dentro do script inline: a regra existe num lugar só e é testada em Node.
  * Por isso essas funções não podem usar nada de fora de si além de `LISTA`, `VIDEO`, `SITE` e `DESTINO`.
  */
-import { loadEcossistema } from '../../scripts/catalogo/dados.mjs';
-import { RECENTES } from '../../scripts/home/destaques.mjs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { loadEcossistema, ROOT } from '../../scripts/catalogo/dados.mjs';
 
 /** Páginas que listam vídeos: o índice e os assuntos. */
 export const LISTA = /^\/(videos|temas\/[a-z0-9-]+)$/;
@@ -23,12 +24,19 @@ export const VIDEO = /^\/videos\/[a-z0-9-]+$/;
 export const SITE = /^\/(index|curriculo|catalogo)?$/;
 
 /**
+ * Rotas dos recentes, lidas da própria home (bloco HM, gerado por data). Importar o gerador aqui
+ * traria todos os geradores para dentro do vite.config.js.
+ */
+const RECENTES_DA_HOME = [...(/<ul class="recentes"[\s\S]*?<\/ul>/.exec(readFileSync(join(ROOT, 'src/index.html'), 'utf8'))?.[0] ?? '')
+  .matchAll(/href="([^"]+)"/g)].map((m) => m[1].replace(/\.html$/, ''));
+
+/**
  * Destinos da home nova (SDD-destinos-da-home, RF-VT-38): os projetos (natureza `experiencia` no YAML) e os textos
  * recentes da Sessão 03. Montado no build; nenhum caminho escrito à mão. O vídeo recente fica na família `videos`.
  */
 export const ROTAS_DESTINO = [
   ...Object.values(loadEcossistema().eco.nodes).filter((n) => n.natureza === 'experiencia').map((n) => `/${n.file.replace(/\.html$/, '')}`),
-  ...RECENTES.map((r) => r.rota).filter((r) => !r.startsWith('/videos/')),
+  ...RECENTES_DA_HOME.filter((r) => !r.startsWith('/videos/')),
 ];
 /** As rotas são só letras, números, hífen e barra: viram uma alternância sem escape. */
 export const DESTINO = new RegExp(`^(${ROTAS_DESTINO.join('|').replace(/\//g, '\\/')})$`);

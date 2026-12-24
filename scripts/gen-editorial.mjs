@@ -16,7 +16,8 @@
  * Tempo de leitura é CALCULADO, nunca digitado — mesma régua de 200 ppm de
  * scripts/gen-hub-data.mjs, contada só sobre a prosa de <main> (blocos <pre>,
  * <script>, <style>, <svg> e a própria camada ficam de fora: código não se lê
- * em palavras por minuto).
+ * em palavras por minuto). Referências, resumo em inglês e transcrição também não
+ * contam. O catálogo mostra este mesmo número (scripts/catalogo/metadados.mjs).
  *
  * Uso: node scripts/gen-editorial.mjs [slug ...] [--check]
  *   --check  não grava; sai ≠0 se algum bloco divergir da fonte.
@@ -83,10 +84,23 @@ function mainOf(html) {
   return m ? m[0] : html;
 }
 
+/**
+ * O que não é leitura corrida: a lista de referências, o resumo em inglês e a transcrição do
+ * áudio ou do vídeo. Uma seção vai do seu <h2> até o <h2> seguinte (evolução v2.0, §8.2).
+ */
+export function semApendices(html) {
+  const apendice = /^\s*(?:[A-Z\d]+[.\s]+)?(Referências|Fontes|Abstract|Como citar)\b/;
+  return html
+    .replace(/<details\b[^>]*>\s*<summary\b[^>]*>(?:\s|<[^>]+>)*Transcrição[\s\S]*?<\/details>/g, ' ')
+    .split(/(?=<h2\b)/)
+    .filter((s) => !(/^<h2\b/.test(s) && apendice.test(s.slice(0, s.indexOf('</h2>')).replace(/<[^>]+>/g, ' '))))
+    .join('');
+}
+
 /** Tempo da ideia central, tempo completo e tempo do "Em síntese". */
 export function measure(html, entry) {
   const clean = stripEditorial(html);
-  const total = minutes(countWords(mainOf(clean)));
+  const total = minutes(countWords(semApendices(mainOf(clean))));
   const coreWords = (entry.core || []).reduce((sum, id) => {
     const el = elementById(clean, id);
     if (!el) throw new Error(`seção core "#${id}" não existe`);

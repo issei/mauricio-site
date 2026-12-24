@@ -18,8 +18,10 @@ import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
-  loadEcossistema, validar, ROOT, NATUREZAS, cardTitle, hrefOf, temasDoSite,
+  loadEcossistema, validar, ROOT, SITE, NATUREZAS, cardTitle, hrefOf, temasDoSite,
 } from './catalogo/dados.mjs';
+import { metaDoNo, recentes, dataCurta } from './catalogo/metadados.mjs';
+import { loadContent } from './gen-videos.mjs';
 import { PAGES } from './seo/pages.mjs';
 import { buildMd } from './seo/lib.mjs';
 import { build as buildFeed } from './gen-feed.mjs';
@@ -45,8 +47,16 @@ function meta(n, temas, temaDaSecao) {
   return partes.join(' · ');
 }
 
+/** "Publicado em 19/12/2026 · leitura estimada: 27 min"; o que não se conhece fica de fora (NAV-03). */
+function publicacao({ data, minutos }) {
+  return [
+    data && `Publicado em <time datetime="${data}">${dataCurta(data)}</time>`,
+    minutos && `leitura estimada: ${minutos} min`,
+  ].filter(Boolean).join(' · ');
+}
+
 /** Um cartão. Mesmo markup do catálogo escrito à mão (RF-F1-14), mais a linha de meta. */
-function cartao({ href, tag, titulo, descricao, selo, metaTexto, chamada }) {
+function cartao({ href, tag, titulo, descricao, selo, metaTexto, publicado, chamada }) {
   const L = [];
   L.push(`${I(24)}<a href="${esc(href)}" class="card-glass p-6 rounded-2xl flex flex-col h-full">`);
   L.push(`${I(28)}<span class="category-tag">${esc(tag)}</span>`);
@@ -57,6 +67,7 @@ function cartao({ href, tag, titulo, descricao, selo, metaTexto, chamada }) {
     L.push(`${I(28)}<span class="crosslink"><i class="fa-solid ${icone}" aria-hidden="true"></i> ${esc(selo.texto)}</span>`);
   }
   if (metaTexto) L.push(`${I(28)}<p class="card-meta text-gray-400 text-xs mt-4">${esc(metaTexto)}</p>`);
+  if (publicado) L.push(`${I(28)}<p class="card-meta text-gray-400 text-xs mt-1">${publicado}</p>`);
   L.push(`${I(28)}<span class="text-blue-400 text-xs font-semibold mt-4">${esc(chamada || 'Acessar conteúdo →')}</span>`);
   L.push(`${I(24)}</a>`);
   return L.join('\n');
@@ -69,6 +80,7 @@ const cartaoNo = (eco, temas, n, temaDaSecao) => cartao({
   descricao: n.descricao,
   selo: n.selo,
   metaTexto: meta(n, temas, temaDaSecao),
+  publicado: publicacao(metaDoNo(n)),
   chamada: n.chamada,
 });
 
@@ -96,8 +108,12 @@ function secao({ id, eyebrow, titulo, resumo, cartoes, depois = [] }) {
 
 /** Ordem dos projetos: a mesma da home (SDD-nova-home §13.5). */
 const PROJETOS = ['acessibilidade', 'case-agents', 'agent-ready', 'boutique-empresarial-showcase'];
+const RECENTES_NO_CATALOGO = 5;
 const LINK = 'text-blue-400 underline underline-offset-2';
 const plural = (n) => `${n} ${n === 1 ? 'conteúdo' : 'conteúdos'}`;
+
+/** NAV-04: os recentes do catálogo, da mesma função da home. */
+const novidades = (eco) => recentes({ eco, videos: loadContent(join(ROOT, 'content')).videos }, RECENTES_NO_CATALOGO);
 
 /** O bloco entre os marcadores do catálogo (sem os marcadores). */
 export function renderCatalogo({ eco, temas }) {
@@ -105,6 +121,15 @@ export function renderCatalogo({ eco, temas }) {
   L.push(`${I(12)}<!-- Gerado por scripts/gen-catalogo.mjs a partir de specs/ecosystem.nav.yaml. Não edite à mão. -->`);
   const grupos = temasDoSite({ eco, temas });
   // RF-F8-05: índice dos temas no lugar da trilha dos pilares.
+  L.push(`${I(12)}<section aria-labelledby="recentes-title" class="max-w-3xl mx-auto mb-14">`);
+  L.push(`${I(16)}<h2 id="recentes-title" class="text-sm font-semibold tracking-[0.2em] uppercase text-blue-400 mb-4">Recentes</h2>`);
+  L.push(`${I(16)}<ul class="space-y-3 text-gray-300 leading-relaxed list-none">`);
+  for (const r of novidades(eco)) {
+    L.push(`${I(20)}<li><a href="${esc(r.video ? r.rota : `.${r.rota}.html`)}" class="${LINK}">${esc(r.titulo)}</a><span class="block text-gray-400 text-sm">${esc(r.formato)} · ${publicacao(r)}</span></li>`);
+  }
+  L.push(`${I(16)}</ul>`);
+  L.push(`${I(12)}</section>`);
+  L.push('');
   L.push(`${I(12)}<nav aria-label="Temas" class="mb-20">`);
   L.push(`${I(16)}<ul class="flex flex-wrap justify-center gap-3">`);
   for (const t of grupos) {
@@ -166,8 +191,12 @@ export function renderCatalogo({ eco, temas }) {
 }
 
 /** public/catalogo.md — buildMd sobre a entrada de pages.mjs, cujas seções vêm do YAML. */
-export function renderMd() {
-  return buildMd(PAGES.find((p) => p.slug === 'catalogo'));
+export function renderMd({ eco } = loadEcossistema()) {
+  const pagina = PAGES.find((p) => p.slug === 'catalogo');
+  const linhas = novidades(eco).map((r) => `- [${r.titulo}](${SITE}${r.rota}) — ${[r.formato, `publicado em ${dataCurta(r.data)}`,
+    r.minutos && `leitura estimada: ${r.minutos} min`].filter(Boolean).join(' · ')}`);
+  const [intro, ...temas] = pagina.mdSections;
+  return buildMd({ ...pagina, mdSections: [intro, { h: 'Recentes', body: linhas.join('\n') }, ...temas] });
 }
 
 /** Conteúdo entre os marcadores, ou null se faltar algum. */

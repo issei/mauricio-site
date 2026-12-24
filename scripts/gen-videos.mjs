@@ -34,6 +34,7 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { aplicar as aplicarCabecalho } from './gen-cabecalho.mjs';
 import { loadEcossistema, NATUREZAS } from './catalogo/dados.mjs';
+import { metaDoNo, metaDoVideo, dataCurta } from './catalogo/metadados.mjs';
 import { build as buildFeed } from './gen-feed.mjs';
 
 const { eco: ECO } = loadEcossistema();
@@ -344,6 +345,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .dur{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:6px;background:#0d1117;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
 .card-corpo{padding:10px 12px 14px}
 .card h3{font-size:1rem;line-height:1.35;margin:0 0 4px}.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.card-meta{margin:0;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
 .card-link::after{content:"";position:absolute;inset:0}
 .card-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .selo{position:absolute;left:8px;top:8px;padding:1px 9px;border:1px solid var(--accent);border-radius:999px;background:#0d1117;color:var(--accent);font-size:.78rem;font-weight:600}
@@ -584,9 +586,12 @@ export function cartao(v, temas) {
   const y = v.youtube;
   const dur = duracaoRelogio(y.duracao);
   const artigo = temArtigo(v);
+  const data = isoDate(y.publicado_em);
+  const { minutos } = metaDoVideo(v);
   return `<li data-temas="${esc((v.temas ?? []).join(' '))}" data-artigo="${artigo ? 1 : 0}" data-data="${isoDate(y.publicado_em)}" data-vistos="${Number(y.visualizacoes) || 0}"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180">${artigo ? '<span class="selo">Artigo</span>' : ''}${dur ? `<span class="dur"><span class="sr">Duração </span>${dur}</span>` : ''}</div>
-<div class="card-corpo"><h3><a class="card-link" href="${rotaVideo(v)}">${esc(y.titulo)}</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="${rotaVideo(v)}">${esc(y.titulo)}</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="${data}">${dataCurta(data)}</time>${minutos ? ` · leitura do artigo: ${minutos} min` : ''}</p></div>
 </article></li>`;
 }
 
@@ -722,14 +727,19 @@ export function artigosDoYaml() {
     formato: n.kind ?? '',
     descricao: n.descricao ?? '',
     temas: n.temas,
+    ...metaDoNo(n),
   }));
 }
 
 function itemArtigo(a) {
   const meta = [a.natureza, a.formato].filter(Boolean).map(esc).join(' · ');
+  const quando = [
+    a.data && `Publicado em <time datetime="${a.data}">${dataCurta(a.data)}</time>`,
+    a.minutos && `leitura estimada: ${a.minutos} min`,
+  ].filter(Boolean).join(' · ');
   return `<li><article class="box">
 <h3><a href="${esc(a.href)}">${esc(a.titulo)}</a></h3>
-${meta ? `<p class="aviso">${meta}</p>` : ''}${a.descricao ? `<p>${esc(a.descricao)}</p>` : ''}
+${meta ? `<p class="aviso">${meta}${quando ? `<br>${quando}` : ''}</p>` : ''}${a.descricao ? `<p>${esc(a.descricao)}</p>` : ''}
 </article></li>`;
 }
 
