@@ -2,7 +2,7 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-84 de 192 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+89 de 192 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
@@ -23,21 +23,6 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 - [Minigraf: O Banco de Dados de Grafo Bitemporal Incorporado para IA e Web](https://mauricio.issei.com.br/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado) — 10 de outubro de 2026
 - [A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho](https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google) — 10 de outubro de 2026
 
-## Especificação e desenvolvimento
-
-- [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
-- [O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle](https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem) — 17 de dezembro de 2026
-- [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
-- [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
-- [Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion](https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso) — 19 de outubro de 2026
-- [Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?](https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de) — 17 de outubro de 2026
-- [A Intenção do Negócio: Especificação Conversacional Estruturada com IA](https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional) — 12 de outubro de 2026
-- [Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico](https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura) — 21 de setembro de 2026
-- [Padrão Saga e Transactional Outbox em Microsserviços](https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos) — 11 de setembro de 2026
-- [Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)](https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos) — 26 de agosto de 2026
-- [Por que Go é a linguagem ideal para a era da IA? (Visão do Google)](https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do) — 18 de agosto de 2026
-- [Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos](https://mauricio.issei.com.br/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em) — 7 de agosto de 2026
-
 ## Aprendizagem e mente
 
 - [O que a frustração com a IA revela sobre nós? | O Espelho da Frustração](https://mauricio.issei.com.br/frustracao-diante-da-ia) — 1 de dezembro de 2026
@@ -52,6 +37,21 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 - [Como o Erro Constrói a Consistência](https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia) — 3 de setembro de 2026
 - [Taxonomia de Bloom  Como Dominar Qualquer Assunto](https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto) — 3 de setembro de 2026
 - [A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming](https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre) — 1 de setembro de 2026
+
+## Especificação e desenvolvimento
+
+- [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
+- [O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle](https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem) — 17 de dezembro de 2026
+- [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
+- [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
+- [Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion](https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso) — 19 de outubro de 2026
+- [Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?](https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de) — 17 de outubro de 2026
+- [A Intenção do Negócio: Especificação Conversacional Estruturada com IA](https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional) — 12 de outubro de 2026
+- [Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico](https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura) — 21 de setembro de 2026
+- [Padrão Saga e Transactional Outbox em Microsserviços](https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos) — 11 de setembro de 2026
+- [Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)](https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos) — 26 de agosto de 2026
+- [Por que Go é a linguagem ideal para a era da IA? (Visão do Google)](https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do) — 18 de agosto de 2026
+- [Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos](https://mauricio.issei.com.br/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em) — 7 de agosto de 2026
 
 ## Cloud e confiabilidade
 
