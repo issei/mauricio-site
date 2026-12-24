@@ -581,6 +581,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Agentic engineering",
+          "item": "https://mauricio.issei.com.br/temas/engenharia-agentica"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Knowledge OS Enterprise — IA-First Knowledge Architecture"
         }
       ]
@@ -656,7 +662,9 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 84px)}</style>
             style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- ===================== NAVBAR ===================== -->
-    <nav class="top-nav fixed left-0 w-full z-50" aria-label="Page navigation" style="top: var(--sh-altura, 0px)">
+    <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+    <div class="sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+    <nav class="top-nav absolute top-0 left-0 w-full z-50" aria-label="Page navigation">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#conteudo" class="text-xl font-bold text-white flex items-center gap-2">
                 <span class="gradient-text">Knowledge OS</span>
@@ -675,6 +683,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 84px)}</style>
             </div>
         </div>
     </nav>
+    </div>
 
     <main id="conteudo" class="pt-24">
 

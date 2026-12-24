@@ -404,6 +404,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Salesforce and sales",
+          "item": "https://mauricio.issei.com.br/temas/salesforce-e-vendas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Reverse Engineering Assisted by AI — Mapping Legacy Truth"
         }
       ]
@@ -425,7 +431,7 @@
           "name": "Why freeze the As-Is before modernizing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because every legacy system suffers from \"tribal knowledge\": rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High fidelity As-Is is the security network of transformation."
+            "text": "Because every legacy system suffers from \"tribal knowledge\": rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High-fidelity As-Is is the security network of transformation."
           }
         },
         {
@@ -441,7 +447,7 @@
           "name": "What is the Evidence Matrix?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a multifaceted pool that prevents false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule)."
+            "text": "It is a multifaceted pool that avoids false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule)."
           }
         },
         {
@@ -492,10 +498,10 @@
 <!-- AEO:END -->
 <style id="sh-trilha">
 /* Cabeçalho comum do site (F1b, RF-F1b-16): a barra de seções fica abaixo dele e o foco para abaixo dos dois (WCAG 2.4.11). */
-#navbar { top: var(--sh-altura, 0px); }
 html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
 /* No celular, só o cabeçalho do site fica fixo: a barra de seções rola junto com a página. */
 @media (max-width: 639.98px) {
+  .barra-secoes { position: static; height: auto; }
   #navbar { position: static; }
   #conteudo > section:first-child { padding-top: 0; }
   html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 1rem); }
@@ -529,7 +535,9 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- ══════════ NAVBAR ══════════ -->
-    <nav class="fixed w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
+    <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+    <div class="barra-secoes sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+    <nav class="absolute top-0 w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
         style="background: rgba(13, 17, 23, 0.85); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
@@ -610,6 +618,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
             <a href="#analise" class="block text-sm text-gray-300 hover:text-cyan-400 transition-colors">Analysis</a>
         </div>
     </nav>
+    </div>
 
     <main id="conteudo">
         <!-- ══════════ SEÇÃO 1: HERO (WebGL Background) ══════════ -->
@@ -874,7 +883,7 @@ declaratives.
                             <h3 class="text-lg font-bold text-white mb-3">Custom Metadata & Settings</h3>
                             <p class="text-gray-400 text-sm leading-relaxed">
                                 Custom Metadata Types, Custom Settings and parameter data on objects
-administrative — changing the logic of the code at execution time <strong
+administrative — changing the logic of the code at runtime <strong
                                     class="text-white">without deploy</strong>.
                             </p>
                             <div class="flex flex-wrap gap-2 mt-4">
@@ -1000,7 +1009,7 @@ map <strong class="text-white">all spectrum of systemic behaviors</strong>.
                     <h4 class="text-white font-bold text-base mb-2">Core Business Rules</h4>
                     <p class="text-gray-400 text-xs leading-relaxed">
                         Logic that translates the commercial operation.
-                        <em class="block mt-1 text-cyan-400/70">"Contracts above R $ 100k require heave
+                        <em class="block mt-1 text-cyan-400/70">"Contracts over R $ 100k require heave
 Board"</em>
                     </p>
                 </div>
@@ -1034,9 +1043,9 @@ Board"</em>
                                 d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
                         </svg>
                     </div>
-                    <h4 class="text-white font-bold text-base mb-2">Workarounds & Exceptions</h4>
+                    <h4 class="text-white font-bold text-base mb-2">Works & Exceptions</h4>
                     <p class="text-gray-400 text-xs leading-relaxed">
-                        Parametrizated technical debts.
+                        Parametrizated technical duties.
                         <em class="block mt-1 text-yellow-400/70">"Validation ignored if Profile is SystemAdmin or
 ID = X"</em>
                     </p>
@@ -1143,7 +1152,7 @@ Request for a Functional Specialist (SME) and a Tech Lead.</p>
                         <div>
                             <h5 class="text-white font-semibold text-sm mb-1">Opacity isolation</h5>
                             <p class="text-gray-400 text-xs leading-relaxed">Managed packages and opaque integrations
-tagged as "Black Box" with documented I/O via logs.</p>
+tweeted as "Black Box" with documented I/O via logs.</p>
                         </div>
                     </div>
                 </div>
@@ -1192,10 +1201,10 @@ redesign or discontinue.
                         </svg>
                     </div>
                     <div class="text-xs font-black uppercase tracking-widest mb-2" style="color: #34d399;">Withheld
-(Migrade As-Is)</div>
+(Migrates As-Is)</div>
                     <h3 class="text-lg font-bold text-white mb-3">Intact Preservation</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        Components that work properly and have low risk. Migrates without logical change to
+                        Components that function properly and have low risk. Migrates without logical change to
 the new architecture.
                     </p>
                 </div>
@@ -1217,7 +1226,7 @@ the new architecture.
                     <h3 class="text-lg font-bold text-white mb-3">Sustained Logic, Tech Changed</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Business rule preserved, but modernized implementation. Ex: Workflow Legacy rule →
-Modern Flow/Appex with scenarios Parity BDD.
+Modern Flow/Apex with scenarios Parity BDD.
                     </p>
                 </div>
 
@@ -1261,7 +1270,7 @@ full traceability of the inventory.
                     </div>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Scenes <strong class="text-cyan-400">Given-When-Then</strong> extracted become the set
-Regression officer. If the new architecture passes all the BDD tests in the previous environment, the
+Regression officer. If the new architecture passes all BDD tests from the previous environment, the
                         <em>business parity is guaranteed</em>.
                     </p>
                 </div>
@@ -1496,7 +1505,7 @@ for To-Be requirements.
                     <ul class="space-y-4 text-sm text-gray-400 leading-relaxed">
                         <li class="flex items-start gap-2">
                             <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2"></span>
-                            <span><strong class="text-white">Breakup Discovery vs. Doc Alive:</strong> "As-Is"
+                            <span><strong class="text-white">Breakup Discovery vs. Doc Viva:</strong> "As-Is"
 frozen as project with start, middle and end works brilliantly in refactoring.
                             </span>
                         </li>
@@ -1508,7 +1517,7 @@ the risk of hallucinations in To-Be requirements.</span>
                         <li class="flex items-start gap-2">
                             <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2"></span>
                             <span><strong class="text-white">Model Context Protocol (MCP):</strong> Local navigation
-dramatically reduces costs vs. copying entire repository to the LLM context.</span>
+reduces costs drastically vs. copy entire repository to the LLM context.</span>
                         </li>
                     </ul>
                 </div>
@@ -1526,7 +1535,7 @@ dramatically reduces costs vs. copying entire repository to the LLM context.</sp
                                 <line x1="12" y1="17" x2="12.01" y2="17" />
                             </svg>
                         </div>
-                        <h3 class="text-white font-bold text-lg">It's still Hypothesis</h3>
+                        <h3 class="text-white font-bold text-lg">It's still Hypothesis.</h3>
                     </div>
                     <ul class="space-y-4 text-sm text-gray-400 leading-relaxed">
                         <li class="flex items-start gap-2">
@@ -1640,7 +1649,7 @@ unequivocally its value for final modernization.
   <div class="aeo-tldr">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">What is Reverse Engineering Assisted by AI</h2>
-    <p class="aeo-tldr__lede">Before modernizing (To-Be), it is necessary <strong>freeze a high-fidelity photo of what the system really does today (As-Is)</strong>. Critical knowledge usually lives hidden — in Apex, fragmented Flows and in the head of a few. Modernizing without mapping is erasing vital rules without knowing.</p>
+    <p class="aeo-tldr__lede">Before modernizing (To-Be), it is necessary <strong>freeze a high-fidelity photo of what the system really does today (As-Is)</strong>. Critical knowledge is usually hidden — in Apex, fragmented Flows, and in the head of a few. Modernizing without mapping is erasing vital rules without knowing.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Discovery guided by journeys</strong> — starts from a business journey and follows the execution trail, isolating the dead code.</li>
       <li><strong>Evidence Matrix</strong> — crosses structural, state, operational and human inputs to avoid false positives.</li>
@@ -1658,7 +1667,7 @@ unequivocally its value for final modernization.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Why freeze the As-Is before modernizing?</summary>
-      <div class="aeo-faq__a"><p>Because every legacy system suffers from &quot;tribal&quot; knowledge: rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High fidelity As-Is is the security network of transformation.</p></div>
+      <div class="aeo-faq__a"><p>Because every legacy system suffers from &quot;tribal&quot; knowledge: rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High-fidelity As-Is is the security network of transformation.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What's the best discovery strategy?</summary>
@@ -1666,7 +1675,7 @@ unequivocally its value for final modernization.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the Evidence Matrix?</summary>
-      <div class="aeo-faq__a"><p>It is a multifaceted pool that prevents false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule).</p></div>
+      <div class="aeo-faq__a"><p>It is a multifaceted pool that avoids false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule).</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the Behavioral Inventory?</summary>

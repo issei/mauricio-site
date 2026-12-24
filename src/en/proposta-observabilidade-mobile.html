@@ -211,6 +211,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Cloud and reliability",
+          "item": "https://mauricio.issei.com.br/temas/cloud-e-confiabilidade"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "RES observability for Corporate Mobility"
         }
       ]
@@ -224,7 +230,7 @@
           "name": "What is RES observability for corporate mobility?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the ability to see, from end to end, the health of a fleet of corporate devices — from device to cloud — with correlated metrics, logs and dashes. The goal is to detect and solve problems in the field before they affect the user."
+            "text": "It is the ability to see, from end to end, the health of a fleet of corporate devices — from device to cloud — with correlated metrics, logs and strokes. The goal is to detect and solve problems in the field before they affect the user."
           }
         },
         {
@@ -274,7 +280,9 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
 <!-- SITE-HEADER:END -->
     
     <!-- Navbar -->
-    <nav aria-label="Page navigation" style="top: var(--sh-altura, 0px)" class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-lg border-b border-slate-800">
+    <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+    <div class="sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+    <nav aria-label="Page navigation" class="absolute top-0 w-full z-50 bg-slate-900/80 backdrop-blur-lg border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <div class="flex-shrink-0">
@@ -314,6 +322,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
             </div>
         </div>
     </nav>
+    </div>
     
     <!-- Hero Section -->
   <main id="conteudo">
@@ -612,7 +621,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                                     <svg class="w-4 h-4 text-sre" fill="currentColor" viewBox="0 0 20 20">
                                         <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
                                     </svg>
-                                    <span>Auto Fallback for full sync in case of expiration (410 Gone)</span>
+                                    <span>Auto fallback for full sync in case of expiration (410 Gone)</span>
                                 </li>
                                 <li class="flex items-center space-x-2">
                                     <svg class="w-4 h-4 text-sre" fill="currentColor" viewBox="0 0 20 20">
@@ -680,7 +689,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                                     <svg class="w-4 h-4 text-sre" fill="currentColor" viewBox="0 0 20 20">
                                         <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
                                     </svg>
-                                    <span>Default scenario runbooks (stale device, regional VPN)</span>
+                                    <span>Runbooks standardized by scenario (stale device, regional VPN)</span>
                                 </li>
                             </ul>
                         </div>
@@ -708,7 +717,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                     <div class="w-full bg-slate-800 rounded-full h-3 mb-4">
                         <div class="bg-sre h-3 rounded-full" style="width: 95%"></div>
                     </div>
-                    <p class="text-sm text-slate-400 font-light">Devices conforming vs. active fleet (Trivalued State: Healthy/Unknown/Down)</p>
+                    <p class="text-sm text-slate-400 font-light">Devices in compliance vs. active fleet (trivalued state: Healthy/Unknown/Down)</p>
                 </div>
                 
                 <!-- SLI Card 2 -->
@@ -720,7 +729,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                     <div class="w-full bg-slate-800 rounded-full h-3 mb-4">
                         <div class="bg-sre h-3 rounded-full" style="width: 99%"></div>
                     </div>
-                    <p class="text-sm text-slate-400 font-light">VPN success rate with documented exclusions (wrong password, expired cert)</p>
+                    <p class="text-sm text-slate-400 font-light">VPN success rate with documented deletions (wrong password, expired cert)</p>
                 </div>
                 
                 <!-- SLI Card 3 -->
@@ -757,7 +766,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                     </div>
                     <div>
                         <h4 class="text-lg font-semibold mb-2 text-sre">Slow Burn</h4>
-                        <p class="text-sm text-slate-300 font-light">Gradual degradation detected. A sign of a negative trend that allows preventive action before critical impact.</p>
+                        <p class="text-sm text-slate-300 font-light">Gradual degradation detected. A negative trend signal that allows preventive action before critical impact.</p>
                     </div>
                 </div>
             </div>
@@ -781,7 +790,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                         </svg>
                     </div>
                     <h3 class="text-lg font-semibold mb-2">Identity Stitching SCEP</h3>
-                    <p class="text-sm text-slate-400 font-light">deterministic correlation via IntuneDeviceId in the certificate SAN, eliminating IP/user ambiguity</p>
+                    <p class="text-sm text-slate-400 font-light">deterministic correlation via IntuneDeviceId in the SAN certificate, eliminating IP/user ambiguity</p>
                 </div>
                 
                 <!-- Card 2 -->
@@ -869,7 +878,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
                             </svg>
                             Hot vs Cold Logs
                         </h3>
-                        <p class="text-sm text-slate-400 font-light">Selective index: indexed critical (research); volumetric (successes) in Flex Logs</p>
+                        <p class="text-sm text-slate-400 font-light">Selective index: indexed critical (investigation); volumetric (successes) in Flex Logs</p>
                     </div>
                     
                     <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800">
@@ -977,8 +986,8 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
 <section class="aeo" aria-label="Summary and FAQs">
   <div class="aeo-tldr">
     <p class="aeo-eyebrow">In short</p>
-    <h2 class="aeo-tldr__title">SRE observability for corporate mobility</h2>
-    <p class="aeo-tldr__lede">An architecture of <strong>end-to-end observability</strong> for fleets of corporate devices, uniting <strong>Datadog, Azure and Android Enterprise</strong> to transform an opaque fleet into actionable telemetry — and reduce time for detection and problem solving in the field.</p>
+    <h2 class="aeo-tldr__title">RES observability for corporate mobility</h2>
+    <p class="aeo-tldr__lede">An architecture of <strong>end-to-end observability</strong> for fleets of corporate devices, uniting <strong>Datadog, Azure and Android Enterprise</strong> to transform an opaque fleet into actionable telemetry — and reduce detection time and problem solving in the field.</p>
     <ul class="aeo-tldr__points">
       <li><strong>End-to-end visibility</strong> — from device to cloud, in one vision.</li>
       <li><strong>Datadog</strong> — correlated metrics, logs and strokes.</li>
@@ -991,7 +1000,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">What is RES observability for corporate mobility?</summary>
-      <div class="aeo-faq__a"><p>It is the ability to see, from end to end, the health of a fleet of corporate devices — from device to cloud — with correlated metrics, logs and dashes. The goal is to detect and solve problems in the field before they affect the user.</p></div>
+      <div class="aeo-faq__a"><p>It is the ability to see, from end to end, the health of a fleet of corporate devices — from device to cloud — with correlated metrics, logs and strokes. The goal is to detect and solve problems in the field before they affect the user.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Why Datadog, Azure and Android Enterprise together?</summary>
@@ -1011,7 +1020,7 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
             <div class="grid md:grid-cols-3 gap-8 mb-8">
                 <div>
                     <h3 class="text-lg font-bold mb-3 gradient-text">SRE Mobility</h3>
-                    <p class="text-sm text-slate-400 font-light">Observability Architecture for Android Enterprise Corporate Mobility</p>
+                    <p class="text-sm text-slate-400 font-light">Observability Architecture for Corporate Mobility Android Enterprise</p>
                 </div>
                 
                 <div>

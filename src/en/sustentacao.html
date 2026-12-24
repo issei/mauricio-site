@@ -286,6 +286,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Cloud and reliability",
+          "item": "https://mauricio.issei.com.br/temas/cloud-e-confiabilidade"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "From Chaos to Resilience — Supporting Systems in Production"
         }
       ]
@@ -326,10 +332,10 @@
 <!-- AEO:END -->
 <style id="sh-trilha">
 /* Cabeçalho comum do site (F1b, RF-F1b-16): a barra de seções fica abaixo dele e o foco para abaixo dos dois (WCAG 2.4.11). */
-#navbar { top: var(--sh-altura, 0px); }
 html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
 /* No celular, só o cabeçalho do site fica fixo: a barra de seções rola junto com a página. */
 @media (max-width: 639.98px) {
+  .barra-secoes { position: static; height: auto; }
   #navbar { position: static; }
   #conteudo > section:first-child { padding-top: 0; }
   html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 1rem); }
@@ -363,7 +369,9 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- ══════════ NAVBAR EXECUTIVA ══════════ -->
-    <nav class="fixed w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
+    <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+    <div class="barra-secoes sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+    <nav class="absolute top-0 w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
         style="background: rgba(10, 15, 30, 0.80); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
@@ -405,6 +413,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
             </div>
         </div>
     </nav>
+    </div>
 
     <!-- ══════════ HERO SECTION ══════════ -->
   <main id="conteudo">

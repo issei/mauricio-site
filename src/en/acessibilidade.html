@@ -41,7 +41,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
 <meta name="author" content="Maurício Yokoyama Issei" />
 <meta name="theme-color" content="#0d1117" />
-<meta name="keywords" content="Web accessibility, WCAG 2.2 AA, A11Y.md, axe-core, accessibility turnstile, independent verification, IA-assisted development, Claude Code, skip link, visible focus, reflection, preferred-motion, name label" />
+<meta name="keywords" content="Web accessibility, WCAG 2.2 AA, A11Y.md, axe-core, accessibility ratchet, independent verification, IA-assisted development, Claude Code, skip link, visible focus, reflection, preferred-motion, name label" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://mauricio.issei.com.br/en/acessibilidade" />
 <link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/acessibilidade.md" title="Accessibility as engineering requirement — Markdown for AI" />
@@ -144,7 +144,7 @@
       "inLanguage": "en-US",
       "image": "https://mauricio.issei.com.br/og-acessibilidade.png",
       "isAccessibleForFree": true,
-      "keywords": "Web accessibility, WCAG 2.2 AA, A11Y.md, axe-core, accessibility turnstile, independent verification, IA-assisted development, Claude Code, skip link, visible focus, reflection, preferred-motion, name label",
+      "keywords": "Web accessibility, WCAG 2.2 AA, A11Y.md, axe-core, accessibility ratchet, independent verification, IA-assisted development, Claude Code, skip link, visible focus, reflection, preferred-motion, name label",
       "about": [
         {
           "@type": "Thing",
@@ -211,6 +211,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Accessibility and design",
+          "item": "https://mauricio.issei.com.br/temas/acessibilidade-e-design"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Accessibility as an engineering requirement"
         }
       ]
@@ -224,7 +230,7 @@
           "name": "Is the site accessible?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of WCAG Axe rules (without counting third-party iframes such as YouTube player) and structure probes, of minimum width, motion and spacing. But no person tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed."
+            "text": "The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of the WCAG rules of the Axe (without counting third-party iframes, such as YouTube player) and the structure probes, of minimum width, motion and spacing. But no one tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed."
           }
         },
         {
@@ -310,7 +316,7 @@
           <li>Result</li>
         </ol>
 
-        <p class="ac-hero__tese">This page does not state that the site is accessible. It shows the process used, what was measured, by whom, and what has not yet been verified. The facts cited point to a public repository file or commit; what is inference is marked as such.</p>
+        <p class="ac-hero__tese">This page does not state that the site is accessible. It shows the process used, what was measured, by whom, and what has not yet been verified. The cited facts point to a public repository file or commit; what is inference is marked as such.</p>
 
         <dl class="ac-status">
           <div>
@@ -318,7 +324,7 @@
             <dd>207</dd>
           </div>
           <div>
-            <dt>occurrences detected by the automated gate outside the 7 utilitarian pages except registered (2026-10-05)</dt>
+            <dt>occurrences detected by automated gate, outside the 7 utilitarian pages except registered (2026-10-05)</dt>
             <dd>0</dd>
           </div>
           <div>
@@ -330,7 +336,7 @@
             <dd data-evidence="screen-reader">0</dd>
           </div>
         </dl>
-        <p class="ac-small ac-status__foot">The zero of the second item applies to the WCAG rules of the axe, measured at 1280 px and without the content of third-party iframes (such as YouTube player), and for the minimum width, motion and spacing probes. This does not mean the absence of accessibility barriers: it is only the result of automated checks performed under these conditions. It doesn't cover what requires human verification. Details in <a href="#resultado">Result</a> and <a href="#limites">Limits</a>.</p>
+        <p class="ac-small ac-status__foot">The zero of the second item is for the WCAG rules of the axe, measured at 1280 px and without the content of third-party iframes (such as YouTube player), and for the minimum width, motion and spacing probes. This does not mean the absence of accessibility barriers: it is only the result of automated checks performed under these conditions. It doesn't cover what requires human verification. Details in <a href="#resultado">Result</a> and <a href="#limites">Limits</a>.</p>
 
         <p class="ac-doors">
           <a href="#implementacao">View real flow</a>
@@ -359,11 +365,11 @@
 
         <h3 id="o-que-existia">What existed before</h3>
         <p><span class="ac-selo ac-selo--fato">Fact</span> Before the work described here, the site already ran the <strong>axe</strong> — an open engine testing a page against WCAG's automated rules, the W3C accessibility guidelines — <strong>CI</strong>, the system that performs the tests automatically at each change. But only on 14 of the 41 pages, and without WCAG 2.2 criteria.</p>
-        <p>When the measurement began to cover all the pages, on the production build (the compiled version that goes on air), found <strong>207 occurrences in 36 pages</strong>, about 128 of them text with contrast below the minimum. Reading the code still found problems that no automatic rule pointed out. Example: a modal of cookies that was announced as a modal for the screen reader, but did not focus on it.</p>
+        <p>When the measurement began to cover all the pages, on the production build (the compiled version that goes on air), found <strong>207 occurrences in 36 pages</strong>, about 128 of them of text with contrast below the minimum. Reading the code still found problems that no automatic rule pointed out. Example: a modal of cookies that was announced as modal for the screen reader, but did not focus on it.</p>
         <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/accessibility-audit.md">initial audit (accessibility-audit.md)</a>, find G-01 · <a href="https://github.com/issei/mauricio-site/commit/a5ef956177d4cf5f88f739d33bc7b3b55c6aa8f6" translate="no">commit a5ef956</a>.</p>
 
         <h3 id="onde-a-ia-entra">Where the AI enters</h3>
-        <p><span class="ac-selo ac-selo--fato">Fact</span> By 2026-10-05, 162 of the 352 commits of the repository register co-authorship of a Claude model (161 of the 265 that are not of merge). All the commits of the accessibility work, except those of merge, have this co-authorship, with the models Sonnet 5.5 and Opus 5.5, via Claude Code. Configuration stays in folder <code>.claude/</code> from the repository.</p>
+        <p><span class="ac-selo ac-selo--fato">Fact</span> By 2026-10-05, 162 of the 352 commits of the repository registered coauthorship of a Claude model (161 of the 265 that are not of merge). All the commits of the accessibility work, except those of merge, have this co-authorship, with the models Sonnet 5.5 and Opus 5.5, via Claude Code. Configuration stays in folder <code>.claude/</code> from the repository.</p>
         <p class="ac-ev">To reproduce: <code>git log da61b0a --format=%H%n%B</code> and count commits with the line <code>Co-Authored-By: Claude</code>.</p>
         <p><span class="ac-selo ac-selo--inferencia">Inference</span> An agent produces what context requires. If the context does not speak of focus, contrast or screen reader, nothing guarantees that the code will handle it. Hence the premise of the work: the accessibility requirement needs to be in the context that guides the agent, and not only in a review later. This premise was not measured in this project; it justified the decision of the next section.</p>
       </div>
@@ -396,18 +402,18 @@
           </div>
           <div class="ac-card">
             <h4>Delivery report</h4>
-            <p><code>REPORT.md</code> completed from a template: what was verified, what failed and what no one verified.</p>
+            <p><code>REPORT.md</code> filled from a template: what was verified, what failed and what no one checked.</p>
           </div>
           <div class="ac-card">
             <h4>Independent verification</h4>
-            <p>Whoever wrote the code can't be the only one who attests that it's compliant. The report declares the level of independence of the verification. If the only verifier is who wrote the code (<em>self-reported</em>), the report cannot be approved.</p>
+            <p>Whoever wrote the code can't be the only one who attests that it's compliant. The report declares the level of independence of the verification. If the only verifier is the one who wrote the code (<em>self-reported</em>), the report cannot be approved.</p>
           </div>
         </div>
 
         <div class="ac-prose">
           <h3 id="como-entrou">How the pattern entered the repository</h3>
-          <p><span class="ac-selo ac-selo--fato">Fact</span> The architecture specification compared three ways: point to the remote file, copy a fixed version or integrate everything, including the Python tools. The chosen one, approved by the site owner in 2026-10-03, was the fixed copy: the files stay in <code>docs/a11y/</code>, stuck to a commit from the original repository (<code>069e213</code>) and without local edition. House adjustments go to decision files and exceptions, never to copy.</p>
-          <p>The main file is not loaded in every agent conversation: 41 KB would cost about 10,000 tokens (the unit in which the template measures the text you read) per session, including tasks unrelated to the interface. Instead, the <code>AGENTS.md</code> — the instructions that every agent reads in this repository — has a conditional rule (file key, without Markdown formatting):</p>
+          <p><span class="ac-selo ac-selo--fato">Fact</span> The architecture specification compared three ways: point to remote file, copy a fixed version or integrate everything, including Python tools. The chosen one, approved by the site owner in 2026-10-03, was the fixed copy: the files stay in <code>docs/a11y/</code>, attached to a commit from the original repository (<code>069e213</code>) and without local edition. House adjustments go to decision files and exceptions, never to copy.</p>
+          <p>The main file is not loaded in every agent's conversation: 41 KB would cost about 10,000 tokens (the unit in which the template measures the text you read) per session, including tasks unrelated to the interface. Instead, the <code>AGENTS.md</code> — the instructions that every agent reads in this repository — have a conditional rule (file key, without Markdown formatting):</p>
           <pre translate="no" lang="pt-BR"><code>Ao criar ou editar UI (src/**/*.html|css, src/js/**), aplique
 docs/a11y/A11Y.md e carregue só o guia do componente
 em docs/a11y/references/ — não o diretório inteiro.</code></pre>
@@ -433,16 +439,16 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <li>
             <h3>Agent context</h3>
             <p>A rule in the file <code>AGENTS.md</code> applies for every interface edition. The sub-agent repository reviewer, the <code>a11y-design-reviewer</code>, already existed; in audit v2 he started to check pages against A11Y.md and WCAG 2.2, instead of WCAG 2.1.</p>
-            <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/AGENTS.md" translate="no">AGENTS.md</a> · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.claude/agents/a11y-design-reviewer.md">sub-agent reviewer definition</a>, updated <a href="https://github.com/issei/mauricio-site/commit/37f22b7f1521a2d33fcac533ba6879416bc06a8f" translate="no">commit 37f22b7</a>.</p>
+            <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/AGENTS.md" translate="no">AGENTS.md</a> · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.claude/agents/a11y-design-reviewer.md">sub-agent reviewer definition</a>, updated in <a href="https://github.com/issei/mauricio-site/commit/37f22b7f1521a2d33fcac533ba6879416bc06a8f" translate="no">commit 37f22b7</a>.</p>
           </li>
           <li>
             <h3>Initial audit</h3>
-            <p>axe on the production build in 41 pages in portuguese, more keyboard probes, 320 px width and reduced movement: 3 critical findings, 8 high, 4 medium and 1 process. Four themes were "not audited", including real screen reader and subtitles.</p>
+            <p>ax on the production build on 41 pages in portuguese, more keyboard probes, 320 px width and reduced movement: 3 critical findings, 8 high, 4 medium and 1 process. Four themes were "not audited", including real screen reader and subtitles.</p>
             <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/accessibility-audit.md">accessibility-audit.md, section 2</a>.</p>
           </li>
           <li>
             <h3>Ratchet on gate</h3>
-            <p>Gate is the battery of checks that a change needs to pass to be accepted. It entered a script that measures the production build, served locally, and compares it to a reference file. If a count goes up, the gate fails. If you go down and no one records the gain, it fails, too. The debt can only decrease.</p>
+            <p>Gate is the battery of checks that a change needs to pass to be accepted. In it entered a script that measures the production build, served locally, and compares it to a reference file. If a count goes up, the gate fails. If you go down and no one records the gain, it fails, too. The debt can only decrease.</p>
             <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/scripts/a11y-sweep.mjs" translate="no">scripts/a11y-sweep.mjs</a> · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/tests/a11y/baseline.json" translate="no">tests/a11y/baseline.json</a>.</p>
           </li>
           <li>
@@ -452,7 +458,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           </li>
           <li>
             <h3>Independent review by agent in new context</h3>
-            <p>An agent in a new context, in a session with no memory of the previous work, who did not read the specifications, tests or code history, wrote the probes themselves (automatic tests for this site) on 75 pages and found 4 high gravity faults that the existing tests did not see. One of them: the cookie banner covered 29 of the 131 Tab stops on the home page. The review was carried out in a separate context, but remains an automated AI evaluation and does not replace an independent human evaluation.</p>
+            <p>An agent in a new context, in a session without memory of the previous work, who did not read the specifications, tests or code history, wrote the probes themselves (automatic tests for this site) on 75 pages and found 4 high-gravity failures that the existing tests did not see. One of them: the cookie banner covered 29 of the 131 Tab stops on the home page. The review was carried out in a separate context, but remains an automated AI evaluation and does not replace an independent human evaluation.</p>
             <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/verificacao-independente-fase7.md" translate="no">verificacao-independente-fase7.md</a> · corrections in <a href="https://github.com/issei/mauricio-site/commit/c9d085ca97acfb240108a83628b9ea4c6d3a26d0" translate="no">commit c9d085c</a>.</p>
           </li>
           <li>
@@ -462,16 +468,16 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           </li>
           <li>
             <h3>External Find</h3>
-            <p>An external scanner pointed out 2 elements whose accessible name did not match the visible text. The probe then written on all pages found 60 divergences in 46 pages. In Axe, the rule that detects this (label-content-name-mismatch) comes off by default.</p>
+            <p>An external scanner pointed out two elements whose accessible name did not match the visible text. The probe then written on all pages found 60 divergences in 46 pages. In Axe, the rule that detects this (label-content-name-mismatch) comes off by default.</p>
             <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/commit/6f6d01c969f21a32956ec7e0d64dd861acd8ac1c" translate="no">commit 6f6d01c</a> · <a href="https://github.com/issei/mauricio-site/pull/84">PR #84</a>.</p>
           </li>
           <li>
             <h3>Audit v2</h3>
-            <p>Audit v2 measured what the report listed as "not measured", separating fact, inference and hypothesis. She is not independent: the same work that wrote her corrected the findings. Among other flaws, he found a simulator exercise <a href="./operacao-capital-cognitivo.html">Operation Cognitive Capital</a> (OCC) that could not be completed without mouse and locked the following chapters. The ratchet has gained new metrics: text spacing, hidden content without JavaScript and best practice rules of the axe.</p>
+            <p>Audit v2 measured what the report listed as "not measured", separating fact, inference and hypothesis. She is not independent: the same work that wrote her corrected the findings. Among other flaws, he found a simulator exercise <a href="./operacao-capital-cognitivo.html">Operation Cognitive Capital</a> (OCC) that could not be completed without mouse and locked the following chapters. The ratchet has gained new metrics: text spacing, hidden content without JavaScript and rules of good practice of Axe.</p>
             <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md" translate="no">auditoria-v2.md</a> · <a href="https://github.com/issei/mauricio-site/pull/85">PR #85</a>.</p>
           </li>
         </ol>
-        <p class="ac-prose ac-small">Today, every pull request for the main branch runs the full gate in CI: turnstile, static verifier and Playwright tests in Chromium, Firefox and WebKit. The deploy, however, does not expect this result (see <a href="#limites">Limits</a>). Gate prevents certain failures from advancing through the protected flow of development; this does not mean that all accessibility regression is blocked before going on air.</p>
+        <p class="ac-prose ac-small">Today, every pull request for the main branch runs the full gate in CI: turnstile, static checker and Playwright tests on Chromium, Firefox and WebKit. Deploy, however, does not expect this result (see <a href="#limites">Limits</a>). Gate prevents certain failures from advancing through the protected flow of development; this does not mean that all accessibility regression is blocked before going on air.</p>
       </div>
     </section>
 
@@ -511,7 +517,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <h3 id="mud-skip">Jump Link and <code>&lt;main&gt;</code> on every page</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>Only 16 out of 41 pages had a link to skip navigation, and 14 pages did not mark the main region with the element <code>&lt;main&gt;</code>. Without this link, those who use keyboards go through all navigation before reaching the content.</dd>
+            <dd>Only 16 out of 41 pages had a link to skip navigation, and 14 pages did not mark the main region with the element <code>&lt;main&gt;</code>. Without this link, those who use keyboards go through the entire navigation before reaching the content.</dd>
             <dt>Change</dt>
             <dd>Jump to content as the first focusable element, with the main region as target. The first version of the link had white background; the verifier of the site itself, which prohibits clear background (visual rule of the house, not accessibility), failed, and the link passed to the dark theme.</dd>
             <dt>Criteria</dt>
@@ -532,9 +538,9 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <h3 id="mud-contraste">Contrast resolved in color palette, not page by page</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>The supporting text in <code>gray-500</code> gave from 3.15:1 to 4.16:1 on the background of the site, below the minimum of 4.5:1. The blue <code>#007bff</code> was used as a text color.</dd>
+            <dd>The supporting text in <code>gray-500</code> gave from 3.15:1 to 4.16:1 over the backgrounds of the site, below the minimum of 4.5:1. The blue <code>#007bff</code> was used as a text color.</dd>
             <dt>Change</dt>
-            <dd>One color for each function. Support text: <code>#99a1af</code>, 7.27:1 on the background color <code>#0d1117</code>. Blue text: <code>#58a6ff</code>, 7.49:1. The color <code>#007bff</code> was restricted to backgrounds, edges and icons. About 128 disapproved passages fell to 2, on an exception page.</dd>
+            <dd>One color for each function. Support text: <code>#99a1af</code>, 7.27:1 on background color <code>#0d1117</code>. Blue text: <code>#58a6ff</code>, 7.49:1. The color <code>#007bff</code> was restricted to backgrounds, edges and icons. About 128 disapproved passages fell to 2, on an exception page.</dd>
             <dt>Criteria</dt>
             <dd>WCAG 1.4.3 Contrast (minimum).</dd>
             <dt>Evidence</dt>
@@ -551,7 +557,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <h3 id="mud-reflow">Grids that fit at 320 px</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>At 320 px wide (the equivalent of 400% zoom on a 1280 px screen), 14 pages required horizontal scrolling. The common cause: grid with minimum width larger than the screen.</dd>
+            <dd>At 320 px wide (the equivalent of 400% zoom on a 1280 px screen), 14 pages required horizontal scrolling. The common cause: grid with minimum width greater than the screen.</dd>
             <dt>Change</dt>
             <dd>The minimum column becomes the lowest between 100% and the original value. The same pattern was applied to other grids. In the other pages the causes were other: grid items without minimum width zero, code blocks and wide tables, and a tooltip. The pattern already existed in <code>index.css</code>.</dd>
             <dt>Criteria</dt>
@@ -567,7 +573,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <h3 id="mud-foco">Focus ring visible on all pages</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>In dark background, Chrome's standard focus ring came out almost black, <code>rgb(16,16,16)</code>. Those who navigate by keyboard could not see where it was.</dd>
+            <dd>In the dark background, Chrome's standard focus ring came out almost black, <code>rgb(16,16,16)</code>. Those who navigate by keyboard could not see where it was.</dd>
             <dt>Change</dt>
             <dd>A Vite plugin injects a blue ring of 2 px on every page. The selector <code>:where()</code> It has zero specificity, so the style of each page itself remains valid. In the v2 audit the same plugin started to reserve space at the top, so the focus did not stay under fixed headers.</dd>
             <dt>Criteria</dt>
@@ -589,7 +595,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
             <dt>Problem</dt>
             <dd>Links with <code>aria-label</code> different from the text on the screen. Those who use voice control speak what they see, and the command does not find the element.</dd>
             <dt>Change</dt>
-            <dd>The accessible name becomes the visible text; the new tab notice goes in visually hidden text, which enters the accessible name. A new test checks all the pages, because Axe comes with this rule off.</dd>
+            <dd>The accessible name becomes the visible text; the new tab warning goes in visually hidden text, which enters the accessible name. A new test checks all the pages, because Axe comes with this rule off.</dd>
             <dt>Criteria</dt>
             <dd>WCAG 2.5.3 Label in name.</dd>
             <dt>Evidence</dt>
@@ -604,9 +610,9 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <h3 id="mud-arrastar">A drag exercise gains path by keyboard</h3>
           <dl>
             <dt>Problem</dt>
-            <dd>In Chapter 3 of the OCC simulator, the fraction was only mounted with the mouse by dragging or clicking. The blocks were focused, but Enter and Espaço did nothing, and the destination zones were not even focused. Without completing this exercise, chapters 4 to 6 were not released.</dd>
+            <dd>In chapter 3 of the OCC simulator, the fraction was only mounted with the mouse by dragging or clicking. The blocks were focused, but Enter and Espaço did nothing, and the destination zones were not even focused. Without completing this exercise, chapters 4 to 6 were not released.</dd>
             <dt>Change</dt>
-            <dd>The path "select and place": block and destination zone respond to Enter and Space, and the chosen block announces the state with <code>aria-pressed</code>. The two continue to be div with role=button, because Firefox does not drag a native button marked as dragable.</dd>
+            <dd>The path "select and place": block and destination zone respond to Enter and Space, and the chosen block announces the state with <code>aria-pressed</code>. The two remain div with role=button, because Firefox does not drag a native button marked as dragable.</dd>
             <dt>Criteria</dt>
             <dd>WCAG 2.1.1 Keyboard.</dd>
             <dt>Evidence</dt>
@@ -624,7 +630,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
 
         <div class="ac-prose">
           <h3 id="catraca">The turnstile, phase by phase</h3>
-          <p>The count of occurrences recorded in the reference of the ratchet at the end of each phase. An occurrence is a unit accounted for by the validation gate: an element disapproved by a rule, or a failure of a probe itself (without <code>&lt;main&gt;</code>, no jump link, scroll at 320 px, animation under reduced motion). It does not necessarily represent a distinct violation of WCAG.</p>
+          <p>The count of occurrences recorded in the reference of the ratchet at the end of each phase. An occurrence is a unit accounted for by the validation gate: an element failed by a rule, or a failure of a probe itself (without <code>&lt;main&gt;</code>, no jump link, scroll at 320 px, animation under reduced motion). It does not necessarily represent a distinct violation of WCAG.</p>
         </div>
         <div class="ac-tablewrap">
           <table class="ac-table ac-table--fases">
@@ -671,9 +677,9 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           </table>
         </div>
         <div class="ac-prose">
-          <p class="ac-small">Phase 4 started with 77, not 79: a parallel correction (commit a191c24, 2 occurrences) entered by merge. The rise from 34 to 38 came from 4 animations of an external CDN on the administration pages. At the end of Phase 5, the 34 occurrences were all on the utilitarian pages recorded in <code>EXCEPTIONS.md</code>; the 38 of Phase 6 as well. Audit v2 added new metrics, with own count (see <a href="#resultado">Result</a>).</p>
+          <p class="ac-small">Phase 4 started from 77, not 79: a parallel correction (commit a191c24, 2 occurrences) entered by merge. The rise from 34 to 38 came from 4 animations of an external CDN on the administration pages. At the end of Phase 5, the 34 occurrences were all on the utilitarian pages recorded in <code>EXCEPTIONS.md</code>; the 38 of Phase 6 as well. Audit v2 added new metrics, with own count (see <a href="#resultado">Result</a>).</p>
           <h3 id="causalidade">Causation limit</h3>
-          <p>The fall of 207 occurrences to the current state occurred during a set of changes that included new rules, tests, probes, corrections and changes in the measurement scope. This report does not isolate the effect of A11Y.md, and there is no controlled experiment. What he demonstrates is that the protocol was incorporated into the engineering process and began to guide the context used in implementation and validation.</p>
+          <p>The fall of 207 occurrences to the current state occurred during a set of changes that included new rules, tests, probes, corrections and changes in the measurement scope. This report does not isolate the effect of A11Y.md, and there is no controlled experiment. What it demonstrates is that the protocol was incorporated into the engineering process and began to guide the context used in implementation and validation.</p>
         </div>
       </div>
     </section>
@@ -691,9 +697,9 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
             <h3>Automated</h3>
             <ul>
               <li><strong>Ratchet:</strong> Axe-core 4.11.4 with WCAG 2.0 to 2.2, levels A and AA, on the production build, in 75 pages (Portuguese and English). More probes: <code>&lt;main&gt;</code>, jump link on the first Tab, a single <code>&lt;h1&gt;</code>, layout at 320 px wide, reduced motion, text spacing and hidden content without JavaScript.</li>
-              <li><strong>Static checker</strong> A11Y.md: search for prohibited standards in code (<code>div</code> clickable, placeholder as the only label, incomplete ARIA) and check if the report is younger than the last interface change.</li>
+              <li><strong>Static checker</strong> A11Y.md: search for prohibited standards in code (<code>div</code> clickable, placeholder as the only label, incomplete ARIA) and check whether the report is younger than the last interface change.</li>
               <li><strong>Audit v2:</strong> New probes for what was marked "not measured". It is not independent: it was done in the same work that corrected the findings.</li>
-              <li><strong>7 Playwright suites</strong> ed <code>tests/a11y/</code>: Keyboard consent, visible focus by comparison of pixels, name label, 320 px width and zoom, tasks, widgets and auditor regressions.</li>
+              <li><strong>7 Playwright suites</strong> ed <code>tests/a11y/</code>: Keyboard consent, visible focus by comparison of pixels, name label, 320 px and zoom width, tasks, widgets and auditor regressions.</li>
             </ul>
           </div>
           <div class="ac-card">
@@ -706,14 +712,14 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <div class="ac-card">
             <h3>Human</h3>
             <ul>
-              <li>The owner of the website approved decisions such as how to integrate the protocol and the color of the supporting text, and approved the exceptions, with a review proposed for April 2027.</li>
+              <li>The owner of the site approved decisions such as how to integrate the protocol and the color of the supporting text, and approved the exceptions, with a review proposed for April 2027.</li>
               <li><strong>No person tested the site with screen reader, voice control or Safari.</strong> The question about who would do this test has been unanswered since 2026-10-03.</li>
             </ul>
           </div>
         </div>
         <div class="ac-prose">
           <h3 id="por-que-nao-outra-ferramenta">Why not Lighthouse or an accessibility MCP</h3>
-          <p>Lighthouse accessibility audit uses axe-core as an engine (see <a href="https://github.com/GoogleChrome/lighthouse/blob/main/core/gather/gatherers/accessibility.js">Lighthouse source code</a>). Therefore it should not be treated as a second independent engine of validation in relation to the ratchet, which also uses the axe-core. The v2 audit found the same on available accessibility MCP servers (MCP is the protocol that connects tools to AI agents), and registered as a proposal to extend the turnstile instead of adding tools: the gate needs to be deterministic and run on GitHub Actions without an agent session. The findings of the audit v2 came from own probes and rules of good practice of the axe itself; the label in the name came from an external scanner, and the correction gained a test of its own.</p>
+          <p>Lighthouse accessibility audit uses axe-core as an engine (see <a href="https://github.com/GoogleChrome/lighthouse/blob/main/core/gather/gatherers/accessibility.js">Lighthouse source code</a>). Therefore it should not be treated as a second independent engine of validation in relation to ratchet, which also uses axe-core. The v2 audit found the same on available accessibility MCP servers (MCP is the protocol that connects tools to AI agents), and registered as a proposal to extend the ratchet instead of adding tools: the gate needs to be deterministic and run on GitHub Actions without an agent session. The findings of the audit v2 came from own probes and rules of good practice of the axe itself; the label in the name came from an external scanner, and the correction gained a test of its own.</p>
           <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md" translate="no">auditoria-v2.md</a>, ADR-AV2-01 and ADR-AV2-02 (proposed) · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/.github/workflows/test.yml">GitHub Actions test workflow</a>.</p>
         </div>
       </div>
@@ -725,14 +731,14 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
           <p class="ac-eyebrow">06 · Result</p>
           <h2 id="resultado-titulo" class="ac-title">What the measurement shows today</h2>
           <p class="ac-lede">Out of the 7 utilitarian pages except registered in <code>EXCEPTIONS.md</code> (internal, test and demonstration pages), the ratchet records 0 occurrences of Axe WCAG rules and structure probes, of minimum width, motion and spacing.</p>
-          <p>Axe rotates at 1280 px and leaves out third-party frames. YouTube player, embedded in 18 pages, has 58 failed elements that this measurement does not count.</p>
+          <p>Axe rotates at 1280 px and leaves out third-party frames. The YouTube player, embedded in 18 pages, has 58 failed elements that this measurement does not count.</p>
           <p>98 occurrences of rules remain <em>good practice</em> Axe, as level jumps between titles, in 28 pages (Portuguese and English). They are not WCAG criteria, but they are locked in the ratchet and can only decrease. There are also 2 hidden text occurrences without JavaScript in <code>life3d</code> (English and Portuguese versions), a false positive recorded: they are layers of the game that are hidden until the game displays them, not content of the page.</p>
           <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/tests/a11y/baseline.json" translate="no">tests/a11y/baseline.json</a> on 2026-10-05 · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/EXCEPTIONS.md" translate="no">EXCEPTIONS.md</a>.</p>
         </div>
         <div class="ac-grid ac-grid--3">
           <div class="ac-card">
             <h3>Semantics</h3>
-            <p><code>&lt;main&gt;</code> and jump link on every page out of exceptions. Consent of cookies and OCC dialogues with <code>&lt;dialog&gt;</code> native; the curriculum modal leaves the rest of the page inert and returns the focus. Native buttons in place of <code>div</code> clickable, except in an in-house editor with exception.</p>
+            <p><code>&lt;main&gt;</code> and jump link on every page out of exceptions. Consent of cookies and OCC dialogues with <code>&lt;dialog&gt;</code> native; the curriculum modal leaves the rest of the page inert and returns the focus. Native buttons in place of <code>div</code> clickable, except for an in-house editor with exception.</p>
           </div>
           <div class="ac-card">
             <h3>Keyboard</h3>
@@ -781,14 +787,14 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">The site has automated accessibility validation</th><td>Local Gate and CI on each pull request (<code>quality-gate.mjs</code>, <code>test.yml</code>)</td><td>Proven</td></tr>
+              <tr><th scope="row">The site has automated accessibility validation</th><td>Local Gate and IC on each pull request (<code>quality-gate.mjs</code>, <code>test.yml</code>)</td><td>Proven</td></tr>
               <tr><th scope="row">Gate-detectable occurrences decreased</th><td>Ratchet reference recorded in each phase (table of section 04)</td><td>Proven, with scope change in Phase 6</td></tr>
               <tr><th scope="row">A11Y.md has been incorporated into the process</th><td><code>docs/a11y/</code>, <code>AGENTS.md</code>, <code>REPORT.md</code></td><td>Proven</td></tr>
-              <tr><th scope="row">The site complies with WCAG 2.2 AA</th><td>There was no complete evaluation or human evaluation.</td><td>Not declared</td></tr>
+              <tr><th scope="row">The website complies with WCAG 2.2 AA</th><td>There was no complete evaluation or human evaluation.</td><td>Not declared</td></tr>
               <tr><th scope="row">One person validated the site with screen reader</th><td>No test performed</td><td>Not verified</td></tr>
               <tr><th scope="row">Automation detects all barriers</th><td>The history itself shows flaws that the green turnstile did not see</td><td>Not shown</td></tr>
-              <tr><th scope="row">A11Y.md caused reduced occurrences</th><td>There was no controlled experiment.</td><td>Not shown</td></tr>
-              <tr><th scope="row">The site works with extended text to 200%</th><td>Measured only at 320 px wide, and only what the gate measures</td><td>Not verified</td></tr>
+              <tr><th scope="row">The A11Y.md caused reduced occurrences</th><td>There was no controlled experiment.</td><td>Not shown</td></tr>
+              <tr><th scope="row">The site works with extended text to 200%</th><td>Measured only 320 px wide, and only what the gate measures</td><td>Not verified</td></tr>
             </tbody>
           </table>
         </div>
@@ -796,15 +802,15 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
         <h3 id="nao-verificado">Not checked or open</h3>
         <ul>
           <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Real screen reader:</strong> no reader and browser pair (e.g. NVDA with Firefox or VoiceOver with Safari) was used. What the dynamic (aria-live) regions announce has never been heard.</li>
-          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Voice control:</strong> the name label was code tested; no one used Voice Control, Voice Access or Dragon.</li>
-          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Safari:</strong> jump link and focus were not checked on it (Safari does not lead Tab to links in the default setting).</li>
+          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Voice control:</strong> the label in the name was code tested; no one used Voice Control, Voice Access or Dragon.</li>
+          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Safari:</strong> jump link and focus were not checked on it (Safari does not lead Tab to links in default setting).</li>
           <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Media:</strong> videos and audios without subtitles reviewed by person or transcribed verified. Not yet verified by human evaluation; the existence of technical mechanisms does not guarantee that the content is accessible.</li>
           <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Movement:</strong> 118 infinite animations in 32 pages have not yet been classified as essential or decorative, and have no known pause mechanism.</li>
-          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Language:</strong> the cookie warning and ecosystem menu have not been translated. On the English pages, their text remains in Portuguese, marked with the right language for the screen reader.</li>
-          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Publication:</strong> The deploy doesn't wait for the gate to end. A regression can go on the air before the tests charge her.</li>
-          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Independence:</strong> the only independent review was done by ai. No independent human evaluation was performed, and corrections made after Phase 7, of the c9d085c commit onward, were not reviewed again.</li>
+          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Language:</strong> the cookie warning and ecosystem menu were not translated. On the English pages, their text remains in Portuguese, marked with the right language for the screen reader.</li>
+          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Publication:</strong> Deploy doesn't wait for the gate to end. Regression can go on the air before the tests charge her.</li>
+          <li><span class="ac-selo ac-selo--limite">Limit</span> <strong>Independence:</strong> the only independent review was made by ai. No independent human evaluation was performed, and corrections made after Phase 7, of the c9d085c commit onward, were not reviewed again.</li>
         </ul>
-        <p>That's why the report stays in CONDITIONAL. Getting out of this status requires people: testing with real screen reader, human review of subtitles, decisions of the owner on the translation of the cookie notice and pause of the animations, and a new independent review, preferably by people and, in addition, by another model. And new components can bring new barriers: the ratchet prevents a count from rising, not that there is a problem that it does not measure.</p>
+        <p>That's why the report stays in CONDITIONAL. Getting out of this status requires people: testing with real screen reader, human review of subtitles, decisions of the owner on the translation of the cookie warning and pause of the animations, and a new independent review, preferably by people and, in addition, by another model. And new components can bring new barriers: the ratchet prevents a count from rising, not that there is a problem that it does not measure.</p>
         <p class="ac-ev">Evidence: <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/REPORT.md">REPORT.md in 2026-10-05</a>Sections 3 and 5 and Notes 3, 6 and 7 · <a href="https://github.com/issei/mauricio-site/blob/da61b0a7f385b17334c0ff6798bd4aeedcc3eee3/docs/specs/a11y-first/auditoria-v2.md" translate="no">auditoria-v2.md</a>.</p>
       </div>
     </section>
@@ -824,7 +830,7 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
         <p class="ac-after-flow">It is the same logic of other pages of the method on this site: autonomy proportional to evidence, in <a href="./engenharia-confianca.html">Trust Engineering</a>, and the website interface readable by agents in <a href="./agent-ready.html">Agent Ready</a>.</p>
 
         <h3 id="esta-pagina">This page</h3>
-        <p>It was written under the same rules: Native HTML, no specific JavaScript of this page (only the shared ecosystem menu), full content without script and measured by the same turnstile. Before the publication, an agent in a new context, who received only A11Y.md and the page, audited accessibility, and another verified each statement against the repository. The result is in <a href="https://github.com/issei/mauricio-site/blob/main/REPORT.md">current version of REPORT.md</a>.</p>
+        <p>It was written under the same rules: Native HTML, no specific JavaScript of this page (only the shared ecosystem menu), full content without script and measured by the same turnstile. Before publication, an agent in a new context, who received only the A11Y.md and the page, audited accessibility, and another verified each statement against the repository. The result is in <a href="https://github.com/issei/mauricio-site/blob/main/REPORT.md">current version of REPORT.md</a>.</p>
       </div>
     </section>
 
@@ -837,20 +843,20 @@ em docs/a11y/references/ — não o diretório inteiro.</code></pre>
   <div class="aeo-tldr" id="em-sintese">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">Accessibility as a requirement, in few lines</h2>
-    <p class="aeo-tldr__lede">Protocol <strong>A11Y.md</strong> entered the repository as context of the AI agents who write the code, and accessibility became measured to each pull request by a <strong>ratchet</strong>: an automatic measurement that fails any change that increases the failure count. The page shows the flow, the code of each change and what <strong>No one checked</strong>: the site report is in <strong>CONDITIONAL</strong>Because approval depends on tests only people can do.</p>
+    <p class="aeo-tldr__lede">Protocol <strong>A11Y.md</strong> entered the repository as context of the AI agents who write the code, and accessibility was measured at each pull request by a <strong>ratchet</strong>: an automatic measurement that fails any change that increases the failure count. The page shows the flow, the code of each change and what <strong>No one checked</strong>: the site report is in <strong>CONDITIONAL</strong>Because approval depends on tests only people can do.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Measurement</strong> — the first complete scan found 207 occurrences on 36 pages; outside the 7 utilitarian pages with the exception recorded, the occurrences detected by the automated gate reached zero. This does not mean absence of barriers, and the study does not isolate the effect of A11Y.md.</li>
       <li><strong>Independent review</strong> — an AI agent in a new context found faults that the green turnstile did not see; a second audit, done in the same work that corrected the findings, found others, as an impossible exercise to complete without mouse. No independent human evaluation has been made.</li>
       <li><strong>Limit</strong> — no person has tested the site with screen reader, voice control or Safari; the report declares the lowest level of independence, <em>self-reported</em>.</li>
     </ul>
-    <p class="aeo-tldr__foot">The idea is to <a href="/en/engenharia-confianca">Trust Engineering</a>: an agent gains autonomy to the extent of the evidence he produces.</p>
+    <p class="aeo-tldr__foot">The idea is to <a href="/en/engenharia-confianca">Trust Engineering</a>: an agent gains autonomy as far as the evidence he produces.</p>
   </div>
   <div class="aeo-faq">
     <p class="aeo-eyebrow">Frequently Asked Questions</p>
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">Is the site accessible?</summary>
-      <div class="aeo-faq__a"><p>The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of WCAG Axe rules (without counting third-party iframes such as YouTube player) and structure probes, of minimum width, motion and spacing. But no person tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed.</p></div>
+      <div class="aeo-faq__a"><p>The site's own verification report does not state this: the status is CONDITIONAL. With the exception of 7 utilitarian pages, the automatic measurement of the site records zero occurrences of the WCAG rules of the Axe (without counting third-party iframes, such as YouTube player) and the structure probes, of minimum width, motion and spacing. But no one tested the site with screen reader, voice control or Safari, and the subtitles of the videos were not reviewed.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is A11Y.md?</summary>

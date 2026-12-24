@@ -372,6 +372,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Salesforce and sales",
+          "item": "https://mauricio.issei.com.br/temas/salesforce-e-vendas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Developing Salesforce with AI Agent without generating technical debit"
         }
       ]
@@ -451,10 +457,12 @@ html:root{scroll-padding-top:calc(var(--sh-altura,0px) + 80px)}</style>
   <!-- =========================================================
      NAV BAR — sticky, com âncoras suaves e menu mobile
      ========================================================= -->
-  <section aria-label="Page navigation" style="top: var(--sh-altura, 0px)" x-data="{ open: false, scrolled: false }"
+  <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+  <div class="sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+  <section aria-label="Page navigation" x-data="{ open: false, scrolled: false }"
     x-init="window.addEventListener('scroll', () => scrolled = window.scrollY > 8)"
     :class="scrolled ? 'border-white/10 bg-ink-900/80 backdrop-blur-md' : 'border-transparent'"
-    class="fixed inset-x-0 z-50 border-b transition-all">
+    class="absolute top-0 inset-x-0 z-50 border-b transition-all">
     <div class="max-w-7xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between">
       <!-- Logo -->
       <a href="#hero" class="flex items-center gap-2 group">
@@ -524,6 +532,7 @@ Salesforce</span></span>
       </div>
     </div>
   </section>
+  </div>
 
   <main id="conteudo" class="pt-16">
 

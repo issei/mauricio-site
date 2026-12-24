@@ -81,13 +81,13 @@
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Maurício Yokoyama Issei" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:title" content="SocialSelling — More Efficient Customer Search with AI" />
+<meta property="og:title" content="SocialSelling — More efficient customer search with AI" />
 <meta property="og:description" content="SocialSelling project overview: architecture, ADR/SDD specifications, determinism gates and feedback learning." />
 <meta property="og:url" content="https://mauricio.issei.com.br/en/socialselling" />
 <meta property="og:image" content="https://mauricio.issei.com.br/og-socialselling.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="SocialSelling — More Efficient Customer Search with AI" />
+<meta property="og:image:alt" content="SocialSelling — More efficient customer search with AI" />
 <meta property="article:published_time" content="2026-03-01T08:00:00-03:00" />
 <meta property="article:modified_time" content="2026-06-21T10:00:00-03:00" />
 <meta property="article:author" content="Maurício Yokoyama Issei" />
@@ -98,7 +98,7 @@
 <meta property="article:tag" content="Determinismo" />
 <meta property="article:tag" content="ADR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SocialSelling — More Efficient Customer Search with AI" />
+<meta name="twitter:title" content="SocialSelling — More efficient customer search with AI" />
 <meta name="twitter:description" content="SocialSelling project overview: architecture, ADR/SDD specifications, determinism gates and feedback learning." />
 <meta name="twitter:image" content="https://mauricio.issei.com.br/og-socialselling.png" />
 <meta name="twitter:creator" content="@mauricioissei" />
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://mauricio.issei.com.br/en/socialselling#webpage",
       "url": "https://mauricio.issei.com.br/en/socialselling",
-      "name": "SocialSelling — More Efficient Customer Search with AI",
+      "name": "SocialSelling — More efficient customer search with AI",
       "isPartOf": {
         "@id": "https://mauricio.issei.com.br/en/#website"
       },
@@ -164,7 +164,7 @@
       "mainEntityOfPage": {
         "@id": "https://mauricio.issei.com.br/en/socialselling#webpage"
       },
-      "headline": "SocialSelling — More Efficient Customer Search with AI",
+      "headline": "SocialSelling — More efficient customer search with AI",
       "description": "SocialSelling project overview: architecture, ADR/SDD specifications, determinism gates and feedback learning.",
       "author": {
         "@id": "https://mauricio.issei.com.br/en/#author"
@@ -216,7 +216,13 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "SocialSelling — More Efficient Customer Search with AI"
+          "name": "Salesforce and sales",
+          "item": "https://mauricio.issei.com.br/temas/salesforce-e-vendas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "SocialSelling — More efficient customer search with AI"
         }
       ]
     },
@@ -245,7 +251,7 @@
           "name": "What is SDD-to-Code Loop?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the cycle in which the specification directs the implementation and the gates validate each step before advancing: the intention is written, the AI implements against it and the tests/gates prove compliance. The feedback learning feeds the spec."
+            "text": "It is the cycle in which the specification directs the implementation and the gates validate each step before advancing: the intention is written, the AI implements against it and the tests/gates prove compliance. Feedback learning feeds the spec."
           }
         }
       ]
@@ -325,7 +331,7 @@ Specifications (SDDs)</a>
                 <a href="#praticas" class="block px-3 py-1.5 rounded-lg hover:bg-white/5 hover:text-white">6 · Good
 practice</a>
                 <a href="#volume" class="block px-3 py-1.5 rounded-lg hover:bg-white/5 hover:text-white">7 · Strategy
-Volume</a>
+volume</a>
                 <a href="#aprendizagem" class="block px-3 py-1.5 rounded-lg hover:bg-white/5 hover:text-white">8 ·
 Self-learning</a>
                 <a href="#versoes" class="block px-3 py-1.5 rounded-lg hover:bg-white/5 hover:text-white">9 · Map of
@@ -406,7 +412,7 @@ and implementation adopted so far.
     <p class="ed-label" id="ed-routes-label">What you'll find</p>
     <ul>
       <li><span class="ed-mode">Understand</span> <a href="#visao">1 · Vision and scope</a>, <a href="#arquitetura">2 · PoC architecture</a> and <a href="#camadas">3 · Inviolable rules</a>: what the system does, as it runs in a single local process and the four invariants on which the correction depends.</li>
-      <li><span class="ed-mode">Apply</span> <a href="#decisoes">4 · ADRs</a>, <a href="#specs">5 · SDDs</a>, <a href="#praticas">6 · Good practices</a> and <a href="#aprendizagem">8 · Self-learning</a>: Versioned decisions, specification before code and lessons that feedback the project.</li>
+      <li><span class="ed-mode">Apply</span> <a href="#decisoes">4 · ADRs</a>, <a href="#specs">5 · SDDs</a>, <a href="#praticas">6 · Good practices</a> and <a href="#aprendizagem">8 · Self-learning</a>: Verified decisions, specification before code and lessons that feedback the project.</li>
       <li><span class="ed-mode">Deepen</span> <a href="#volume">7 · Volume strategy</a> and <a href="#operacao">10 · Planning and operation</a>: the theory of restrictions applied to the funnel and the separation between authorship of spec and autonomous execution.</li>
       <li><span class="ed-mode">Consult</span> <a href="#versoes">9 · Versions</a>, <a href="#contratos">11 · Contracts</a>, <a href="#codigo">Code</a>, <a href="#testes">13 · Tests</a> and <a href="#configuracao">14 · Configuration</a>: the technical reference: data models, structure, suite and runtime. Toml.</li>
     </ul>
@@ -426,7 +432,7 @@ and implementation adopted so far.
 fit/intent/trust,
 delivery <span class="text-slate-200 font-medium">Lead Cards</span> ranked with justification
 (XAI) and
-                    <span class="text-violet-300 font-medium">learn from the operator's votes </span>.
+                    <span class="text-violet-300 font-medium">learn from operator votes </span>.
                 </p>
                 <div class="mt-6 grid sm:grid-cols-2 gap-4">
                     <div class="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-5">
@@ -522,7 +528,7 @@ firmography → contact reveal (ADR-004).</span>
                             </div>
                             <div class="flex items-start gap-2">
                                 <span class="font-mono text-brand-300 shrink-0">web/</span>
-                                <span class="text-slate-400">Cockpit FastAPI local with lead table, drawr
+                                <span class="text-slate-400">Cockpit FastAPI local with lead table, drawr of
 details and feedback buttons.</span>
                             </div>
                         </div>
@@ -591,7 +597,7 @@ operates only on the presentation layer — never plays Evidence or Inferences.<
                         <h3 class="font-semibold text-white">2 Byte-identical Determinism</h3>
                         <p class="text-sm text-slate-400 mt-1">Same memory → same output. Clock and RNG <strong
                                 class="text-slate-300">injection</strong>; IDs per stable hash; tie-break stable. O
-feedback model uses full-batch gradient without randomness — same log 
+feedback model uses full-batch gradient without randomness — even log 
 bit by bit.</p>
                     </div>
                     <div class="rounded-2xl border border-white/10 bg-ink-800 p-5">
@@ -614,7 +620,7 @@ cache, corpus, ledgers and the feedback store.</p>
             <section id="decisoes" class="mt-16 scroll-mt-20">
                 <h2 class="text-2xl font-bold text-white flex items-center gap-3"><span class="text-brand-400">4</span>
                     Architectural decisions (ADRs)</h2>
-                <p class="mt-4 text-slate-400 max-w-3xl">Each conscious decision becomes a versioned and referenced ADR.
+                <p class="mt-4 text-slate-400 max-w-3xl">Every conscious decision becomes a versioned and referenced ADR.
 The source of truth is the <strong class="text-slate-200">ADR-000</strong>; the rest are amendments
 explicit.</p>
 
@@ -660,7 +666,7 @@ Weight tab, feedback buttons.</p>
                         <h3 class="mt-2 font-semibold text-white group-hover:text-brand-200">Parallel Orchestration
 (Lang Graph) + FinOps</h3>
                         <p class="text-sm text-slate-400 mt-1">Optional async engine for multi-producer harvesting and pruning
-early. Deferred by design.</p>
+early. Differentiated by design.</p>
                     </a>
                     <a href="https://github.com/issei/SocialSelling/tree/main/docs/decisions/ADR-004-sensor-apollo.md"
                         class="group rounded-2xl border border-white/10 bg-white/5 hover:border-brand-500/40 hover:bg-brand-600/5 p-5 transition">
@@ -735,7 +741,7 @@ Optional engine.</p>
                     <a href="https://github.com/issei/SocialSelling/tree/main/docs/specs/operator-cockpit-ui-sdd.md"
                         class="rounded-2xl border border-white/10 bg-white/5 hover:border-brand-500/40 p-5 transition">
                         <h3 class="font-semibold text-white">SDD · Operator Cockpit (IU)</h3>
-                        <p class="text-sm text-slate-400 mt-1">High density grid data, lead drawer, weight tab
+                        <p class="text-sm text-slate-400 mt-1">High Density Data Grid, Lead Drawer, Weight Tab
 and feedback buttons.</p>
                     </a>
                     <a href="https://github.com/issei/SocialSelling/tree/main/docs/specs/lead-results-table-ux-sdd.md"
@@ -759,7 +765,7 @@ implementation.</p>
                     Good development practices</h2>
                 <p class="mt-4 text-slate-400 max-w-3xl">This is where the project intends to be <strong
                         class="text-brand-200">template</strong>: complexity lives in the <em>construction process</em>,
-Not in the system. PoC remains dry; discipline is total.</p>
+Not in the system. The PoC remains dry; the discipline is total.</p>
 
                 <!-- SDD-to-Code Loop -->
                 <div class="mt-7 rounded-2xl border border-white/10 bg-ink-800 p-6">
@@ -792,7 +798,7 @@ board. Card only goes to <em>All</em> with 100% DoR (Gherkin, fixtures, without 
                         <div>
                             <p class="text-slate-200 font-medium">🌙 Run noturno (autônomo)</p>
                             <p class="text-slate-400 mt-1">Consumes column <em>All</em> via skill <code
-                                    class="text-brand-200">github-sdd-sync</code>. Revalida DoR, implements, requires DoD
+                                    class="text-brand-200">github-sdd-sync</code>. Revalidate DoR, implement, require DoD
 (green gate, PR CI-green, PROGRESS and updated lessons).</p>
                         </div>
                     </div>
@@ -817,7 +823,7 @@ via <code class="text-brand-200">git revert</code>Never reset/force.</p>
                     </div>
                     <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
                         <h3 class="font-semibold text-white">Always Mocked APIs</h3>
-                        <p class="text-sm text-slate-400 mt-1">Tests never play network: recorded fixtures + fakes.
+                        <p class="text-sm text-slate-400 mt-1">Tests never play network: fixtures recorded + fakes.
 Numeric tolerance <code class="text-brand-200">1e-9</code>. Surfed API Errors to
 user (never silent — L-057).</p>
                     </div>
@@ -950,7 +956,7 @@ zeros, samples sorted by <code class="text-brand-200">company_id</code> and with
                     <div class="rounded-2xl border border-white/10 bg-ink-800 p-5">
                         <span class="text-xs font-mono text-brand-300">L-056 · Wave + resilience</span>
                         <p class="text-sm text-slate-300 mt-1.5">Forward the wave only when the cycle produces leads. Forward
-To some "burn" curly queries and hid that the root cause was the billing of the Gemini
+To some "burn" curly cheeses and hid that the root cause was the billing of Gemini
 (corrected on L-057).</p>
                     </div>
                     <div class="rounded-2xl border border-white/10 bg-ink-800 p-5">
@@ -1059,7 +1065,7 @@ Project #1</p>
                         </div>
                         <div class="flex-1 rounded-xl bg-white/5 border border-white/10 p-3">
                             <div class="text-white font-semibold">In Progress</div>
-                            <div class="text-xs text-slate-400 mt-1">skill runs</div>
+                            <div class="text-xs text-slate-400 mt-1">skill executes</div>
                         </div>
                         <div class="self-center text-slate-400 flex flex-col items-center gap-0.5">
                             <span class="text-[10px] text-emerald-400 font-semibold">DoD 100%</span>
@@ -1085,7 +1091,7 @@ report.</p>
                         </div>
                         <ul class="space-y-2 text-sm text-slate-400">
                             <li class="flex gap-2"><span class="text-amber-400 shrink-0">1.</span>Understand what the owner
-whether to evolve (and why).</li>
+either evolve (and why).</li>
                             <li class="flex gap-2"><span class="text-amber-400 shrink-0">2.</span>Draft cards using
 o <strong class="text-slate-300">DoR/DoD template</strong>.</li>
                             <li class="flex gap-2"><span class="text-amber-400 shrink-0">3.</span>Charge the DoR —
@@ -1093,7 +1099,7 @@ ask the owner for each missing item (Gherkin, fixtures, contract, scope). Never
 push card incomplete.</li>
                             <li class="flex gap-2"><span class="text-amber-400 shrink-0">4.</span>Card with DoR 100% →
 move to <strong class="text-slate-300">All</strong> (only human does that).</li>
-                            <li class="flex gap-2"><span class="text-amber-400 shrink-0">5.</span>Large developments →
+                            <li class="flex gap-2"><span class="text-amber-400 shrink-0">5.</span>Big developments →
 break into several small cards (1 WU each).</li>
                         </ul>
                         <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-400">
@@ -1143,7 +1149,7 @@ product.
                             <li>2 Sliced in 1 WU — fits in an execution window</li>
                             <li>3 Pydantic Contract defined; ADR linked if module crosses</li>
                             <li>4 Gherkin: happy path + degraded mode + Open-World</li>
-                            <li>5 Identifyed Fixtures; no pay/entitlement network lock</li>
+                            <li>5 Identified Fixtures; No Pay/Entitlement Network Lock</li>
                             <li>6 No open border decision</li>
                             <li>7 Within the canonical scope (§3/§5/ADR-000)</li>
                             <li>8 Viable Determinism (Mocked IPAs, tolerance 1e-9)</li>
@@ -1176,7 +1182,7 @@ product.
                     <div class="rounded-2xl border border-rose-500/20 bg-rose-500/5 p-5">
                         <h3 class="font-semibold text-rose-300">⛔ Guardrails de autonomia (inegociáveis)</h3>
                         <ul class="mt-3 space-y-1.5 text-sm text-slate-400">
-                            <li>Never commit/push directly to <code class="text-brand-200">main</code> — only via PR with CI
+                            <li>Never commit/push straight into <code class="text-brand-200">main</code> — only via PR with CI
 green</li>
                             <li>Never <code class="text-brand-200">--force</code>; rollback only via <code
                                     class="text-brand-200">git revert</code> in PR</li>
@@ -1236,7 +1242,7 @@ safe to run alone</td>
                                     </tr>
                                     <tr>
                                         <td class="py-1.5 pr-3 text-slate-300">Review</td>
-                                        <td>Owner reviews morning merges/tags; CI is the safety net</td>
+                                        <td>Owner reviews morning merges/tags; CI is the security network</td>
                                     </tr>
                                 </table>
                             </div>
@@ -1342,7 +1348,7 @@ intent triggers (signs of hypothesis)</p>
                             <span class="font-mono text-xs text-brand-400 w-8 shrink-0 pt-0.5">M1</span>
                             <div class="flex-1 rounded-xl bg-brand-600/10 border border-brand-500/20 p-3">
                                 <span class="font-semibold text-white">ObservedEvidence</span>
-                                <span class="ml-2 text-xs text-slate-400">— layer 1 · what has been seen</span>
+                                <span class="ml-2 text-xs text-slate-400">— layer 1 · what was seen</span>
                                 <p class="text-slate-400 mt-1 text-xs"><code class="text-brand-200">evidence_id</code>
                                     (hash SHA-256 stable) · <code class="text-brand-200">query</code>, <code
                                         class="text-brand-200">source_url</code>, <code
@@ -1397,7 +1403,7 @@ compulsory) · <code class="text-brand-200">intent_signals</code>, <code
                             <span class="font-mono text-xs text-emerald-400 w-8 shrink-0 pt-0.5">OUT</span>
                             <div class="flex-1 rounded-xl bg-emerald-500/10 border border-emerald-500/30 p-3">
                                 <span class="font-semibold text-emerald-300">LeadCard</span>
-                                <span class="ml-2 text-xs text-slate-400">— actionable pipeline output</span>
+                                <span class="ml-2 text-xs text-slate-400">— actionable exit of pipeline</span>
                                 <p class="text-slate-400 mt-1 text-xs"><code class="text-brand-200">display_name</code>,
                                     <code class="text-brand-200">company</code>, <code
                                         class="text-brand-200">role</code>, <code class="text-brand-200">sector</code>,
@@ -1420,7 +1426,7 @@ compulsory) · <code class="text-brand-200">intent_signals</code>, <code
                         <h3 class="font-semibold text-white mb-3">Score Formula (M3)</h3>
                         <div class="rounded-xl bg-white/5 border border-white/10 p-4 text-center">
                             <p class="font-mono text-slate-200 text-sm">P = (w fit · Fit + w intent · Intent)</p>
-                            <p class="font-mono text-slate-200 text-sm mt-1">&nbsp;&nbsp;&nbsp;&nbsp;× Trust<sup
+                            <p class="font-mono text-slate-200 text-sm mt-1">&nbsp;&nbsp;&nbsp;&nbsp;× Confidence<sup
                                     class="text-brand-300">exp</sup> × persona fit</p>
                         </div>
                         <div class="mt-3 space-y-1.5 text-xs text-slate-400">
@@ -1719,7 +1725,7 @@ extra instrumentation. Traceability: <code
                                         </tr>
                                         <tr class="border-b border-white/10">
                                             <td class="py-1.5 pr-3">Pipeline Determinism</td>
-                                            <td class="text-emerald-300">100% byte-identical (blocker)</td>
+                                            <td class="text-emerald-300">100% byte identical (blocker)</td>
                                         </tr>
                                         <tr class="border-b border-white/10">
                                             <td class="py-1.5 pr-3">Type coverage</td>
@@ -1774,7 +1780,7 @@ opt-in are turned off by default to preserve the parity of the smoke E2E.
                                         class="text-brand-200">intent_evidence_norm</code></span><span
                                     class="text-slate-200">5</span></div>
                         </div>
-                        <p class="text-xs font-mono text-brand-300 mt-4 mb-3">[persona] — multipliers per type</p>
+                        <p class="text-xs font-mono text-brand-300 mt-4 mb-3">[person] — multipliers per type</p>
                         <div class="space-y-1.5 text-xs">
                             <div class="flex justify-between text-slate-400"><span><code
                                         class="text-brand-200">fundadora</code></span><span class="text-emerald-300">1.0
@@ -1834,7 +1840,7 @@ penalty in degraded mode</span><span class="text-slate-200">0.80</span></div>
                     </div>
 
                     <div class="rounded-2xl border border-white/10 bg-ink-800 p-5">
-                        <p class="text-xs font-mono text-brand-300 mb-3">[apollus] — Firmographic sensor (opt-in)</p>
+                        <p class="text-xs font-mono text-brand-300 mb-3">[apollo] — Firmographic sensor (opt-in)</p>
                         <div class="space-y-1.5 text-xs text-slate-400">
                             <div class="flex justify-between"><span><code
                                         class="text-brand-200">enabled</code></span><span class="text-amber-300">false ←
@@ -1917,11 +1923,11 @@ a feature = change the hot path; disconnect = zero impact. The E2E smoke validat
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How do determinism and Open-World appear here?</summary>
-      <div class="aeo-faq__a"><p>The critical path solves what can be solved with rules (deterministic-first) and treats absence of data as explicit uncertainty (Open-World), not as &quot;falso&quot;. This prevents AI from inventing qualifications and keeping the result auditable.</p></div>
+      <div class="aeo-faq__a"><p>The critical path solves what can be resolved with rules (deterministic-first) and treats absence of data as explicit uncertainty (Open-World), not as &quot;falso&quot;. This prevents AI from inventing qualifications and keeping the result auditable.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is SDD-to-Code Loop?</summary>
-      <div class="aeo-faq__a"><p>It is the cycle in which the specification directs the implementation and the gates validate each step before advancing: the intention is written, the AI implements against it and the tests/gates prove compliance. The feedback learning feeds the spec.</p></div>
+      <div class="aeo-faq__a"><p>It is the cycle in which the specification directs the implementation and the gates validate each step before advancing: the intention is written, the AI implements against it and the tests/gates prove compliance. Feedback learning feeds the spec.</p></div>
     </details>
   </div>
 </section>
@@ -1936,7 +1942,7 @@ a feature = change the hot path; disconnect = zero impact. The E2E smoke validat
 </nav>
 <!-- EDITORIAL-NEXT:END -->
 <footer class="mt-16 pt-8 border-t border-white/10 text-sm text-slate-400">
-                <p>SocialSelling · overview generated from vivid repository specifications. Source of truth:
+                <p>SocialSelling · overview generated from the vivid specifications of the repository. Source of truth:
                     <a href="https://github.com/issei/SocialSelling/tree/main/docs/decisions/ADR-000-escopo-canonico.md"
                         class="text-brand-400 underline">ADR-000</a> ·
 operating memory: <a href="https://github.com/issei/SocialSelling/tree/main/CLAUDE.md"

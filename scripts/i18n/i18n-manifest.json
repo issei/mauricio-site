@@ -2,10 +2,10 @@
   "versao": 1,
   "ativos": {
     "src/case-agents.html": {
-      "sha": "4e027dd6af5b06e8ff5b4f889133d6b3b392e823998d71b7d693c124a081d2ab",
+      "sha": "e94f87d7d571a93c04e58402375d12d7006790255f68eaf8a1a92a2f932ce6c8",
       "target": "src/en/case-agents.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.232Z"
+      "at": "2026-12-24T18:34:43.943Z"
     },
     "public/case-agents.md": {
       "sha": "3aef86664f601f9987d1e8d06c630e7f7db6d6bd58ef10da44aedc54d09b55fe",
@@ -14,52 +14,52 @@
       "at": "2026-11-13T12:28:58.566Z"
     },
     "src/agent-ready.html": {
-      "sha": "eee2a5708b9093118c9bdc24955e102d301dbcf46c0ac6ec3b8ff33773649e53",
+      "sha": "05295f1c4ae8be00670a7298cc6217755c5e8553fa4724cc91c732ebd45c3b34",
       "target": "src/en/agent-ready.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.230Z"
+      "at": "2026-12-24T18:34:43.938Z"
     },
     "src/apresentacao.html": {
-      "sha": "30b49ab48d7a0d6f590ad24274b0624985da883201eec75063f3a6da048a65f6",
+      "sha": "e448eea609f53b27f746f1c25d1ede0b657f3a375727499ced6de6382fa66fe5",
       "target": "src/en/apresentacao.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.759Z"
+      "at": "2026-12-24T18:34:43.940Z"
     },
     "src/artifice.html": {
-      "sha": "00e255752d25589e91edaabaf8032576f0ce883d6f7648f2127deb8298ee365e",
+      "sha": "07ef4e6e562e7c8f3454a4b8efa1d833dff2995c74669079174a5ec1ee3a2b91",
       "target": "src/en/artifice.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.763Z"
+      "at": "2026-12-24T18:34:43.941Z"
     },
     "src/capacidade-antes-do-acesso.html": {
-      "sha": "8d528e4940fbc0aaa944ee3fa1dd0a165a013cf26510ea79f5d1f558386674f2",
+      "sha": "47669283832cfa29529187f662c819852b98384ee3c86d596f3feb4202ea114a",
       "target": "src/en/capacidade-antes-do-acesso.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.231Z"
+      "at": "2026-12-24T18:34:43.941Z"
     },
     "src/cookies.html": {
-      "sha": "1cf3752be90dfde5cc32d0bd2b2172fdfc8f96657f3c12a12fddf0ec6782bda7",
+      "sha": "a117658a40eb2a71be20e869c1154814fb47917803f381de456c6585a42bbd11",
       "target": "src/en/cookies.html",
       "engine": "argos",
-      "at": "2026-11-14T12:50:50.127Z"
+      "at": "2026-12-24T18:34:43.943Z"
     },
     "src/devin.html": {
-      "sha": "441fbd3e6412eabfe21f38c4179c39cf0eb826d4907ab3dccf66eef3d3bfd475",
+      "sha": "7e36acc2552f8e111ff7289836d726b3a693f7964a432d390e7007a5c0a29878",
       "target": "src/en/devin.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.234Z"
+      "at": "2026-12-24T18:34:43.946Z"
     },
     "src/devops-salesforce.html": {
-      "sha": "9d3ce99409f0536ba3853ad7f87b5683645c4b3b45826db90fc90fdbfccbc7a2",
+      "sha": "cfb2b198def8fc324b4322bdd8b08fbc47c22a4d943116f24dcfd4f9b8a55f54",
       "target": "src/en/devops-salesforce.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.794Z"
+      "at": "2026-12-24T18:34:43.947Z"
     },
     "src/engenharia-agentes-ia.html": {
-      "sha": "2aef7ef0f1218e6274727e645db023c94f6308b2ae4daf2fb50287354c620735",
+      "sha": "0fa7b1c1b0498b7dcf7aadac30f9415a6d642916d2fb327a81fdacd84d270fdd",
       "target": "src/en/engenharia-agentes-ia.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.235Z"
+      "at": "2026-12-24T18:34:43.949Z"
     },
     "src/engenharia-confianca.html": {
       "sha": "8aa67d7a7a01925a020484ea9ed283197918f954e6dc4537c9d8d77e5683e6fb",
@@ -68,10 +68,10 @@
       "at": "2026-12-24T16:34:33.235Z"
     },
     "src/formulacao-de-problemas.html": {
-      "sha": "adbe8ef40f1aecc2ac21b29076ee1119515206279b47368ea72db0b1c655ac74",
+      "sha": "7282df309834083c11b03e86ef8377cecd92eae2647cd694c90f728c262de70f",
       "target": "src/en/formulacao-de-problemas.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.236Z"
+      "at": "2026-12-24T18:34:43.951Z"
     },
     "src/index.html": {
       "sha": "26ee57504261467d7b3c35a1036eccc679fec69c5ddae4979d093728d1e315eb",
@@ -80,16 +80,16 @@
       "at": "2026-12-24T16:34:33.237Z"
     },
     "src/know.html": {
-      "sha": "963ca5271693d58ca8343bf39dc8c07428796763fcc915c54351d74471bd6712",
+      "sha": "84f1bea84162cf4788279774623716e4641c411f8127dd617288ee4c600cd567",
       "target": "src/en/know.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.804Z"
+      "at": "2026-12-24T18:34:43.952Z"
     },
     "src/knowledge-os-presentation.html": {
-      "sha": "684786589cbcf3cc9e4221bd8d62c228e4964d56cf2dbff2c22008eb1fed2276",
+      "sha": "a292a7c050550f84d562b5788def52e905060e21b7a875886cc8f0ce23008eeb",
       "target": "src/en/knowledge-os-presentation.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.237Z"
+      "at": "2026-12-24T18:34:43.954Z"
     },
     "src/life.html": {
       "sha": "c24047f503509ed8114de416005ad2856bea63f091405e886f94172fafd42f12",
@@ -110,52 +110,52 @@
       "at": "2026-12-24T16:34:33.237Z"
     },
     "src/privacidade.html": {
-      "sha": "12638ce414d90ebb72cdb0bf833ba75e13fa726b40b80d79e13936c8a70c927b",
+      "sha": "abf17b7b9eb492c15db4941b41067f01e851eb63a1dfb03234d31847b4e0d1ec",
       "target": "src/en/privacidade.html",
       "engine": "argos",
-      "at": "2026-11-14T12:50:50.407Z"
+      "at": "2026-12-24T18:34:43.954Z"
     },
     "src/proposta-engenharia-reversa.html": {
-      "sha": "0171ba41bc8cb24020697d1d010db36509d4f4462622509c22fc1cf196fbeb80",
+      "sha": "c35853da156dc555c9498474bdae78a3d3db87499067bc39f294f35cd41f6978",
       "target": "src/en/proposta-engenharia-reversa.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.808Z"
+      "at": "2026-12-24T18:34:43.955Z"
     },
     "src/proposta-observabilidade-mobile.html": {
-      "sha": "76f58cb3ac0c7a2af51de7cfa11c6b9bb75941e13a4e10102178859c7c9f50cf",
+      "sha": "f3887a14e1607e7566c6c3d5515adb8556bc1460859d9bd80ff35e412f3dead1",
       "target": "src/en/proposta-observabilidade-mobile.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.809Z"
+      "at": "2026-12-24T18:34:43.955Z"
     },
     "src/salesforce-agentic-dev.html": {
-      "sha": "03a3c2ecabc6332acb216defa336337a0d51642905a10bc741b162406427f6c8",
+      "sha": "6e04e50e4fc7d0f46fc48c0e9f7c1a5dcf6479f9f9525d24c6c3a68c52a7335b",
       "target": "src/en/salesforce-agentic-dev.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.238Z"
+      "at": "2026-12-24T18:34:43.957Z"
     },
     "src/salesforce-agentic-quickstart.html": {
-      "sha": "89df81bb75606ab1d1e3ae2ab70029aa3de70e6d297e1c1e0038b8f98e4ef451",
+      "sha": "3ff02b4aa98348a7169527679638fcbcd906f893390d38ba19708942a5327a55",
       "target": "src/en/salesforce-agentic-quickstart.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.239Z"
+      "at": "2026-12-24T18:34:43.958Z"
     },
     "src/service-operations-2-0.html": {
-      "sha": "4e7db8a0fb120f89c8b811e1ce31012287f7b65e8fd802952dfdb66c2bdedf25",
+      "sha": "74e847c770185c5499d9ee753d1177a4d966f7c89403d4cfcb49b69de8a105e0",
       "target": "src/en/service-operations-2-0.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.812Z"
+      "at": "2026-12-24T18:34:43.959Z"
     },
     "src/socialselling.html": {
-      "sha": "acc48a423f04da012ad71f8c52beae0a0c5be299e856cf074eefbdbf57843ceb",
+      "sha": "8a7e25c8262f42bca45599a67e9f2a29c8cf64e9bf1da7c824b5dad74e6a1d02",
       "target": "src/en/socialselling.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.813Z"
+      "at": "2026-12-24T18:34:43.960Z"
     },
     "src/sustentacao.html": {
-      "sha": "fb8d277080f7c548f2dd4755816625abbd4a41f0578e01c1ff96d43c62268482",
+      "sha": "b1dde487ba493532e85174a142a282f7f489d1fc96ff19188abadf8cd795be62",
       "target": "src/en/sustentacao.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.239Z"
+      "at": "2026-12-24T18:34:43.960Z"
     },
     "src/terminal-evolutivo.html": {
       "sha": "f3bd0ad2015b20cc359c9f60a10011d7369d39cc4139949e8fa9bdcc6e5077ba",
@@ -320,10 +320,10 @@
       "at": "2026-11-13T12:28:58.573Z"
     },
     "src/curiosidade-e-investigacao.html": {
-      "sha": "014b3a6b45250bbc7332fd480006ea29bd1e2b8d217dac6f5f72e85421937275",
+      "sha": "87e5b3b71400df78db372aacaa3427de635f1cd96d50cdc7e9cc89cf41e7885f",
       "target": "src/en/curiosidade-e-investigacao.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.232Z"
+      "at": "2026-12-24T18:34:43.943Z"
     },
     "public/curiosidade-e-investigacao.md": {
       "sha": "f14b2f759ccdb60517463d0c7584257f8d65b67a64e78db821243dca2e75c2ea",
@@ -332,10 +332,10 @@
       "at": "2026-11-13T12:28:58.566Z"
     },
     "public/cookies.md": {
-      "sha": "c444540851daf4b9690e2c50697b14433bd6fd2d8797005ad06964239c467454",
+      "sha": "af603fe8768a6bcca8233590f8598d9c57b5455138f01a5d3a124bfc7957adf6",
       "target": "public/en/cookies.md",
       "engine": "argos",
-      "at": "2026-11-13T19:22:03.059Z"
+      "at": "2026-12-24T18:34:43.960Z"
     },
     "public/know.md": {
       "sha": "f016100affbc17a05472c266580f793fb46803cba7b2339c5d0ced749eec6ad9",
@@ -386,10 +386,10 @@
       "at": "2026-11-13T12:28:58.567Z"
     },
     "src/develop-engineering.html": {
-      "sha": "5b0e9e3657a453695c4a45d739eea9cfa4bc11344b923cffa624017dbc80fe57",
+      "sha": "2bdbe66d01a7ba4efaf2a229ddf154da6e3569eb2920a4e7620756bf6ebafcf8",
       "target": "src/en/develop-engineering.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.233Z"
+      "at": "2026-12-24T18:34:43.945Z"
     },
     "src/curriculo.html": {
       "sha": "b812e7904ba6daf9de8c22d2b48d3bdaa69973d8c6ebf8023eba7a000234a697",
@@ -404,10 +404,10 @@
       "at": "2026-12-10T09:36:04.814Z"
     },
     "src/digital-workplace-agentico.html": {
-      "sha": "915903a5dc793af10cbc45ad2d89a1c959da608bd180e05579eead87abd04548",
+      "sha": "2ff3cb92cacabb43c4624d1d9ab8194f1526920a1045e7f7eecdbcbd2c5555ae",
       "target": "src/en/digital-workplace-agentico.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.797Z"
+      "at": "2026-12-24T18:34:43.948Z"
     },
     "public/digital-workplace-agentico.md": {
       "sha": "cdd9386f1cb3e0a601ba587a5d61f6a618a1d984fcba208fc6a9a000fb2b6eae",
@@ -416,10 +416,10 @@
       "at": "2026-12-24T13:52:31.326Z"
     },
     "src/acessibilidade.html": {
-      "sha": "606382936b005124afc0cd34d1dae6475ec525e3e35cf4f96167eff3b221d255",
+      "sha": "3a93f5d91102cd73236b1cde8471b2da126917b2f1f6e0abde6fda274d9fe754",
       "target": "src/en/acessibilidade.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.743Z"
+      "at": "2026-12-24T18:34:43.937Z"
     },
     "public/acessibilidade.md": {
       "sha": "1552c0caa60a37fd39e0a21e2921a1607669e84ee5bb7213eba2d75c8d7d9c89",
@@ -428,16 +428,16 @@
       "at": "2026-12-24T13:52:31.325Z"
     },
     "src/aprendizagem-autorregulada-artigo.html": {
-      "sha": "0e77e49b05ee0f8cfcf197e4ded4e779ee8ff3efdd6f92716320440d1b57959d",
+      "sha": "7eb61b4628c44e21b1b9945612a610e9cb38108af47d0aa05b60a5f3c1e6b261",
       "target": "src/en/aprendizagem-autorregulada-artigo.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.231Z"
+      "at": "2026-12-24T18:34:43.939Z"
     },
     "src/aprendizagem-autorregulada.html": {
-      "sha": "ba2217f20d18a81e27025e4b36c53fe45672353a99ec99e61b477c644ad6d0cb",
+      "sha": "2d986ed947daadcf2a2492e053e7c9d2ebde49c26e68be58553f6001b3f9b708",
       "target": "src/en/aprendizagem-autorregulada.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.231Z"
+      "at": "2026-12-24T18:34:43.940Z"
     },
     "public/aprendizagem-autorregulada-artigo.md": {
       "sha": "1b3b99bca49dc955db719a1b014282439db3060c8c43910264fde832149800a6",
@@ -452,10 +452,10 @@
       "at": "2026-12-24T16:34:33.239Z"
     },
     "src/especificacao-conversacional.html": {
-      "sha": "0ee87184f4561527e7f26a62dd012a71e6a04bafea34c0b879d22db4b74aa733",
+      "sha": "2938de6354b991c1451ebb2d4557aebaf840c2b0ccabacdbdef54412ab5030ac",
       "target": "src/en/especificacao-conversacional.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.236Z"
+      "at": "2026-12-24T18:34:43.950Z"
     },
     "public/especificacao-conversacional.md": {
       "sha": "49132322e9edb5627229eda1b604a0b35b0103664ed9f6a032337ea745bf3f9f",
@@ -464,10 +464,10 @@
       "at": "2026-11-13T12:28:58.569Z"
     },
     "src/da-execucao-a-orquestracao.html": {
-      "sha": "4fc6b059d2c920d1a8c6e338372dd1bd611f526ad0b6758354e6520014a933f9",
+      "sha": "a1c615e6123e45207a59b24d111fb3372e70303849d9dd150e338b102f3662e9",
       "target": "src/en/da-execucao-a-orquestracao.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.233Z"
+      "at": "2026-12-24T18:34:43.944Z"
     },
     "public/da-execucao-a-orquestracao.md": {
       "sha": "f08d270b6213f5b7f62b1be0f02cc734e2905e60e5a8bc4031b1f3af42d11312",
@@ -890,10 +890,10 @@
       "at": "2026-11-20T13:33:17.077Z"
     },
     "src/a-quem-a-empresa-delega.html": {
-      "sha": "67ec97c931537a8ef7e51718f9182ebbad7a2186853e72e68295eceb1c4bd644",
+      "sha": "f7debadc040bf2fad05eca713fa5218077e42633b8a7055fbaccfa44686b979f",
       "target": "src/en/a-quem-a-empresa-delega.html",
       "engine": "argos",
-      "at": "2026-12-10T09:36:04.738Z"
+      "at": "2026-12-24T18:34:43.937Z"
     },
     "public/a-quem-a-empresa-delega.md": {
       "sha": "2139b05ffae376e74e8e78cf13c46be28c6d9398c262723965e717ef63935a47",
@@ -926,10 +926,10 @@
       "at": "2026-11-25T02:52:33.646Z"
     },
     "src/frustracao-diante-da-ia.html": {
-      "sha": "b63e49554cdca42db0b2348ea10594f9aa647f89d0d2ec9f256ae7a6e7c5e24d",
+      "sha": "e569f70c4920f1154b43a6e487dcee556032e279250c4c14ff1ed36177e583bd",
       "target": "src/en/frustracao-diante-da-ia.html",
       "engine": "argos",
-      "at": "2026-12-24T16:34:33.237Z"
+      "at": "2026-12-24T18:34:43.952Z"
     },
     "public/frustracao-diante-da-ia.md": {
       "sha": "e40aebfe890819cbe96b31514e3c0f435b549064d6b2a74f554e285b0b32e0d2",
@@ -962,10 +962,10 @@
       "at": "2026-12-17T12:31:52.190Z"
     },
     "src/rattle-verificacao-formal.html": {
-      "sha": "68ea8912623ef6f48d9d8c129a8d91c21983335a8f1ceb11c02f3e42114d5464",
+      "sha": "19f4fa9d1b6b96b1cb7b1f879d2d38778dcdc7beba03f98dd398379482f9a3c7",
       "target": "src/en/rattle-verificacao-formal.html",
       "engine": "argos",
-      "at": "2026-12-19T19:46:28.338Z"
+      "at": "2026-12-24T18:34:43.956Z"
     },
     "public/rattle-verificacao-formal.md": {
       "sha": "cc7005e44f876d73ec04f2916c00a2b4276f49fc4bdde568e98ae80c455eddbc",
