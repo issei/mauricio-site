@@ -54,6 +54,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [CodeGraph: Inteligência Semântica Local para Agentes de IA de Código](https://mauricio.issei.com.br/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia) — 26 de agosto de 2026
 - [O Guia do Agentic RAG: O que é, Como Funciona e a Evolução do RAG Tradicional](https://mauricio.issei.com.br/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do) — 26 de agosto de 2026
 - [Desmistificando o HyperFrames: O Framework que Transforma HTML em Vídeo para Agentes de IA!](https://mauricio.issei.com.br/videos/desmistificando-o-hyperframes-o-framework-que-transforma) — 22 de agosto de 2026
+- [Por que Go é a linguagem ideal para a era da IA? (Visão do Google)](https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do) — 18 de agosto de 2026
 - [A Revolução da Engenharia de Grafos na IA: DeerFlow 2.0, Claude Code e o Fim dos Agentes Isolados!](https://mauricio.issei.com.br/videos/a-revolucao-da-engenharia-de-grafos-na-ia-deerflow-2-0) — 12 de agosto de 2026
 - [O Fim do Programador Tradicional? Entenda o Orquestrador Cognitivo 🚀](https://mauricio.issei.com.br/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador) — 4 de agosto de 2026
 - [Domine a IA com Google Antigravity: Da Codificação à Orquestração de Agentes](https://mauricio.issei.com.br/videos/domine-a-ia-com-google-antigravity-da-codificacao-a) — 17 de julho de 2026
@@ -62,6 +63,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Arquitetura SocialSelling: IA para Leads SEM Custos de Infraestrutura!](https://mauricio.issei.com.br/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de) — 6 de junho de 2026
 - [Pare de ler código às cegas! Conheça o Understand-Anything](https://mauricio.issei.com.br/videos/pare-de-ler-codigo-as-cegas-conheca-o-understand-anything) — 26 de maio de 2026
 - [Desvendando o AHP: O Novo Protocolo para Agentes de IA](https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia) — 24 de maio de 2026
+- [Colapso do Preço na Era da IA](https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia) — 21 de maio de 2026
 - [O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding](https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — 18 de maio de 2026
 - [O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)](https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como) — 18 de maio de 2026
 - [05 - Orchestration Paradigm](https://mauricio.issei.com.br/videos/05-orchestration-paradigm) — 18 de maio de 2026

@@ -34,6 +34,7 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [A Jornada](https://mauricio.issei.com.br/videos/a-jornada) — 18 de março de 2026
 - [Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações](https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — 13 de fevereiro de 2026
 - [O Método Stutz Explicado: Revolução ou Apenas Marketing?](https://mauricio.issei.com.br/videos/o-metodo-stutz-explicado-revolucao-ou-apenas-marketing) — 20 de janeiro de 2026
+- [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — 7 de janeiro de 2026
 - [O Algoritmo da Consistência](https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia) — 19 de dezembro de 2025
 - [O Treinamento Galateia: O Guia Definitivo para Moldar o Seu Próprio Potencial](https://mauricio.issei.com.br/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu) — 7 de dezembro de 2025
 - [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — 18 de novembro de 2025
