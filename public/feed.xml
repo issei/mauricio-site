@@ -5,9 +5,50 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.</title>
+      <link>https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills. Vídeo publicado no YouTube em 19 de março de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)</title>
+      <link>https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo defende a capacidade antes do acesso no uso de IA generativa na educação infantil e nos anos iniciais: o resultado depende do desenho pedagógico, não da ferramenta. Trata dos dois domínios de idade, das quatro camadas da competência do adulto, do estudo de Bastani e colegas sobre substituição cognitiva e da diretriz da Noruega como desenho de política ainda sem eficácia comprovada. Vídeo publicado no YouTube em 29 de agosto de 2026.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>O NotebookLM</title>
+      <link>https://mauricio.issei.com.br/videos/o-notebooklm</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-notebooklm</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
+      <category>Ferramentas de IA</category>
+    </item>
+    <item>
+      <title>O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding</title>
+      <link>https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo analisa a passagem da sintaxe para a intenção na programação: a ascensão do vibe coding, a ilusão da produtividade e a dívida técnica, o custo cognitivo medido em estudos do MIT e da Anthropic, a entropia estrutural do código gerado e o desenvolvimento orientado por prompt estruturado, em que o desenvolvedor vira orquestrador e o prompt vira artefato de engenharia. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Engenharia agêntica</category>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>O Padrão Stateful Serverless</title>
+      <link>https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
     <item>
       <title>01 - A Crise Cognitiva</title>
       <link>https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</link>
@@ -405,51 +446,6 @@
       <description>O vídeo explica a arquitetura do SocialSelling, um motor de IA que prioriza leads B2B sem banco de dados e sem nuvem: memória em JSON local com escrita atômica, controle de gastos com degradação graciosa, um pipeline de cinco módulos que separa evidência de inferência, um cartão de lead explicável, aprendizado por feedback com regressão logística e o modelo Dia Humano, Noite IA. Vídeo publicado no YouTube em 6 de junho de 2026.</description>
       <category>Salesforce e vendas</category>
       <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Automação de Incidentes na Prática: AWS DevOps Agent &amp; Amazon CloudWatch</title>
-      <link>https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra como sair da investigação manual de incidentes para um fluxo automático com o AWS DevOps Agent e o Amazon CloudWatch. Passa pelas tags que permitem mapear a topologia, por um alarme de CPU, pelo isolamento com Agent Spaces e por um exemplo em que o agente lê o chamado de suporte, acha a causa raiz e propõe um plano de mitigação. Vídeo publicado no YouTube em 5 de maio de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)</title>
-      <link>https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo é um guia para quem começa no AWS Glue: quando escolher o Glue em vez do Amazon EMR, como configurar o job (tipo de worker e classe de execução), como investigar a performance no CloudWatch e na interface do Spark, e como reduzir o shuffle com filtros, cache, mais recursos e Adaptive Query Execution. Vídeo publicado no YouTube em 18 de novembro de 2025.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs</title>
-      <link>https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o Code Wiki, a ferramenta do Google Cloud que gera documentação viva a partir do repositório: a cada alteração, escaneia o código, refaz documentos e diagramas e alimenta um chat. Mostra a reação da comunidade, entre entusiasmo e ceticismo, e a extensão de linha de comando que leva a ferramenta para dentro das empresas. Vídeo publicado no YouTube em 4 de dezembro de 2025.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)</title>
-      <link>https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Understand Anything, um plugin de código aberto que combina modelos de linguagem e análise estática para montar um mapa interativo de uma base de código. Mostra o pipeline de agentes, os tours guiados, a análise de impacto de mudanças e o custo em tokens da primeira varredura. Vídeo publicado no YouTube em 26 de agosto de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion</title>
-      <link>https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra como o volume de código gerado por agentes de IA sobrecarregou o controle de versão tradicional. Conta como a Anthropic criou o Scion, um sistema próprio, e como a Cloudflare respondeu com o Artifacts. Termina com o próximo gargalo, a revisão e a aprovação do código. Vídeo publicado no YouTube em 19 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
     </item>
   </channel>
 </rss>

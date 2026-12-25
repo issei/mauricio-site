@@ -8,11 +8,11 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 
 ## Recentes
 
-- [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
-- [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 5 min
-- [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
-- [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 4 min
-- [AWS Transit Gateway](https://mauricio.issei.com.br/videos/aws-transit-gateway) — Vídeo com artigo · publicado em 24/12/2026 · leitura estimada: 3 min
+- [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
+- [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
+- [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
+- [O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding](https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
+- [O Padrão Stateful Serverless](https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
 
 ## Trilhas
 

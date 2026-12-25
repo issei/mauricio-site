@@ -2,7 +2,7 @@
 
 Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
 
-4 páginas · 26 vídeos, 23 com artigo.
+4 páginas · 26 vídeos, 24 com artigo.
 
 ## Comece por aqui
 
@@ -38,6 +38,7 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [SEU NOVO ASSISTENTE DE IA: Automação Sem Código com Google Workspace Studio e Gemini](https://mauricio.issei.com.br/videos/seu-novo-assistente-de-ia-automacao-sem-codigo-com-google) — 5 de dezembro de 2025
 - [CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs](https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que) — 4 de dezembro de 2025
 - [GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA](https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da) — 19 de novembro de 2025
+- [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — 27 de outubro de 2025
 - [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 - [Galaxy AI  Assistente de Chamada](https://mauricio.issei.com.br/videos/galaxy-ai-assistente-de-chamada) — 27 de outubro de 2025
 
@@ -45,7 +46,6 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 
 - [Gemma 4  Futuro da IA On Device](https://mauricio.issei.com.br/videos/gemma-4-futuro-da-ia-on-device) — 6 de abril de 2026
 - [Da Ideia ao App em Minutos](https://mauricio.issei.com.br/videos/da-ideia-ao-app-em-minutos) — 28 de outubro de 2025
-- [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — 27 de outubro de 2025
 
 ## Temas próximos
 
