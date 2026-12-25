@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 66 vídeos, 55 com artigo.
+16 páginas · 66 vídeos, 56 com artigo.
 
 ## Comece por aqui
 
@@ -70,6 +70,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Desvendando o AHP: O Novo Protocolo para Agentes de IA](https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia) — 24 de maio de 2026
 - [Colapso do Preço na Era da IA](https://mauricio.issei.com.br/videos/colapso-do-preco-na-era-da-ia) — 21 de maio de 2026
 - [O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding](https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — 18 de maio de 2026
+- [O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)](https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como) — 18 de maio de 2026
 - [Automação de Incidentes na Prática: AWS DevOps Agent & Amazon CloudWatch](https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon) — 5 de maio de 2026
 - [O Seu Site Está Pronto para IA?](https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia) — 26 de abril de 2026
 - [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — 19 de março de 2026
@@ -90,7 +91,6 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web](https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem) — 23 de setembro de 2026
 - [A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário](https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento) — 10 de setembro de 2026
 - [8 de setembro de 2026](https://mauricio.issei.com.br/videos/8-de-setembro-de-2026) — 8 de setembro de 2026
-- [O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)](https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como) — 18 de maio de 2026
 - [05 - Orchestration Paradigm](https://mauricio.issei.com.br/videos/05-orchestration-paradigm) — 18 de maio de 2026
 - [O Futuro do E-commerce: A Nova Arquitetura do Comércio com Agentes de IA](https://mauricio.issei.com.br/videos/o-futuro-do-e-commerce-a-nova-arquitetura-do-comercio-com) — 13 de abril de 2026
 - [Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA](https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de) — 26 de fevereiro de 2026

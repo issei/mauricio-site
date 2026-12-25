@@ -35,9 +35,9 @@ The tools have changed; the questions have not.
 
 Today I study AI agents asking the same question as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
+- [September 25, 2026](https://mauricio.issei.com.br/en/videos/25-de-setembro-de-2026) — Video with article
 - [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article
 - [Analysis Lambda Web Adapter](https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter) — Video with article
-- [The Two Stories of Anxiety](https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 

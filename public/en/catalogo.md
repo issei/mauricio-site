@@ -9,11 +9,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
+- [September 25, 2026](https://mauricio.issei.com.br/en/videos/25-de-setembro-de-2026) — Video with article · published on 25/12/2026 · estimated reading: 3 min
 - [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 - [Analysis Lambda Web Adapter](https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 - [The Two Stories of Anxiety](https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade) — Video with article · published on 25/12/2026 · estimated reading: 5 min
 - [Sequential Attention "IA Focus"](https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia) — Video with article · published on 25/12/2026 · estimated reading: 3 min
-- [Cognitive Autonomy: How to Retake Control of Your Mind in a World of Distractions](https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 
 ## Tracks
 

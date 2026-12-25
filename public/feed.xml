@@ -9,6 +9,14 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>25 de setembro de 2026</title>
+      <link>https://mauricio.issei.com.br/videos/25-de-setembro-de-2026</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/25-de-setembro-de-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo celebra os 9 anos do Movimento Web para Todos: a Liga Voluntária, o propósito de uma web acessível, os pilares de mobilização, educação e transformação, os textos do portal sobre IA e design universal e sobre recrutamento acessível, e como pedir uma avaliação básica de acessibilidade de uma página. Vídeo publicado no YouTube em 25 de setembro de 2026.</description>
+      <category>Acessibilidade e design</category>
+    </item>
+    <item>
       <title>A IA Ganha um Corpo</title>
       <link>https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</guid>
@@ -52,6 +60,14 @@
       <category>Tecnologia e cultura</category>
     </item>
     <item>
+      <title>Da Ideia ao App em Minutos</title>
+      <link>https://mauricio.issei.com.br/videos/da-ideia-ao-app-em-minutos</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/da-ideia-ao-app-em-minutos</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o vibe coding no Google AI Studio: descrever um app em linguagem natural e deixar a IA conectar modelos e APIs. Mostra um app de restaurantes criado a partir de uma frase, o modo de anotação para ajustar a interface apontando o que mudar, os ajustes por voz e a galeria de apps. Vídeo publicado no YouTube em 28 de outubro de 2025.</description>
+      <category>Ferramentas de IA</category>
+    </item>
+    <item>
       <title>Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.</title>
       <link>https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
@@ -85,12 +101,29 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
+      <title>Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento</title>
+      <link>https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra que o notebook Jupyter é mais que células de código: vem da programação literária de Donald Knuth, em que a narrativa explica o porquê. Discute os perigos do fluxo não linear e do JSON no Git, a ponte para produção com engenharia de software e MLOps, e o paralelo com o código gerado por IA sem contexto. Vídeo publicado no YouTube em 17 de dezembro de 2025.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
       <title>O NotebookLM</title>
       <link>https://mauricio.issei.com.br/videos/o-notebooklm</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-notebooklm</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
       <category>Ferramentas de IA</category>
+    </item>
+    <item>
+      <title>O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)</title>
+      <link>https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a passagem dos chatbots aos agentes autônomos: a nova camada operacional com memória e credenciais, a invocação de ferramentas e o loop ReAct, a engenharia de contexto, agentes de engenharia de software em produção, os riscos de loops infinitos e de falta de governança, o caso Replit e o humano acima do loop. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Engenharia agêntica</category>
     </item>
     <item>
       <title>O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding</title>
@@ -108,6 +141,15 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
       <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>O papel da Inteligência Artificial no UX/UI Design</title>
+      <link>https://mauricio.issei.com.br/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo separa a promessa da realidade da IA no design de UX e UI: o fluxo anunciado por ferramentas como o Google Stitch, o relato de uma equipe que jogou fora o resultado, a IA tratada como assistente júnior em vez de caixa mágica, por que contexto de negócio e necessidades dos usuários continuam humanos e as novas habilidades do designer. Vídeo publicado no YouTube em 5 de dezembro de 2025.</description>
+      <category>Acessibilidade e design</category>
+      <category>Ferramentas de IA</category>
     </item>
     <item>
       <title>O que é Otimização? Do Algoritmo Simplex ao Mundo Real</title>
@@ -396,53 +438,6 @@
       <description>O vídeo apresenta o LikeC4 e a arquitetura como código: a arquitetura descrita em texto, num modelo único versionado no Git, com visões geradas por predicados. Mostra a DSL em três blocos (specification, model e views), as vantagens para o time (revisão em pull request, diagramas interativos, validação na CI e servidor MCP para agentes de IA) e os comandos para começar. Vídeo publicado no YouTube em 3 de dezembro de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>O que a frustração diante da IA revela sobre nós?</title>
-      <link>https://mauricio.issei.com.br/frustracao-diante-da-ia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/frustracao-diante-da-ia</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.</description>
-      <category>Aprendizagem e mente</category>
-      <category>Ferramentas de IA</category>
-      <category>Estudo</category>
-    </item>
-    <item>
-      <title>Como as leis protegem seus dados nas compras? Entenda o PL 4530/2023 e o CPF no caixa!</title>
-      <link>https://mauricio.issei.com.br/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-as-leis-protegem-seus-dados-nas-compras-entenda-o-pl</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica como o Projeto de Lei 4530/2023, do senador Angelo Coronel, quer acabar com o pedido de CPF no caixa sem explicação. A proposta altera o Código de Defesa do Consumidor, para exigir informação clara e cartaz na loja, e a LGPD, para elevar a multa simples a até 20% do faturamento, com teto de R$ 100 milhões por infração. Vídeo publicado no YouTube em 21 de novembro de 2026.</description>
-      <category>Tecnologia e cultura</category>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests</title>
-      <link>https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o Claude Ship, da Anthropic, que automatiza o que acontece depois que um pull request é aberto no GitHub. São três agentes em sequência: o Code Review, que acha bugs, o PR Steward, que corrige CI, conflitos e feedback sem aprovar nem fazer merge, e o Claude Approvals, que aplica a política de aprovação da equipe e começa no modo de observação. Vídeo publicado no YouTube em 25 de novembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>txtai: O Framework Completo de IA para Busca Semântica, RAG e Agentes Autônomos</title>
-      <link>https://mauricio.issei.com.br/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/txtai-o-framework-completo-de-ia-para-busca-semantica-rag-e</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o txtai, um framework de IA de código aberto que reúne busca semântica, orquestração de LLMs e fluxos de trabalho numa estrutura só. Explica o banco de dados de embeddings, que junta índices vetoriais, grafos e bancos relacionais, os pipelines, os agentes e o RAG, e destaca a execução local, sem enviar dados a serviços externos. Vídeo publicado no YouTube em 21 de novembro de 2026.</description>
-      <category>Ferramentas de IA</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>A quem a empresa delega quando delega à IA?</title>
-      <link>https://mauricio.issei.com.br/a-quem-a-empresa-delega</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/a-quem-a-empresa-delega</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 -0300</pubDate>
-      <description>Autonomia, autoridade e responsabilidade na era dos agentes de IA: o caso PocketOS, as cinco perguntas antes de ligar um agente e por que a empresa não automatiza a responsabilidade.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-      <category>Estudo</category>
     </item>
   </channel>
 </rss>
