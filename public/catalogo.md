@@ -8,11 +8,11 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 
 ## Recentes
 
+- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
 - [Análise  Lambda Web Adapter](https://mauricio.issei.com.br/videos/analise-lambda-web-adapter) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
+- [As Duas Histórias da Ansiedade](https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
 - [Atenção Sequencial  "O Foco da IA"](https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 3 min
 - [Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações](https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
-- [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
-- [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 3 min
 
 ## Trilhas
 

@@ -9,12 +9,29 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>A IA Ganha um Corpo</title>
+      <link>https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a IA corpórea: modelos que recebem uma instrução, olham o ambiente com câmeras e respondem com uma ação física. Mostra como funcionam os modelos de visão, linguagem e ação (VLA), o ciclo perceber, entender e gerar, o sistema hierárquico de gerente e executor, a linha do tempo até o RT-2 e os desafios que ainda faltam resolver. Vídeo publicado no YouTube em 1 de fevereiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
       <title>Análise  Lambda Web Adapter</title>
       <link>https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo analisa o AWS Lambda Web Adapter, ferramenta de código aberto que roda aplicações web comuns no AWS Lambda sem mudar o código: o conflito entre servidor web e função de curta duração, a extensão que traduz eventos em requisições HTTP, a compatibilidade com frameworks, a mesma imagem no Lambda e no Fargate, e recursos como streaming e gatilhos que não são HTTP. Vídeo publicado no YouTube em 26 de abril de 2026.</description>
       <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>As Duas Histórias da Ansiedade</title>
+      <link>https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo contrasta duas histórias sobre a ansiedade: a da terapia cognitivo-comportamental, que trata a mente como algo a ajustar, e a da terapia existencial, que vê a angústia como problema de viver. Passa pelos quatro dados existenciais de Yalom, pela teoria do gerenciamento do terror e por um estudo longitudinal sobre sensibilidade ambiental, criação permissiva, ruminação e depressão. Vídeo publicado no YouTube em 29 de outubro de 2025.</description>
+      <category>Aprendizagem e mente</category>
     </item>
     <item>
       <title>Atenção Sequencial  &quot;O Foco da IA&quot;</title>
@@ -41,6 +58,14 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills. Vídeo publicado no YouTube em 19 de março de 2026.</description>
       <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Desvendando Machine Learning: conceitos, aplicações e impactos reais</title>
+      <link>https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o que é machine learning e como ele difere da programação tradicional, os aprendizados supervisionado e não supervisionado com regressão linear e k-means, o fluxo de trabalho de um modelo, o equilíbrio entre underfitting e overfitting, os hiperparâmetros e o debate entre modelos caixa-preta e modelos interpretáveis. Vídeo publicado no YouTube em 4 de janeiro de 2026.</description>
+      <category>Dados e decisão</category>
     </item>
     <item>
       <title>Engenharia de Prompts</title>
@@ -82,6 +107,22 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>O que é Otimização? Do Algoritmo Simplex ao Mundo Real</title>
+      <link>https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o que é otimização: encontrar a melhor solução respeitando limites, traduzir um problema real em função objetivo e restrições, como o algoritmo Simplex caminha de canto em canto até o ótimo, como lidar com problemas não lineares e onde a otimização trabalha nos bastidores, da logística às finanças. Vídeo publicado no YouTube em 7 de janeiro de 2026.</description>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Produção Fora do Ar</title>
+      <link>https://mauricio.issei.com.br/videos/producao-fora-do-ar</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/producao-fora-do-ar</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo é um guia para quando a produção cai: as fases do ciclo de vida de um incidente, a fadiga de alertas e o alerta pela dor do usuário, a matriz de severidade, o relato do usuário como sinal, o raio de explosão, a correlação com mudanças, os papéis de comando, a comunicação, a remediação sem atalhos e o postmortem sem culpa. Vídeo publicado no YouTube em 4 de fevereiro de 2026.</description>
       <category>Cloud e confiabilidade</category>
     </item>
     <item>
@@ -402,49 +443,6 @@
       <category>Engenharia agêntica</category>
       <category>Gestão e estratégia</category>
       <category>Estudo</category>
-    </item>
-    <item>
-      <title>A quem a empresa delega quando delega à IA? | O Guia de Sobrevivência para Agentes Autônomos</title>
-      <link>https://mauricio.issei.com.br/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo parte do caso PocketOS, em que um agente de IA apagou o banco de dados principal da empresa em 9 segundos durante uma tarefa de rotina, para separar o que a IA sabe fazer do que ela tem permissão para fazer. Propõe cinco perguntas antes de ligar um agente aos sistemas da empresa: competência, autonomia, alçada, criticidade e governabilidade. E conclui que a máquina não responde pelos danos: quem responde é a organização. Vídeo publicado no YouTube em 21 de novembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Como a Memória de Autoaperfeiçoamento Impulsiona o Recursive Self-Improvement Contínuo em IA</title>
-      <link>https://mauricio.issei.com.br/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo resume um artigo de pesquisadores do Google Cloud AI, do Google DeepMind e da Penn State sobre automelhoria recursiva contínua: quando o modelo ou o benchmark muda, o otimizador de harness perde o que aprendeu. A proposta é a Self-Improvement Memory (SIM), uma memória do próprio otimizador que guarda o raciocínio, o resultado previsto e o observado de cada edição. Vídeo publicado no YouTube em 19 de novembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>A Arquitetura da Mente</title>
-      <link>https://mauricio.issei.com.br/videos/a-arquitetura-da-mente</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-arquitetura-da-mente</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo propõe tratar a mente como uma arquitetura que se pode projetar, em cinco etapas: entender a sobrecarga mental, ver o cérebro como uma máquina de previsões, usar metacognição e pensamento computacional, se defender do design persuasivo e construir autoeficácia com pequenas vitórias. Vídeo publicado no YouTube em 27 de maio de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>A Arte de Começar Sem Estar Pronto | Como a Ação Gera Confiança</title>
-      <link>https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo defende que estar pronto é uma decisão, não um sentimento. Separa a decisão de agir da emoção de se sentir preparado e propõe quatro passos para começar. A tese final é que a confiança pode ser construída pela ação, em vez de vir antes dela. Vídeo publicado no YouTube em 19 de novembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)</title>
-      <link>https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo percorre a Engenharia da Confiança em quatro módulos: o crash silencioso, a falha de intenção que não gera erro; o mapeamento do sistema real antes de modernizar; a arquitetura determinística, com separação entre cérebro e vitrine e o limiar de 98% de certeza; e a orquestração da intenção com desenvolvimento orientado a especificações. Vídeo publicado no YouTube em 21 de junho de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
     </item>
   </channel>
 </rss>

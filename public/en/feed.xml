@@ -9,11 +9,25 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>AI Wins a Body  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the body AI: models that receive an instruction, look at the environment with cameras and respond with a physical action. Shows how the...</description>
+    </item>
+    <item>
       <title>Analysis Lambda Web Adapter  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>Video analyzes AWS Lambda Web Adapter, open source tool running applications common web on AWS Lambda without changing the code: the conflict between...</description>
+    </item>
+    <item>
+      <title>The Two Stories of Anxiety Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video contrasts two stories about anxiety: that of cognitive-behavioral therapy, which treats the mind as something to adjust, and that of therapy...</description>
     </item>
     <item>
       <title>Attention Sequential &quot;O IA&quot; Focus  Maurício Yokoyama Issei</title>
@@ -35,6 +49,13 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video mounts, piece by piece, the architecture of a modern AI: the error of the unique agent, the skills as blocks of knowledge with progressive revelation,...</description>
+    </item>
+    <item>
+      <title>Discovering Machine Learning: concepts, applications and real impacts  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression...</description>
     </item>
     <item>
       <title>Prompt Engineering  Maurício Yokoyama Issei</title>
@@ -70,6 +91,20 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video features the Stateful Serverless standard, which puts the orchestration of long workflows within the application code itself: the replay model with...</description>
+    </item>
+    <item>
+      <title>What is Optimization? From Simplex Algorithm to the Real World Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains what optimization is: find the best solution respecting limits, translate a real problem into objective function and restrictions such as...</description>
+    </item>
+    <item>
+      <title>Production Out of Air Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video is a guide to when production falls: the phases of the life cycle of an incident, the fatigue of alerts and the alert for user pain, the matrix of...</description>
     </item>
     <item>
       <title>Who is in charge of your mind: you or your automatic reactions?  Maurício Yokoyama Issei</title>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/a-quem-a-empresa-delega</guid>
       <pubDate>Sun, 22 Nov 2026 12:00:00 -0300</pubDate>
       <description>Capacity is not authority: the PocketOS case, the 5 questions before connecting an AI agent and why the company does not automate responsibility.</description>
-    </item>
-    <item>
-      <title>Who does the company delegate to when it delegates to the AI? The Survival Guide for Agents Autonomous Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video part of the PocketOS case, in which an AI agent erased the company&apos;s main database in 9 seconds during a routine task, to...</description>
-    </item>
-    <item>
-      <title>How Self-Improvement Memory Boosts Recursive Self-Improvement Continuous in AI  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video summarizes an article by Google Cloud AI, Google DeepMind and Penn State researchers on continuous recursive self-improvement: when the model...</description>
-    </item>
-    <item>
-      <title>The Architecture of the Mind Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-arquitetura-da-mente</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-arquitetura-da-mente</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video proposes to treat the mind as an architecture that can be designed, in five stages: understanding mental overload, seeing the brain as a machine of...</description>
-    </item>
-    <item>
-      <title>The Art of Starting Without Being Ready  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video argues that being ready is a decision, not a feeling. Separates the decision to act from the emotion of feeling prepared and proposes four steps to...</description>
-    </item>
-    <item>
-      <title>Trust Engineering: Why your AI fails (and how to build systems that can withstand production) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video runs through Trust Engineering in four modules: the silent crash, the failure of intention that does not generate error; the mapping of the real system...</description>
     </item>
   </channel>
 </rss>
