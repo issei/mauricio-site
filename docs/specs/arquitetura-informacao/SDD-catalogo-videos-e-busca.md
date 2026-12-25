@@ -127,6 +127,25 @@ recomendação personalizada, busca na transcrição (§6.1), página `/en/` dos
 
 ## 4. Desenho da busca
 
+### 4.0 Mudança de 24/12/2026 (evolução v2.0, BUS-01 a BUS-08)
+
+Onde este item difere dos seguintes, vale este.
+
+- **Índice:** cada entrada ganha `s`: títulos de seção (`h2` e `h3`), termos de lista de definição e palavras-chave,
+  lidos do HTML publicado em cada idioma. Dos vídeos entram também as hashtags e as siglas da descrição. Título
+  presente em 3 páginas ou mais é moldura e fica de fora. O índice em português tem cerca de 60 KB com gzip (eram
+  27 KB) e teto de 80 KB no teste. Continua baixado só quando a busca abre.
+- **Comparação:** o plural acha o singular. Palavra de até 3 letras só conta no começo de uma palavra: "ia" não acha
+  "experiência".
+- **Pesos por palavra:** título 3, assunto 2, seção ou termo 2, resumo 1, tipo "vídeo" 1. A consulta inteira no
+  título, ou igual a uma seção ou termo, soma 2.
+- **Grupos:** páginas, vídeos, assuntos. Os vídeos vêm primeiro quando a consulta pede vídeo, ou quando um vídeo tem
+  todas as palavras no título e nenhuma página tem.
+- **Total e "Ver todos":** o grupo mostra o total. Com mais de 8 resultados, um botão completa a lista no lugar e leva
+  o foco ao primeiro resultado novo.
+- **Por que apareceu:** se o título e o resumo não mostram a consulta, o resultado diz a seção ou o termo ("Trata de: …").
+- **Sem resultado, vazia ou com falha:** a busca oferece os temas, a lista completa e os vídeos.
+
 ### 4.1 Comportamento (RF-BU-01 a 09)
 
 - **RF-BU-01** O cabeçalho comum ganha **Buscar** à direita, em todas as páginas que têm os marcadores.

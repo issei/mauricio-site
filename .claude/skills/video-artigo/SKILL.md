@@ -1,13 +1,13 @@
 ---
 name: video-artigo
-description: Escreve o rascunho do artigo de um vídeo do YouTube a partir da transcrição (content/videos/<id>.md), com âncora de minuto em todo parágrafo e fontes só da descrição do vídeo ou de páginas lidas na sessão. Use ao preparar um lote de artigos da fase 2 (SDD-fase-2 §7). Nunca publica: o status fica rascunho até a revisão do Issei.
+description: Escreve o rascunho do artigo de um vídeo do YouTube a partir da transcrição (content/videos/<id>.md), com âncora de minuto em todo parágrafo e fontes só da descrição do vídeo ou de páginas lidas na sessão. Use ao preparar, revisar e publicar um lote de artigos da fase 2 (SDD-fase-2 §7 e §11). Quem escreve não aprova: só publica depois de dois revisores independentes.
 ---
 
 # video-artigo — rascunho de artigo a partir do vídeo
 
 Fonte de verdade: [`docs/specs/pages/videos-youtube/SDD-fase-2.md`](../../../docs/specs/pages/videos-youtube/SDD-fase-2.md).
 O rascunho fica só no arquivo de conteúdo. Enquanto o `status` for `rascunho`,
-o site mostra a ficha, igual a antes. Quem publica é o Issei.
+o site mostra a ficha, igual a antes. A publicação segue o "Lote autônomo", abaixo.
 
 ## Antes de começar
 
@@ -43,12 +43,12 @@ o site mostra a ficha, igual a antes. Quem publica é o Issei.
        sustenta: "Qual afirmação do artigo esta fonte sustenta."
        verificada: false
    ```
-   Toda fonte nasce `verificada: false`. **Nunca** marque `true`: só o Issei
-   marca, depois de abrir a fonte.
+   Toda fonte nasce `verificada: false`. Só vira `true` depois que o revisor de
+   fontes abrir a página e aprovar.
 6. **Status.** `status: rascunho`. Não preencha `revisado_por` nem
    `revisado_em`. Confira os `temas` contra `content/temas.yml`.
 7. **Confira.** Rode `node scripts/gen-videos.mjs --check` e corrija até não
-   sobrar aviso deste vídeo, exceto os que só o Issei resolve (fonte
+   sobrar aviso deste vídeo, exceto os que dependem da revisão (fonte
    `verificada: false`, `revisado_por`, `revisado_em`).
 
 ## O que o gerador confere (e o que não confere)
@@ -58,15 +58,44 @@ minuto citado, e não pode passar do fim do vídeo. Isso garante que o trecho
 existe. **Não** garante que o trecho diz o que a frase afirma: releia cada
 parágrafo contra o trecho antes de entregar.
 
-## Entrega
+## Lote autônomo
 
-Um PR por lote de 5 vídeos (F2-2), com os campos `youtube:` intocados. No corpo
-do PR, liste por vídeo: o título, quantas âncoras, quantas fontes e o que ficou
-de dúvida para o Issei. Lembre no PR que, ao publicar, o Issei roda
-`npm run i18n:sync` na máquina dele antes do merge (o gêmeo `/en/`).
+Regras e condições de parada: SDD-fase-2 §11. Um lote por vez, até o fim.
+
+1. **Planejar.** `node scripts/videos/lote.mjs fila 5`. Branch `claude/videos-lote-<n>` a partir da
+   `main` atual.
+2. **Escrever** os 5 rascunhos, como acima.
+3. **Revisar.** Para cada artigo, dois subagentes novos. Passe só o caminho dos arquivos e o texto
+   abaixo; não passe a sua opinião nem o que você corrigiu.
+   - **Transcrição:** "Leia o artigo e a transcrição inteira. Para cada frase do resumo, do corpo e
+     das perguntas, ache o trecho que a sustenta. Aponte: número, nome ou data diferente; afirmação
+     que o vídeo não faz; certeza maior que a do vídeo; causa ou autoria trocada; minuto que aponta
+     para outro assunto; fato de fora do vídeo sem fonte. Procure erros; não elogie."
+   - **Fontes:** "Abra cada URL de `fontes`. Confira título, autor, data e cada afirmação de
+     `sustenta` contra a página. Confira também cada frase do artigo que cita ou usa a fonte. Página
+     que não abre é reprovação. Sem fontes: diga se alguma frase apresenta fato externo como certo."
+   - Os dois respondem `{ "veredito": "aprovado"|"reprovado", "achados": [{ "trecho", "problema",
+     "evidencia" }] }`.
+4. **Corrigir** e mandar de novo a revisores novos. Máximo de 2 rodadas; depois disso o artigo
+   volta para `rascunho` e sai do lote.
+5. **Selar.** Marque as fontes `verificada: true`, `status: publicado`, `revisado_por` com o texto de
+   `REVISADO_POR` (`scripts/videos/lote.mjs`) e `revisado_em` com a data de hoje. Junte os dois
+   relatórios em `{ transcricao, fontes, rodadas }`, com `pendentes: []`, e rode
+   `node scripts/videos/lote.mjs selar <id> <relatorio.json>`.
+6. **Gerar e enviar.** `npm run gen`, `node --test tests/videos.*.test.mjs`, commit com
+   `[i18n-sync]`, push. Espere o workflow do Argos, rode `git pull` e só então abra o PR.
+7. **Merge.** `node scripts/videos/lote.mjs merge <pr>`. Nunca use `gh pr merge` direto nem mude o
+   script para fazer um lote passar.
+8. **Conferir no ar.** `node scripts/videos/lote.mjs no-ar <sha do merge> <id...>`, em segundo plano.
+9. **Reavaliar.** O que os revisores acharam mais de uma vez? Se for padrão, ajuste a seção
+   "Erros já vistos" num PR separado. A cada 3 lotes, faça a auditoria do §11.
+
+## Erros já vistos
+
+Nenhum registrado ainda.
 
 ## Não faça
 
 - Não edite o bloco `youtube:` nem o `.vtt`: são da coleta.
-- Não mude `status` para `publicado`.
-- Não traduza com LLM; o `/en/` sai do Argos, na máquina do Issei.
+- Não aprove o próprio texto, nem assine com o nome do Issei o que ele não leu.
+- Não traduza com LLM; o `/en/` sai do Argos.

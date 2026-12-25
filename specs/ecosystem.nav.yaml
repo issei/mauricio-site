@@ -12,6 +12,7 @@
 # e aprovação humana. Qualquer alteração de grafo → bump de versão.
 #
 # Invariantes (SDD-F1-F1b §3.2; tests/ecosystem.schema.test.mjs aplica todos):
+#   INV-9  trilha tem id e título próprios, de 2 a 6 itens com cartão, sem repetição
 #   INV-1  todo slug de pillars[].nodes existe em `nodes`
 #   INV-2  `pillars` tem 4 itens, na ordem 1 a 4
 #   INV-3  todo `file` corresponde a um arquivo real em src/
@@ -32,10 +33,12 @@
 # =============================================================================
 
 meta:
-  version: "2.3.0"           # semver; bump obrigatório a cada alteração de grafo
+  version: "2.4.0"           # semver; bump obrigatório a cada alteração de grafo
   canonical_base: "./"        # decisão D-05 (revisada no HITL): URL relativa atual
   author: "Maurício Yokoyama Issei"
-  updated: "2026-12-19"
+  updated: "2026-12-24"
+  # 2.4.0 — entram as `trilhas` (evolução v2.0, §7.2): percursos de leitura no catálogo.
+  #         Não mudam pilar, tema nem menu. O início de cada tema fica em content/temas.yml.
   # 2.3.0 — entra `rattle-verificacao-formal` (Rattle: da especificação formal aos
   #         bytes de um executável) em p2: artigo com áudio e o vídeo SX_bgp6Dpxw.
   #         Pedido pelo autor em 2026-12-19 ("implementa", depois do plano no PR
@@ -149,6 +152,22 @@ entradas:
 
 # ----- Trajetória: narrativas pessoais, sem pilar. Ordem = ordem no catálogo.
 trajetoria: [life, life3d, terminal-evolutivo]
+
+# ----- Trilhas: percursos de leitura, na ordem dos itens. Uma trilha cruza temas e
+# não reclassifica a página. O tempo é a soma das estimativas; vídeo não entra.
+trilhas:
+  - id: agentes-em-producao
+    titulo: "Colocar agentes em produção"
+    itens: [engenharia-agentes-ia, develop-engineering, case-agents, a-quem-a-empresa-delega]
+  - id: salesforce-com-governanca
+    titulo: "Entregar Salesforce com governança"
+    itens: [salesforce-agentic-quickstart, devops-salesforce, salesforce-agentic-dev, proposta-engenharia-reversa]
+  - id: operar-e-sustentar
+    titulo: "Operar e sustentar"
+    itens: [sustentacao, service-operations-2-0, proposta-observabilidade-mobile]
+  - id: aprender-com-ia
+    titulo: "Aprender com IA"
+    itens: [aprendizagem-autorregulada, curiosidade-e-investigacao, frustracao-diante-da-ia]
 
 # ----- Pilares: ordem = jornada CA-01 (NÃO reordenar sem bump major) ----------
 # summary = texto curto do menu; resumo = texto do catálogo; conector = frase

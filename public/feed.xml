@@ -5,9 +5,143 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>A IA Ganha um Corpo</title>
+      <link>https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a IA corpórea: modelos que recebem uma instrução, olham o ambiente com câmeras e respondem com uma ação física. Mostra como funcionam os modelos de visão, linguagem e ação (VLA), o ciclo perceber, entender e gerar, o sistema hierárquico de gerente e executor, a linha do tempo até o RT-2 e os desafios que ainda faltam resolver. Vídeo publicado no YouTube em 1 de fevereiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Análise  Lambda Web Adapter</title>
+      <link>https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo analisa o AWS Lambda Web Adapter, ferramenta de código aberto que roda aplicações web comuns no AWS Lambda sem mudar o código: o conflito entre servidor web e função de curta duração, a extensão que traduz eventos em requisições HTTP, a compatibilidade com frameworks, a mesma imagem no Lambda e no Fargate, e recursos como streaming e gatilhos que não são HTTP. Vídeo publicado no YouTube em 26 de abril de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>As Duas Histórias da Ansiedade</title>
+      <link>https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo contrasta duas histórias sobre a ansiedade: a da terapia cognitivo-comportamental, que trata a mente como algo a ajustar, e a da terapia existencial, que vê a angústia como problema de viver. Passa pelos quatro dados existenciais de Yalom, pela teoria do gerenciamento do terror e por um estudo longitudinal sobre sensibilidade ambiental, criação permissiva, ruminação e depressão. Vídeo publicado no YouTube em 29 de outubro de 2025.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>Atenção Sequencial  &quot;O Foco da IA&quot;</title>
+      <link>https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a Sequential Attention, técnica do Google Research para seleção de características: por que escolher o subconjunto certo de dados é um problema NP-difícil, como a abordagem gulosa resolve mas custa caro, como os pesos de atenção fazem a seleção num único treinamento e onde isso se aplica, de genômica a modelos de linguagem. Vídeo publicado no YouTube em 13 de fevereiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações</title>
+      <link>https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo trata da autonomia cognitiva no ambiente digital: o design persuasivo e a linha entre persuasão e manipulação, os padrões sombrios, o ciclo de dopamina, o descarregamento cognitivo e a neuroplasticidade digital. Propõe higiene mental com metacognição e atrito proposital, e no plano coletivo rótulos de nutrição digital e regulação como a Lei de Serviços Digitais da União Europeia. Vídeo publicado no YouTube em 13 de fevereiro de 2026.</description>
+      <category>Aprendizagem e mente</category>
+      <category>Tecnologia e cultura</category>
+    </item>
+    <item>
+      <title>Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.</title>
+      <link>https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills. Vídeo publicado no YouTube em 19 de março de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Desvendando Machine Learning: conceitos, aplicações e impactos reais</title>
+      <link>https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o que é machine learning e como ele difere da programação tradicional, os aprendizados supervisionado e não supervisionado com regressão linear e k-means, o fluxo de trabalho de um modelo, o equilíbrio entre underfitting e overfitting, os hiperparâmetros e o debate entre modelos caixa-preta e modelos interpretáveis. Vídeo publicado no YouTube em 4 de janeiro de 2026.</description>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Engenharia de Prompts</title>
+      <link>https://mauricio.issei.com.br/videos/engenharia-de-prompts</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/engenharia-de-prompts</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta a engenharia de prompts: a diferença entre pedido vago e instrução específica, os ingredientes de um bom prompt (tarefa, contexto, exemplos e formato), as instruções de sistema, zero-shot e few-shot, a cadeia de pensamento e suas variações, o RAG, o interesse medido no Prompt Engineering Guide e a automação com otimizadores de prompt. Vídeo publicado no YouTube em 23 de outubro de 2025.</description>
+      <category>Ferramentas de IA</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)</title>
+      <link>https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo defende a capacidade antes do acesso no uso de IA generativa na educação infantil e nos anos iniciais: o resultado depende do desenho pedagógico, não da ferramenta. Trata dos dois domínios de idade, das quatro camadas da competência do adulto, do estudo de Bastani e colegas sobre substituição cognitiva e da diretriz da Noruega como desenho de política ainda sem eficácia comprovada. Vídeo publicado no YouTube em 29 de agosto de 2026.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>O NotebookLM</title>
+      <link>https://mauricio.issei.com.br/videos/o-notebooklm</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-notebooklm</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
+      <category>Ferramentas de IA</category>
+    </item>
+    <item>
+      <title>O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding</title>
+      <link>https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo analisa a passagem da sintaxe para a intenção na programação: a ascensão do vibe coding, a ilusão da produtividade e a dívida técnica, o custo cognitivo medido em estudos do MIT e da Anthropic, a entropia estrutural do código gerado e o desenvolvimento orientado por prompt estruturado, em que o desenvolvedor vira orquestrador e o prompt vira artefato de engenharia. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Engenharia agêntica</category>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>O Padrão Stateful Serverless</title>
+      <link>https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>O que é Otimização? Do Algoritmo Simplex ao Mundo Real</title>
+      <link>https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o que é otimização: encontrar a melhor solução respeitando limites, traduzir um problema real em função objetivo e restrições, como o algoritmo Simplex caminha de canto em canto até o ótimo, como lidar com problemas não lineares e onde a otimização trabalha nos bastidores, da logística às finanças. Vídeo publicado no YouTube em 7 de janeiro de 2026.</description>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Produção Fora do Ar</title>
+      <link>https://mauricio.issei.com.br/videos/producao-fora-do-ar</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/producao-fora-do-ar</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo é um guia para quando a produção cai: as fases do ciclo de vida de um incidente, a fadiga de alertas e o alerta pela dor do usuário, a matriz de severidade, o relato do usuário como sinal, o raio de explosão, a correlação com mudanças, os papéis de comando, a comunicação, a remediação sem atalhos e o postmortem sem culpa. Vídeo publicado no YouTube em 4 de fevereiro de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Quem está no comando da sua mente: você ou as suas reações automáticas?</title>
+      <link>https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>01 - A Crise Cognitiva</title>
+      <link>https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Primeiro episódio da série Arquitetura da Cognição: o gargalo do trabalho intelectual passou a ser a mente. O vídeo mostra a ilusão do tempo livre com a IA, a fadiga de supervisionar o que a máquina gera (AI brain fry), os limites da memória de trabalho, o fechamento das vagas de entrada, a terceirização cognitiva e o framework EPOCH do MIT Sloan. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Aprendizagem e mente</category>
+      <category>Gestão e estratégia</category>
+    </item>
     <item>
       <title>04 - A Ilusão do Pensamento</title>
       <link>https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento</link>
@@ -35,6 +169,14 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
+      <title>AWS Transit Gateway</title>
+      <link>https://mauricio.issei.com.br/videos/aws-transit-gateway</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-transit-gateway</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o AWS Transit Gateway, o roteador regional que troca a teia de conexões ponto a ponto entre VPCs por um modelo hub-and-spoke: anexos como portas, tabelas de rotas como controle central e um exemplo de saída para a internet por uma VPC de inspeção. Vídeo publicado no YouTube em 4 de novembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
       <title>Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira</title>
       <link>https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua</guid>
@@ -53,6 +195,92 @@
       <category>Engenharia agêntica</category>
     </item>
     <item>
+      <title>Como o Reef Treina Agentes de IA Autônomos em Tempo Real!</title>
+      <link>https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o Reef, infraestrutura de código aberto para agentes que melhoram com o uso: o agente como modelo mais harness, o ciclo servir, observar, crescer e consolidar, o treino dos pesos com GPU, a evolução do harness sem GPU local, as receitas prontas e a publicação de versões sem parar o serviço. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Computação Quântica  A Espada de Dois Gumes</title>
+      <link>https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta a computação quântica como espada de dois gumes: a ameaça do algoritmo de Shor à criptografia atual, as promessas em medicamentos, finanças e logística, a diferença entre bit e qubit, superposição e emaranhamento, o algoritmo de Grover, a corrida global, o acesso por Qiskit e Amazon Braket e os desafios da decoerência e da era NISQ. Vídeo publicado no YouTube em 28 de outubro de 2025.</description>
+      <category>Tecnologia e cultura</category>
+    </item>
+    <item>
+      <title>DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel</title>
+      <link>https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o DA11Y.md, de Felipe A. Carriço, protocolo que ensina o agente de IA do Figma a criar, analisar e entregar telas acessíveis antes do código: contraste e áreas de toque calculados, anotações no próprio arquivo, ordem de leitura aprovada por uma pessoa e as mesmas réguas do A11Y.md. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
+      <category>Acessibilidade e design</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>DANDO VOZ À TECNOLOGIA: A Revolução do Text-to-Speech com Inteligência Artificial</title>
+      <link>https://mauricio.issei.com.br/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/dando-voz-a-tecnologia-a-revolucao-do-text-to-speech-com</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica como a conversão de texto em fala (TTS) com deep learning trocou as vozes robóticas por vozes naturais: o motor em duas partes, a arquitetura com serviços de nuvem e API, a personalização com SSML, o uso em acessibilidade e os riscos dos deepfakes de áudio. Vídeo publicado no YouTube em 15 de dezembro de 2025.</description>
+      <category>Ferramentas de IA</category>
+      <category>Acessibilidade e design</category>
+    </item>
+    <item>
+      <title>Datadog  Do Caos à Clareza</title>
+      <link>https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra como a observabilidade unificada do Datadog enfrenta a complexidade dos microsserviços: monitoramento de infraestrutura, APM e logs correlacionados, táticas contra a fadiga de alertas, SLOs ligados à experiência do cliente e uso de IA para anomalias e custos de nuvem. Vídeo publicado no YouTube em 31 de outubro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Desbloqueando a IA com MCP</title>
+      <link>https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Model Context Protocol (MCP), padrão aberto que liga aplicações de IA a dados e ferramentas externas, como um USB-C para a IA: o problema N por M, a arquitetura de host, cliente e servidor, exemplos na AWS e na Salesforce, segurança e adoção. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
+      <category>Engenharia agêntica</category>
+      <category>Ferramentas de IA</category>
+    </item>
+    <item>
+      <title>Desvendando o AHP: O Novo Protocolo para Agentes de IA</title>
+      <link>https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o Agent Host Protocol (AHP), especificação da Microsoft para vários clientes verem a mesma sessão de agente de IA: árvore de estado imutável por canal, reconciliação otimista, JSON-RPC 2.0, canais por URI, autenticação fora do estado, reconexão e negociação de versão. Vídeo publicado no YouTube em 24 de maio de 2026.</description>
+      <category>Engenharia agêntica</category>
+      <category>Especificação e desenvolvimento</category>
+    </item>
+    <item>
+      <title>IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)</title>
+      <link>https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra como IA e machine learning levam a engenharia de confiabilidade (SRE) do reativo ao proativo: os pilares técnicos, um caso de mineração em que um alerta de vibração evitou uma falha cara, a inconsistência entre modelos de visão e a governança com explicabilidade para uma IA confiável. Vídeo publicado no YouTube em 5 de dezembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços</title>
+      <link>https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica CQRS e Event Sourcing como uma máquina do tempo do software: separar comandos de consultas, guardar cada mudança como evento imutável, reconstruir estados passados, aplicar isso a auditoria e rastreabilidade, montar a arquitetura serverless na AWS e respeitar o alerta de Martin Fowler sobre complexidade. Vídeo publicado no YouTube em 21 de maio de 2026.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!</title>
+      <link>https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o NVIDIA SkillSpector, scanner que responde se uma skill de agente de IA é segura para instalar: análise estática rápida, avaliação semântica opcional por LLM, 71 padrões de vulnerabilidade em 17 categorias, nota de risco de 0 a 100 e uso pela linha de comando ou como servidor MCP. Vídeo publicado no YouTube em 7 de outubro de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
       <title>O Algoritmo da Consistência</title>
       <link>https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia</guid>
@@ -68,6 +296,15 @@
       <description>O vídeo propõe três pilares para uma IA confiável: a arquitetura FTI, que separa os pipelines de atributos, treinamento e inferência; uma taxonomia de transformações de dados contra a diferença entre treino e produção; e a correção por construção, com verificação formal antes do código. Vídeo publicado no YouTube em 17 de janeiro de 2026.</description>
       <category>Cloud e confiabilidade</category>
       <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)</title>
+      <link>https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o paradoxo do artífice: especialistas técnicos excelentes perdem visibilidade nas empresas porque a lógica do ofício e a lógica corporativa medem coisas diferentes. Trata do refinamento invisível e do conhecimento tácito, do desalinhamento de expectativas e de caminhos de valorização, como a carreira em Y real e a validação vinda do próprio ofício. Vídeo publicado no YouTube em 7 de agosto de 2026.</description>
+      <category>Gestão e estratégia</category>
+      <category>Aprendizagem e mente</category>
     </item>
     <item>
       <title>O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo</title>
@@ -94,6 +331,24 @@
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código. Vídeo publicado no YouTube em 18 de agosto de 2026.</description>
       <category>Especificação e desenvolvimento</category>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Por Que Sua IA Falha? (O Custo Oculto do &quot;Crash Silencioso&quot;)</title>
+      <link>https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o crash silencioso, a falha de IA que passa nos testes e corrói o resultado em produção, e mostra que a causa raiz vem antes do código: o modelo mental do líder, a estrutura da organização, a especificação vaga e a arquitetura de dados. Propõe metacognição, especificação testável e a arquitetura FTI, com três ações práticas. Vídeo publicado no YouTube em 11 de abril de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
+      <title>Primeiro ano do canal no Youtube @MauricioIssei</title>
+      <link>https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Retrospectiva do primeiro ano do canal @MauricioIssei: do Transformer aos agentes autônomos, a fadiga de decisão que a IA trouxe, a diferença entre processar dados e pensar, a orquestração em quatro camadas e as habilidades humanas que continuam no comando. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
+      <category>Tecnologia e cultura</category>
       <category>Engenharia agêntica</category>
     </item>
     <item>
@@ -188,268 +443,6 @@
       <category>Engenharia agêntica</category>
       <category>Gestão e estratégia</category>
       <category>Estudo</category>
-    </item>
-    <item>
-      <title>A quem a empresa delega quando delega à IA? | O Guia de Sobrevivência para Agentes Autônomos</title>
-      <link>https://mauricio.issei.com.br/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-quem-a-empresa-delega-quando-delega-a-ia-o-guia-de</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo parte do caso PocketOS, em que um agente de IA apagou o banco de dados principal da empresa em 9 segundos durante uma tarefa de rotina, para separar o que a IA sabe fazer do que ela tem permissão para fazer. Propõe cinco perguntas antes de ligar um agente aos sistemas da empresa: competência, autonomia, alçada, criticidade e governabilidade. E conclui que a máquina não responde pelos danos: quem responde é a organização. Vídeo publicado no YouTube em 21 de novembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Como a Memória de Autoaperfeiçoamento Impulsiona o Recursive Self-Improvement Contínuo em IA</title>
-      <link>https://mauricio.issei.com.br/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-a-memoria-de-autoaperfeicoamento-impulsiona-o</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo resume um artigo de pesquisadores do Google Cloud AI, do Google DeepMind e da Penn State sobre automelhoria recursiva contínua: quando o modelo ou o benchmark muda, o otimizador de harness perde o que aprendeu. A proposta é a Self-Improvement Memory (SIM), uma memória do próprio otimizador que guarda o raciocínio, o resultado previsto e o observado de cada edição. Vídeo publicado no YouTube em 19 de novembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>A Arquitetura da Mente</title>
-      <link>https://mauricio.issei.com.br/videos/a-arquitetura-da-mente</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-arquitetura-da-mente</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo propõe tratar a mente como uma arquitetura que se pode projetar, em cinco etapas: entender a sobrecarga mental, ver o cérebro como uma máquina de previsões, usar metacognição e pensamento computacional, se defender do design persuasivo e construir autoeficácia com pequenas vitórias. Vídeo publicado no YouTube em 27 de maio de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>A Arte de Começar Sem Estar Pronto | Como a Ação Gera Confiança</title>
-      <link>https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-arte-de-comecar-sem-estar-pronto-como-a-acao-gera</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo defende que estar pronto é uma decisão, não um sentimento. Separa a decisão de agir da emoção de se sentir preparado e propõe quatro passos para começar. A tese final é que a confiança pode ser construída pela ação, em vez de vir antes dela. Vídeo publicado no YouTube em 19 de novembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)</title>
-      <link>https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo percorre a Engenharia da Confiança em quatro módulos: o crash silencioso, a falha de intenção que não gera erro; o mapeamento do sistema real antes de modernizar; a arquitetura determinística, com separação entre cérebro e vitrine e o limiar de 98% de certeza; e a orquestração da intenção com desenvolvimento orientado a especificações. Vídeo publicado no YouTube em 21 de junho de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho</title>
-      <link>https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa os anúncios do Gemini at Work 2026: a passagem da IA conversacional para agentes que executam tarefas. Mostra o ciclo de raciocínio do agente, o sandbox isolado, a identidade e o gateway para segurança, os controles de custo, a memória do agente no trabalho e casos como a seguradora Sompo e um satélite da NASA. Vídeo publicado no YouTube em 10 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming</title>
-      <link>https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo desmonta o mito do brainstorming livre e da criatividade como inspiração repentina. Apresenta a ideação como um processo estruturado em quatro camadas (condições, construção do problema, geração e avaliação), em que avaliar acontece durante a criação e o problema muda junto com a solução. Vídeo publicado no YouTube em 1 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!</title>
-      <link>https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Amazon Bedrock AgentCore, a plataforma da AWS para levar agentes de IA do protótipo à produção. Explica o abismo entre o laptop e o sistema corporativo e os módulos Runtime, Gateway, Memory, Identity e Policy, com sessões isoladas, ferramentas no padrão MCP e regras que bloqueiam ações na fonte. Vídeo publicado no YouTube em 27 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>Aprendizagem Real: O Ciclo da Aprendizagem Autorregulada</title>
-      <link>https://mauricio.issei.com.br/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica por que reler dá uma falsa sensação de domínio e propõe o Ciclo da Aprendizagem Autorregulada: resumo para achar lacunas, busca orientada, prática de recuperação, autoexplicação e espaçamento. Separa o que tem evidência forte do que ainda é especulativo e fecha com um protocolo de estudo de 45 a 60 minutos. Vídeo publicado no YouTube em 8 de outubro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>Arquitetura SocialSelling: IA para Leads SEM Custos de Infraestrutura!</title>
-      <link>https://mauricio.issei.com.br/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a arquitetura do SocialSelling, um motor de IA que prioriza leads B2B sem banco de dados e sem nuvem: memória em JSON local com escrita atômica, controle de gastos com degradação graciosa, um pipeline de cinco módulos que separa evidência de inferência, um cartão de lead explicável, aprendizado por feedback com regressão logística e o modelo Dia Humano, Noite IA. Vídeo publicado no YouTube em 6 de junho de 2026.</description>
-      <category>Salesforce e vendas</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Automação de Incidentes na Prática: AWS DevOps Agent &amp; Amazon CloudWatch</title>
-      <link>https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra como sair da investigação manual de incidentes para um fluxo automático com o AWS DevOps Agent e o Amazon CloudWatch. Passa pelas tags que permitem mapear a topologia, por um alarme de CPU, pelo isolamento com Agent Spaces e por um exemplo em que o agente lê o chamado de suporte, acha a causa raiz e propõe um plano de mitigação. Vídeo publicado no YouTube em 5 de maio de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)</title>
-      <link>https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo é um guia para quem começa no AWS Glue: quando escolher o Glue em vez do Amazon EMR, como configurar o job (tipo de worker e classe de execução), como investigar a performance no CloudWatch e na interface do Spark, e como reduzir o shuffle com filtros, cache, mais recursos e Adaptive Query Execution. Vídeo publicado no YouTube em 18 de novembro de 2025.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs</title>
-      <link>https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o Code Wiki, a ferramenta do Google Cloud que gera documentação viva a partir do repositório: a cada alteração, escaneia o código, refaz documentos e diagramas e alimenta um chat. Mostra a reação da comunidade, entre entusiasmo e ceticismo, e a extensão de linha de comando que leva a ferramenta para dentro das empresas. Vídeo publicado no YouTube em 4 de dezembro de 2025.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)</title>
-      <link>https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Understand Anything, um plugin de código aberto que combina modelos de linguagem e análise estática para montar um mapa interativo de uma base de código. Mostra o pipeline de agentes, os tours guiados, a análise de impacto de mudanças e o custo em tokens da primeira varredura. Vídeo publicado no YouTube em 26 de agosto de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion</title>
-      <link>https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra como o volume de código gerado por agentes de IA sobrecarregou o controle de versão tradicional. Conta como a Anthropic criou o Scion, um sistema próprio, e como a Cloudflare respondeu com o Artifacts. Termina com o próximo gargalo, a revisão e a aprovação do código. Vídeo publicado no YouTube em 19 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>Decifrando People Analytics: Como Transformar Dados em Decisões Estratégicas de RH</title>
-      <link>https://mauricio.issei.com.br/videos/decifrando-people-analytics-como-transformar-dados-em</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/decifrando-people-analytics-como-transformar-dados-em</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o People Analytics, a análise de dados aplicada à gestão de pessoas. Mostra a diferença entre relatório e analytics, os quatro níveis de análise, um exemplo de salto na rotatividade e os cuidados com ética, privacidade e a confusão entre correlação e causalidade. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
-      <category>Dados e decisão</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>DevOps Salesforce: Integrando Devin AI, Flosum e GitHub para Rastreabilidade Total</title>
-      <link>https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra uma esteira de DevOps para Salesforce que junta o Devin, um agente de IA que programa no GitHub, com a governança do Flosum. Explica os componentes, o formato SFDX, o ciclo de uma tarefa até a revisão humana, o Smart Merge e por onde começar com baixo risco. Vídeo publicado no YouTube em 6 de março de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Salesforce e vendas</category>
-    </item>
-    <item>
-      <title>Digital Workplace Agêntico: Como Evoluir do Portal Corporativo ao Agente de IA</title>
-      <link>https://mauricio.issei.com.br/videos/digital-workplace-agentico-como-evoluir-do-portal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/digital-workplace-agentico-como-evoluir-do-portal</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra o que precisa existir antes de pôr um agente de IA em produção num portal corporativo. Passa pela escada de maturidade, pela cadeia do conhecimento, pelos protocolos MCP, A2A e AG-UI e pela identidade delegada, e defende que ações financeiras, legais ou de RH fiquem no nível 2 de autonomia, com aprovação humana. Vídeo publicado no YouTube em 3 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>ECC: Ferramentas Agênticas — Como Otimizar Agentes de IA para Engenharia de Software</title>
-      <link>https://mauricio.issei.com.br/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o ECC, um conjunto de ferramentas de código aberto para organizar o trabalho de assistentes de código com IA. Mostra os componentes (subagentes, skills, hooks e regras), o ciclo de planejar, testar, revisar, lembrar e melhorar, a memória entre sessões, a verificação de segurança com o AgentShield e os planos para equipes. Vídeo publicado no YouTube em 9 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Engenharia de Agentes de IA: Da &quot;Magia&quot; à Arquitetura de Produção</title>
-      <link>https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo resume a engenharia de agentes de IA: tratar o modelo de linguagem como um componente, e não como o piloto, num pipeline determinístico. Passa pelo resíduo interpretativo, pela separação entre cérebro e vitrine, pelos contratos rígidos, pela hipótese do mundo aberto, pelo FinOps e pela governança com BDD e IA explicável. Vídeo publicado no YouTube em 19 de junho de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o lançamento do Google Antigravity, uma plataforma experimental que propõe passar a IA de copiloto a agente. Explica o modelo agent-first, os artefatos verificáveis e a Manager Surface, a recepção mista do lançamento e o novo papel de quem desenvolve: definir metas, revisar planos e orientar agentes. Vídeo publicado no YouTube em 19 de novembro de 2025.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Google OKF na Prática: Memória Persistente e Padrões de Conhecimento para Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Open Knowledge Format (OKF) 0.2, um formato aberto em texto simples para guardar conhecimento, e o projeto OKF Agent Memory, que usa o formato como memória persistente para agentes de IA. Explica a arquitetura em cinco camadas, as regras do agente e os comandos para usar no dia a dia. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>IA e o Fator Humano: Neurociência, Acessibilidade Radical (A11Y.md) e Comunidade</title>
-      <link>https://mauricio.issei.com.br/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ia-e-o-fator-humano-neurociencia-acessibilidade-radical</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa o trabalho do designer Felipe A. Carriço: a IA acelera a produção de interfaces, mas a cognição humana continua a mesma. Mostra o A11Y.md, um protocolo aberto que faz agentes de código seguirem a WCAG 2.2 AA desde a primeira linha, e a comunidade AmigUX, feita de conversas horizontais e mentoria. Vídeo publicado no YouTube em 30 de setembro de 2026.</description>
-      <category>Acessibilidade e design</category>
-      <category>Tecnologia e cultura</category>
-    </item>
-    <item>
-      <title>Inferência Causal</title>
-      <link>https://mauricio.issei.com.br/videos/inferencia-causal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/inferencia-causal</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a diferença entre correlação e causalidade com o enigma do sorvete e dos afogamentos. Mostra o que é inferência causal, o raciocínio contrafactual e a variável de confusão, dá exemplos de uso na saúde pública e nos negócios e propõe um kit de três passos de pensamento causal. Vídeo publicado no YouTube em 5 de novembro de 2025.</description>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>Inversão de Controle (IoC) explicada de forma simples e prática</title>
-      <link>https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a inversão de controle (IoC): o componente deixa de criar as próprias dependências e passa a recebê-las de fora. Mostra a injeção de dependência via construtor, o uso de mocks nos testes e os contêineres de IoC que montam as dependências em sistemas grandes. Vídeo publicado no YouTube em 23 de janeiro de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>Jev — O Fuzzy If para Decisões Tipadas e Rápidas em Software e Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Jev, da TypeSafe AI, um modelo que devolve decisões tipadas em vez de texto livre. Funciona como um &quot;fuzzy if&quot; para aplicações e agentes: três primitivas (choice, score e noul), endpoints prontos para triagem, risco de agentes e roteamento de modelos, e integrações com ferramentas de código. Vídeo publicado no YouTube em 27 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>MCP DO NOTION: Briefing de Arquitetura para Automação e Agentes de IA</title>
-      <link>https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo é um briefing técnico sobre o servidor MCP do Notion: como ele traduz pedidos em linguagem natural em ações no workspace, quais ferramentas oferece, a escolha entre a versão hospedada e a auto-hospedada, e os cuidados de segurança e de limite de requisições numa implantação corporativa. Vídeo publicado no YouTube em 15 de dezembro de 2025.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Minigraf: O Banco de Dados de Grafo Bitemporal Incorporado para IA e Web</title>
-      <link>https://mauricio.issei.com.br/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/minigraf-o-banco-de-dados-de-grafo-bitemporal-incorporado</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Minigraf, um banco de dados de grafos embutido, de arquivo único, escrito em Rust, com consultas em Datalog e modelo bitemporal. Explica a diferença entre tempo de transação e tempo válido, os usos em agentes de IA, aplicativos móveis e navegador, e os limites do projeto. Vídeo publicado no YouTube em 10 de outubro de 2026.</description>
-      <category>Dados e decisão</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Ciclo ReAct em Agentes de IA: Como os Agentes Pensam, Agem e Observam</title>
-      <link>https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o ciclo ReAct, que faz um agente de IA raciocinar e agir em ciclos de pensar, agir e observar. Mostra a anatomia do agente (modelo, contexto e ferramentas), como a trajetória se acumula e é reenviada ao modelo a cada ciclo e quais condições encerram o loop. Vídeo publicado no YouTube em 11 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Efeito Pigmaleão  Como Expectativas Moldam Resultados</title>
-      <link>https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o efeito Pigmaleão com o exemplo de um professor que trata um aluno mediano como um gênio. Mostra como a expectativa muda o comportamento do professor, cria autoeficácia no aluno (o efeito Galateia) e fecha um ciclo que confirma a expectativa inicial. Vídeo publicado no YouTube em 3 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
     </item>
   </channel>
 </rss>

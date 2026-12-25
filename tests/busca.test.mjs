@@ -9,7 +9,7 @@ import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 
-import { normaliza, prepara, buscar, marcar } from '../public/js/busca.js';
+import { normaliza, prepara, buscar, marcar, formas, agrupar, secaoAchada } from '../public/js/busca.js';
 import { montaIndice, tituloEDescricao, build } from '../scripts/gen-busca.mjs';
 import { loadContent } from '../scripts/gen-videos.mjs';
 import { loadEcossistema } from '../scripts/catalogo/dados.mjs';
@@ -101,11 +101,79 @@ test('índice EN: título e descrição do espelho; sem espelho vira en:0', () =
   assert.deepEqual(tituloEDescricao('<title>X | Maurício Yokoyama Issei</title>'), { t: 'X', d: '' });
 });
 
-test('o repositório está em dia e o índice PT cabe em 40 KB gzip', () => {
+test('o repositório está em dia e o índice PT cabe em 80 KB gzip', () => {
   const saida = build();
   for (const [rel, texto] of Object.entries(saida)) {
     assert.equal(readFileSync(join(ROOT, rel), 'utf8').replace(/\r\n/g, '\n'), texto, `${rel} fora de sincronia: rode node scripts/gen-busca.mjs`);
   }
-  assert.ok(gzipSync(saida['public/busca/pt.json']).length < 40 * 1024);
+  assert.ok(gzipSync(saida['public/busca/pt.json']).length < 80 * 1024);
   assert.match(saida['src/busca.html'], /<meta name="robots" content="noindex, follow">/);
 });
+
+// ── Evolução v2.0, lote 6 (BUS-01 a BUS-07, CA-12) ─────────────────────────
+
+test('BUS-02 · plural acha o singular; palavra curta só conta no começo', () => {
+  assert.deepEqual(formas('agentes'), ['agentes', 'agente']);
+  assert.deepEqual(formas('padroes'), ['padroes', 'padrao']);
+  assert.deepEqual(formas('aws'), ['aws']);
+  const itens = indice([
+    { t: 'O padrão Saga', u: '/s', k: 'pagina', a: [], d: '' },
+    { t: 'Uma experiência', u: '/e', k: 'pagina', a: [], d: '' },
+    { t: 'Delegar à IA', u: '/i', k: 'pagina', a: [], d: '' },
+  ]);
+  assert.deepEqual(buscar(itens, 'padrões').map((i) => i.u), ['/s']);
+  assert.deepEqual(buscar(itens, 'ia').map((i) => i.u), ['/i']);
+  assert.equal(marcar('O padrão Saga', 'padrões'), 'O <mark>padrão</mark> Saga');
+});
+
+test('BUS-01 · seção e glossário entram na busca, e o resultado diz por quê', () => {
+  const itens = indice([{ t: 'Confiança', u: '/c', k: 'pagina', a: [], d: 'Um método.', s: ['Vazamento de Modo', 'Outra'] }]);
+  const [achado] = buscar(itens, 'vazamento de modo');
+  assert.equal(secaoAchada(achado, 'vazamento de modo'), 'Vazamento de Modo');
+  assert.equal(secaoAchada(achado, 'confiança'), '', 'o título já explica');
+});
+
+test('BUS-01 · título repetido em várias páginas é moldura e fica fora do índice', () => {
+  const { itens } = JSON.parse(build()['public/busca/pt.json']);
+  const contagem = {};
+  for (const s of itens.filter((i) => i.k === 'pagina').flatMap((i) => i.s ?? [])) contagem[s] = (contagem[s] ?? 0) + 1;
+  for (const moldura of ['Perguntas frequentes', 'Referências', 'Natureza', 'Formato']) assert.equal(contagem[moldura], undefined, moldura);
+  assert.ok(contagem['Resíduo interpretativo'] || contagem['Resíduo Interpretativo'], 'termo de glossário entra');
+});
+
+test('BUS-03 · páginas antes de vídeos; a consulta que pede vídeo, ou que só tem vídeo no título, inverte', () => {
+  const itens = indice([
+    { t: 'Agentes', u: '/p', k: 'pagina', a: [], d: 'Sobre prompts.' },
+    { t: 'Agentes em vídeo', u: '/v', k: 'video', a: [], d: '' },
+    { t: 'Prompts', u: '/w', k: 'video', a: [], d: '' },
+  ]);
+  const ordem = (q) => agrupar(buscar(itens, q), q).map(([k]) => k);
+  assert.deepEqual(ordem('agentes'), ['pagina', 'video']);
+  assert.deepEqual(ordem('vídeos prompts agentes'), []);
+  assert.deepEqual(ordem('video'), ['video']);
+  assert.deepEqual(ordem('prompts'), ['video', 'pagina']);
+});
+
+// Consultas reais. O esperado foi conferido no acervo em 24/12/2026: diz quem precisa aparecer, não a posição de cada um.
+const ACERVO = {
+  pt: {
+    wcag: ['/acessibilidade.html', '/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel'],
+    prompt: ['/salesforce-agentic-dev.html', '/engenharia-agentes-ia.html'],
+    agentes: ['/engenharia-agentes-ia.html', '/temas/engenharia-agentica'],
+    'snapshot capsule': ['/develop-engineering.html'],
+    'crash silencioso': ['/engenharia-confianca.html'],
+    rattle: ['/rattle-verificacao-formal.html'],
+  },
+  en: { wcag: ['/en/acessibilidade.html'], prompt: ['/en/engenharia-agentes-ia.html'], agents: ['/en/engenharia-agentes-ia.html'] },
+};
+for (const [lang, consultas] of Object.entries(ACERVO)) {
+  const itens = prepara(JSON.parse(readFileSync(join(ROOT, `public/busca/${lang}.json`), 'utf8')));
+  for (const [q, esperados] of Object.entries(consultas)) {
+    test(`BUS-07 · ${lang}: "${q}" acha o que o acervo tem, sempre na mesma ordem`, () => {
+      const urls = buscar(itens, q).map((i) => i.u);
+      for (const u of esperados) assert.ok(urls.includes(u), `${u} não apareceu`);
+      assert.deepEqual(buscar([...itens].reverse(), q).map((i) => i.u), urls, 'a ordem não depende da ordem do índice');
+      assert.equal(agrupar(buscar(itens, q), q).reduce((n, [, l]) => n + l.length, 0), urls.length, 'nenhum resultado some nos grupos');
+    });
+  }
+}

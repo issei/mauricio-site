@@ -80,3 +80,28 @@ test('cabeçalho: no celular Buscar e Menu cabem na mesma linha sem rolagem hori
   const [sw, iw] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
   expect(sw).toBeLessThanOrEqual(iw);
 });
+
+test('BUS-04 · "Ver todos" mostra o total anunciado e leva o foco ao primeiro resultado novo', async ({ page }) => {
+  await page.goto('/busca.html?q=agentes');
+  const grupo = page.locator('.bs-res section', { has: page.getByRole('heading', { name: /^Vídeos \(/ }) });
+  const total = Number((await grupo.getByRole('heading').innerText()).match(/\((\d+)\)/)[1]);
+  expect(total).toBeGreaterThan(8);
+  await expect(grupo.getByRole('listitem')).toHaveCount(8);
+  await grupo.getByRole('button', { name: `Ver todos os ${total} em Vídeos` }).press('Enter');
+  await expect(grupo.getByRole('listitem')).toHaveCount(total);
+  await expect(grupo.getByRole('listitem').nth(8).getByRole('link')).toBeFocused();
+  await expect(page).toHaveURL(/q=agentes/);
+  await expectNoSeriousA11yViolations(page);
+});
+
+test('BUS-03 · consulta genérica mostra páginas antes de vídeos', async ({ page }) => {
+  await page.goto('/busca.html?q=agentes');
+  await expect(page.locator('.bs-res h3')).toHaveText([/^Artigos e páginas/, /^Vídeos/, /^Assuntos/]);
+});
+
+test('BUS-05 · se o índice não carrega, a busca diz isso e leva aos temas', async ({ page }) => {
+  await page.route('**/busca/pt.json', (r) => r.abort());
+  await page.goto('/busca.html?q=agentes');
+  await expect(page.locator('.bs-status[role="status"]')).toContainText('Não foi possível');
+  await expect(page.locator('.bs-links').getByRole('link', { name: 'Temas' })).toHaveAttribute('href', '/catalogo.html#temas');
+});

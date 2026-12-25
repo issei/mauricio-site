@@ -66,6 +66,10 @@ SEGMENTOS: dict[str, str] = {
     "Dados e decisão": "Data and decision-making",
     "Ferramentas de IA": "AI tools",
     "Acessibilidade e design": "Accessibility and design",
+    # Rótulos do catálogo e das trilhas (24/12/2026): "Search in acquis", "Sign RSS Feed", "Learn from AI".
+    "Buscar no acervo": "Search the site",
+    "Assinar o feed RSS": "Subscribe to the RSS feed",
+    "Aprender com IA": "Learning with AI",
     # Políticas (termos, privacidade, cookies). O Argos errou estes rótulos nos
     # espelhos publicados em 2026-11-13 ("Registers", "Meet request", "meeting").
     "Cadastrais": "Registration data",
@@ -81,8 +85,8 @@ SEGMENTOS: dict[str, str] = {
     "vedada": "prohibited",
     "Conduta vedada": "Prohibited conduct",
     "sessão": "session",
-    "Ícone 🍪 no canto inferior esquerdo reabre as preferências a qualquer momento.":
-        "The 🍪 icon in the lower-left corner reopens the preferences at any time.",
+    "O botão Preferências de cookies, no fim da página, reabre as preferências a qualquer momento.":
+        "The cookie preferences button (Preferências de cookies), at the end of the page, reopens the preferences at any time.",
 }
 
 #: Regex sobre o segmento inteiro → função que devolve a tradução.

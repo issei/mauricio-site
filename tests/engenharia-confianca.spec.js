@@ -163,7 +163,9 @@ test.describe('Engenharia da Confiança — jornada', () => {
   test('a página está listada no catálogo do site', async ({ page }) => {
     const res = await page.goto('/catalogo.html');
     expect(res?.status()).toBe(200);
-    await expect(page.locator('a[href="./engenharia-confianca.html"]')).toBeVisible();
+    // Desde a evolução v2.0 (lote 5), a página fica na "Lista completa", que começa fechada.
+    await page.locator('#lista summary').first().click();
+    await expect(page.locator('#lista a[href="./engenharia-confianca.html"]')).toBeVisible();
   });
 
   test('editorial: layout em coluna única (sem sidebar) e numerais-fantasma nos módulos', async ({ page }) => {

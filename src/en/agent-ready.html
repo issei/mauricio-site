@@ -44,7 +44,7 @@
 <meta name="keywords" content="Agent readinss, agent-ready, IsItAgentReady, agent web, Markdown for agents, content trading, MCP Server Card, Agent Skills, WebMCP, A2A Agent Card, API Catalog RFC 9727, OAuth Protected Resource RFC 9728, Link header RFC 8288, Content Signals, DNS-AID, llms.txt, AEO, IA crawler" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://mauricio.issei.com.br/en/agent-ready" />
-<link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/agent-ready.md" title="Agent Ready — The Agent Readable Website — Markdown for AI" />
+<link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/agent-ready.md" title="Agent Ready — Agent Readable Website — Markdown for AI" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Maurício Yokoyama Issei" />
 <meta property="og:locale" content="en_US" />
@@ -170,7 +170,7 @@
       ],
       "teaches": [
         "Publish an independent layer discovery surface (DNS, HTTP header, /.well-known/, auth, runtime)",
-        "Serve Markdown by content negotiation without breaking site for browsers",
+        "Serve Markdown by content negotiation without breaking the site for browsers",
         "Declare machine-readable usage rules with Content Signals",
         "Publish invocable contracts: API Catalog, MCP Server Card, Agent Skills and WebMCP",
         "Read JSON from a scan instead of the generic message from the interface",
@@ -200,6 +200,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Agentic engineering",
+          "item": "https://mauricio.issei.com.br/temas/engenharia-agentica"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Agent Ready — The Agent Readable Website"
         }
       ]
@@ -213,7 +219,7 @@
           "name": "What is Agent Readiness?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Agent Readiness is the property of a site whose public surface is designed to be consumed by autonomous software: the resources are discoverable by explicit mechanism, the content is delivered in the format the agent requests, the rules of use are declared legible by machine and the available actions are published as invocable contracts. It's a new layer on HTML, SEO and AEO — not a replacement of any of them."
+            "text": "Agent Readiness is the property of a site whose public surface is designed to be consumed by autonomous software: the resources are discoverable by explicit mechanism, the content is delivered in the format the agent asks for, the rules of use are declared legibly by machine and the available actions are published as invocable contracts. It's a new layer on HTML, SEO and AEO — not a replacement of any of them."
           }
         },
         {
@@ -221,7 +227,7 @@
           "name": "What does it mean to be Agent-Ready?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It means that an agent can answer four questions about his website without guessing: what features there are, in which format he can read them, what he can do with the content and how he invokes an action. A bot-only site responds to 200 and does not block; an agent-ready site transfers to itself the burden of inference, publishing each of these responses verifiably."
+            "text": "It means that an agent can answer four questions about your site without guessing: what features there are, in which format they can read them, what they can do with the content and how they invoke an action. A bot-only site responds to 200 and does not block; an agent-ready site transfers to itself the burden of inference, publishing each of these responses verifiably."
           }
         },
         {
@@ -237,7 +243,7 @@
           "name": "What's Markdown for agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is delivering the same URL in Markdown when the client sends Accept: text/markdown, by content negotiation (RFC 7231 §5.3.2). An application page with 197 KB of HTML usually fits in a few KB of Markdown — on this site, 3.7 KB for the same text, 52 times less bytes. Two traps: compare q quality values, since a browser sends */*;q=0.8 and cannot receive Markdown, and issue Vary: Accept for CDN does not serve the wrong version."
+            "text": "It is to deliver the same URL in Markdown when the client sends Accept: text/markdown, by content negotiation (RFC 7231 §5.3.2). An application page with 197 KB of HTML usually fits in a few KB of Markdown — on this site, 3.7 KB for the same text, 52 times less bytes. Two traps: compare q quality values, since a browser sends */*;q=0.8 and cannot receive Markdown, and issue Vary: Accept for CDN does not serve the wrong version."
           }
         },
         {
@@ -245,7 +251,7 @@
           "name": "What is an MCP Server Card?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a JSON document in /.well-known/mcp/server-card.json that describes, in a machine-readable way, which tools and features a domain exposes by Model Context Protocol: server name, transport, typed input tools and loadable features. It is the layer of discovery — the description of the contract. Post on it exactly the capabilities you are ready to sustain."
+            "text": "It is a JSON document in /.well-known/mcp/server-card.json that describes, in a machine-readable way, which tools and features a domain exposes by the Model Context Protocol: server name, transport, typed input tools and loadable features. It is the layer of discovery — the description of the contract. Post on it exactly the capabilities you are ready to sustain."
           }
         },
         {
@@ -253,7 +259,7 @@
           "name": "What are Agent Skills?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Agent Skills publish reusable procedure, not given: each skill is a SKILL.md file with instructions on how to do something in that domain, listed in a index.json with the URL and digest SHA-256 of the file. The digest is the central point — instruction that enters the context of a model is the surface of attack, and the digest allows the agent to verify that it carried what the index promised."
+            "text": "Agent Skills publishes reusable, ungiven procedure: each skill is a SKILL.md file with instructions on how to do something in that domain, listed in a index.json with the URL and digest SHA-256 of the file. The digest is the central point — instruction that enters the context of a model is attack surface, and the digest allows the agent to verify that it carried what the index promised."
           }
         },
         {
@@ -261,7 +267,7 @@
           "name": "How do agents find APIs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "By the RFC 9727 Catalog API: a linket in /.well-known/api-catalog that, for each feature (anchor), lists typed links — service-desc for machine-readable specification, service-doc for prose documentation, status for the state. The same catalogue can be advertised on the Link header (RFC 8288), which allows the agent to discover everything with a HEAD request, without downloading page or knowing path convention."
+            "text": "By the RFC 9727 Catalog API: a linket on /.well-known/api-catalog that, for each feature (anchor), lists typed links — service-desc for machine-readable specification, service-doc for prose documentation, status for the state. The same catalogue can be advertised on the Link header (RFC 8288), which allows the agent to discover everything with a HEAD request, without downloading page or knowing path convention."
           }
         },
         {
@@ -269,7 +275,7 @@
           "name": "How to control access to AI bots?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With two complementary layers. The robots.txt (RFC 9309) answers if the bot can fetch. The Content-Signal directive answers what it can do after it has sought, separating three independent decisions: search (appearing in search), ai-input (being used as source of a generated response) and ai-train (turn training data). To distinguish bots from each other by cryptographic identity, there is also Web Bot Auth, based on HTTP message signature."
+            "text": "With two complementary layers. The robots.txt (RFC 9309) answers if the bot can fetch. The Content-Signal directive responds to what it can do after it has searched, separating three independent decisions: search (to appear in search), ai-input (to be used as source of a generated response) and ai-train (to turn training data). To distinguish bots from each other by cryptographic identity, there is also the Web Bot Auth, based on HTTP message signature."
           }
         },
         {
@@ -277,7 +283,7 @@
           "name": "How to test if a website is Agent-Native?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Run a scan on the IsItAgentReady — by the interface or by POST in the API — and read the JSON, not the interface remediation text, which is fixed by check and identical on every site that fails that check. The real signal is in the detail of the evidence, which indicates which validator failed. Then fix one check at a time, publish (the scan runs against production, not against the repository), rescan and write a test for each check you have passed."
+            "text": "Run a scan on IsItAgentReady — by the interface or by POST in the API — and read JSON, not the interface remediation text, which is fixed by check and identical on every site that fails that check. The real signal is in the detail of the evidence, which indicates which validator failed. Then correct one check at a time, publish (the scan runs against production, not against the repository), rescan and write a test for each check you have passed."
           }
         },
         {
@@ -285,7 +291,7 @@
           "name": "Does a score 100 mean the site is perfect for agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nope. It means something precise and limited: the site passed the checks that that instrument considered, in that configuration, on that date. Discovery checks validate documents — which the file exists, is valid JSON and has mandatory fields — and do not connect with what the document describes. In addition, neutral checks do not penalize the note and therefore do not attest anything: an instrument that does not punish the absence does not certify the presence."
+            "text": "Nope. It means something precise and limited: the site passed the checks that that instrument considered, in that configuration, on that date. Discovery checks validate documents — that the file exists, is valid JSON and has mandatory fields —, do not open connection to what the document describes. In addition, neutral checks do not penalize the note and therefore do not attest anything: an instrument that does not punish the absence does not certify the presence."
           }
         }
       ]
@@ -300,13 +306,13 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-agent-readiness",
           "name": "Agent Readiness",
-          "description": "Public surface designed for consumption by autonomous software: discoverable, legible, governed and invocable."
+          "description": "Public surface designed for consumption by standalone software: discoverable, legible, governed and invocable."
         },
         {
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-agent-native",
           "name": "Agent-Native",
-          "description": "Level at which the site publishes invocable and undiscoverable contracts, not just accessible content."
+          "description": "Level at which the website publishes invocable and undiscoverable contracts, not just accessible content."
         },
         {
           "@type": "DefinedTerm",
@@ -330,13 +336,13 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-api-catalog",
           "name": "API Catalog (RFC 9727)",
-          "description": "Linkset on /.well-known/api-catalog pointing specification, documentation and status of each resource."
+          "description": "Linkset in /.well-known/api-catalog pointing specification, documentation and status of each resource."
         },
         {
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-prm",
           "name": "PRM (RFC 9728)",
-          "description": "TheAuth Protected Resource Metadata: What scopes the resource requires and where the policy is."
+          "description": "TheAuth Protected Resource Metadata: what scopes the resource requires and where the policy is."
         },
         {
           "@type": "DefinedTerm",
@@ -354,7 +360,7 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-a2a-agent-card",
           "name": "A2A Agent Card",
-          "description": "Declaration of skills that a domain offers to other agents (Agent2Agent)."
+          "description": "Statement of skills that a domain offers to other agents (Agent2Agent)."
         },
         {
           "@type": "DefinedTerm",
@@ -366,7 +372,7 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/agent-ready#g-webmcp",
           "name": "WebMCP",
-          "description": "Tool log on navigator. modelContext: the only layer in runtime."
+          "description": "Tool log on navigator. modelContext: the only layer in running time."
         },
         {
           "@type": "DefinedTerm",
@@ -387,7 +393,7 @@
 </script>
 <!-- AEO:END -->
 <!-- SITE-HEADER-CSS:START -->
-<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
 <!-- SITE-HEADER-CSS:END -->
 
     <link rel="alternate" hreflang="pt-BR" href="https://mauricio.issei.com.br/agent-ready" />
@@ -400,11 +406,13 @@
 <!-- SITE-HEADER:START -->
 <header class="sh" translate="no"><div class="sh-in">
 <a class="sh-marca" href="/en/">Maurício Yokoyama Issei</a>
+<a class="sh-idioma" href="/agent-ready.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT: versão em português">PT</a>
 <a class="sh-busca" href="/busca">Search</a>
 <button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>
 <nav class="sh-nav" aria-label="Site navigation"><ul id="sh-lista" class="sh-lista"><li><a href="/en/">Home</a></li><li><a href="/en/curriculo.html">Career</a></li><li><a href="/en/catalogo.html" aria-current="true">Content</a></li><li><a href="/videos.html">Videos</a></li></ul></nav>
 </div></header>
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
+<nav class="sh-trilha" translate="no" aria-label="You are here"><ol><li><a href="/en/catalogo.html">Content</a></li><li><a href="/en/catalogo.html#tema-engenharia-agentica">Agentic engineering</a></li><li aria-current="page">Agent Ready — The Agent Readable Website</li><li class="sh-tambem"><span>Also in:</span> <a href="/en/catalogo.html#tema-especificacao-e-desenvolvimento">Specification and development</a></li></ol></nav>
 <!-- SITE-HEADER:END -->
 
   <div class="ar-readbar" aria-hidden="true"><span data-readbar></span></div>
@@ -479,7 +487,7 @@ third party. Play yourself — the command is in
           </a>
           <a class="ar-door" href="#tutorial">
             <b>I want to implement</b>
-            <span>Eight steps, from the simplest to the most advanced, with validation in each.</span>
+            <span>Eight stages, from the simplest to the most advanced, with validation in each.</span>
           </a>
           <a class="ar-door" href="#categorias">
             <b>I want to audit</b>
@@ -518,18 +526,18 @@ serve, receive a full application page.
           </p>
           <p>
             The cost of this is measurable. Page <a href="./devin.html">Vibe Coding with Devin</a>
-            this site responds <strong>197 KB</strong> HTML for a browser. The same content,
+            this site responds <strong>197 KB</strong> from HTML to a browser. The same content,
 in Markdown, <strong>3,7 KB</strong>. They are. <strong>52 times</strong> minus bytes
 to get exactly the same text — and no layout line to untangle.
           </p>
 
-          <h3 id="o-que-o-agente-nao-faz">What an agent can't do on your website today</h3>
+          <h3 id="o-que-o-agente-nao-faz">What an agent can't do on your site today</h3>
           <p>Without a surface published to him, there are four questions the agent cannot answer:</p>
           <ul>
             <li><strong>What resources are there here?</strong> He guesses ways or he gives up.</li>
             <li><strong>What format can I read in?</strong> It parseates HTML application and twists.</li>
             <li><strong>What can I do with this content?</strong> Index? Quote? Training? No one did.</li>
-            <li><strong>How do I invoke an action?</strong> There is no contract — just finger forms.</li>
+            <li><strong>How do I invoke an action?</strong> There is no contract — only forms made for fingers.</li>
           </ul>
           <p>
             Each of these questions today has an open pattern that answers it. Agent Readiness is
@@ -549,7 +557,7 @@ implement these standards so that the agent finds the answer <em>without a guess
           <h3 id="definicao">Operational definition</h3>
           <p>
             <strong>Agent Readiness</strong> is the property of a website whose public surface is
-designed to be consumed by autonomous software: resources are discoverable by
+designed to be consumed by standalone software: resources are discoverable by
 explicit mechanism, the content is delivered in the format the agent asks for, the rules of use
 are declared legibly by machine, and the available actions are published as
 Invocable contracts.
@@ -576,12 +584,12 @@ others still in draft — in a verifiable set, and published the
               <tbody>
                 <tr>
                   <td><strong>Discoverable</strong></td>
-                  <td>What's going on here?</td>
+                  <td>What's in here?</td>
                   <td>DNS, header <code>Link</code>, <code>robots.txt</code>, <code>sitemap.xml</code></td>
                 </tr>
                 <tr>
                   <td><strong>Readable</strong></td>
-                  <td>What format do I read?</td>
+                  <td>What format do I read in?</td>
                   <td>Content Negotiation (<code>Accept</code>), Markdown, JSON</td>
                 </tr>
                 <tr>
@@ -603,11 +611,11 @@ others still in draft — in a verifiable set, and published the
             </table>
           </div>
 
-          <h3 id="o-que-nao-e">What Agent Readiness is Not</h3>
+          <h3 id="o-que-nao-e">What Agent Readiness is not</h3>
           <ul>
             <li><strong>It's not blocking AI crawler.</strong> Blocking is a policy decision that the surface allows <em>express</em>. A site that blocks everything, and declares it legibly, is more agent-ready than one that says nothing.</li>
             <li><strong>Not to publish <code>llms.txt</code> And consider it settled.</strong> A text index helps read; it does not solve discovery, format, rule of use or invocation.</li>
-            <li><strong>Not to create files in <code>/.well-known/</code> the kick.</strong> Every document there is a contract. Publishing a contract that nobody honors is worse than not publishing anything — the agent trusts what you have stated.</li>
+            <li><strong>Not to create files in <code>/.well-known/</code> the kick.</strong> Every document there is a contract. Publishing a contract that no one honors is worse than not publishing anything — the agent trusts what you have stated.</li>
             <li><strong>It's not SEO with another name.</strong> The difference is in the next section.</li>
           </ul>
         </div>
@@ -630,7 +638,7 @@ replaced the previous one: one site in 2026 serves the four at the same time.
         <div class="ar-tablewrap">
           <table class="ar-table">
             <caption class="ar-small" style="padding: 10px 14px; text-align: left;">
-              Four consumers from the same URL, four separate contracts.
+              Four consumers of the same URL, four separate contracts.
             </caption>
             <thead>
               <tr><th>Layer</th><th>Consumer</th><th>What he reads</th><th>What breaks if you're missing</th></tr>
@@ -648,7 +656,7 @@ replaced the previous one: one site in 2026 serves the four at the same time.
               </tr>
               <tr>
                 <td><strong>AEO</strong></td><td>Response engine</td>
-                <td>Structured data, direct response, FAQ</td>
+                <td>Structured Data, Direct Response, FAQ</td>
                 <td>The page is read but not quoted</td>
               </tr>
               <tr>
@@ -688,7 +696,7 @@ appears as the agent's safety limit.
 
         <div class="ar-prose">
           <p>
-            You just accepted that there is a third web consumer. The intuition of
+            You just accepted that there's a third web consumer. The intuition of
             <em>why this changes the architecture of a site</em>, and not just its contents. O
 video below covers this question in narrative format; the rest of this page covers the
 implementation. If the intuition is already formed, jump straight to
@@ -813,7 +821,7 @@ direct to <code>/.well-known/</code>.
           </svg>
           <figcaption>
             Five independent paths to the same set of resources. Redundancy is
-deliberate: no agent needs to know all five.
+deliberate: no agent needs to meet five.
           </figcaption>
         </figure>
 
@@ -823,7 +831,7 @@ deliberate: no agent needs to know all five.
             Because there is no agent. There are many, with unequal implementations: some only
 Do <code>GET</code> and read headers; others know <code>/.well-known/</code>; few
 consult DNS before opening connection. Betting on a single layer is betting on a profile
-from a client you don't control.
+a client you don't control.
           </p>
           <p>
             Redundancy is also the reason the marginal cost is low. The five layers describe
@@ -884,7 +892,7 @@ No one.
             Precision note: the interface of the evaluator groups the category of discovery as
             <em>8/8</em>, while the JSON answer lists <strong>nine</strong> entries in
             <code>checks.discovery</code> — the ninth (<code>ard</code>) appears in another aggregation of
-interface. The nine are described below; the total of 22 and the count 16/0/6 do not change.
+interface. The nine are described below; the total 22 and the count 16/0/6 do not change.
           </p>
         </div>
 
@@ -911,7 +919,7 @@ independent, because you don't control which one the client knows.
             <div class="ar-check__body">
               <dl>
                 <dt>What's the measure?</dt>
-                <dd><p>There is one <code>robots.txt</code> valid and it does not prevent access to content.</p></dd>
+                <dd><p>There is one <code>robots.txt</code> valid and it does not prevent access to the content.</p></dd>
                 <dt>How to implement</dt>
                 <dd><p>A text file at the root, with at least one group <code>User-agent</code> and the Directive <code>Sitemap</code> pointing to the absolute index.</p></dd>
                 <dt>In this project</dt>
@@ -932,7 +940,7 @@ independent, because you don't control which one the client knows.
                 <dt>What's the measure?</dt>
                 <dd><p>There is one <code>sitemap.xml</code> reachable, with absolute URLs.</p></dd>
                 <dt>The principle</dt>
-                <dd><p>The sitemap is the inventory of what you <em>either</em> to be consumed. The list of exclusions is as important as that of inclusions: administrative area, test pages and internal utilities are not invitations.</p></dd>
+                <dd><p>The sitemap is the inventory of what you <em>either</em> to be consumed. The list of exclusions is as important as inclusions: administrative area, test pages and internal utilities are not invitations.</p></dd>
                 <dt>In this project</dt>
                 <dd><p>Generated in build by <code>vite-plugin-sitemap</code>, with explicit list of exclusions in <code>vite.config.js</code>. Never handwritten — a manually maintained sitemap differs from the site on the new front page.</p></dd>
                 <dt>How to validate</dt>
@@ -1024,7 +1032,7 @@ I made it up.
                   </p>
                 </dd>
                 <dt>In this project</dt>
-                <dd><p>Three names (<code>_index</code>, <code>_mcp</code>, <code>_a2a</code>) under <code>_agents.</code>, with the area signed. Publication script lives in <code>scripts/setup-dns-aid-route53.sh</code> and the operation in <code>docs/DNS_AID_SETUP.md</code>.</p></dd>
+                <dd><p>Three names (<code>_index</code>, <code>_mcp</code>, <code>_a2a</code>) under <code>_agents.</code>, with the zone signed. The publication script lives in <code>scripts/setup-dns-aid-route53.sh</code> and the operation in <code>docs/DNS_AID_SETUP.md</code>.</p></dd>
               </dl>
 
               <div class="ar-code">
@@ -1036,7 +1044,7 @@ I made it up.
   'https://cloudflare-dns.com/dns-query?name=_index._agents.seu-site&amp;type=HTTPS&amp;do=1'</code></pre>
               </div>
               <p class="ar-small">
-                <code>AD: true</code> It's the authenticated answer. If you come <code>false</code>, a
+                <code>AD: true</code> It's the authenticated answer. If you come <code>false</code>,
 DNSSEC chain does not close — and no record adjustment solves this.
               </p>
             </div>
@@ -1049,7 +1057,7 @@ DNSSEC chain does not close — and no record adjustment solves this.
         <div class="ar-principle">
           <p>
             Content accessibility is not having files <code>.md</code>. Yeah. <strong>respond in format
-that the client requested</strong> — in the same URL, without requiring it to know a path
+that the client requested</strong> — in the same URL without requiring it to know a path
 alternative — and fit in the context budget of it.
           </p>
         </div>
@@ -1159,7 +1167,7 @@ curl -s -H 'Accept: text/html,application/xhtml+xml,*/*;q=0.8' -o /dev/null \
           <p>
             Bot access control is not blocking. Yeah. <strong>declare the rule of use legibly by
 host</strong> — index yes, train no, answer yes — so that the agent
-respecting rules know yours, without inferring from terms of use
+respecting rules know what yours is, without inferring from terms of use
 written for lawyers.
           </p>
         </div>
@@ -1208,11 +1216,11 @@ for you.
                     <code>robots.txt</code> responds <em>if the bot can fetch</em>. Content Signals
 responds <em>what he can do after he's searched</em> — three decisions
 independent: appear in search, be used as source of response, be used
-to train model. They are different questions and deserve different answers.
+to train model. They are distinct questions and deserve different answers.
                   </p>
                 </dd>
                 <dt>In this project</dt>
-                <dd><p>Index yes, serve as input for yes answer, train no.</p></dd>
+                <dd><p>Index yes, serve as input for answer yes, train no.</p></dd>
               </dl>
 
               <div class="ar-code">
@@ -1298,7 +1306,7 @@ different about <em>action</em>. The table summarizes; the cards detail those re
               <tr>
                 <td><code>apiCatalog</code></td>
                 <td><a href="https://www.rfc-editor.org/rfc/rfc9727" target="_blank" rel="noopener">RFC 9727</a></td>
-                <td>Which APIs exist and where is the specification of each?</td>
+                <td>What APIs exist and where is the specification of each?</td>
                 <td><a href="/.well-known/api-catalog">/.well-known/api-catalog</a></td>
               </tr>
               <tr>
@@ -1407,14 +1415,14 @@ API <em>and</em> how to understand it in a single request.
                 <dt>The principle</dt>
                 <dd>
                   <p>
-                    Agent authentication has two faces. A <strong>host</strong> needs
+                    Agent authentication has two faces. A <strong>host</strong> needs the
 metadata: which authorization server, which scopes, where is the policy of
 privacy. O <strong>agent</strong> need instructions in prose —
                     <code>auth.md</code> is literally this: a Markdown document describing the
 flow, to be read by those who reason in natural language.
                   </p>
                   <p>
-                    It goes for anonymous access, too. "No credentials are required, and these are
+                    It goes for anonymous access too. "No credentials are required, and these are
 the available scopes" is a useful statement — prevents the agent from trying a
 flow that doesn't exist.
                   </p>
@@ -1454,7 +1462,7 @@ The exact format — and why it cost three iterations of deploy — is in
                 <dt>The principle</dt>
                 <dd>
                   <p>
-                    One <em>skill</em> It is a procedure, not given: "how to make X in this domain",
+                    One <em>skill</em> it's procedure, not given: "how to do X in this domain",
 written to be loaded in the context of an agent. The index points to each
                     <code>SKILL.md</code> and brings the <strong>digest SHA-256</strong> file —
 Agent checks that he carried what the index promised, not something exchanged in
@@ -1501,7 +1509,7 @@ digest is what makes it verifiable.
                     The other eight checks are static: published documents which the agent reads from
 Out. WebMCP is the only in <strong>execution time</strong> — the page records
 tools in the browser, and an agent running in there can
-invoke them with user session, without intermediate server.
+invoke them with the user session, without intermediate server.
                   </p>
                   <p>
                     It is proposed in evolution, so the record goes after a test of existence.
@@ -1558,10 +1566,10 @@ general applies for all categories — <strong>state what you have</strong>That'
 
         <div class="ar-prose">
           <p>
-            The evaluator summarizes the result at a level of 1 to 5. It is not a sum of files: each
+            The evaluator summarizes the result at a level from 1 to 5. It is not a sum of files: each
 step adds one of the five properties of <a href="#cinco-propriedades">§2</a>and
 Order matters — there is no point in publishing an invocable contract for an agent who is not yet
-you can find out the resource exists.
+You can find out the resource exists.
           </p>
         </div>
 
@@ -1570,7 +1578,7 @@ you can find out the resource exists.
             <div class="ar-level__n" aria-hidden="true">1</div>
             <div>
               <h3>Accessible</h3>
-              <p>The bot can search: answers 200, there is no general block, there is <code>robots.txt</code>. It's the floor -- and that's where most of the sites are undone.</p>
+              <p>The bot can find: answers 200, there is no general block, there is <code>robots.txt</code>. It's the floor — and that's where most of the sites are undone.</p>
             </div>
           </div>
           <div class="ar-level">
@@ -1584,7 +1592,7 @@ you can find out the resource exists.
             <div class="ar-level__n" aria-hidden="true">3</div>
             <div>
               <h3>Legible</h3>
-              <p>The content is delivered in a format that the agent can consume with low context cost — content negotiation, or at least structured versions of the main resources.</p>
+              <p>The content is delivered in a format that the agent can consume at low context cost — content negotiation, or at least structured versions of the main resources.</p>
             </div>
           </div>
           <div class="ar-level">
@@ -1606,7 +1614,7 @@ you can find out the resource exists.
         <div class="ar-principle">
           <p>
             <strong>"Site that a bot can access" "site designed for agents".</strong>
-            The first does not block, respond 200 and has sitemap — the agent still needs to guess
+            The first does not block, responds 200 and has sitemap — the agent still needs to guess
 Everything. In the second, the agent discovers without guessing, reads in the format he asked for, you know the rule
 of use and finds an invocable contract. The difference is not the amount of files: it is
 who carries the burden of inference.
@@ -1654,7 +1662,7 @@ statement that the page exists to discourage.
           <h3 id="caso-markdown">The agent read 197 KB of HTML to extract 3.7 Text KB</h3>
           <dl>
             <dt>Problem</dt>
-            <dd><p>All content only existed as an application page. An agent paid the full cost of marking, style and script to get to the text.</p></dd>
+            <dd><p>All content only existed as an application page. An agent paid the full cost of marking, style, and script to get to the text.</p></dd>
             <dt>Solution</dt>
             <dd><p>Content negotiation in the same URL: <code>Accept: text/markdown</code> Returns Companion <code>.md</code>; any other client receives HTML.</p></dd>
             <dt>Implementation</dt>
@@ -1706,7 +1714,7 @@ Way.
         <div class="ar-code">
           <div class="ar-code__head">
             <span class="ar-tag ar-tag--real">Real code of this site</span>
-            <span class="ar-code__path">Infra/cloudfront-functions/viewer-request.js — the two incident guards</span>
+            <span class="ar-code__path">Infra/cloudfront-functions/viewer-request.js — the two guards of the incident</span>
           </div>
           <pre><code>// `/.well-known/*` é um registro IANA de nomes SEM extensão
 // (api-catalog, openid-configuration, oauth-protected-resource…).
@@ -1731,7 +1739,7 @@ if (lastSegment.indexOf('.') === -1) {
             <dt>Solution</dt>
             <dd><p>One line <code>Content-Signal</code> in <code>robots.txt</code>, separating the three decisions: indexing, serving as input for response, training.</p></dd>
             <dt>Implementation</dt>
-            <dd><p><code>ai-train=no, search=yes, ai-input=yes</code> — the content can be found and cited; it cannot become a model weight.</p></dd>
+            <dd><p><code>ai-train=no, search=yes, ai-input=yes</code> — the content can be found and quoted; it cannot become a model weight.</p></dd>
             <dt>Validation</dt>
             <dd><p><code>curl -s https://mauricio.issei.com.br/robots.txt | grep Content-Signal</code></p></dd>
             <dt>Impact</dt>
@@ -1758,7 +1766,7 @@ It changed between attempts.
                 <ul>
                   <li>the agent authentication block lives in <strong>permission server metadata</strong>, not in <code>auth.md</code>;</li>
                   <li>the field that points to the prose documentation should refer to the <code>auth.md</code> published;</li>
-                  <li>The triad that declares anonymous identity needs to be <strong>inside</strong> block — repeated in the list of methods or at the top of the document, is ignored.</li>
+                  <li>the triad that declares anonymous identity needs to be <strong>inside</strong> block — repeated in the list of methods or at the top of the document, is ignored.</li>
                 </ul>
               </dd>
               <dt>Implementation</dt>
@@ -1784,11 +1792,11 @@ It remained identical. View <a href="#ler-json">Read JSON</a>.
             <h3 id="caso-dnssec">Published DNS records and still failing check</h3>
             <dl>
               <dt>Problem</dt>
-              <dd><p>The three discovery records were in the air and solved it correctly. Check was still red.</p></dd>
+              <dd><p>The three discovery records were in the air and solved correctly. Check was still red.</p></dd>
               <dt>Solution</dt>
               <dd><p>The evaluator requires the answer to be <strong>validated by DNSSEC</strong>. Correct registration in unsigned zone does not pass — and no change in registration would solve.</p></dd>
               <dt>Implementation</dt>
-              <dd><p>Signature of zone with managed key, and manual publication of the DS record in the domain register — in case of a <code>.com.br</code>, a form in the Register. br and about four hours of spread.</p></dd>
+              <dd><p>Signature of the zone with managed key, and manual publication of the DS record in the domain register — in the case of a <code>.com.br</code>, a form in the Register. br and about four hours of spread.</p></dd>
               <dt>Validation</dt>
               <dd><p>DNS query on HTTPS with <code>do=1</code>: the answer needs to bring <code>"Status": 0</code> and <code>"AD": true</code>. O <code>AD</code> It's the sign that the jail closed.</p></dd>
               <dt>Impact</dt>
@@ -1816,7 +1824,7 @@ operation: is the difference between a reversal and a blackout.
             <dt>Implementation</dt>
             <dd><p>Record conditioned to API existence, with <code>AbortController</code> for the life cycle. Without browser support, nothing happens.</p></dd>
             <dt>Validation</dt>
-            <dd><p>The evaluator reports the tools found by name — if the record breaks, the check accuses.</p></dd>
+            <dd><p>The evaluator reports the tools found by the name — if the record breaks, the check accuses.</p></dd>
             <dt>Impact</dt>
             <dd><p>The surface now has an execution layer, beyond the four of reading.</p></dd>
           </dl>
@@ -1849,12 +1857,12 @@ published here, with the file path.
           <div class="ar-step__body ar-prose">
             <p><strong>Objective:</strong> the agent discovers what resources exist without guessing paths.</p>
             <p><strong>Prerequisite:</strong> None.</p>
-            <p><strong>Implementation:</strong> (a) <code>robots.txt</code> at the root with <code>Sitemap:</code> absolute; (b) <code>sitemap.xml</code> generated by build, never by hand; (c) header <code>Link</code> announcing features that are not pages.</p>
+            <p><strong>Implementation:</strong> (a) <code>robots.txt</code> at the root with <code>Sitemap:</code> absolute; (b) <code>sitemap.xml</code> generated by build, never by hand; (c) header <code>Link</code> announcing the features that are not pages.</p>
             <p>
               <strong>Warning:</strong> the header <code>Link</code> requires server or server control
 CDN. Not a file you commit — it's platform configuration
 (<code>headers</code> in Vercel/Netlify, <code>add_header</code> nginx, nginx rule
-Cloudflare transformation, CloudFront header policy). If you don't have that
+Cloudflare transformation, CloudFront header policy). If you don't have this
 Control, make the other layers and come back here later.
             </p>
             <div class="ar-code">
@@ -1882,7 +1890,7 @@ serve <code>.md</code> when asked. Emite <code>Vary: Accept</code> —
 without it, CDN delivers the wrong cache version and someone's browser downloads Markdown.
             </p>
             <p>
-              <strong>Acceptable shortcut:</strong> If the edge isn't yours, publish
+              <strong>Acceptable shortcut:</strong> If the edge is not yours, publish
               <code>/pagina.md</code> as URL and advertise in header
               <code>Link … rel="alternate"; type="text/markdown"</code>. Less elegant, that'll do.
             </p>
@@ -1905,7 +1913,7 @@ without it, CDN delivers the wrong cache version and someone's browser downloads
 Allow: /
 Content-Signal: ai-train=no, search=yes, ai-input=yes</code></pre>
             </div>
-            <p><code>search</code> = appear in search · <code>ai-input</code> = be used as source of a generated response · <code>ai-train</code> = to be trained.</p>
+            <p><code>search</code> = appear in search · <code>ai-input</code> = be used as source of a generated response · <code>ai-train</code> = become training given.</p>
             <p><strong>Validation:</strong> <code>curl -s https://seu-site/robots.txt | grep Content-Signal</code></p>
           </div>
         </details>
@@ -1915,7 +1923,7 @@ Content-Signal: ai-train=no, search=yes, ai-input=yes</code></pre>
           <div class="ar-step__body ar-prose">
             <p><strong>Objective:</strong> publish the contract inventory.</p>
             <p><strong>Prerequisite:</strong> have at least one structured resource — a JSON, an API, a data document.</p>
-            <p><strong>Implementation:</strong> one <code>/.well-known/api-catalog</code> (RFC 9727) with an anchor per resource. If you don't have OpenAPI, point <code>service-doc</code> for Markdown documentation; a catalog with prose documentation is better than no catalog.</p>
+            <p><strong>Implementation:</strong> one <code>/.well-known/api-catalog</code> (RFC 9727) with an anchor per resource. If you don't have OpenAPI, point <code>service-doc</code> for Markdown documentation; a prose documentation catalog is better than no catalog.</p>
             <p><strong>Validation:</strong> <code>curl -s https://seu-site/.well-known/api-catalog | jq .</code></p>
             <p class="ar-small">Check also the <code>Content-Type</code> answer: objects without file extension tend to exit with the standard type of storage instead of <code>application/linkset+json</code>. The evaluator tolerates; other tools have no reason to tolerate.</p>
           </div>
@@ -1934,7 +1942,7 @@ the agent can carry.
             </p>
             <p>
               <strong>Warning, and is the most important tutorial:</strong> a card is a
-              <em>description</em> a contract. State exactly what you're ready for
+              <em>description</em> a contract. State exactly what you are ready for
 sustain — discovery and execution are different things, and the agent trusts what
 You declared it. View <a href="#limites">What a score 100 doesn't prove</a>.
             </p>
@@ -1968,13 +1976,13 @@ You declared it. View <a href="#limites">What a score 100 doesn't prove</a>.
               <strong>Implementation:</strong> (a) <code>/.well-known/oauth-protected-resource</code>
               (RFC 9728) with <code>resource</code>, <code>authorization_servers</code>,
               <code>scopes_supported</code> and policy; <code>auth.md</code> describing the
-prose flow for the agent read; (c) metadata from the authorization server
+prose stream for the agent read; (c) metadata from the authorization server
 (RFC 8414), declaring the accepted types of identity.
             </p>
             <p>
-              <strong>If the access is anonymous, say it explicitly.</strong> Declaring identity
-anonymous is more useful than omitting — prevents the agent from trying a nonexistent flow. And
-declare only the respondent endpoints: consent metadata is contract, no
+              <strong>If the access is anonymous, say it explicitly.</strong> State Identity
+anonymous is more useful than omitting — preventing the agent from trying a nonexistent flow. And
+declare only the responding endpoints: consent metadata is contract, no
 form to be completed.
             </p>
             <p><strong>Validation:</strong> an automated test on the form of the document. This is the easiest part of the surface to break by manual editing.</p>
@@ -1994,7 +2002,7 @@ complete and only then disable the signature. In that order.
             </p>
             <p>
               <strong>WebMCP:</strong> register tools in
-              <code>navigator.modelContext</code>Always behind a test of existence. Yeah.
+              <code>navigator.modelContext</code>, always behind a test of existence. Yeah.
 evolving proposal; the code needs to degrade in silence.
             </p>
             <p>
@@ -2036,7 +2044,7 @@ or directly through the API — which is what you want when you are iterating:
           <p>
             This is the part that saves hours. The remediation text displayed in the interface is
             <strong>fixed by check</strong>: it is identical on every site that fails that check and
-doesn't change between your attempts. Correction based on it is trying to hit in the dark.
+It doesn't change between your attempts. Correcting based on it is trying to hit in the dark.
           </p>
           <p>
             The real signal is in the detail of the evidence inside JSON. Each failed check
@@ -2103,7 +2111,7 @@ what the document describes, do not invoke tool, do not complete flow of authori
           </p>
           <p>
             The practical consequence is an engineering rule, not a criticism of the instrument:
-            <strong>the contract you publish is a promise, and the service is the fulfillment, not the
+            <strong>the contract you publish is a promise, and it is the service, not the
 file</strong>. State what you hold; test each declared capacity
 I'm actually exercising it, not rereading the document that announces it. No appraiser
 Metadata will do it for you.
@@ -2111,13 +2119,13 @@ Metadata will do it for you.
 
           <h3 id="neutral-nao-e-pass">Neutral is not pass</h3>
           <p>
-            Of the 22 checks, six come neutral on this site: five of the agency trade (by decision of
-scope — there is no transaction to describe) and a bot cryptographic identity (no
+            Of the 22 checks, six come neutral on this site: five of agency trade (by decision of
+scope — no transaction to describe) and a bot cryptographic identity (no
 implemented). A neutral check does not penalize the note, and that is exactly why it does not
 It testifies nothing. <strong>An instrument that does not punish absence does not certify presence.</strong>
           </p>
           <p>
-            Reading "100" as "22 of 22" is the mistake. There are 16 checked, six not evaluated — and the second
+            Reading "100" as "22 out of 22" is the mistake. There are 16 checked, six not evaluated — and the second
 number is information, not noise: it says where the surface has not yet been exercised.
           </p>
 
@@ -2205,23 +2213,23 @@ these four questions remain agent-ready even when the ruler changes.
     <h2 class="aeo-tldr__title">What Agent Readiness is</h2>
     <p class="aeo-tldr__lede"><strong>Agent Readiness</strong> is not a list of files in `/.well-known/`. It's treating the agent like a <strong>third first class consumer</strong> — arriving without a session, without layout and without context — and publishing by machine reading, <strong>what exists</strong>, <strong>in which format</strong>, <strong>under which rules</strong> and <strong>with which credential</strong>.</p>
     <ul class="aeo-tldr__points">
-      <li><strong>Discoverable</strong> — explicit discovery in independent layers: DNS, 'Link' header (RFC 8288), 'robots.txt', sitemap.</li>
+      <li><strong>Discoverable</strong> — explicit discovery in independent layers: DNS, header 'Link' (RFC 8288), 'robots.txt', sitemap.</li>
       <li><strong>Readable</strong> — content negotiation: 'Accept: text/markdown' in the same URL, with 'Vary: Accept'.</li>
-      <li><strong>Controllable</strong> — machine-readable rule of use: 'Content-signal: ai-train=no, search=yes, ai-input=yes'.</li>
+      <li><strong>Controllable</strong> — machine-readable rule: 'Content-signal: ai-train=no, search=yes, ai-input=yes'.</li>
       <li><strong>Callable</strong> — invocable contracts: API Catalog (RFC 9727), MCP Server Card, Agent Skills with digest, WebMCP.</li>
     </ul>
-    <p class="aeo-tldr__foot">Auditable case study: this domain measures <strong>16 pass · 0 fail · 6 neutral · level 5 (Agent-Native)</strong> at the IsItAgentReady, measured on September 7, 2026.</p>
+    <p class="aeo-tldr__foot">Auditable case study: this domain measures <strong>16 pass · 0 fail · 6 neutral · level 5 (Agent-Native)</strong> at IsItAgentReady, measured on September 7, 2026.</p>
   </div>
   <div class="aeo-faq">
     <p class="aeo-eyebrow">Frequently Asked Questions</p>
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">What is Agent Readiness?</summary>
-      <div class="aeo-faq__a"><p>Agent Readiness is the property of a site whose public surface is designed to be consumed by autonomous software: the resources are discoverable by explicit mechanism, the content is delivered in the format the agent requests, the rules of use are declared legible by machine and the available actions are published as invocable contracts. It's a new layer on HTML, SEO and AEO — not a replacement of any of them.</p></div>
+      <div class="aeo-faq__a"><p>Agent Readiness is the property of a site whose public surface is designed to be consumed by autonomous software: the resources are discoverable by explicit mechanism, the content is delivered in the format the agent asks for, the rules of use are declared legibly by machine and the available actions are published as invocable contracts. It's a new layer on HTML, SEO and AEO — not a replacement of any of them.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What does it mean to be Agent-Ready?</summary>
-      <div class="aeo-faq__a"><p>It means that an agent can answer four questions about his website without guessing: what features there are, in which format he can read them, what he can do with the content and how he invokes an action. A bot-only site responds to 200 and does not block; an agent-ready site transfers to itself the burden of inference, publishing each of these responses verifiably.</p></div>
+      <div class="aeo-faq__a"><p>It means that an agent can answer four questions about your site without guessing: what features there are, in which format they can read them, what they can do with the content and how they invoke an action. A bot-only site responds to 200 and does not block; an agent-ready site transfers to itself the burden of inference, publishing each of these responses verifiably.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How to reach score 100 on IsItAgentReady?</summary>
@@ -2229,36 +2237,36 @@ these four questions remain agent-ready even when the ruler changes.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What's Markdown for agents?</summary>
-      <div class="aeo-faq__a"><p>It is delivering the same URL in Markdown when the client sends Accept: text/markdown, by content negotiation (RFC 7231 §5.3.2). An application page with 197 KB of HTML usually fits in a few KB of Markdown — on this site, 3.7 KB for the same text, 52 times less bytes. Two traps: compare q quality values, since a browser sends */*;q=0.8 and cannot receive Markdown, and issue Vary: Accept for CDN does not serve the wrong version.</p></div>
+      <div class="aeo-faq__a"><p>It is to deliver the same URL in Markdown when the client sends Accept: text/markdown, by content negotiation (RFC 7231 §5.3.2). An application page with 197 KB of HTML usually fits in a few KB of Markdown — on this site, 3.7 KB for the same text, 52 times less bytes. Two traps: compare q quality values, since a browser sends */*;q=0.8 and cannot receive Markdown, and issue Vary: Accept for CDN does not serve the wrong version.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is an MCP Server Card?</summary>
-      <div class="aeo-faq__a"><p>It is a JSON document in /.well-known/mcp/server-card.json that describes, in a machine-readable way, which tools and features a domain exposes by Model Context Protocol: server name, transport, typed input tools and loadable features. It is the layer of discovery — the description of the contract. Post on it exactly the capabilities you are ready to sustain.</p></div>
+      <div class="aeo-faq__a"><p>It is a JSON document in /.well-known/mcp/server-card.json that describes, in a machine-readable way, which tools and features a domain exposes by the Model Context Protocol: server name, transport, typed input tools and loadable features. It is the layer of discovery — the description of the contract. Post on it exactly the capabilities you are ready to sustain.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What are Agent Skills?</summary>
-      <div class="aeo-faq__a"><p>Agent Skills publish reusable procedure, not given: each skill is a SKILL.md file with instructions on how to do something in that domain, listed in a index.json with the URL and digest SHA-256 of the file. The digest is the central point — instruction that enters the context of a model is the surface of attack, and the digest allows the agent to verify that it carried what the index promised.</p></div>
+      <div class="aeo-faq__a"><p>Agent Skills publishes reusable, ungiven procedure: each skill is a SKILL.md file with instructions on how to do something in that domain, listed in a index.json with the URL and digest SHA-256 of the file. The digest is the central point — instruction that enters the context of a model is attack surface, and the digest allows the agent to verify that it carried what the index promised.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How do agents find APIs?</summary>
-      <div class="aeo-faq__a"><p>By the RFC 9727 Catalog API: a linket in /.well-known/api-catalog that, for each feature (anchor), lists typed links — service-desc for machine-readable specification, service-doc for prose documentation, status for the state. The same catalogue can be advertised on the Link header (RFC 8288), which allows the agent to discover everything with a HEAD request, without downloading page or knowing path convention.</p></div>
+      <div class="aeo-faq__a"><p>By the RFC 9727 Catalog API: a linket on /.well-known/api-catalog that, for each feature (anchor), lists typed links — service-desc for machine-readable specification, service-doc for prose documentation, status for the state. The same catalogue can be advertised on the Link header (RFC 8288), which allows the agent to discover everything with a HEAD request, without downloading page or knowing path convention.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How to control access to AI bots?</summary>
-      <div class="aeo-faq__a"><p>With two complementary layers. The robots.txt (RFC 9309) answers if the bot can fetch. The Content-Signal directive answers what it can do after it has sought, separating three independent decisions: search (appearing in search), ai-input (being used as source of a generated response) and ai-train (turn training data). To distinguish bots from each other by cryptographic identity, there is also Web Bot Auth, based on HTTP message signature.</p></div>
+      <div class="aeo-faq__a"><p>With two complementary layers. The robots.txt (RFC 9309) answers if the bot can fetch. The Content-Signal directive responds to what it can do after it has searched, separating three independent decisions: search (to appear in search), ai-input (to be used as source of a generated response) and ai-train (to turn training data). To distinguish bots from each other by cryptographic identity, there is also the Web Bot Auth, based on HTTP message signature.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How to test if a website is Agent-Native?</summary>
-      <div class="aeo-faq__a"><p>Run a scan on the IsItAgentReady — by the interface or by POST in the API — and read the JSON, not the interface remediation text, which is fixed by check and identical on every site that fails that check. The real signal is in the detail of the evidence, which indicates which validator failed. Then fix one check at a time, publish (the scan runs against production, not against the repository), rescan and write a test for each check you have passed.</p></div>
+      <div class="aeo-faq__a"><p>Run a scan on IsItAgentReady — by the interface or by POST in the API — and read JSON, not the interface remediation text, which is fixed by check and identical on every site that fails that check. The real signal is in the detail of the evidence, which indicates which validator failed. Then correct one check at a time, publish (the scan runs against production, not against the repository), rescan and write a test for each check you have passed.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Does a score 100 mean the site is perfect for agents?</summary>
-      <div class="aeo-faq__a"><p>Nope. It means something precise and limited: the site passed the checks that that instrument considered, in that configuration, on that date. Discovery checks validate documents — which the file exists, is valid JSON and has mandatory fields — and do not connect with what the document describes. In addition, neutral checks do not penalize the note and therefore do not attest anything: an instrument that does not punish the absence does not certify the presence.</p></div>
+      <div class="aeo-faq__a"><p>Nope. It means something precise and limited: the site passed the checks that that instrument considered, in that configuration, on that date. Discovery checks validate documents — that the file exists, is valid JSON and has mandatory fields —, do not open connection to what the document describes. In addition, neutral checks do not penalize the note and therefore do not attest anything: an instrument that does not punish the absence does not certify the presence.</p></div>
     </details>
   </div>
 </section>
 <!-- AEO-BODY:END -->
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./apresentacao.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Auditable AI architecture</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li><li><a href="./develop-engineering.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Deterministic Grounding</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./develop-engineering.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Deterministic Grounding</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li><li><a href="./apresentacao.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Auditable AI architecture</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering and specification and development.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 
   <footer class="ar-footer">
@@ -2285,7 +2293,7 @@ these four questions remain agent-ready even when the ruler changes.
         </div>
       </nav>
       <p class="ar-footer__copy">
-        © <span>2026</span> Maurício Yokoyama Issei. The number of checks cited was measured in
+        © <span>2026</span> Maurício Yokoyama Issei. The number of checks mentioned was measured in
 September 7, 2026 against this domain and can change when the appraiser changes. Patterns
 external cited belong to their respective authors and organizations, referenced for purposes
 technical and educational. The layoutless version of this document is in

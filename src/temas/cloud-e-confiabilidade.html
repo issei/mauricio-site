@@ -53,9 +53,14 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .dur{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:6px;background:#0d1117;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
 .card-corpo{padding:10px 12px 14px}
 .card h3{font-size:1rem;line-height:1.35;margin:0 0 4px}.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.card-meta{margin:0;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
 .card-link::after{content:"";position:absolute;inset:0}
 .card-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .selo{position:absolute;left:8px;top:8px;padding:1px 9px;border:1px solid var(--accent);border-radius:999px;background:#0d1117;color:var(--accent);font-size:.78rem;font-weight:600}
+.n{color:var(--muted);font-weight:400;font-size:.85em}
+.inicio{margin:1.4em 0;padding:14px 18px;border:1px solid var(--accent);border-radius:12px;background:var(--bg-2)}
+.inicio h2{margin:0 0 .3em;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.inicio p{margin:0}.inicio .card-meta{display:block;margin-top:.2em}
 .filtro{margin:0 0 1.2em;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .filtro select{font:inherit;color:var(--text);background:var(--bg-2);border:1px solid var(--border);border-radius:8px;padding:6px 10px}
 .filtro label{font-size:.95rem}
@@ -96,10 +101,10 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .fontes li{margin:0 0 .8em}.fontes .sustenta{display:block;color:var(--muted);font-size:.92rem}
 .revisao{color:var(--muted);font-size:.9rem;margin:1.6em 0 0}
 @media (max-width:760px){.hero{grid-template-columns:1fr}}
-@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}}
+@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}.compacta{gap:10px}.compacta .card{flex-direction:row}.compacta .card-thumb{flex:0 0 38%;aspect-ratio:auto;min-height:84px}.compacta .card-corpo{flex:1;min-width:0;padding:8px 12px}.compacta .card h3{font-size:.92rem}.compacta .selo{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.yt-play:hover,.card:hover,.card:focus-within{transform:none}}</style>
 <!-- SITE-HEADER-CSS:START -->
-<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
 <!-- SITE-HEADER-CSS:END -->
 <!-- consent-default-inline: Consent Mode v2 com tudo negado ANTES do gtag.js.
      Repete o mapeamento de cookie-consent.js (CONSENT_VERSION 2.0) para reaplicar a escolha já gravada. -->
@@ -118,7 +123,7 @@ try {
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEKLHZYVYX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cloud e confiabilidade","description":"AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.","url":"https://mauricio.issei.com.br/temas/cloud-e-confiabilidade","inLanguage":"pt-BR","hasPart":[{"@type":"WebPage","name":"Do Caos à Resiliência","url":"https://mauricio.issei.com.br/sustentacao.html"},{"@type":"WebPage","name":"Service Operations 2.0","url":"https://mauricio.issei.com.br/service-operations-2-0.html"},{"@type":"WebPage","name":"Observabilidade SRE para Mobilidade","url":"https://mauricio.issei.com.br/proposta-observabilidade-mobile.html"},{"@type":"WebPage","name":"Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps","url":"https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a"},{"@type":"WebPage","name":"O Papel do Amazon Nova Act: Automação Web com Agentes de IA na AWS","url":"https://mauricio.issei.com.br/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia"},{"@type":"WebPage","name":"A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho","url":"https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google"},{"@type":"WebPage","name":"OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes","url":"https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de"},{"@type":"WebPage","name":"Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!","url":"https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala"},{"@type":"WebPage","name":"Arquitetura de DNS na AWS: Centralizado vs. Distribuído em Ambientes Multi-Account","url":"https://mauricio.issei.com.br/videos/arquitetura-de-dns-na-aws-centralizado-vs-distribuido-em"},{"@type":"WebPage","name":"Padrão Saga e Transactional Outbox em Microsserviços","url":"https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos"},{"@type":"WebPage","name":"Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!","url":"https://mauricio.issei.com.br/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation"},{"@type":"WebPage","name":"Automação de Incidentes na Prática: AWS DevOps Agent & Amazon CloudWatch","url":"https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon"},{"@type":"WebPage","name":"Análise  Lambda Web Adapter","url":"https://mauricio.issei.com.br/videos/analise-lambda-web-adapter"},{"@type":"WebPage","name":"Por Que Sua IA Falha? (O Custo Oculto do \"Crash Silencioso\")","url":"https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso"},{"@type":"WebPage","name":"Produção Fora do Ar","url":"https://mauricio.issei.com.br/videos/producao-fora-do-ar"},{"@type":"WebPage","name":"Rompendo o Limite Serverless","url":"https://mauricio.issei.com.br/videos/rompendo-o-limite-serverless"},{"@type":"WebPage","name":"O Blueprint para IA Confiável","url":"https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel"},{"@type":"WebPage","name":"O Padrão Stateful Serverless","url":"https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless"},{"@type":"WebPage","name":"WebRTC  A Magia da Comunicação em Tempo Real","url":"https://mauricio.issei.com.br/videos/webrtc-a-magia-da-comunicacao-em-tempo-real"},{"@type":"WebPage","name":"IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)","url":"https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre"},{"@type":"WebPage","name":"TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)","url":"https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy"},{"@type":"WebPage","name":"AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)","url":"https://mauricio.issei.com.br/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e"},{"@type":"WebPage","name":"AWS CloudFormation","url":"https://mauricio.issei.com.br/videos/aws-cloudformation"},{"@type":"WebPage","name":"AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)","url":"https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia"},{"@type":"WebPage","name":"AWS Glue & Salesforce  Guia de Dados","url":"https://mauricio.issei.com.br/videos/aws-glue-salesforce-guia-de-dados"},{"@type":"WebPage","name":"VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)","url":"https://mauricio.issei.com.br/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que"},{"@type":"WebPage","name":"AWS Transit Gateway","url":"https://mauricio.issei.com.br/videos/aws-transit-gateway"},{"@type":"WebPage","name":"Datadog  Do Caos à Clareza","url":"https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza"},{"@type":"WebPage","name":"A Confiabilidade do Sistema","url":"https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema"},{"@type":"WebPage","name":"O Pipeline Inteligente","url":"https://mauricio.issei.com.br/videos/o-pipeline-inteligente"},{"@type":"WebPage","name":"Construindo para a Falha","url":"https://mauricio.issei.com.br/videos/construindo-para-a-falha"},{"@type":"WebPage","name":"Padrões Kubernetes","url":"https://mauricio.issei.com.br/videos/padroes-kubernetes"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cloud e confiabilidade","description":"AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.","url":"https://mauricio.issei.com.br/temas/cloud-e-confiabilidade","inLanguage":"pt-BR","hasPart":[{"@type":"WebPage","name":"Service Operations 2.0","url":"https://mauricio.issei.com.br/service-operations-2-0.html"},{"@type":"WebPage","name":"Observabilidade SRE para Mobilidade","url":"https://mauricio.issei.com.br/proposta-observabilidade-mobile.html"},{"@type":"WebPage","name":"Do Caos à Resiliência","url":"https://mauricio.issei.com.br/sustentacao.html"},{"@type":"WebPage","name":"Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps","url":"https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a"},{"@type":"WebPage","name":"O Papel do Amazon Nova Act: Automação Web com Agentes de IA na AWS","url":"https://mauricio.issei.com.br/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia"},{"@type":"WebPage","name":"A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho","url":"https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google"},{"@type":"WebPage","name":"OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes","url":"https://mauricio.issei.com.br/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de"},{"@type":"WebPage","name":"Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!","url":"https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala"},{"@type":"WebPage","name":"Padrão Saga e Transactional Outbox em Microsserviços","url":"https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos"},{"@type":"WebPage","name":"Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços","url":"https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event"},{"@type":"WebPage","name":"Automação de Incidentes na Prática: AWS DevOps Agent & Amazon CloudWatch","url":"https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon"},{"@type":"WebPage","name":"Análise  Lambda Web Adapter","url":"https://mauricio.issei.com.br/videos/analise-lambda-web-adapter"},{"@type":"WebPage","name":"Por Que Sua IA Falha? (O Custo Oculto do \"Crash Silencioso\")","url":"https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso"},{"@type":"WebPage","name":"Produção Fora do Ar","url":"https://mauricio.issei.com.br/videos/producao-fora-do-ar"},{"@type":"WebPage","name":"O Blueprint para IA Confiável","url":"https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel"},{"@type":"WebPage","name":"O Padrão Stateful Serverless","url":"https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless"},{"@type":"WebPage","name":"WebRTC  A Magia da Comunicação em Tempo Real","url":"https://mauricio.issei.com.br/videos/webrtc-a-magia-da-comunicacao-em-tempo-real"},{"@type":"WebPage","name":"IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)","url":"https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre"},{"@type":"WebPage","name":"AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)","url":"https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia"},{"@type":"WebPage","name":"VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)","url":"https://mauricio.issei.com.br/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que"},{"@type":"WebPage","name":"AWS Transit Gateway","url":"https://mauricio.issei.com.br/videos/aws-transit-gateway"},{"@type":"WebPage","name":"Datadog  Do Caos à Clareza","url":"https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza"},{"@type":"WebPage","name":"Arquitetura de DNS na AWS: Centralizado vs. Distribuído em Ambientes Multi-Account","url":"https://mauricio.issei.com.br/videos/arquitetura-de-dns-na-aws-centralizado-vs-distribuido-em"},{"@type":"WebPage","name":"Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!","url":"https://mauricio.issei.com.br/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation"},{"@type":"WebPage","name":"Rompendo o Limite Serverless","url":"https://mauricio.issei.com.br/videos/rompendo-o-limite-serverless"},{"@type":"WebPage","name":"TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)","url":"https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy"},{"@type":"WebPage","name":"AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)","url":"https://mauricio.issei.com.br/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e"},{"@type":"WebPage","name":"AWS CloudFormation","url":"https://mauricio.issei.com.br/videos/aws-cloudformation"},{"@type":"WebPage","name":"AWS Glue & Salesforce  Guia de Dados","url":"https://mauricio.issei.com.br/videos/aws-glue-salesforce-guia-de-dados"},{"@type":"WebPage","name":"A Confiabilidade do Sistema","url":"https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema"},{"@type":"WebPage","name":"O Pipeline Inteligente","url":"https://mauricio.issei.com.br/videos/o-pipeline-inteligente"},{"@type":"WebPage","name":"Construindo para a Falha","url":"https://mauricio.issei.com.br/videos/construindo-para-a-falha"},{"@type":"WebPage","name":"Padrões Kubernetes","url":"https://mauricio.issei.com.br/videos/padroes-kubernetes"}]}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -132,145 +137,186 @@ try {
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
 <!-- SITE-HEADER:END -->
 <main id="conteudo" class="wrap wrap-larga">
-<p class="crumb"><a href="/catalogo">Conteúdos</a></p>
+<p class="crumb"><a href="/catalogo">Conteúdos</a> › <span aria-current="page">Cloud e confiabilidade</span></p>
 <h1>Cloud e confiabilidade</h1>
 <p>AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.</p>
-<h2>Artigos e páginas</h2>
-<p class="meta">3 páginas do site sobre este assunto.</p>
+<p class="meta">3 páginas · 30 vídeos, 19 com artigo</p>
+<section class="inicio" aria-labelledby="h-inicio"><h2 id="h-inicio">Comece por aqui</h2>
+<p><a href="/sustentacao.html">Do Caos à Resiliência</a><span class="card-meta">Curso · leitura estimada: 3 min</span></p></section>
+<section aria-labelledby="h-paginas"><h2 id="h-paginas">Páginas e artigos <span class="n">(3)</span></h2>
 <ul class="lista">
 <li><article class="box">
-<h3><a href="/sustentacao.html">Do Caos à Resiliência</a></h3>
-<p class="aviso">Referência · Curso</p><p>Sustentação de sistemas em produção: gestão de incidentes críticos, confiabilidade (SRE) e comunicação efetiva em crise.</p>
-</article></li>
-<li><article class="box">
 <h3><a href="/service-operations-2-0.html">Service Operations 2.0</a></h3>
-<p class="aviso">Proposta · Apresentação</p><p>Visão executiva do Protocolo Manchester aplicado à TI, para resiliência sistêmica e proteção do faturamento comercial.</p>
+<p class="aviso">Proposta · Apresentação<br>Publicado em <time datetime="2026-03-15">15/03/2026</time> · leitura estimada: 9 min</p><p>Visão executiva do Protocolo Manchester aplicado à TI, para resiliência sistêmica e proteção do faturamento comercial.</p>
 </article></li>
 <li><article class="box">
 <h3><a href="/proposta-observabilidade-mobile.html">Observabilidade SRE para Mobilidade</a></h3>
-<p class="aviso">Proposta · Proposta técnica</p><p>Correlação inteligente entre dispositivos, rede e aplicações usando Datadog e Azure.</p>
+<p class="aviso">Proposta · Proposta técnica<br>Publicado em <time datetime="2026-03-10">10/03/2026</time> · leitura estimada: 4 min</p><p>Correlação inteligente entre dispositivos, rede e aplicações usando Datadog e Azure.</p>
 </article></li>
-</ul>
-<h2>Vídeos</h2>
-<p class="meta">29 vídeos</p>
-<ul class="lista">
+<li><article class="box">
+<h3><a href="/sustentacao.html">Do Caos à Resiliência</a></h3>
+<p class="aviso">Referência · Curso<br>Publicado em <time datetime="2026-02-20">20/02/2026</time> · leitura estimada: 3 min</p><p>Sustentação de sistemas em produção: gestão de incidentes críticos, confiabilidade (SRE) e comunicação efetiva em crise.</p>
+</article></li>
+</ul></section>
+<section aria-labelledby="h-com-artigo"><h2 id="h-com-artigo">Vídeos com artigo <span class="n">(19)</span></h2>
+<ul class="lista compacta">
 <li data-temas="cloud-e-confiabilidade gestao-e-estrategia" data-artigo="1" data-data="2026-12-12" data-vistos="0"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/dObtR9gEjcs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>9:02</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a">Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a">Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-12-12">12/12/2026</time> · leitura do artigo: 6 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica cloud-e-confiabilidade" data-artigo="1" data-data="2026-10-18" data-vistos="39"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/iCVD5IVVR2g/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:41</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia">O Papel do Amazon Nova Act: Automação Web com Agentes de IA na AWS</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-papel-do-amazon-nova-act-automacao-web-com-agentes-de-ia">O Papel do Amazon Nova Act: Automação Web com Agentes de IA na AWS</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-18">18/10/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica cloud-e-confiabilidade" data-artigo="1" data-data="2026-10-10" data-vistos="36"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/hub4sB4yYss/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:56</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google">A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google">A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-10">10/10/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica cloud-e-confiabilidade" data-artigo="1" data-data="2026-10-07" data-vistos="90"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/BTTHq4W56KQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:03</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de">OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/opensre-o-agente-de-ia-open-source-para-sre-e-resolucao-de">OpenSRE: O Agente de IA Open-Source para SRE e Resolução de Incidentes</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-07">07/10/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica cloud-e-confiabilidade" data-artigo="1" data-data="2026-09-27" data-vistos="49"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/cSW_eXN-9wE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:13</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala">Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!</a></h3></div>
-</article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-09-23" data-vistos="5"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/LnEzU4OfkoM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:43</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-dns-na-aws-centralizado-vs-distribuido-em">Arquitetura de DNS na AWS: Centralizado vs. Distribuído em Ambientes Multi-Account</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala">Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-09-27">27/09/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento cloud-e-confiabilidade" data-artigo="1" data-data="2026-09-11" data-vistos="93"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/Qk8zM-SpbUY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:41</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/padrao-saga-e-transactional-outbox-em-microsservicos">Padrão Saga e Transactional Outbox em Microsserviços</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/padrao-saga-e-transactional-outbox-em-microsservicos">Padrão Saga e Transactional Outbox em Microsserviços</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-09-11">11/09/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-07-03" data-vistos="12"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/ODuuUBUbUBI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:47</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation">Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!</a></h3></div>
+<li data-temas="especificacao-e-desenvolvimento cloud-e-confiabilidade" data-artigo="1" data-data="2026-05-21" data-vistos="21"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/uPJUQKIlzFM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:52</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event">Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-21">21/05/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade engenharia-agentica" data-artigo="1" data-data="2026-05-05" data-vistos="46"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/f8xd4FOBYfU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:39</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon">Automação de Incidentes na Prática: AWS DevOps Agent &amp; Amazon CloudWatch</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon">Automação de Incidentes na Prática: AWS DevOps Agent &amp; Amazon CloudWatch</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-05">05/05/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-04-26" data-vistos="15"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/flnY1QZyab8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:31</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/analise-lambda-web-adapter">Análise  Lambda Web Adapter</a></h3></div>
+<li data-temas="cloud-e-confiabilidade" data-artigo="1" data-data="2026-04-26" data-vistos="15"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/flnY1QZyab8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:31</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/analise-lambda-web-adapter">Análise  Lambda Web Adapter</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-04-26">26/04/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-04-11" data-vistos="19"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/wGqhobVa4gU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:02</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso">Por Que Sua IA Falha? (O Custo Oculto do &quot;Crash Silencioso&quot;)</a></h3></div>
+<li data-temas="cloud-e-confiabilidade gestao-e-estrategia" data-artigo="1" data-data="2026-04-11" data-vistos="19"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/wGqhobVa4gU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:02</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso">Por Que Sua IA Falha? (O Custo Oculto do &quot;Crash Silencioso&quot;)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-04-11">11/04/2026</time> · leitura do artigo: 5 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-02-04" data-vistos="14"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/-t8RfEvirds/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>9:00</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/producao-fora-do-ar">Produção Fora do Ar</a></h3></div>
-</article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-01-29" data-vistos="6"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/QF5MW5DYVAk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:43</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/rompendo-o-limite-serverless">Rompendo o Limite Serverless</a></h3></div>
+<li data-temas="cloud-e-confiabilidade" data-artigo="1" data-data="2026-02-04" data-vistos="14"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/-t8RfEvirds/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>9:00</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/producao-fora-do-ar">Produção Fora do Ar</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-02-04">04/02/2026</time> · leitura do artigo: 6 min</p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade dados-e-decisao" data-artigo="1" data-data="2026-01-17" data-vistos="28"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/Uyft2BujGOw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:09</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-blueprint-para-ia-confiavel">O Blueprint para IA Confiável</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-blueprint-para-ia-confiavel">O Blueprint para IA Confiável</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-17">17/01/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-01-16" data-vistos="18"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/cSl4PiE5tJ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:02</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-padrao-stateful-serverless">O Padrão Stateful Serverless</a></h3></div>
+<li data-temas="cloud-e-confiabilidade" data-artigo="1" data-data="2026-01-16" data-vistos="18"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/cSl4PiE5tJ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:02</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-padrao-stateful-serverless">O Padrão Stateful Serverless</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-16">16/01/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade tecnologia-e-cultura" data-artigo="1" data-data="2026-01-06" data-vistos="34"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/lezsF_27EXI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>5:53</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/webrtc-a-magia-da-comunicacao-em-tempo-real">WebRTC  A Magia da Comunicação em Tempo Real</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/webrtc-a-magia-da-comunicacao-em-tempo-real">WebRTC  A Magia da Comunicação em Tempo Real</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-06">06/01/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade dados-e-decisao" data-artigo="0" data-data="2025-12-05" data-vistos="22"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/fRBLEqiOJGs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:21</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre">IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)</a></h3></div>
-</article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-25" data-vistos="10"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/0Rh2ViL6nCk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:51</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy">TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)</a></h3></div>
-</article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-23" data-vistos="9"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/j-dY_3-l5qc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:10</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e">AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)</a></h3></div>
-</article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-21" data-vistos="2"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/tuasvtrRnaQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>9:03</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-cloudformation">AWS CloudFormation</a></h3></div>
+<li data-temas="cloud-e-confiabilidade dados-e-decisao" data-artigo="1" data-data="2025-12-05" data-vistos="22"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/fRBLEqiOJGs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>8:21</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre">IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-05">05/12/2025</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade dados-e-decisao" data-artigo="1" data-data="2025-11-18" data-vistos="38"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/coZ5-yXfMRE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:49</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia">AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)</a></h3></div>
-</article></li>
-<li data-temas="salesforce-e-vendas cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-12" data-vistos="11"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/_4DuEj9NQ6s/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:25</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-glue-salesforce-guia-de-dados">AWS Glue &amp; Salesforce  Guia de Dados</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia">AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-18">18/11/2025</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica cloud-e-confiabilidade" data-artigo="1" data-data="2025-11-12" data-vistos="95"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/rxjZWOMIzyA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:31</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que">VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que">VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-12">12/11/2025</time> · leitura do artigo: 3 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-04" data-vistos="25"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/zVJ_XZq8gQ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:54</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-transit-gateway">AWS Transit Gateway</a></h3></div>
+<li data-temas="cloud-e-confiabilidade" data-artigo="1" data-data="2025-11-04" data-vistos="25"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/zVJ_XZq8gQ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>5:54</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-transit-gateway">AWS Transit Gateway</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-04">04/11/2025</time> · leitura do artigo: 3 min</p></div>
 </article></li>
-<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-10-31" data-vistos="26"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/3DGDyPcvjqM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:42</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/datadog-do-caos-a-clareza">Datadog  Do Caos à Clareza</a></h3></div>
+<li data-temas="cloud-e-confiabilidade" data-artigo="1" data-data="2025-10-31" data-vistos="26"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/3DGDyPcvjqM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:42</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/datadog-do-caos-a-clareza">Datadog  Do Caos à Clareza</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-31">31/10/2025</time> · leitura do artigo: 4 min</p></div>
+</article></li>
+</ul></section>
+<section aria-labelledby="h-sem-artigo"><h2 id="h-sem-artigo">Vídeos sem artigo <span class="n">(11)</span></h2>
+<details><summary>Mostrar 11 vídeos com descrição e transcrição</summary>
+<ul class="lista compacta">
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-09-23" data-vistos="5"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/LnEzU4OfkoM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:43</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-dns-na-aws-centralizado-vs-distribuido-em">Arquitetura de DNS na AWS: Centralizado vs. Distribuído em Ambientes Multi-Account</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-09-23">23/09/2026</time></p></div>
+</article></li>
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-07-03" data-vistos="12"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/ODuuUBUbUBI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:47</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation">Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-07-03">03/07/2026</time></p></div>
+</article></li>
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2026-01-29" data-vistos="6"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/QF5MW5DYVAk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:43</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/rompendo-o-limite-serverless">Rompendo o Limite Serverless</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-29">29/01/2026</time></p></div>
+</article></li>
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-25" data-vistos="10"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/0Rh2ViL6nCk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:51</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy">TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-25">25/11/2025</time></p></div>
+</article></li>
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-23" data-vistos="9"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/j-dY_3-l5qc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:10</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e">AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-23">23/11/2025</time></p></div>
+</article></li>
+<li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-21" data-vistos="2"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/tuasvtrRnaQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>9:03</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-cloudformation">AWS CloudFormation</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-21">21/11/2025</time></p></div>
+</article></li>
+<li data-temas="salesforce-e-vendas cloud-e-confiabilidade" data-artigo="0" data-data="2025-11-12" data-vistos="11"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/_4DuEj9NQ6s/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:25</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/aws-glue-salesforce-guia-de-dados">AWS Glue &amp; Salesforce  Guia de Dados</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-12">12/11/2025</time></p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-10-31" data-vistos="10"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/E4yTCqkyeh4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:28</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-confiabilidade-do-sistema">A Confiabilidade do Sistema</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-confiabilidade-do-sistema">A Confiabilidade do Sistema</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-31">31/10/2025</time></p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-10-31" data-vistos="8"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/uY4QGcekh7w/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:09</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-pipeline-inteligente">O Pipeline Inteligente</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-pipeline-inteligente">O Pipeline Inteligente</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-31">31/10/2025</time></p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-10-27" data-vistos="3"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/-De4YseZtj8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:46</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/construindo-para-a-falha">Construindo para a Falha</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/construindo-para-a-falha">Construindo para a Falha</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-27">27/10/2025</time></p></div>
 </article></li>
 <li data-temas="cloud-e-confiabilidade" data-artigo="0" data-data="2025-10-27" data-vistos="3"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/FKkNK-anW3c/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:55</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/padroes-kubernetes">Padrões Kubernetes</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/padroes-kubernetes">Padrões Kubernetes</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-27">27/10/2025</time></p></div>
 </article></li>
-</ul>
+</ul></details></section>
+<section aria-labelledby="h-vizinhos"><h2 id="h-vizinhos">Temas próximos</h2>
+<ul class="chips"><li><a href="/temas/engenharia-agentica">Engenharia agêntica</a></li><li><a href="/temas/dados-e-decisao">Dados e decisão</a></li><li><a href="/temas/gestao-e-estrategia">Gestão e estratégia</a></li></ul></section>
 </main>
 <footer class="foot"><div class="wrap"><a href="/privacidade">Privacidade</a><a href="/cookies">Cookies</a><a href="/termos">Termos</a><a href="https://www.youtube.com/channel/UC551iKrIXGmAB9UcBzHtLhw" rel="noopener">Canal no YouTube</a></div></footer>
 <script type="module" src="/js/cookie-consent.js"></script>

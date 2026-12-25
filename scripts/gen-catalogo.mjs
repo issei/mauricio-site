@@ -2,12 +2,13 @@
 /*
  * Catálogo gerado — escreve, a partir de specs/ecosystem.nav.yaml:
  *   1. src/catalogo.html, entre <!-- CATALOGO:START --> e <!-- CATALOGO:END -->
- *      (índice dos 10 temas, uma seção por tema e a seção "Carreira e vídeos");
+ *      (recentes, trilhas, os 10 temas, projetos, a lista completa e "Carreira e vídeos");
  *   2. public/catalogo.md (gêmeo Markdown, via buildMd de scripts/seo/lib.mjs).
  *
  * Spec: docs/specs/arquitetura-informacao/SDD-F1-F1b.md (Parte 1, RF-F1-12 a RF-F1-18; Parte 8,
  * RF-F8-03 a RF-F8-05: os temas no lugar dos pilares).
- * O que fica fora dos marcadores (head, hero, "Comece por aqui", rodapé) continua
+ * Composição compacta: evolução v2.0, NAV-01 e §7.1 (docs/specs/evolucao-v2/ESPECIFICACAO.md).
+ * O que fica fora dos marcadores (head, hero, busca, "Comece por aqui", rodapé) continua
  * escrito à mão (RF-F1-13). Os marcadores nunca são consumidos.
  *
  * Uso: node scripts/gen-catalogo.mjs [--check]
@@ -18,8 +19,10 @@ import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
-  loadEcossistema, validar, ROOT, NATUREZAS, cardTitle, hrefOf, temasDoSite,
+  loadEcossistema, validar, ROOT, SITE, NATUREZAS, cardTitle, hrefOf, publicUrl, temasDoSite,
 } from './catalogo/dados.mjs';
+import { metaDoNo, recentes, trilhas, horas, dataCurta } from './catalogo/metadados.mjs';
+import { loadContent, artigosDoYaml, acervoDoTema, resumoDoAcervo } from './gen-videos.mjs';
 import { PAGES } from './seo/pages.mjs';
 import { buildMd } from './seo/lib.mjs';
 import { build as buildFeed } from './gen-feed.mjs';
@@ -34,140 +37,144 @@ const esc = (s) =>
 
 const I = (n) => ' '.repeat(n);
 
+const LINK = 'ct-link';
+
+/** "Publicado em 19/12/2026 · leitura estimada: 27 min"; o que não se conhece fica de fora (NAV-03). */
+function publicacao({ data, minutos }) {
+  return [
+    data && `Publicado em <time datetime="${data}">${dataCurta(data)}</time>`,
+    minutos && `leitura estimada: ${minutos} min`,
+  ].filter(Boolean).join(' · ');
+}
+
+/** Um item de lista: link, linhas de meta (HTML já escapado) e descrição. */
+function item({ href, titulo, metas = [], descricao }, n = 20) {
+  const linhas = metas.filter(Boolean).map((m) => `<span class="ct-meta">${m}</span>`).join('');
+  return `${I(n)}<li class="ct-item"><a href="${esc(href)}" class="${LINK}">${esc(titulo)}</a>${linhas}${descricao ? `<span class="ct-desc">${esc(descricao)}</span>` : ''}</li>`;
+}
+
 /**
- * Linha "Natureza: X · Também em: a, b" do cartão (D5, D7). O cartão já está na seção do seu
- * tema principal; a linha cita só os outros temas.
+ * Um nó na lista completa: formato, natureza, outros temas, selo, data, tempo e descrição
+ * (RF-F8-04). O nó já está no grupo do seu tema principal; a linha cita só os outros.
  */
-function meta(n, temas, temaDaSecao) {
-  const partes = [`Natureza: ${NATUREZAS[n.natureza]}`];
-  const outros = (n.temas ?? []).filter((t) => t !== temaDaSecao);
-  if (outros.length) partes.push(`Também em: ${outros.map((t) => temas[t].nome).join(', ')}`);
-  return partes.join(' · ');
+function itemNo(eco, temas, n, temaDoGrupo) {
+  const outros = (n.temas ?? []).filter((t) => t !== temaDoGrupo).map((t) => temas[t].nome);
+  return item({
+    href: hrefOf(eco, n.file),
+    titulo: cardTitle(n),
+    metas: [
+      [n.kind, `Natureza: ${NATUREZAS[n.natureza]}`, outros.length && `Também em: ${outros.join(', ')}`, n.selo?.texto].filter(Boolean).map(esc)
+        .concat(publicacao(metaDoNo(n)) || []).join(' · '),
+    ],
+    descricao: n.descricao,
+  });
 }
 
-/** Um cartão. Mesmo markup do catálogo escrito à mão (RF-F1-14), mais a linha de meta. */
-function cartao({ href, tag, titulo, descricao, selo, metaTexto, chamada }) {
-  const L = [];
-  L.push(`${I(24)}<a href="${esc(href)}" class="card-glass p-6 rounded-2xl flex flex-col h-full">`);
-  L.push(`${I(28)}<span class="category-tag">${esc(tag)}</span>`);
-  L.push(`${I(28)}<h3 class="text-xl font-bold text-white mb-3">${esc(titulo)}</h3>`);
-  L.push(`${I(28)}<p class="text-gray-400 text-sm leading-relaxed flex-grow">${esc(descricao)}</p>`);
-  if (selo) {
-    const icone = selo.direcao === 'sobe' ? 'fa-arrow-turn-up' : 'fa-arrow-turn-down';
-    L.push(`${I(28)}<span class="crosslink"><i class="fa-solid ${icone}" aria-hidden="true"></i> ${esc(selo.texto)}</span>`);
-  }
-  if (metaTexto) L.push(`${I(28)}<p class="card-meta text-gray-400 text-xs mt-4">${esc(metaTexto)}</p>`);
-  L.push(`${I(28)}<span class="text-blue-400 text-xs font-semibold mt-4">${esc(chamada || 'Acessar conteúdo →')}</span>`);
-  L.push(`${I(24)}</a>`);
-  return L.join('\n');
-}
-
-const cartaoNo = (eco, temas, n, temaDaSecao) => cartao({
-  href: hrefOf(eco, n.file),
-  tag: n.kind,
-  titulo: cardTitle(n),
-  descricao: n.descricao,
-  selo: n.selo,
-  metaTexto: meta(n, temas, temaDaSecao),
-  chamada: n.chamada,
-});
-
-function secao({ id, eyebrow, titulo, resumo, cartoes, depois = [] }) {
-  const L = [];
-  L.push(`${I(16)}<section id="${id}" class="anchor-target" aria-labelledby="${id}-title">`);
-  L.push(`${I(20)}<header class="mb-10">`);
-  L.push(`${I(24)}<div class="pillar-head">`);
-  L.push(`${I(28)}<div>`);
-  L.push(`${I(32)}<p class="pillar-eyebrow">${esc(eyebrow)}</p>`);
-  L.push(`${I(32)}<h2 id="${id}-title" class="text-3xl font-bold text-white section-title">${esc(titulo)}</h2>`);
-  L.push(`${I(28)}</div>`);
-  L.push(`${I(24)}</div>`);
-  L.push(`${I(24)}<p class="pillar-summary mt-5">${esc(resumo)}</p>`);
-  L.push(`${I(20)}</header>`);
-  if (cartoes.length) {
-    L.push(`${I(20)}<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">`);
-    L.push(...cartoes);
-    L.push(`${I(20)}</div>`);
-  }
-  L.push(...depois);
-  L.push(`${I(16)}</section>`);
-  return L.join('\n');
+function secao({ id, titulo, resumo, corpo }) {
+  return [
+    `${I(12)}<section id="${id}" class="ct-secao anchor-target" aria-labelledby="${id}-title">`,
+    `${I(16)}<h2 id="${id}-title" class="ct-h2">${esc(titulo)}</h2>`,
+    ...(resumo ? [`${I(16)}<p class="ct-resumo">${esc(resumo)}</p>`] : []),
+    ...corpo,
+    `${I(12)}</section>`, '',
+  ].join('\n');
 }
 
 /** Ordem dos projetos: a mesma da home (SDD-nova-home §13.5). */
 const PROJETOS = ['acessibilidade', 'case-agents', 'agent-ready', 'boutique-empresarial-showcase'];
-const LINK = 'text-blue-400 underline underline-offset-2';
-const plural = (n) => `${n} ${n === 1 ? 'conteúdo' : 'conteúdos'}`;
+const RECENTES_NO_CATALOGO = 5;
+
+/** NAV-04: os recentes do catálogo, da mesma função da home. */
+const novidades = (eco, videos) => recentes({ eco, videos }, RECENTES_NO_CATALOGO);
+const videosDoSite = () => loadContent(join(ROOT, 'content')).videos;
 
 /** O bloco entre os marcadores do catálogo (sem os marcadores). */
 export function renderCatalogo({ eco, temas }) {
-  const L = [];
-  L.push(`${I(12)}<!-- Gerado por scripts/gen-catalogo.mjs a partir de specs/ecosystem.nav.yaml. Não edite à mão. -->`);
+  const videos = videosDoSite();
+  const artigos = artigosDoYaml();
   const grupos = temasDoSite({ eco, temas });
-  // RF-F8-05: índice dos temas no lugar da trilha dos pilares.
-  L.push(`${I(12)}<nav aria-label="Temas" class="mb-20">`);
-  L.push(`${I(16)}<ul class="flex flex-wrap justify-center gap-3">`);
-  for (const t of grupos) {
-    L.push(`${I(20)}<li><a href="#tema-${t.id}" class="inline-flex items-center min-h-[44px] px-4 rounded-full border border-white/15 text-gray-200 hover:border-blue-400 hover:text-white">${esc(t.nome)} <span class="ml-2 text-gray-400 text-sm">${t.total}</span></a></li>`);
-  }
-  L.push(`${I(16)}</ul>`);
-  L.push(`${I(12)}</nav>`);
-  L.push('');
-  L.push(`${I(12)}<div class="space-y-10">`);
-  for (const t of grupos) {
-    const depois = [];
-    if (t.secundarios.length) {
-      const links = t.secundarios.map((s) => `<a href="${esc(hrefOf(eco, eco.nodes[s].file))}" class="${LINK}">${esc(cardTitle(eco.nodes[s]))}</a>`);
-      depois.push(`${I(20)}<p class="text-gray-300 text-sm leading-relaxed mt-6">Também tratam deste tema: ${links.join(', ')}.</p>`);
-    }
-    depois.push(`${I(20)}<p class="text-sm mt-4"><a href="/temas/${t.id}" class="${LINK}">Artigos e vídeos sobre ${esc(t.nome.toLowerCase())} →</a></p>`);
-    L.push('');
-    L.push(`${I(16)}<!-- Tema: ${esc(t.nome)} -->`);
-    L.push(secao({
-      id: `tema-${t.id}`, eyebrow: plural(t.total), titulo: t.nome, resumo: t.resumo,
-      cartoes: t.principais.map((s) => cartaoNo(eco, temas, eco.nodes[s], t.id)),
-      depois,
-    }));
-  }
+  const L = [`${I(12)}<!-- Gerado por scripts/gen-catalogo.mjs a partir de specs/ecosystem.nav.yaml. Não edite à mão. -->`];
+
+  L.push(secao({
+    id: 'recentes', titulo: 'Recentes',
+    corpo: [`${I(16)}<ul class="ct-lista">`,
+      ...novidades(eco, videos).map((r) => item({
+        href: r.video ? r.rota : `.${r.rota}.html`, titulo: r.titulo, metas: [[esc(r.formato), `<time datetime="${r.data}">${dataCurta(r.data)}</time>`, r.minutos && `${r.minutos} min de leitura`].filter(Boolean).join(' · ')],
+      })), `${I(16)}</ul>`],
+  }));
+
+  // Percursos curados (evolução v2.0, §7.2). <details> abre sem JavaScript.
+  L.push(secao({
+    id: 'trilhas', titulo: 'Trilhas',
+    resumo: 'Percursos de leitura, na ordem sugerida.',
+    corpo: [`${I(16)}<div class="ct-trilhas">`,
+      ...trilhas(eco).map((t) => [
+        `${I(20)}<details class="ct-trilha" id="trilha-${t.id}">`,
+        `${I(24)}<summary><span class="ct-forte">${esc(t.titulo)}</span><span class="ct-meta">${t.itens.length} páginas · leitura estimada: ${horas(t.minutos)}</span></summary>`,
+        `${I(24)}<ol>`,
+        ...t.itens.map((n) => item({
+          href: hrefOf(eco, n.file), titulo: n.titulo, metas: [[esc(n.kind), n.minutos && `${n.minutos} min`].filter(Boolean).join(' · ')],
+        }, 28)),
+        `${I(24)}</ol>`,
+        `${I(20)}</details>`,
+      ].join('\n')),
+      `${I(16)}</div>`],
+  }));
+
+  // RF-F8-05: os 10 temas. A contagem vem da mesma função da página do tema (CA-09).
+  L.push(secao({
+    id: 'temas', titulo: 'Temas',
+    corpo: [`${I(16)}<ul class="ct-temas">`,
+      ...grupos.map((t) => `${I(20)}<li id="tema-${t.id}" class="ct-tema anchor-target"><h3><a href="/temas/${t.id}" class="${LINK}">${esc(t.nome)}</a></h3><p class="ct-desc">${esc(t.resumo)}</p><p class="ct-meta">${resumoDoAcervo(acervoDoTema(t.id, videos, artigos))}</p></li>`),
+      `${I(16)}</ul>`],
+  }));
+
   // RF-DH-02 (SDD-destinos-da-home): âncora #projetos, destino do CTA "Conheça meus projetos" da home.
   // Os nós vêm do YAML (natureza: experiencia), na ordem da home.
   const projetos = PROJETOS.map((id) => eco.nodes[id]).filter((n) => n?.natureza === 'experiencia');
-  L.push('');
-  L.push(`${I(16)}<!-- Projetos -->`);
-  // Uma lista de links, e não cartões: cada nó aparece como cartão uma só vez (INV-8), no seu tema.
-  const itens = projetos.map((n) => `${I(28)}<li><a href="${esc(hrefOf(eco, n.file))}" class="${LINK}">${esc(cardTitle(n))}</a>: ${esc(n.blurb)}</li>`);
   L.push(secao({
-    id: 'projetos', eyebrow: plural(projetos.length).replace('conteúdo', 'projeto'), titulo: 'Projetos',
-    resumo: 'Os projetos documentados neste site. Cada um tem a sua própria página, e o cartão dele está no tema principal.',
-    cartoes: [],
-    depois: [`${I(20)}<ul class="text-gray-300 text-sm leading-relaxed mt-6 space-y-2 list-none">`, ...itens, `${I(20)}</ul>`],
+    id: 'projetos', titulo: 'Projetos',
+    corpo: [`${I(16)}<ul class="ct-lista">`,
+      ...projetos.map((n) => item({ href: hrefOf(eco, n.file), titulo: cardTitle(n), descricao: n.blurb })), `${I(16)}</ul>`],
   }));
-  // RF-F1-15: carreira e vídeos, depois dos temas (corrige DV-2).
-  const ent = Object.fromEntries(eco.entradas.map((e) => [e.id, e]));
-  const entradaCartao = (e) => cartao({
-    href: hrefOf(eco, e.file), tag: e.label, titulo: e.titulo, descricao: e.descricao, chamada: e.chamada,
-  });
-  L.push('');
-  L.push(`${I(16)}<!-- Carreira e vídeos -->`);
+
+  // INV-8: cada página uma só vez, no seu tema principal. Fechada, mas sempre no HTML.
+  const total = grupos.reduce((n, t) => n + t.principais.length, 0);
   L.push(secao({
-    id: 'trajetoria', eyebrow: 'Quem escreve', titulo: 'Carreira e vídeos',
-    resumo: 'A carreira profissional, as narrativas pessoais e os vídeos do canal.',
-    cartoes: [
-      entradaCartao(ent.curriculo),
-      ...eco.trajetoria.map((s) => cartaoNo(eco, temas, eco.nodes[s])),
-      entradaCartao(ent.videos),
-    ],
+    id: 'lista', titulo: 'Lista completa',
+    corpo: [`${I(16)}<details class="ct-completa"><summary>Mostrar as ${total} páginas, por tema principal</summary>`,
+      ...grupos.filter((t) => t.principais.length).map((t) => [
+        `${I(16)}<section data-tema="${t.id}" aria-labelledby="lista-${t.id}">`,
+        `${I(16)}<h3 id="lista-${t.id}">${esc(t.nome)}</h3>`,
+        `${I(16)}<ul class="ct-lista">`,
+        ...t.principais.map((s) => itemNo(eco, temas, eco.nodes[s], t.id)),
+        `${I(16)}</ul></section>`,
+      ].join('\n')),
+      `${I(16)}</details>`],
+  }));
+
+  // RF-F1-15: carreira e vídeos, no fim.
+  const ent = Object.fromEntries(eco.entradas.map((e) => [e.id, e]));
+  const entrada = (e) => item({ href: hrefOf(eco, e.file), titulo: e.titulo, descricao: e.descricao });
+  L.push(secao({
+    id: 'trajetoria', titulo: 'Carreira e vídeos',
+    corpo: [`${I(16)}<ul class="ct-lista">`, entrada(ent.curriculo),
+      ...eco.trajetoria.map((s) => itemNo(eco, temas, eco.nodes[s])), entrada(ent.videos), `${I(16)}</ul>`],
   }));
   // RF-FD-26: link de subscrição do feed RSS.
-  L.push('');
-  L.push(`${I(16)}<p class="text-center text-sm text-gray-400 mt-8"><a href="/feed.xml" class="${LINK}">Assinar o feed RSS</a></p>`);
-  L.push(`${I(12)}</div>`);
+  L.push(`${I(12)}<p class="ct-feed"><a href="/feed.xml" class="${LINK}">Assinar o feed RSS</a></p>`);
   return `\n${L.join('\n')}\n${I(12)}`;
 }
 
 /** public/catalogo.md — buildMd sobre a entrada de pages.mjs, cujas seções vêm do YAML. */
-export function renderMd() {
-  return buildMd(PAGES.find((p) => p.slug === 'catalogo'));
+export function renderMd({ eco } = loadEcossistema()) {
+  const pagina = PAGES.find((p) => p.slug === 'catalogo');
+  const linhas = novidades(eco, videosDoSite()).map((r) => `- [${r.titulo}](${SITE}${r.rota}) — ${[r.formato, `publicado em ${dataCurta(r.data)}`,
+    r.minutos && `leitura estimada: ${r.minutos} min`].filter(Boolean).join(' · ')}`);
+  const [intro, ...temas] = pagina.mdSections;
+  const percursos = trilhas(eco).map((t) => [`**${t.titulo}** (leitura estimada: ${horas(t.minutos)})`, '',
+    ...t.itens.map((n, i) => `${i + 1}. [${n.titulo}](${publicUrl(n.file)})`)].join('\n')).join('\n\n');
+  return buildMd({ ...pagina, mdSections: [intro, { h: 'Recentes', body: linhas.join('\n') }, { h: 'Trilhas', body: percursos }, ...temas] });
 }
 
 /** Conteúdo entre os marcadores, ou null se faltar algum. */

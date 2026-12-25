@@ -404,6 +404,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Salesforce and sales",
+          "item": "https://mauricio.issei.com.br/temas/salesforce-e-vendas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Reverse Engineering Assisted by AI — Mapping Legacy Truth"
         }
       ]
@@ -425,7 +431,7 @@
           "name": "Why freeze the As-Is before modernizing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because every legacy system suffers from \"tribal knowledge\": rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High fidelity As-Is is the security network of transformation."
+            "text": "Because every legacy system suffers from \"tribal knowledge\": rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High-fidelity As-Is is the security network of transformation."
           }
         },
         {
@@ -441,7 +447,7 @@
           "name": "What is the Evidence Matrix?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a multifaceted pool that prevents false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule)."
+            "text": "It is a multifaceted pool that avoids false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule)."
           }
         },
         {
@@ -492,17 +498,17 @@
 <!-- AEO:END -->
 <style id="sh-trilha">
 /* Cabeçalho comum do site (F1b, RF-F1b-16): a barra de seções fica abaixo dele e o foco para abaixo dos dois (WCAG 2.4.11). */
-#navbar { top: var(--sh-altura, 0px); }
 html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
 /* No celular, só o cabeçalho do site fica fixo: a barra de seções rola junto com a página. */
 @media (max-width: 639.98px) {
+  .barra-secoes { position: static; height: auto; }
   #navbar { position: static; }
   #conteudo > section:first-child { padding-top: 0; }
   html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 1rem); }
 }
 </style>
 <!-- SITE-HEADER-CSS:START -->
-<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
 <!-- SITE-HEADER-CSS:END -->
 
     <link rel="alternate" hreflang="pt-BR" href="https://mauricio.issei.com.br/proposta-engenharia-reversa" />
@@ -515,11 +521,13 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
 <!-- SITE-HEADER:START -->
 <header class="sh" translate="no"><div class="sh-in">
 <a class="sh-marca" href="/en/">Maurício Yokoyama Issei</a>
+<a class="sh-idioma" href="/proposta-engenharia-reversa.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT: versão em português">PT</a>
 <a class="sh-busca" href="/busca">Search</a>
 <button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>
 <nav class="sh-nav" aria-label="Site navigation"><ul id="sh-lista" class="sh-lista"><li><a href="/en/">Home</a></li><li><a href="/en/curriculo.html">Career</a></li><li><a href="/en/catalogo.html" aria-current="true">Content</a></li><li><a href="/videos.html">Videos</a></li></ul></nav>
 </div></header>
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
+<nav class="sh-trilha" translate="no" aria-label="You are here"><ol><li><a href="/en/catalogo.html">Content</a></li><li><a href="/en/catalogo.html#tema-salesforce-e-vendas">Salesforce and sales</a></li><li aria-current="page">Reverse Engineering Assisted by AI — Salesforce</li><li class="sh-tambem"><span>Also in:</span> <a href="/en/catalogo.html#tema-engenharia-agentica">Agentic engineering</a></li></ol></nav>
 <!-- SITE-HEADER:END -->
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQ9R3GV3" height="0" width="0"
@@ -527,7 +535,9 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- ══════════ NAVBAR ══════════ -->
-    <nav class="fixed w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
+    <!-- Altura zero: a barra gruda abaixo do cabeçalho sem cobrir o caminho "Conteúdos › Tema" (NAV-05) -->
+    <div class="barra-secoes sticky z-50 h-0" style="top: var(--sh-altura, 0px)">
+    <nav class="absolute top-0 w-full z-50 border-b border-white/5 transition-all duration-300" id="navbar" aria-label="Page sections"
         style="background: rgba(13, 17, 23, 0.85); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
@@ -608,6 +618,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
             <a href="#analise" class="block text-sm text-gray-300 hover:text-cyan-400 transition-colors">Analysis</a>
         </div>
     </nav>
+    </div>
 
     <main id="conteudo">
         <!-- ══════════ SEÇÃO 1: HERO (WebGL Background) ══════════ -->
@@ -872,7 +883,7 @@ declaratives.
                             <h3 class="text-lg font-bold text-white mb-3">Custom Metadata & Settings</h3>
                             <p class="text-gray-400 text-sm leading-relaxed">
                                 Custom Metadata Types, Custom Settings and parameter data on objects
-administrative — changing the logic of the code at execution time <strong
+administrative — changing the logic of the code at runtime <strong
                                     class="text-white">without deploy</strong>.
                             </p>
                             <div class="flex flex-wrap gap-2 mt-4">
@@ -998,7 +1009,7 @@ map <strong class="text-white">all spectrum of systemic behaviors</strong>.
                     <h4 class="text-white font-bold text-base mb-2">Core Business Rules</h4>
                     <p class="text-gray-400 text-xs leading-relaxed">
                         Logic that translates the commercial operation.
-                        <em class="block mt-1 text-cyan-400/70">"Contracts above R $ 100k require heave
+                        <em class="block mt-1 text-cyan-400/70">"Contracts over R $ 100k require heave
 Board"</em>
                     </p>
                 </div>
@@ -1032,9 +1043,9 @@ Board"</em>
                                 d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
                         </svg>
                     </div>
-                    <h4 class="text-white font-bold text-base mb-2">Workarounds & Exceptions</h4>
+                    <h4 class="text-white font-bold text-base mb-2">Works & Exceptions</h4>
                     <p class="text-gray-400 text-xs leading-relaxed">
-                        Parametrizated technical debts.
+                        Parametrizated technical duties.
                         <em class="block mt-1 text-yellow-400/70">"Validation ignored if Profile is SystemAdmin or
 ID = X"</em>
                     </p>
@@ -1141,7 +1152,7 @@ Request for a Functional Specialist (SME) and a Tech Lead.</p>
                         <div>
                             <h5 class="text-white font-semibold text-sm mb-1">Opacity isolation</h5>
                             <p class="text-gray-400 text-xs leading-relaxed">Managed packages and opaque integrations
-tagged as "Black Box" with documented I/O via logs.</p>
+tweeted as "Black Box" with documented I/O via logs.</p>
                         </div>
                     </div>
                 </div>
@@ -1190,10 +1201,10 @@ redesign or discontinue.
                         </svg>
                     </div>
                     <div class="text-xs font-black uppercase tracking-widest mb-2" style="color: #34d399;">Withheld
-(Migrade As-Is)</div>
+(Migrates As-Is)</div>
                     <h3 class="text-lg font-bold text-white mb-3">Intact Preservation</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        Components that work properly and have low risk. Migrates without logical change to
+                        Components that function properly and have low risk. Migrates without logical change to
 the new architecture.
                     </p>
                 </div>
@@ -1215,7 +1226,7 @@ the new architecture.
                     <h3 class="text-lg font-bold text-white mb-3">Sustained Logic, Tech Changed</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Business rule preserved, but modernized implementation. Ex: Workflow Legacy rule →
-Modern Flow/Appex with scenarios Parity BDD.
+Modern Flow/Apex with scenarios Parity BDD.
                     </p>
                 </div>
 
@@ -1259,7 +1270,7 @@ full traceability of the inventory.
                     </div>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Scenes <strong class="text-cyan-400">Given-When-Then</strong> extracted become the set
-Regression officer. If the new architecture passes all the BDD tests in the previous environment, the
+Regression officer. If the new architecture passes all BDD tests from the previous environment, the
                         <em>business parity is guaranteed</em>.
                     </p>
                 </div>
@@ -1494,7 +1505,7 @@ for To-Be requirements.
                     <ul class="space-y-4 text-sm text-gray-400 leading-relaxed">
                         <li class="flex items-start gap-2">
                             <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2"></span>
-                            <span><strong class="text-white">Breakup Discovery vs. Doc Alive:</strong> "As-Is"
+                            <span><strong class="text-white">Breakup Discovery vs. Doc Viva:</strong> "As-Is"
 frozen as project with start, middle and end works brilliantly in refactoring.
                             </span>
                         </li>
@@ -1506,7 +1517,7 @@ the risk of hallucinations in To-Be requirements.</span>
                         <li class="flex items-start gap-2">
                             <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2"></span>
                             <span><strong class="text-white">Model Context Protocol (MCP):</strong> Local navigation
-dramatically reduces costs vs. copying entire repository to the LLM context.</span>
+reduces costs drastically vs. copy entire repository to the LLM context.</span>
                         </li>
                     </ul>
                 </div>
@@ -1524,7 +1535,7 @@ dramatically reduces costs vs. copying entire repository to the LLM context.</sp
                                 <line x1="12" y1="17" x2="12.01" y2="17" />
                             </svg>
                         </div>
-                        <h3 class="text-white font-bold text-lg">It's still Hypothesis</h3>
+                        <h3 class="text-white font-bold text-lg">It's still Hypothesis.</h3>
                     </div>
                     <ul class="space-y-4 text-sm text-gray-400 leading-relaxed">
                         <li class="flex items-start gap-2">
@@ -1638,7 +1649,7 @@ unequivocally its value for final modernization.
   <div class="aeo-tldr">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">What is Reverse Engineering Assisted by AI</h2>
-    <p class="aeo-tldr__lede">Before modernizing (To-Be), it is necessary <strong>freeze a high-fidelity photo of what the system really does today (As-Is)</strong>. Critical knowledge usually lives hidden — in Apex, fragmented Flows and in the head of a few. Modernizing without mapping is erasing vital rules without knowing.</p>
+    <p class="aeo-tldr__lede">Before modernizing (To-Be), it is necessary <strong>freeze a high-fidelity photo of what the system really does today (As-Is)</strong>. Critical knowledge is usually hidden — in Apex, fragmented Flows, and in the head of a few. Modernizing without mapping is erasing vital rules without knowing.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Discovery guided by journeys</strong> — starts from a business journey and follows the execution trail, isolating the dead code.</li>
       <li><strong>Evidence Matrix</strong> — crosses structural, state, operational and human inputs to avoid false positives.</li>
@@ -1656,7 +1667,7 @@ unequivocally its value for final modernization.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Why freeze the As-Is before modernizing?</summary>
-      <div class="aeo-faq__a"><p>Because every legacy system suffers from &quot;tribal&quot; knowledge: rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High fidelity As-Is is the security network of transformation.</p></div>
+      <div class="aeo-faq__a"><p>Because every legacy system suffers from &quot;tribal&quot; knowledge: rules that sustain business but that nobody wrote. Modernizing without mapping erases vital rules without knowing — High-fidelity As-Is is the security network of transformation.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What's the best discovery strategy?</summary>
@@ -1664,7 +1675,7 @@ unequivocally its value for final modernization.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the Evidence Matrix?</summary>
-      <div class="aeo-faq__a"><p>It is a multifaceted pool that prevents false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule).</p></div>
+      <div class="aeo-faq__a"><p>It is a multifaceted pool that avoids false positives: structural inputs (metadata, Apex, Flows), state (Custom Metadata/Settings), operational (Event Monitoring, Debug Logs, which reveal zombie code) and human (commits, tickets, interviews, which give the why of the rule).</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is the Behavioral Inventory?</summary>

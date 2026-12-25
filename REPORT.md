@@ -226,6 +226,11 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Testes:** `tests/elementos-visuais.spec.js` (RF-EV-06 agora cobra a ausência) e `tests/index.spec.js` no Chromium. Independência: self-reported ⚠️.
 - **Nota 38 — Ajuste de texto em "A quem a empresa delega" (22/11/2026).** Só texto: manchete do caso, um parágrafo novo no card "Como terminou" (`.dl-desfecho p + p` com margem) e um aviso abaixo do lead do checklist, com a classe `.dl-fontes-caso` já existente (`#9da7b3`, acima de 4,5:1). Nenhum padrão interativo muda.
   - **Testes:** `tests/a-quem-a-empresa-delega.spec.js` no Chromium e no mobile: 7 passam, incluindo axe. `a11y-static`: 0 erros. Independência: self-reported ⚠️.
+- **Nota 42 — Datas, tempo de leitura e recentes (24/12/2026).** Evolução v2.0, lote 4. Os cartões do catálogo, dos temas e dos vídeos ganham uma linha com data (`<time>`) e leitura estimada. O catálogo ganha a seção "Recentes", com `h2` e lista. Os recentes da home saem por data. A continuação distribui melhor os destinos.
+  - **Padrões:** a data é texto, com `datetime` em ISO. No cartão de vídeo, "Publicado em" existe só para leitor de tela. Nenhuma cor nova: a linha usa o cinza da etiqueta que já existia.
+  - **Testes:** `tests/metadados.test.mjs`. Layout conferido no Chromium a 390 px e a 1280 px.
+  - **Espelhos `/en/`:** regenerados pelo Argos (272 em dia). As datas numéricas saem por extenso em inglês ("7 May 2026"), porque 07/05 se lê como 5 de julho nos EUA. Mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
 - **Nota 41 — Regeneração dos metadados (24/12/2026).** Evolução v2.0, lote 3. Em `src/`, só o `title` de um `<link rel="alternate">` no `<head>` de `src/catalogo.html` mudou.
   - **Interface:** nenhuma mudança visível, de estrutura, cor, foco ou componente. Os gêmeos `.md` de cinco páginas receberam o texto que as páginas já tinham.
   - **Modelo de página nova (`scripts/nova-pagina/`):** o teste que ele cria (um `h1`, 320 px sem rolagem horizontal, primeiro Tab no link de pular, axe sem violação séria) passou no Chromium, em desktop e celular, com uma página descartável.
@@ -343,4 +348,30 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
 - **Nota 35 — Posicionamento em arquitetura de soluções (09/12/2026).** Só texto: título e resumo do `cv.json` (propagam ao `jobTitle` do JSON-LD e ao hero da Carreira), `<title>` e metadados da home e da Carreira, e o rodapé de `/apresentacao`. Spec: `docs/specs/posicionamento/ANALISE-arquitetura-de-solucoes.md`.
   - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Os textos novos ficam nos mesmos elementos.
   - **Espelhos /en/:** regenerados pelo Argos (`i18n:check`: 234 em dia). Mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
+- **Nota 43 — Catálogo compacto e páginas de tema (24/12/2026).** Evolução v2.0, lote 5 (NAV-01, NAV-02, NAV-10). `src/catalogo.html` troca os cartões por listas: busca, recentes, trilhas, 10 temas, projetos, lista completa e carreira. As páginas `/temas/<tema>` separam páginas, vídeos com artigo e vídeos sem artigo, com um "Comece por aqui".
+  - **Estrutura:** um `h1`, `h2` por seção e `h3` por tema. Trilhas, lista completa e vídeos sem artigo usam `<details>` nativo: abrem por teclado e sem JavaScript. A busca é um `<form role="search">` com rótulo visível; sem JavaScript, leva a `/busca`.
+  - **Testes (Chromium):** `catalogo`, `apresentacao.ecossistema`, `feed`, `videos`, `busca`, `site-header` e `transicoes`: 120 passam e 1 é pulado. axe (A, AA e boas práticas) em `/catalogo` e `/temas/engenharia-agentica`, com tudo aberto, a 390 e 1280 px: 0 violações.
+  - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 45 — Busca por seções e "Ver todos" (24/12/2026).** Evolução v2.0, lote 6 (BUS-01 a BUS-08). `public/js/busca.js`: páginas antes de vídeos, total por grupo e um botão que completa a lista.
+  - **Teclado e leitor de tela:** o botão diz o total e o grupo ("Ver todos os 56 em Vídeos"). Ao acionar, o foco vai ao primeiro resultado novo e o `role="status"` anuncia o total do grupo. Alvo de 44 px.
+  - **Testes (Chromium):** `busca`, `catalogo` e `site-header`: 62 passam e 1 é pulado, com axe na lista expandida, sem violação séria.
+  - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 46 — Caminho, idioma e botão de cookies (24/12/2026).** Evolução v2.0, lote 7 (NAV-05, NAV-07, NAV-08). O cabeçalho comum ganha o link "EN"/"PT" e, nas páginas editoriais, o caminho Conteúdos › tema › página. O botão de cookies sai do canto e vai para o fim da página, com texto visível. Padrões em `A11Y-DECISIONS.md`.
+  - **Barras de página:** 8 páginas tinham uma barra `fixed` que cobria o caminho. A barra passa a grudar abaixo do cabeçalho, sem cobrir nada.
+  - **Foco:** ao fechar a faixa ou salvar as preferências, o foco vai ao `<main>` e a página não rola. Antes, abrir o diálogo já rolava a página de trás.
+  - **Testes (Chromium):** 307 passam e 1 é pulado em 17 grupos de testes. Três falham só na máquina da nuvem, que bloqueia a CDN do Alpine e serve o build em vez dos módulos (`independent.spec.js`, menus de `salesforce-agentic-*` e painel do OCC). axe em 4 páginas, a 390 e 1280 px: nenhuma violação séria.
+  - **Alvo de toque:** os links do caminho têm 44 px de altura também no celular. O CI apontou 36 px na primeira versão.
+  - **Limite:** em `life` e `life3d`, que não rolam, o botão continua fixo no canto e encosta na barra de progresso a 320 px.
+  - **Espelhos `/en/`:** regenerados pelo Argos no GitHub Actions, com a mesma estrutura das páginas em português.
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 47 — Artigos de vídeo, lote 3M (24/12/2026).** Só conteúdo gerado: 5 fichas de `content/videos/` passam a artigo publicado. `npm run gen` regenera as páginas em `src/videos/`, as páginas de tema, `src/videos.html` e o bloco de temas de `src/catalogo.html`.
+  - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Em `src/catalogo.html` só muda o texto da contagem de cada tema ("65 vídeos, 51 com artigo").
+  - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório: `src/catalogo.html` não está na lista de gerados de `scripts/gate/a11y-atualidade.mjs`, porque só o bloco de temas é gerado. Testes `videos.*` (45) e `node scripts/gerar.mjs --check` passam. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
+  - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
+- **Nota 48 — Artigos de vídeo, lote 3N (24/12/2026).** Só conteúdo gerado: 5 fichas de `content/videos/` passam a artigo publicado. `npm run gen` regenera as páginas em `src/videos/`, as páginas de tema, `src/videos.html`, o bloco de temas e a lista "Recentes" de `src/catalogo.html` e o bloco `HM:*` de `src/index.html`.
+  - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Nas listas geradas só muda o texto: as contagens por tema e quais vídeos aparecem entre os recentes.
+  - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório, porque a regra da Nota 47 ainda não cobre a lista "Recentes" do catálogo nem o bloco da página inicial (o PR 273 da evolução v2.0 cobre). Testes `videos.*` (45) e `npm run gen` em sincronia. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
   - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.

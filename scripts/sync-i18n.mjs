@@ -112,10 +112,17 @@ function carregaMapa() {
  * CRLF enquanto o runner do CI (Linux) grava LF para o mesmo conteúdo. Hashear
  * os bytes crus faz o mesmo arquivo, sem nenhuma mudança de conteúdo, produzir
  * dois sha256 diferentes — e todo espelho aparece "velho" num dos dois lados.
+ *
+ * O cabeçalho comum fica fora do hash: gen-cabecalho.mjs o escreve direto nos dois idiomas, e o
+ * `--check` dele cobre os espelhos. Sem isso, criar o espelho de uma página nova põe o link "EN" na
+ * página em português e o espelho recém-criado já nasceria "velho" (evolução v2.0, NAV-07).
  */
+const semCabecalho = (texto) => texto
+  .replace(/(<!-- SITE-HEADER:START -->)[\s\S]*?(<!-- SITE-HEADER:END -->)/, '$1$2')
+  .replace(/(<!-- SITE-HEADER-CSS:START -->)[\s\S]*?(<!-- SITE-HEADER-CSS:END -->)/, '$1$2');
 const sha = (caminho) =>
   createHash('sha256')
-    .update(readFileSync(caminho, 'utf-8').replace(/\r\n/g, '\n'))
+    .update(semCabecalho(readFileSync(caminho, 'utf-8').replace(/\r\n/g, '\n')))
     .digest('hex');
 
 function leManifesto() {

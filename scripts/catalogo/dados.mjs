@@ -87,6 +87,17 @@ export function validar({ eco, temas }) {
     if (!slugs.has(c.to)) erros.push(`INV-4: crosslink to ${c.to}`);
   }
 
+  // INV-9 (evolução v2.0, §7.2)
+  const vistas = new Set();
+  for (const t of eco.trilhas || []) {
+    if (!t.id || !t.titulo || vistas.has(t.id)) erros.push(`INV-9: trilha sem id, sem título ou repetida: ${t.id}`);
+    vistas.add(t.id);
+    const itens = t.itens || [];
+    if (itens.length < 2 || itens.length > 6) erros.push(`INV-9: ${t.id}: ${itens.length} itens (esperado 2 a 6)`);
+    if (new Set(itens).size !== itens.length) erros.push(`INV-9: ${t.id}: item repetido`);
+    for (const s of itens) if (!slugs.has(s) || nodes[s].catalogo === false) erros.push(`INV-9: ${t.id}: ${s} não é um nó com cartão`);
+  }
+
   // INV-5
   const absolutosPrevistos = new Set(['/videos.html']);
   const files = [...Object.values(nodes).map((n) => n.file), ...(eco.entradas || []).map((e) => e.file)];
@@ -173,4 +184,12 @@ export function catalogoMdSections({ eco, temas } = loadEcossistema()) {
   linhas.push(item(ent.videos.titulo, ent.videos.file, ent.videos.descricao));
   secs.push({ h: 'Carreira e vídeos', body: linhas.join('\n') });
   return secs;
+}
+
+let lido;
+/** Tema principal da página editorial: o primeiro da lista `temas` do nó. null na trajetória e fora do YAML (NAV-05). */
+export function temaPrincipal(slug, dados = (lido ??= loadEcossistema())) {
+  const n = dados.eco.nodes[slug];
+  const id = n?.pillar && n.temas?.[0];
+  return id ? { id, nome: dados.temas[id].nome } : null;
 }

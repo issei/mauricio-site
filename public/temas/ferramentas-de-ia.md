@@ -2,16 +2,21 @@
 
 Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
 
-## Artigos e páginas
+4 páginas · 27 vídeos, 25 com artigo.
 
-- [Vibe Coding com Devin](https://mauricio.issei.com.br/devin.html) — Estudo · Apresentação. Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.
-- [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia.html) — Estudo · Artigo. Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.
+## Comece por aqui
+
+- [Vibe Coding com Devin](https://mauricio.issei.com.br/devin)
+
+## Páginas e artigos
+
 - [Rattle e verificação formal](https://mauricio.issei.com.br/rattle-verificacao-formal.html) — Estudo · Artigo. A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.
+- [Frustração diante da IA](https://mauricio.issei.com.br/frustracao-diante-da-ia.html) — Estudo · Artigo. Expectativas, comunicação e autorregulação na conversa com a IA: por que a frustração não é só falha técnica nem prova de incapacidade, com áudio, vídeo e 27 referências.
+- [Vibe Coding com Devin](https://mauricio.issei.com.br/devin.html) — Estudo · Apresentação. Engenharia agêntica na prática: o Devin como executor de tarefas de engenharia, da intenção ao código.
 - [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/salesforce-agentic-quickstart.html) — Referência · Tutorial. Passo a passo para configurar o ambiente de desenvolvimento agêntico e realizar o primeiro deploy governado em tempo recorde.
 
-## Vídeos
+## Vídeos com artigo
 
-- [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
 - [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
 - [Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)](https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo) — 3 de dezembro de 2026
 - [Como o Claude Ship Funciona: Automatize Revisões, Correções e Aprovações de Pull Requests](https://mauricio.issei.com.br/videos/como-o-claude-ship-funciona-automatize-revisoes-correcoes-e) — 25 de novembro de 2026
@@ -26,7 +31,6 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)](https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos) — 26 de agosto de 2026
 - [turbovec e a Evolução Vetorial: Busca Local Mais Rápida que o FAISS](https://mauricio.issei.com.br/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que) — 8 de junho de 2026
 - [Conheça o Amazon Quick: O Assistente de IA que Revoluciona o seu Desktop](https://mauricio.issei.com.br/videos/conheca-o-amazon-quick-o-assistente-de-ia-que-revoluciona-o) — 7 de maio de 2026
-- [Gemma 4  Futuro da IA On Device](https://mauricio.issei.com.br/videos/gemma-4-futuro-da-ia-on-device) — 6 de abril de 2026
 - [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — 18 de março de 2026
 - [PaperBanana: IA para Análise e Revisão de Artigos Científicos](https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos) — 3 de fevereiro de 2026
 - [MCP DO NOTION: Briefing de Arquitetura para Automação e Agentes de IA](https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e) — 15 de dezembro de 2025
@@ -34,6 +38,18 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [SEU NOVO ASSISTENTE DE IA: Automação Sem Código com Google Workspace Studio e Gemini](https://mauricio.issei.com.br/videos/seu-novo-assistente-de-ia-automacao-sem-codigo-com-google) — 5 de dezembro de 2025
 - [CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs](https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que) — 4 de dezembro de 2025
 - [GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA](https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da) — 19 de novembro de 2025
-- [Da Ideia ao App em Minutos](https://mauricio.issei.com.br/videos/da-ideia-ao-app-em-minutos) — 28 de outubro de 2025
 - [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — 27 de outubro de 2025
+- [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 - [Galaxy AI  Assistente de Chamada](https://mauricio.issei.com.br/videos/galaxy-ai-assistente-de-chamada) — 27 de outubro de 2025
+- [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025
+
+## Vídeos sem artigo
+
+- [Gemma 4  Futuro da IA On Device](https://mauricio.issei.com.br/videos/gemma-4-futuro-da-ia-on-device) — 6 de abril de 2026
+- [Da Ideia ao App em Minutos](https://mauricio.issei.com.br/videos/da-ideia-ao-app-em-minutos) — 28 de outubro de 2025
+
+## Temas próximos
+
+- [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
+- [Especificação e desenvolvimento](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento)
+- [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)

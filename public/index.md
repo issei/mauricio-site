@@ -34,9 +34,9 @@ As ferramentas mudaram; as perguntas, não.
 
 Hoje estudo agentes de IA perguntando o mesmo de sempre: quem vai operar, o que pode falhar, como saber se funciona. Escrevo e gravo o que ainda estou tentando entender.
 
-- [A quem a empresa delega quando delega à IA?](https://mauricio.issei.com.br/a-quem-a-empresa-delega) — Artigo
-- [Curiosidade e investigação](https://mauricio.issei.com.br/curiosidade-e-investigacao) — Ensaio
-- [Domine a IA com Google Antigravity](https://mauricio.issei.com.br/videos/domine-a-ia-com-google-antigravity-da-codificacao-a) — Vídeo
+- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — Vídeo com artigo
+- [Análise  Lambda Web Adapter](https://mauricio.issei.com.br/videos/analise-lambda-web-adapter) — Vídeo com artigo
+- [As Duas Histórias da Ansiedade](https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade) — Vídeo com artigo
 
 Todos os conteúdos: https://mauricio.issei.com.br/catalogo · Vídeos do canal: https://mauricio.issei.com.br/videos
 

@@ -8,7 +8,7 @@
 
   <title>Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei</title>
   <meta name="description"
-    content="Queries routing and selection of tools in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
+    content="Queries routing and tool selection in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
 
   <link rel="icon"
     href="data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' rx='15' fill='%23192A56'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter, sans-serif' font-size='50' font-weight='bold' fill='white'%3EMI%3C/text%3E%3C/svg%3E" />
@@ -42,7 +42,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
 <meta name="author" content="Maurício Yokoyama Issei" />
 <meta name="theme-color" content="#0d1117" />
-<meta name="keywords" content="case agents, Queries routing, retrieval tool, pre-execution barrier, direction guard, silent crash, digital bank, fast path, agent, BM25F, taxonomy, Platt scaling, TF-IDF, logistic regression, cosine similarity, rust inference, cold hot path, ADR-009" />
+<meta name="keywords" content="case agents, Queries routing, tool retrieval, pre-execution barrier, direction guard, silent crash, digital bank, fast path, agent, BM25F, taxonomy, Platt scaling, TF-IDF, logistic regression, cosine similarity, rush inference, cold hot path, ADR-009" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://mauricio.issei.com.br/en/case-agents" />
 <link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/case-agents.md" title="Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei — Markdown for AI" />
@@ -50,7 +50,7 @@
 <meta property="og:site_name" content="Maurício Yokoyama Issei" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:title" content="Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei" />
-<meta property="og:description" content="Queries routing and selection of tools in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
+<meta property="og:description" content="Queries routing and tool selection in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
 <meta property="og:url" content="https://mauricio.issei.com.br/en/case-agents" />
 <meta property="og:image" content="https://mauricio.issei.com.br/og-case-agents.png" />
 <meta property="og:image:width" content="1200" />
@@ -69,7 +69,7 @@
 <meta property="article:tag" content="Arquitetura de Alta Performance" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei" />
-<meta name="twitter:description" content="Queries routing and selection of tools in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
+<meta name="twitter:description" content="Queries routing and tool selection in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero." />
 <meta name="twitter:image" content="https://mauricio.issei.com.br/og-case-agents.png" />
 <meta name="twitter:creator" content="@mauricioissei" />
 <meta name="twitter:site" content="@mauricioissei" />
@@ -135,7 +135,7 @@
         "@id": "https://mauricio.issei.com.br/en/case-agents#webpage"
       },
       "headline": "Case Agents: Queries Routing and Safe Selection of Tools in Banking Agent",
-      "description": "Queries routing and selection of tools in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero.",
+      "description": "Queries routing and tool selection in a banking agent: a four-layer pre-execution barrier led to 7 incorrect executions to zero.",
       "author": {
         "@id": "https://mauricio.issei.com.br/en/#author"
       },
@@ -147,7 +147,7 @@
       "inLanguage": "en-US",
       "image": "https://mauricio.issei.com.br/og-case-agents.png",
       "isAccessibleForFree": true,
-      "keywords": "case agents, Queries routing, retrieval tool, pre-execution barrier, direction guard, silent crash, digital bank, fast path, agent, BM25F, taxonomy, Platt scaling, TF-IDF, logistic regression, cosine similarity, rust inference, cold hot path, ADR-009",
+      "keywords": "case agents, Queries routing, tool retrieval, pre-execution barrier, direction guard, silent crash, digital bank, fast path, agent, BM25F, taxonomy, Platt scaling, TF-IDF, logistic regression, cosine similarity, rush inference, cold hot path, ADR-009",
       "codeRepository": "https://github.com/issei/case-agents",
       "programmingLanguage": "Python, Rust",
       "about": [
@@ -192,6 +192,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Agentic engineering",
+          "item": "https://mauricio.issei.com.br/temas/engenharia-agentica"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei"
         }
       ]
@@ -205,7 +211,7 @@
           "name": "What is the Case Agents project?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the development and evaluation of the brain routing and selection of tools of a digital banking service agent. It classifies the message in FAST PATH or AGENT, retrieves the 2 most relevant tools between 285 and applies a 4-layer pre-execution barrier before calling any LLM."
+            "text": "It is the development and evaluation of the brain routing and selection of tools of a digital banking service agent. It classifies the message into FAST PATH or AGENT, retrieves the 2 most relevant tools between 285 and applies a 4-layer pre-execution barrier before calling any LLM."
           }
         },
         {
@@ -221,7 +227,7 @@
           "name": "How does the steering guard work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Direction Guard (G4) analyzes the query verb and compares it to the mode of operation (read/write) stated in the tool. If the query is read and the tool is written, the system completely discards the tool to prevent irreversible damage to the client's registration."
+            "text": "The Direction Guard (G4) analyzes the query verb and compares it to the mode of operation (read/write) stated in the tool. If the query is read and the tool is written, the system completely discards the tool to avoid irreversible damage to the client's registration."
           }
         },
         {
@@ -245,7 +251,7 @@
           "name": "How does High Performance Production Architecture (ADR-009) work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The productive architecture rigidly separates Cold Path (training and calibration in Python 3.12 offline/CI) from Hot Path (OmniRoute Inference Gateway in Rust/Go stateless online). With built-in in-process engine, the hot path reaches latency p99 below 1-3 ms, eliminates Garbage Collection pauses and runs the guard rails directly in RAM memory."
+            "text": "The productive architecture rigidly separates Cold Path (training and calibration in Python 3.12 offline/CI) from Hot Path (OmniRoute Inference Gateway in Rust/Go stateless online). With built-in in-process engine, the hot path reaches p99 latency below 1-3 ms, eliminates Garbage Collection pauses and runs the guard rails directly in RAM memory."
           }
         }
       ]
@@ -272,7 +278,7 @@
           "@type": "DefinedTerm",
           "@id": "https://mauricio.issei.com.br/en/case-agents#g-colapso-capacidade",
           "name": "Capacity Collapse",
-          "description": "Grouping of redundant operational variants under a unique canonical capacity."
+          "description": "Grouping redundant operational variants under a unique canonical capacity."
         },
         {
           "@type": "DefinedTerm",
@@ -287,7 +293,7 @@
 </script>
 <!-- AEO:END -->
 <!-- SITE-HEADER-CSS:START -->
-<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
 <!-- SITE-HEADER-CSS:END -->
 
     <link rel="alternate" hreflang="pt-BR" href="https://mauricio.issei.com.br/case-agents" />
@@ -300,11 +306,13 @@
 <!-- SITE-HEADER:START -->
 <header class="sh" translate="no"><div class="sh-in">
 <a class="sh-marca" href="/en/">Maurício Yokoyama Issei</a>
+<a class="sh-idioma" href="/case-agents.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT: versão em português">PT</a>
 <a class="sh-busca" href="/busca">Search</a>
 <button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>
 <nav class="sh-nav" aria-label="Site navigation"><ul id="sh-lista" class="sh-lista"><li><a href="/en/">Home</a></li><li><a href="/en/curriculo.html">Career</a></li><li><a href="/en/catalogo.html" aria-current="true">Content</a></li><li><a href="/videos.html">Videos</a></li></ul></nav>
 </div></header>
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
+<nav class="sh-trilha" translate="no" aria-label="You are here"><ol><li><a href="/en/catalogo.html">Content</a></li><li><a href="/en/catalogo.html#tema-engenharia-agentica">Agentic engineering</a></li><li aria-current="page">Case Agents: the wrong tool is not an acceptable approach Maurício Yokoyama Issei</li></ol></nav>
 <!-- SITE-HEADER:END -->
 
   <div class="ca-readbar" aria-hidden="true"><span data-readbar></span></div>
@@ -344,7 +352,7 @@
         <p class="ca-hero__thesis">
           285 tools, 30 queries, a critical mission banking domain. As a pre-execution barrier of four
 layers led 7 incorrect executions to zero — and how the solution evolved from a proof of concept (PoC) to a
-High performance productive architecture blueprint with Cold/Hot Path decoupling and SLAs sub-2ms.
+high performance productive architecture blueprint with Cold/Hot Path decoupling and SLAs sub-2ms.
         </p>
 
         <div class="ca-hero__cta">
@@ -355,7 +363,7 @@ High performance productive architecture blueprint with Cold/Hot Path decoupling
             Productive Architecture (Rust/Go) ↓
           </a>
           <a class="ca-btn ca-btn--secondary" href="#estrategia-branches">
-            Branches Strategy ↓
+            Branch Strategy ↓
           </a>
         </div>
 
@@ -404,7 +412,7 @@ Trust is knowing when not to execute any.
     <ul>
       <li><span class="ed-mode">Understand</span> <a href="#problema">The Problem</a>, <a href="#crash-silencioso">The Silent Crash</a> and <a href="#barreira">The four-layer barrier</a>: what was requested, the failure that 54 tests did not catch and the solution that zeroed the incorrect executions.</li>
       <li><span class="ed-mode">Check</span> <a href="#evidencia">The suite of 72 tests</a> and <a href="#limitacoes">Real limitations</a>: what the numbers prove and what the benchmark does not cover.</li>
-      <li><span class="ed-mode">Apply</span> <a href="#governanca-catalogo">Catalog governance</a> and <a href="#metodo">The agency method</a>why the problem was the catalog, not the vectorization, and how the project was developed.</li>
+      <li><span class="ed-mode">Apply</span> <a href="#governanca-catalogo">Catalog governance</a> and <a href="#metodo">The agency method</a>: why the problem was the catalog, not the vectorization, and how the project was developed.</li>
       <li><span class="ed-mode">Deepen</span> <a href="#tecnicas-estatisticas">Statistical techniques in Python</a> and <a href="#arquitetura-produtiva">The productive architecture</a>: the code of each guard and the evolution of the proof of concept to Rust and Go.</li>
     </ul>
   </nav>
@@ -421,12 +429,12 @@ Trust is knowing when not to execute any.
           <p>
             <em>"The Machine of Trust: Case Study in Agentic development Banking"</em> —
 general view before technical deepening: the problem, the Silent Crash, the barrier of
-Four guards and what the numbers prove -- and what they don't prove.
+four guards and what the numbers prove -- and what they don't prove.
           </p>
         </div>
         <div class="ca-video">
           <iframe src="https://www.youtube-nocookie.com/embed/JSYL3Ax7A7o?rel=0&amp;modestbranding=1"
-            title="The Trust Machine: Case Study in Agentic development Banking — project summary"
+            title="The Trust Machine: Case Study in Agentic development Bank — project summary"
             aria-label="Video: The Trust Machine — Case Agents Summary in 8 Minutes"
             loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -538,7 +546,7 @@ score of the retriever, relative margin and the verb of the query. Nothing more.
           <p class="ca-lede">
             In senior software engineering, a technical solution does not exist in the vacuum. The official repository
             <code translate="no">case-agents</code> implements and documents <strong>two active architectural approaches in parallel branches</strong>,
-demonstrating the deliberate transition of an exploratory Concept Proof (PoC) to a mission-critical governance system.
+demonstrating the deliberate transition from an exploratory Concept Proof (PoC) to a mission-critical governance system.
           </p>
         </div>
 
@@ -584,7 +592,7 @@ Ideal for quick validation of product viability and starting benchmark.
                 <li><strong>Pro:</strong> Clean code (~560 lines in four modules and a script), easy to audit and deliver in a few days.</li>
                 <li><strong>Pro:</strong> Low cognitive friction for early-stage teams.</li>
                 <li><strong>Against:</strong> Branch Harness Prints <strong>26.3% of Precision@2</strong>, because it compares the name of the variant with the canonical name; recounted by capacity, are 20/20 in the top-2 (see <a href="#tecnicas-estatisticas">Statistics in Code</a>).</li>
-                <li><strong>Against:</strong> <strong>16.7% abstentions</strong> (5 out of 30), and the steering guard only covers reading→written in the tools that the prefix of the name reveals (167 out of 285 tools).</li>
+                <li><strong>Against:</strong> <strong>16.7% abstentions</strong> (5 out of 30), and the steering guard only covers reading→written in the tools that the prefix name reveals (167 out of 285 tools).</li>
               </ul>
             </div>
 
@@ -608,7 +616,7 @@ Ideal for quick validation of product viability and starting benchmark.
             <p class="ca-small">
               Focus on <strong>banking reliability, compliance and industrial life cycle</strong>. Adopt Spec-Driven Development (SDD),
 9 formal ADRs, canonical capacity taxonomy, Platt Scaling calibration, 4-layer barrier (including Steering Guard)
-and the blueprint for high performance compiled inference.
+and blueprint for compiled high performance inference.
             </p>
 
             <div class="ca-branch-meta">
@@ -778,7 +786,7 @@ The difference between consultation and change is <strong>one word: the verb</st
     <section id="barreira" class="ca-section">
       <div class="ca-wrap">
         <p class="ca-eyebrow">05 · The Rigid Solution</p>
-        <h2>The 4 Layers Pre-Execution Barrier</h2>
+        <h2>The 4 Layer Pre-Execution Barrier</h2>
 
         <div class="ca-prose">
           <p>
@@ -835,7 +843,7 @@ The difference between consultation and change is <strong>one word: the verb</st
         <div class="ca-prose">
           <h3 id="assimetria-deliberada">The deliberate asymmetry of Guard 4</h3>
           <ul>
-            <li><strong>WRITTEN READ CHERY + WRITTEN Tool:</strong> Total disposal of tool. Changing the record of those who just asked is irreversible damage to the customer.</li>
+            <li><strong>KEY CHERY + WRITTEN Tool:</strong> Total disposal of tool. Changing the record of those who just asked is irreversible damage to the customer.</li>
             <li><strong>Written Query + READING Tool:</strong> Score down, don't rule it out. Refer to those who requested change is unfulfilled task — recoverable in the following message.</li>
           </ul>
         </div>
@@ -858,7 +866,7 @@ The difference between consultation and change is <strong>one word: the verb</st
 
         <div class="ca-prose">
           <p>
-            the complete flow of the application until the execution authorisation on the validation engine:
+            the full flow of the application until the execution authorisation on the validation engine:
           </p>
         </div>
 
@@ -940,7 +948,7 @@ Validate the four guards before the execution mock. If there is no transactional
           <p class="ca-lede">
             Whoever decides on this pipeline is not a language model. There are five classic statistical and statistical techniques
 information retrieval, each responding to a concrete problem of banking service. Each technique
-below has two layers: the concept, in simple language, and the Python excerpt that implements it.
+below has two layers: the concept, in simple language, and the Python snippet that implements it.
           </p>
           <p>
             The snippets are from the branch <code translate="no">feature/solucao-enxuta</code> (commit)
@@ -1003,19 +1011,19 @@ LLM or tool. Answer this locally has zero cost of LLM. The router needs to separ
           <p>
             <strong>Concept.</strong> Supervised rating is to teach with examples already labeled: here, 53 messages marked
             <code translate="no">FAST_PATH</code> (25) or <code translate="no">AGENT</code> (28) The model learns what separates the two
-classes and applies this to new messages, in two steps: turn text into numbers and learn a boundary between classes.
+classes and applies this to new messages, in two steps: turning text into numbers and learning a boundary between classes.
           </p>
           <p>
             O <strong>TF-IDF</strong> gives each term a weight that grows with its frequency in the message (TF) and decreases with the number of
 messages from the set containing it (IDF). "De" appears in almost everything and weighs little; "block" appears in few and weighs much.
-With n-grams from 1 to 2 terms, pairs like "second way" also saw terms. Each message becomes a sparse vector (almost everything
+With n-grams of 1 to 2 terms, pairs like "second way" also saw terms. Each message becomes a sparse vector (almost everything
 zero) length 1.
           </p>
           <p>
-            A <strong>logistic regression</strong> transforms a weighted sum of the terms into a probability, between 0 and 1, of a
+            A <strong>logistic regression</strong> transforms a weighted sum of terms into a probability, between 0 and 1, of a
 message be <code translate="no">AGENT</code>. A <strong>regularisation L2</strong> penalty large weights, for model not
 decorate 53 examples; <code translate="no">C</code> control force (1.0 is the scikit-learn pattern and is the value used).
-It is a linear and light classifier, and each term has a coefficient that you can read, which matters in an audit.
+It's a linear, light classifier, and each term has a coefficient that you can read, which matters in an audit.
           </p>
         </div>
 
@@ -1082,7 +1090,7 @@ Real question.
           <ul>
             <li>Vocabulary of <strong>378 terms</strong> (unigrams and bigrams) on the 53 training examples.</li>
             <li>Router <strong>30/30</strong> in benchmark; confusion matrix <span translate="no">FAST_PATH 10 · 0 / AGENT 0 · 20</span>.</li>
-            <li><code translate="no">predict()</code>, already with the calibration of technique 2: median of <strong>2,2 ms</strong> and p95 of <strong>4,4 ms</strong> in 200 local calls (Windows, scikit-learn 1.9).</li>
+            <li><code translate="no">predict()</code>, already with the calibration of technique 2: median <strong>2,2 ms</strong> and p95 of <strong>4,4 ms</strong> in 200 local calls (Windows, scikit-learn 1.9).</li>
           </ul>
         </div>
 
@@ -1091,7 +1099,7 @@ Real question.
           <h3 id="tecnica-calibracao">2 · Probability calibration: Platt scaling and cross-validation stratified</h3>
           <p>
             <strong>Operational problem.</strong> Guard G1 threshold of 0.75 (section <a href="#barreira">The Barrier</a>) is only a policy
-risk if "0.75" means "the model fits in about 75% of cases". Regular logistic regression, with 53 examples and
+risk if "0.75" means "the model fits about 75% of cases". Regular logistic regression, with 53 examples and
 378 terms, shrink the weights and return shy odds, close to 0.5, even when the class is right. No calibration,
 in this branch, <strong>20 of the 20 messages <code translate="no">AGENT</code> Benchmark is below 0.75</strong> (the highest confidence is 0.713),
 Although the router hits them all. The threshold would no longer separate a good decision from a bad decision and only rule out coverage.
@@ -1099,15 +1107,15 @@ Although the router hits them all. The threshold would no longer separate a good
           <p>
             <strong>Concept.</strong> Calibrate is to correct the number scale without changing what the model decides. O
             <strong>Platt schedule</strong> trains a second logistic regression of a single variable on the gross score
-            <em>f</em> The model. Parameters A and B are estimated by maximum likelihood in forecasts made on examples that the
+            <em>f</em> The model. Parameters A and B are estimated by maximum likelihood in predictions made on examples that the
 template <em>no</em> saw in practice (<em>out-of-fold</em>: predictions about the part of the data left out in each round). To estimate them in the very examples of training would measure the
 model memory, not the ability to generalize.
           </p>
           <p>
             A <strong>cross-validation stratified</strong> divides the 53 examples into 3 folds that preserve the proportion of classes; each
-fold serves once as an unseen set. No shuffle (<code translate="no">shuffle=False</code>), the folds are the same in
+fold serves once unseen set. No shuffle (<code translate="no">shuffle=False</code>), the folds are the same in
 Any machine, and the tests are reproducible. Code does not call <code translate="no">StratifiedKFold</code> directly: pass
-            <code translate="no">cv=3</code> to a classifier makes the scikit-learn use this divider (checked in version 1.9). The number of
+            <code translate="no">cv=3</code> to a classifier makes scikit-learn use this divider (checked in version 1.9). The number of
 folds come from the smallest class: 3 if it has at least 3 examples, 2 if it has 2, and without calibration below that, for the
             <code translate="no">fit()</code> do not break into tiny test sets.
           </p>
@@ -1169,13 +1177,13 @@ confidence = float(probs[best_idx])</code></pre>
           <ul>
             <li>No calibration, <strong>20 of 20</strong> messages <code translate="no">AGENT</code> are below 0.75. With calibration, <strong>1 of 20</strong> (0,732).</li>
             <li>
-              In the entire benchmark, G1 barred 2 messages: "I changed number, I need to update the registered phone"
+              In the entire benchmark, G1 barred 2 messages: "I changed my number, I need to update my registered phone."
 (<code translate="no">AGENT</code>, 0.732) and "What documents do I need to open an account?" (<code translate="no">FAST_PATH</code>, 0.718).
 In this branch, G1 is for both routes.
             </li>
             <li>The least confidence accepted is <strong>0,753</strong>: 0.003 slack on the threshold. Calibration corrected the scale, but the margin remains narrow.</li>
             <li>
-              The repository does not measure the calibration itself (Brier score, expected calibration error, reliability curve), only its effect on the threshold.
+              The repository does not measure calibration itself (Brier score, expected calibration error, reliability curve), only its effect on the threshold.
 With 20 queries <code translate="no">AGENT</code>, a reliability curve would have few points per range.
             </li>
           </ul>
@@ -1191,22 +1199,22 @@ the model and cost expensive, so the retriever chooses the 2 most relevant befor
           </p>
           <p>
             <strong>Concept.</strong> A <strong>Cosine similarity</strong> measures the angle between two vectors: 1 when they have the same
-weighted vocabulary, 0 when they do not share any term. As TF-IDF already delivers vectors of length 1, cosine is only
+weighted vocabulary, 0 when they do not share any term. Since TF-IDF already delivers vectors of length 1, cosine is only
 the scalar product, that is, a multiplication of sparse matrix between the query and the 285 tools.
           </p>
           <p>
             The score combines two fields with equal weight. The tool document is <code translate="no">nome + descrição + categoria</code>;
 Intention field is <code translate="no">nome + descrição</code>. Keep fields separate, instead of concatenating everything, exists for
-that L2 normalization does not dilute the original terms when adding synonyms to the same text
+that the L2 standardization does not dilute the original terms when adding synonyms to the same text
 (the <a href="https://github.com/issei/case-agents/blob/main/docs/adr/0006-taxonomia-de-capacidades-e-colapso-de-duplicatas.md" target="_blank" rel="noopener">ADR-006</a>
             ed <code translate="no">main</code> document this problem). A list of functional words (<code translate="no">a</code>,
             <code translate="no">de</code>, <code translate="no">para</code>, <code translate="no">quero</code>...) comes out of vocabulary first, for a
-Query short not only score by prepositions.
+Short Query not only score by prepositions.
           </p>
           <p>
             <strong>A limit on this branch.</strong> The two fields come out of the same text: they differ only by category. Measured, the correlation between
 two similarities is at least 0.97, and the top-1 of the combined score is identical to that of the single field in the 30 queries. Here, α = 0,5
-It hardly changes the result. A second field only helps when it brings new information, like the handwritten glossary of
+It hardly changes the result. A second field only helps when it brings new information, such as the handwritten glossary of
             <code translate="no">main</code>.
           </p>
           <p>
@@ -1215,7 +1223,7 @@ It hardly changes the result. A second field only helps when it brings new infor
             <code translate="no">k=2</code> returns two distinct capacities, not two variants of it. Then the code orders by score
 decreasing and cuts into <code translate="no">k</code>. Candidates with score 0 are discarded: a query without any common word with
 the catalog returns empty list. Empates follow the order of the catalogue, because the <code translate="no">sorted</code> Python is stable.
-This is deterministic for the same file, but it is not an explicit tiebreaker (a <code translate="no">main</code> Untie by the name of
+This is deterministic for the same file, but is not an explicit tiebreaker (a <code translate="no">main</code> Untie by the name of
 capacity).
           </p>
         </div>
@@ -1302,7 +1310,7 @@ Execute if everyone passes. None of them read the <code translate="no">expected_
             <li>
               <strong>G3 · relative margin:</strong> <code translate="no">(s₁ − s₂) / s₁ ≥ 0,25</code>. Measure how much the first candidate wins the second
               <em>in proportion of the score itself</em>. It is relative not to depend on the scale: a difference of 0.03 weighs different when the
-Top-1 is 0.18 and when it's 0.80.
+top-1 is 0.18 and when it's 0.80.
             </li>
           </ul>
         </div>
@@ -1340,7 +1348,7 @@ else:
         </div>
 
         <div class="ca-prose">
-          <p><strong>The margin in three real issues</strong>, all diverted by G3 in the benchmark:</p>
+          <p><strong>The margin in three real issues</strong>, all diverted by G3 in benchmark:</p>
         </div>
 
         <div class="ca-tablewrap">
@@ -1384,7 +1392,7 @@ code; <code translate="no">main</code> are named constants, and the margin is ha
           <p>
             <strong>G4 · steering guard.</strong> It is not a measure of similarity, and the reason is statistical: reading and writing about the
 even given divide almost all the terms (the section <a href="#por-que-nenhum-peso-resolve">Why no weight solves</a> shows the
-arithmetic). Then the direction enters as a declared sign: Query verbs and keywords say whether it is reading or writing, and the
+arithmetic). Then the direction enters as a stated sign: Query verbs and keywords say whether it is reading or writing, and the
 tool name prefix (<code translate="no">consultar_</code>, <code translate="no">atualizar_</code>...) says what kind she is.
 Reading Query with writing tool: zeroed score.
           </p>
@@ -1427,7 +1435,7 @@ if query_direction == "read" and tool_direction == "write":
           <p><strong>Measured and limited in this branch:</strong></p>
           <ul>
             <li>
-              <strong>Protected reading.</strong> "What's the email registered to my account?" <code translate="no">confirmar_email_cadastrado</code>
+              <strong>Protected reading.</strong> "What is the email registered in my account?" <code translate="no">confirmar_email_cadastrado</code>
               (reading) first. <code translate="no">atualizar_email</code> doesn't appear among the first three.
             </li>
             <li>
@@ -1452,7 +1460,7 @@ A <code translate="no">main</code> prohibits this by invariant: reading and writ
           <h3 id="tecnica-metricas">5 · Evaluation and economics metrics</h3>
           <p>
             <strong>Operational problem.</strong> Without measurement, "works" is opinion. And a misread metric is worse than none: cost savings
-It goes up when the system abstains further, even if it answers less.
+It rises when the system abstains further, even if it answers less.
           </p>
           <p>
             <strong>Concept.</strong> A <strong>accuracy</strong> is the proportion of correct answers: correct answers divided by the total. A <strong>confusion matrix 2×2</strong> separates the two errors
@@ -1462,12 +1470,12 @@ then the structure is complete even without cross errors.
           </p>
           <p>
             O <strong>hit rate@k</strong> is the fraction of the queries in which the expected tool appears among the first k. Not Precision@K
-classic (relevant between k, divided by k): with one relevant tool and k = 2, maximum precision@2 would be 0.5. The function if
+classic (relevant between k, divided by k): with one relevant tool and k = 2, the maximum Precision@2 would be 0.5. The function if
 flame <code translate="no">compute_precision_at_k</code>But what she calculates is hit rate.
           </p>
           <p>
-            A <strong>economy</strong> is the percentage reduction against baseline (send all message to the LLM, with all the tools in the prompt),
-with guard to baseline zero. In MVP, costs and latencies come from mock constants (US$ 0.03 per baseline call, US$ 0.01 per
+            A <strong>economy</strong> is the percentage reduction against baseline (send all message to the LLM, with all tools in the prompt),
+with guard for baseline zero. In the MVP, costs and latencies come from mock constants (US$ 0.03 per baseline call, US$ 0.01 per
 called the agent), so the percentage measures the pipeline structure, not a real price.
           </p>
         </div>
@@ -1540,7 +1548,7 @@ if baseline_cost_usd > 0:
               </tr>
               <tr>
                 <td>Abstentions</td>
-                <td>5 (16.7%): 2 per G1.0 per G2, 3 per G3</td>
+                <td>5 (16.7%): 2 per G1.0 per G2.3 per G3</td>
                 <td>printed; division by guard, recount</td>
               </tr>
               <tr>
@@ -1571,7 +1579,7 @@ the same effect as described in <a href="#economia-honesta">Economy without succ
 Less. The execution that comes out of the expected capacity is "Send the pdf of my current invoice" → <code translate="no">reenviar_fatura_email</code>, that the
 dictionary does not group into <code translate="no">consultar_fatura</code>. And the right 15 include the email query, whose reading tool
 dictionary groups under <code translate="no">atualizar_email</code>. The lean branch does not calculate incorrect executions or the balance point of the
-human service cost: these two accounts only exist in the <code translate="no">main</code>.
+Human service cost: these two accounts only exist in the <code translate="no">main</code>.
           </p>
         </div>
 
@@ -1618,7 +1626,7 @@ human service cost: these two accounts only exist in the <code translate="no">ma
               <tr>
                 <td><strong>Direction (G4)</strong></td>
                 <td>name prefix; read-only→write zera</td>
-                <td><code translate="no">mode</code> declared (59 of 285); reading→discard writing, writing→low reading</td>
+                <td><code translate="no">mode</code> Declared (59, 285); reading→discard writing, writing→low reading</td>
               </tr>
               <tr>
                 <td><strong>Metrics</strong></td>
@@ -1669,14 +1677,14 @@ o <strong>Global Interpreter Lock (GIL)</strong>, the <strong>Garbage Collection
               <span class="ca-arch-box__pill ca-arch-box__pill--cold">Python 3.12 · Offline / CI</span>
             </div>
             <p class="ca-small">
-              Keeps the Python ecosystem where it is unbeatable: feature engineering, training with <code translate="no">scikit-learn</code>,
+              Maintains the Python ecosystem where it is unbeatable: feature engineering, training with <code translate="no">scikit-learn</code>,
 calibration via <code translate="no">CalibratedClassifierCV</code> (Platt Scaling), SHAP and generation of deterministic artifacts.
             </p>
 
             <ul class="ca-arch-specs">
               <li><strong>ONNX Export:</strong> Compiled linear inference graph (<code translate="no">modelo_router.onnx</code>).</li>
               <li><strong>CSR Sparsa Matrix:</strong> The 285 documents in the catalogue are pre-computed and serialized in <code translate="no">doc_matrix.csr</code>.</li>
-              <li><strong>Deterministic Vocabulary:</strong> IDF-indexed TF-IDF Dictionary (<code translate="no">vocab_tfidf.json</code>).</li>
+              <li><strong>Deterministic vocabulary:</strong> IDF-indexed TF-IDF Dictionary (<code translate="no">vocab_tfidf.json</code>).</li>
               <li><strong>Banking immutability:</strong> Object Storage versioned artifacts signed with hash SHA-256.</li>
               <li><strong style="color:var(--ca-alert);">Hard Insulation:</strong> The production runtime <strong>never matters Python, numpy or scikit-learn</strong>.</li>
             </ul>
@@ -1732,7 +1740,7 @@ eliminating network jumps, intermediate serialization or IPC calls.
               </tr>
               <tr>
                 <td><strong>Competition</strong></td>
-                <td><code translate="no">tokio</code> (I/O not blocking) + <code translate="no">rayon</code> (data parallelism).</td>
+                <td><code translate="no">tokio</code> (I/O non-blocking) + <code translate="no">rayon</code> (data parallelism).</td>
                 <td>Native Goroutines and canals. Excellent I/O competition.</td>
               </tr>
               <tr>
@@ -1814,7 +1822,7 @@ ensuring that any new team member understands the context, discarded alternative
               <h4 class="ca-adr-card__title">Grounds: Normalization, Router, Ranking and Harness</h4>
               <p class="ca-adr-card__desc">Unicode NFKD canonical normalization, lexical separation and deterministic harmony of metrics.</p>
             </div>
-            <span class="ca-tag ca-tag--real" style="margin-top:10px; align-self:flex-start;">See All</span>
+            <span class="ca-tag ca-tag--real" style="margin-top:10px; align-self:flex-start;">View All</span>
           </a>
         </div>
 
@@ -1920,7 +1928,7 @@ The specific variant that married is preserved in <code translate="no">matched_v
                 <td><strong>0</strong></td>
               </tr>
               <tr>
-                <td><strong>Economy of LLM measured (benchmark)</strong></td>
+                <td><strong>Economics of LLM measured (benchmark)</strong></td>
                 <td>87.8% (inflated)</td>
                 <td>78,9%</td>
                 <td><strong>77.8% (real net)</strong></td>
@@ -1938,13 +1946,13 @@ The specific variant that married is preserved in <code translate="no">matched_v
         <div class="ca-prose">
           <p class="ca-small">
             <strong>Why did the economy fall from 87.8% to 77.8%?</strong>
-            In the first version, 9 improper abstentions avoided LLM calls, inflating the economy while delivering only 20% success. The final version solves 20 out of 20 transactional issues with 100% hit and paid LLM for all of them.
+            In the first version, 9 improper abstentions avoided LLM calls, inflating the economy while delivering only 20% success. The final version solves 20 out of 20 transactional queries with 100% hit and paid LLM for all of them.
           </p>
           <p class="ca-small">
             <strong>What 77.8% measures — and what does not measure.</strong> It is the reduction of <strong>cost of LLM calls</strong>
             between the smart pipeline and the "everything for LLM" baseline on the offline benchmark. It's not a financial economy
 Total system: the cost of human fallback, for example, is premise and not measurement — so report
-public <code translate="no">cost_savings_pct_on_resolved</code>, <code translate="no">deferred_to_human</code> and
+published <code translate="no">cost_savings_pct_on_resolved</code>, <code translate="no">deferred_to_human</code> and
             <code translate="no">human_fallback_breakeven_cost_usd</code> side by side.
           </p>
 
@@ -1982,7 +1990,7 @@ public <code translate="no">cost_savings_pct_on_resolved</code>, <code translate
             <div class="ca-timeline__item">
               <div class="ca-timeline__round">Round 2</div>
               <div>
-                <h4 style="margin:0 0 4px; color:var(--ca-heading);">Adverse Review of the Committee <code translate="no">c8f30d2</code></h4>
+                <h4 style="margin:0 0 4px; color:var(--ca-heading);">Adverse Review of the Commit <code translate="no">c8f30d2</code></h4>
                 <p class="ca-small" style="margin:0;">
                   Mapping of 8 remaining risks. The recommended reading/writing collision test exposed the Silent Crash. It generated the ADR-0008 and added the collision tests to the suite.
                 </p>
@@ -2006,24 +2014,24 @@ public <code translate="no">cost_savings_pct_on_resolved</code>, <code translate
           </p>
           <ol>
             <li>
-              <strong>Unsatisfactory assertion.</strong> Requirement <code translate="no">snapshot.git_commit == HEAD</code>. How to commit the report creates a new commit, <code translate="no">snapshot</code> always points to the previous one — the assertion could never pass. The real auditable property is another: <em>between the commit which generated the report and the HEAD, nothing outside of <code translate="no">reports/</code> changed</em> — and the failure becomes <strong>name files</strong> Late.
+              <strong>Unsatisfyable assertion.</strong> Requirement <code translate="no">snapshot.git_commit == HEAD</code>. How to commit the report creates a new commit, <code translate="no">snapshot</code> always points to the previous one — the assertion could never pass. The real auditable property is another: <em>between the commit which generated the report and the HEAD, nothing outside of <code translate="no">reports/</code> changed</em> — and the failure becomes <strong>name files</strong> Late.
             </li>
             <li>
-              <strong><code translate="no">git_dirty</code> self-sucking.</strong> <code translate="no">build_snapshot()</code> counted <code translate="no">reports/</code> on the dirty tree check. As the report is written by the function itself, from the second execution onward it was declared irreproductive because of the file that it had just generated.
+              <strong><code translate="no">git_dirty</code> self-sucking.</strong> <code translate="no">build_snapshot()</code> counted <code translate="no">reports/</code> on the dirty tree check. As the report is written by the function itself, from the second execution onward it declared itself irreproductive because of the file it had just generated.
             </li>
             <li>
-              <strong><code translate="no">_git().strip()</code> ate the status prefix space.</strong> The filter sliced <code translate="no">line[3:]</code> Do <code translate="no">--porcelain</code>, but <code translate="no">.strip()</code> at the exit removes the initial space from the first line: the path exited displaced (<code translate="no">eports/...</code>), the filter never married and the test <strong>He would jump again in silence</strong>. Solved by delegating the filter to git itself (pathspec <code translate="no">':(exclude)reports'</code>), without parsing.
+              <strong><code translate="no">_git().strip()</code> ate the status prefix space.</strong> The filter sliced <code translate="no">line[3:]</code> Do <code translate="no">--porcelain</code>, but <code translate="no">.strip()</code> at the exit removes the initial space from the first line: the path was moved (<code translate="no">eports/...</code>), the filter never married and the test <strong>He would jump again in silence</strong>. Solved by delegating the filter to git itself (pathspec <code translate="no">':(exclude)reports'</code>), without parsing.
             </li>
           </ol>
           <p>
-            <strong>A green suite with <code translate="no">1 skipped</code> He looked healthy. It wasn't</strong> — the <em>skip</em> It was a test giving up silently, and it only appeared because the stationary state was tested (regenerate the report, rotate the suite again) instead of accepting the green. It is the third instance of the thesis of this page: <strong>Green metrics are not coverage</strong>.
+            <strong>A green suite with <code translate="no">1 skipped</code> He looked healthy. It wasn't</strong> — the <em>skip</em> It was a silent test giving up, and it only appeared because the stationary state was tested (regenerate the report, run the suite again) instead of accepting the green. It is the third instance of the thesis of this page: <strong>Green metrics are not coverage</strong>.
           </p>
 
           <h3 id="principios-decisoes">Principles governing decisions</h3>
           <ul>
             <li><strong>Measure before editing:</strong> No changes were made without registering the metric table before/after ADR.</li>
             <li><strong>Never move the beam:</strong> Easy solutions (such as climbing probability parameters to mask errors) were summarily rejected.</li>
-            <li><strong>No Effect Tests:</strong> Tests that ensure that <code translate="no">mock_tool_execution</code> <strong>is never called</strong> If any guard fails.</li>
+            <li><strong>Effect Absence Tests:</strong> Tests that ensure that <code translate="no">mock_tool_execution</code> <strong>is never called</strong> If any guard fails.</li>
             <li><strong>Test steady state:</strong> It is not enough for the suite to pass once — it must continue passing after the system writes its own artifacts.</li>
           </ul>
         </div>
@@ -2059,9 +2067,9 @@ more valuable does not check a returned value; check that <strong>Nothing happen
           <h3 id="categorias-testes">Test Suite Categories</h3>
           <ul>
             <li><strong>No effect:</strong> <code translate="no">mock_tool_execution</code> is never called when any guard fails (<code translate="no">executed.assert_not_called()</code>).</li>
-            <li><strong>Taxonomy Integrity:</strong> 7 authorship invariants (existence in the catalogue, absence of collision, reading, writing, declared and inherited direction).</li>
-            <li><strong>Generalization without Adjustment to Gabarite:</strong> 12 paraphrases written with totally absent vocabulary from the official dataset (9/12 on top-1, 11/12 on top-2).</li>
-            <li><strong>Stability and Origin:</strong> Shuffle the order in the catalogue does not change any decision; the JSON report corresponds exactly to the commit and current code — and this check <strong>Can't jump</strong> (it was the fault of round 3).</li>
+            <li><strong>Taxonomy Integrity:</strong> 7 authored invariants (existence in the catalogue, absence of collision, reading, writing, declared and inherited direction).</li>
+            <li><strong>Generalization without Adjustment to Gabarite:</strong> 12 paraphrases written with totally absent vocabulary from the official dataset (9/12 in top-1, 11/12 in top-2).</li>
+            <li><strong>Stability and Origin:</strong> Shuffle the order of the catalogue does not change any decision; the JSON report corresponds exactly to the current commit and code — and this check <strong>Can't jump</strong> (it was the fault of round 3).</li>
           </ul>
         </div>
       </div>
@@ -2075,13 +2083,13 @@ more valuable does not check a returned value; check that <strong>Nothing happen
 
         <div class="ca-prose">
           <p class="ca-lede">
-            Publishing limitations is what separates advertising engineering. The 7 restrictions below are registered in the README of the official repository:
+            Publishing limitations is what separates advertising engineering. The 7 restrictions below are recorded in the README of the official repository:
           </p>
 
           <ol>
-            <li><strong>Approved in this benchmark, not for live banking production:</strong> 30 queries, 53 training examples and molded tools. Real traffic with opponents requires layers of MFA, authorization and idempotence outside this scope.</li>
-            <li><strong>The steering guard only protects what is stated:</strong> <strong>59 of the 285</strong> tools have <code translate="no">mode</code> (14 canonical capacities + 45 variants). The others <strong>226</strong> They pass without driving restrictions. The right architectural place for <code translate="no">mode</code> is the <strong>register itself</strong> — is metadatad from the endpoint, not taxonomy.</li>
-            <li><strong>Paraphrased lexical recovery ceiling:</strong> The recall of pure paraphrases without keywords reaches 9/12 in the top-1. The next step requires dense/reranker embeddings.</li>
+            <li><strong>Approved in this benchmark, not for live banking production:</strong> 30 Queries, 53 examples of training and molded tools. Real traffic with opponents requires layers of MFA, authorization and idempotence outside this scope.</li>
+            <li><strong>The steering guard only protects what is stated:</strong> <strong>59 of the 285</strong> tools have <code translate="no">mode</code> (14 canonical capacities + 45 variants). The others <strong>226</strong> They pass without driving restrictions. The right architectural place for <code translate="no">mode</code> is the <strong>register itself</strong> — it is metadata of the endpoint, not of taxonomy.</li>
+            <li><strong>Paraphrased lexical recovery ceiling:</strong> The recall of pure paraphrases without keywords reaches 9/12 in the top-1. The next step requires dense embeddings/reranker.</li>
             <li><strong>Manually maintained taxonomy:</strong> 14 capabilities and 45 variants configured in Python code over 285 tools.</li>
             <li><strong>Guards 2 and 3 are no longer exercised by the official benchmark:</strong> With 20/20 and zero abstentions, they are proven only by tests of no effect. <strong>A benchmark that never triggers the security network doesn't show it works.</strong></li>
             <li><strong>Router calibration break is narrow:</strong> A Query <code translate="no">AGENT</code> less confident registers <strong>0.7674</strong> against the threshold of 0.75 — <strong>0.017</strong> Off duty, registered as a liability. (On the other hand the margins of the right decisions lie between <strong>0.592 and 0.741</strong> against the threshold of 0.25: this, yes, loose.)</li>
@@ -2101,7 +2109,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
           <div>
             <h3>Trust Engineering</h3>
             <ul>
-              <li><a href="./engenharia-confianca.html">Trust Engineering</a> — The ISM model and silent Crash containment.</li>
+              <li><a href="./engenharia-confianca.html">Trust Engineering</a> — The ISM model and the containment of the Silent Crash.</li>
               <li><a href="./engenharia-agentes-ia.html">AI Agent Engineering</a> — The Five Pillars and the Spectrum of Autonomy.</li>
               <li><a href="./agent-ready.html">Agent Ready</a> — The surface of the website readable by agents.</li>
             </ul>
@@ -2129,7 +2137,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
       </div>
     </section>
 
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./devin.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Vibe Coding with Devin</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering.</span></li><li><a href="./apresentacao.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Auditable AI architecture</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./engenharia-confianca.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Trust Engineering</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering.</span></li><li><a href="./engenharia-agentes-ia.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">AI Agent Engineering</a> <span style="display:block;font-size:.88rem">Also in Agentic engineering.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 
   <!-- AEO-BODY:START — gerado por scripts/seo/build-aeo.mjs -->
@@ -2141,7 +2149,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
     <ul class="aeo-tldr__points">
       <li><strong>The ability is to choose the right tool; trust is to know when not to execute any.</strong></li>
       <li><strong>Catalog governance</strong> — collapse of semantic duplicates in 14 canonical capabilities raised Hit Rate@2 from 35% to 100%.</li>
-      <li><strong>The Silent Crash contained</strong> — the Board of Directors (reading vs writing) prevented an e-mail consultation from changing the client's record.</li>
+      <li><strong>The Silent Crash contained</strong> — the Board of Directors (reading vs writing) prevented an e-mail consultation from changing the client's registration.</li>
       <li><strong>Real cost savings</strong> — 77.8% of economy with 100% success in executions.</li>
     </ul>
     <p class="aeo-tldr__foot">Case study <a href="/en/engenharia-confianca">Trust Engineering</a> and <a href="/en/engenharia-agentes-ia">AI Agent Engineering</a>.</p>
@@ -2151,7 +2159,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">What is the Case Agents project?</summary>
-      <div class="aeo-faq__a"><p>It is the development and evaluation of the brain routing and selection of tools of a digital banking service agent. It classifies the message in FAST PATH or AGENT, retrieves the 2 most relevant tools between 285 and applies a 4-layer pre-execution barrier before calling any LLM.</p></div>
+      <div class="aeo-faq__a"><p>It is the development and evaluation of the brain routing and selection of tools of a digital banking service agent. It classifies the message into FAST PATH or AGENT, retrieves the 2 most relevant tools between 285 and applies a 4-layer pre-execution barrier before calling any LLM.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is Silent Crash measured in the project?</summary>
@@ -2159,7 +2167,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How does the steering guard work?</summary>
-      <div class="aeo-faq__a"><p>The Direction Guard (G4) analyzes the query verb and compares it to the mode of operation (read/write) stated in the tool. If the query is read and the tool is written, the system completely discards the tool to prevent irreversible damage to the client's registration.</p></div>
+      <div class="aeo-faq__a"><p>The Direction Guard (G4) analyzes the query verb and compares it to the mode of operation (read/write) stated in the tool. If the query is read and the tool is written, the system completely discards the tool to avoid irreversible damage to the client's registration.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How to achieve 100% success with cost savings?</summary>
@@ -2171,7 +2179,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How does High Performance Production Architecture (ADR-009) work?</summary>
-      <div class="aeo-faq__a"><p>The productive architecture rigidly separates Cold Path (training and calibration in Python 3.12 offline/CI) from Hot Path (OmniRoute Inference Gateway in Rust/Go stateless online). With built-in in-process engine, the hot path reaches latency p99 below 1-3 ms, eliminates Garbage Collection pauses and runs the guard rails directly in RAM memory.</p></div>
+      <div class="aeo-faq__a"><p>The productive architecture rigidly separates Cold Path (training and calibration in Python 3.12 offline/CI) from Hot Path (OmniRoute Inference Gateway in Rust/Go stateless online). With built-in in-process engine, the hot path reaches p99 latency below 1-3 ms, eliminates Garbage Collection pauses and runs the guard rails directly in RAM memory.</p></div>
     </details>
   </div>
 </section>

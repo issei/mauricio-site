@@ -648,7 +648,7 @@ As referências abaixo consolidam as fontes citadas. O comentário resume sua fu
 
 Se este tema interessa a você
 
-- [Capacidade Antes do Acesso](https://mauricio.issei.com.br/capacidade-antes-do-acesso) Também em Aprendizagem e mente.
+- [O Ciclo da Aprendizagem Autorregulada](https://mauricio.issei.com.br/aprendizagem-autorregulada) Também em Aprendizagem e mente.
 - [Curiosidade e Investigação](https://mauricio.issei.com.br/curiosidade-e-investigacao) Também em Aprendizagem e mente.
 
 

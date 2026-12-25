@@ -53,9 +53,14 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .dur{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:6px;background:#0d1117;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
 .card-corpo{padding:10px 12px 14px}
 .card h3{font-size:1rem;line-height:1.35;margin:0 0 4px}.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.card-meta{margin:0;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
 .card-link::after{content:"";position:absolute;inset:0}
 .card-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .selo{position:absolute;left:8px;top:8px;padding:1px 9px;border:1px solid var(--accent);border-radius:999px;background:#0d1117;color:var(--accent);font-size:.78rem;font-weight:600}
+.n{color:var(--muted);font-weight:400;font-size:.85em}
+.inicio{margin:1.4em 0;padding:14px 18px;border:1px solid var(--accent);border-radius:12px;background:var(--bg-2)}
+.inicio h2{margin:0 0 .3em;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.inicio p{margin:0}.inicio .card-meta{display:block;margin-top:.2em}
 .filtro{margin:0 0 1.2em;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .filtro select{font:inherit;color:var(--text);background:var(--bg-2);border:1px solid var(--border);border-radius:8px;padding:6px 10px}
 .filtro label{font-size:.95rem}
@@ -96,10 +101,10 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .fontes li{margin:0 0 .8em}.fontes .sustenta{display:block;color:var(--muted);font-size:.92rem}
 .revisao{color:var(--muted);font-size:.9rem;margin:1.6em 0 0}
 @media (max-width:760px){.hero{grid-template-columns:1fr}}
-@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}}
+@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}.compacta{gap:10px}.compacta .card{flex-direction:row}.compacta .card-thumb{flex:0 0 38%;aspect-ratio:auto;min-height:84px}.compacta .card-corpo{flex:1;min-width:0;padding:8px 12px}.compacta .card h3{font-size:.92rem}.compacta .selo{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.yt-play:hover,.card:hover,.card:focus-within{transform:none}}</style>
 <!-- SITE-HEADER-CSS:START -->
-<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-busca{order:3;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;margin-left:auto;padding:0 .7rem;font-size:.85rem}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}</style>
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
 <!-- SITE-HEADER-CSS:END -->
 <!-- consent-default-inline: Consent Mode v2 com tudo negado ANTES do gtag.js.
      Repete o mapeamento de cookie-consent.js (CONSENT_VERSION 2.0) para reaplicar a escolha já gravada. -->
@@ -118,7 +123,7 @@ try {
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEKLHZYVYX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Especificação e desenvolvimento","description":"Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.","url":"https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento","inLanguage":"pt-BR","hasPart":[{"@type":"WebPage","name":"Rattle e verificação formal","url":"https://mauricio.issei.com.br/rattle-verificacao-formal.html"},{"@type":"WebPage","name":"Arquitetura de IA auditável","url":"https://mauricio.issei.com.br/apresentacao.html"},{"@type":"WebPage","name":"Deterministic Grounding","url":"https://mauricio.issei.com.br/develop-engineering.html"},{"@type":"WebPage","name":"Agent Ready","url":"https://mauricio.issei.com.br/agent-ready.html"},{"@type":"WebPage","name":"Especificação Conversacional Estruturada","url":"https://mauricio.issei.com.br/especificacao-conversacional.html"},{"@type":"WebPage","name":"Boutique Empresarial","url":"https://mauricio.issei.com.br/boutique-empresarial-showcase.html"},{"@type":"WebPage","name":"Agentic DevOps for Salesforce","url":"https://mauricio.issei.com.br/salesforce-agentic-dev.html"},{"@type":"WebPage","name":"Rattle, uma linguagem de programação experimental da Anthropic","url":"https://mauricio.issei.com.br/rattle-verificacao-formal"},{"@type":"WebPage","name":"O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle","url":"https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem"},{"@type":"WebPage","name":"Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA","url":"https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e"},{"@type":"WebPage","name":"Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)","url":"https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo"},{"@type":"WebPage","name":"Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion","url":"https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso"},{"@type":"WebPage","name":"Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?","url":"https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de"},{"@type":"WebPage","name":"A Intenção do Negócio: Especificação Conversacional Estruturada com IA","url":"https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional"},{"@type":"WebPage","name":"Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico","url":"https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura"},{"@type":"WebPage","name":"Padrão Saga e Transactional Outbox em Microsserviços","url":"https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos"},{"@type":"WebPage","name":"Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)","url":"https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos"},{"@type":"WebPage","name":"Por que Go é a linguagem ideal para a era da IA? (Visão do Google)","url":"https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do"},{"@type":"WebPage","name":"Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos","url":"https://mauricio.issei.com.br/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em"},{"@type":"WebPage","name":"O Fim do Programador Tradicional? Entenda o Orquestrador Cognitivo 🚀","url":"https://mauricio.issei.com.br/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador"},{"@type":"WebPage","name":"A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)","url":"https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como"},{"@type":"WebPage","name":"Engenharia de Agentes de IA: Da \"Magia\" à Arquitetura de Produção","url":"https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de"},{"@type":"WebPage","name":"Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços","url":"https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event"},{"@type":"WebPage","name":"Arquitetura Hexagonal  ROI","url":"https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi"},{"@type":"WebPage","name":"Prompts e Notebooks","url":"https://mauricio.issei.com.br/videos/prompts-e-notebooks"},{"@type":"WebPage","name":"O Seu Site Está Pronto para IA?","url":"https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia"},{"@type":"WebPage","name":"Inversão de Controle (IoC) explicada de forma simples e prática","url":"https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e"},{"@type":"WebPage","name":"Guia Prático do C4 Model","url":"https://mauricio.issei.com.br/videos/guia-pratico-do-c4-model"},{"@type":"WebPage","name":"Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento","url":"https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do"},{"@type":"WebPage","name":"DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração","url":"https://mauricio.issei.com.br/videos/desmistificando-a-api-do-notion-o-guia-essencial-para"},{"@type":"WebPage","name":"A linguagem Java está completando 30 anos!","url":"https://mauricio.issei.com.br/videos/a-linguagem-java-esta-completando-30-anos"},{"@type":"WebPage","name":"CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs","url":"https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que"},{"@type":"WebPage","name":"SPECS & IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)","url":"https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software"},{"@type":"WebPage","name":"O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)","url":"https://mauricio.issei.com.br/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven"},{"@type":"WebPage","name":"Arquitetura Corporativa","url":"https://mauricio.issei.com.br/videos/arquitetura-corporativa"},{"@type":"WebPage","name":"Build an AI Tool with Spring AI","url":"https://mauricio.issei.com.br/videos/build-an-ai-tool-with-spring-ai"},{"@type":"WebPage","name":"Arquitetura de Integrações","url":"https://mauricio.issei.com.br/videos/arquitetura-de-integracoes"},{"@type":"WebPage","name":"A Filosofia do Código Limpo","url":"https://mauricio.issei.com.br/videos/a-filosofia-do-codigo-limpo"},{"@type":"WebPage","name":"Nossa Doc está pronta para IA","url":"https://mauricio.issei.com.br/videos/nossa-doc-esta-pronta-para-ia"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Especificação e desenvolvimento","description":"Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.","url":"https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento","inLanguage":"pt-BR","hasPart":[{"@type":"WebPage","name":"Rattle e verificação formal","url":"https://mauricio.issei.com.br/rattle-verificacao-formal.html"},{"@type":"WebPage","name":"Boutique Empresarial","url":"https://mauricio.issei.com.br/boutique-empresarial-showcase.html"},{"@type":"WebPage","name":"Especificação Conversacional Estruturada","url":"https://mauricio.issei.com.br/especificacao-conversacional.html"},{"@type":"WebPage","name":"Deterministic Grounding","url":"https://mauricio.issei.com.br/develop-engineering.html"},{"@type":"WebPage","name":"Agent Ready","url":"https://mauricio.issei.com.br/agent-ready.html"},{"@type":"WebPage","name":"Arquitetura de IA auditável","url":"https://mauricio.issei.com.br/apresentacao.html"},{"@type":"WebPage","name":"Agentic DevOps for Salesforce","url":"https://mauricio.issei.com.br/salesforce-agentic-dev.html"},{"@type":"WebPage","name":"O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle","url":"https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem"},{"@type":"WebPage","name":"Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA","url":"https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e"},{"@type":"WebPage","name":"Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)","url":"https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo"},{"@type":"WebPage","name":"Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion","url":"https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso"},{"@type":"WebPage","name":"Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?","url":"https://mauricio.issei.com.br/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de"},{"@type":"WebPage","name":"Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico","url":"https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura"},{"@type":"WebPage","name":"Padrão Saga e Transactional Outbox em Microsserviços","url":"https://mauricio.issei.com.br/videos/padrao-saga-e-transactional-outbox-em-microsservicos"},{"@type":"WebPage","name":"Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)","url":"https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos"},{"@type":"WebPage","name":"Por que Go é a linguagem ideal para a era da IA? (Visão do Google)","url":"https://mauricio.issei.com.br/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do"},{"@type":"WebPage","name":"O Fim do Programador Tradicional? Entenda o Orquestrador Cognitivo 🚀","url":"https://mauricio.issei.com.br/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador"},{"@type":"WebPage","name":"A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)","url":"https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como"},{"@type":"WebPage","name":"Engenharia de Agentes de IA: Da \"Magia\" à Arquitetura de Produção","url":"https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de"},{"@type":"WebPage","name":"Desvendando o AHP: O Novo Protocolo para Agentes de IA","url":"https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia"},{"@type":"WebPage","name":"Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços","url":"https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event"},{"@type":"WebPage","name":"O Seu Site Está Pronto para IA?","url":"https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia"},{"@type":"WebPage","name":"Inversão de Controle (IoC) explicada de forma simples e prática","url":"https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e"},{"@type":"WebPage","name":"CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs","url":"https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que"},{"@type":"WebPage","name":"SPECS & IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)","url":"https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software"},{"@type":"WebPage","name":"O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)","url":"https://mauricio.issei.com.br/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven"},{"@type":"WebPage","name":"A Intenção do Negócio: Especificação Conversacional Estruturada com IA","url":"https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional"},{"@type":"WebPage","name":"Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos","url":"https://mauricio.issei.com.br/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em"},{"@type":"WebPage","name":"Arquitetura Hexagonal  ROI","url":"https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi"},{"@type":"WebPage","name":"Prompts e Notebooks","url":"https://mauricio.issei.com.br/videos/prompts-e-notebooks"},{"@type":"WebPage","name":"Guia Prático do C4 Model","url":"https://mauricio.issei.com.br/videos/guia-pratico-do-c4-model"},{"@type":"WebPage","name":"Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento","url":"https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do"},{"@type":"WebPage","name":"DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração","url":"https://mauricio.issei.com.br/videos/desmistificando-a-api-do-notion-o-guia-essencial-para"},{"@type":"WebPage","name":"A linguagem Java está completando 30 anos!","url":"https://mauricio.issei.com.br/videos/a-linguagem-java-esta-completando-30-anos"},{"@type":"WebPage","name":"Arquitetura Corporativa","url":"https://mauricio.issei.com.br/videos/arquitetura-corporativa"},{"@type":"WebPage","name":"Build an AI Tool with Spring AI","url":"https://mauricio.issei.com.br/videos/build-an-ai-tool-with-spring-ai"},{"@type":"WebPage","name":"Arquitetura de Integrações","url":"https://mauricio.issei.com.br/videos/arquitetura-de-integracoes"},{"@type":"WebPage","name":"A Filosofia do Código Limpo","url":"https://mauricio.issei.com.br/videos/a-filosofia-do-codigo-limpo"},{"@type":"WebPage","name":"Nossa Doc está pronta para IA","url":"https://mauricio.issei.com.br/videos/nossa-doc-esta-pronta-para-ia"}]}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -132,173 +137,212 @@ try {
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
 <!-- SITE-HEADER:END -->
 <main id="conteudo" class="wrap wrap-larga">
-<p class="crumb"><a href="/catalogo">Conteúdos</a></p>
+<p class="crumb"><a href="/catalogo">Conteúdos</a> › <span aria-current="page">Especificação e desenvolvimento</span></p>
 <h1>Especificação e desenvolvimento</h1>
 <p>Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.</p>
-<h2>Artigos e páginas</h2>
-<p class="meta">7 páginas do site sobre este assunto.</p>
+<p class="meta">7 páginas · 32 vídeos, 19 com artigo</p>
+<section class="inicio" aria-labelledby="h-inicio"><h2 id="h-inicio">Comece por aqui</h2>
+<p><a href="/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software">SPECS &amp; IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)</a><span class="card-meta">Vídeo com artigo · leitura estimada: 3 min</span></p></section>
+<section aria-labelledby="h-paginas"><h2 id="h-paginas">Páginas e artigos <span class="n">(7)</span></h2>
 <ul class="lista">
 <li><article class="box">
 <h3><a href="/rattle-verificacao-formal.html">Rattle e verificação formal</a></h3>
-<p class="aviso">Estudo · Artigo</p><p>A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</p>
-</article></li>
-<li><article class="box">
-<h3><a href="/apresentacao.html">Arquitetura de IA auditável</a></h3>
-<p class="aviso">Referência · Apresentação</p><p>GraphRAG, Spec-Driven Development e DevOps Salesforce em duas leituras da mesma verdade: a executiva, medida em risco e retorno; a de engenharia, em cobertura e latência.</p>
-</article></li>
-<li><article class="box">
-<h3><a href="/develop-engineering.html">Deterministic Grounding</a></h3>
-<p class="aviso">Estudo · Artigo</p><p>Como ancorar contexto, restringir ações e validar mudanças de agentes em software sem confundir um resultado verde com correção global.</p>
-</article></li>
-<li><article class="box">
-<h3><a href="/agent-ready.html">Agent Ready</a></h3>
-<p class="aviso">Experiência · Tutorial</p><p>Como tornar um site legível, descobrível e utilizável por agentes de IA: Link headers, Markdown negociado, Content Signals, API Catalog, MCP e Agent Skills — com o código real deste domínio.</p>
-</article></li>
-<li><article class="box">
-<h3><a href="/especificacao-conversacional.html">Especificação Conversacional Estruturada</a></h3>
-<p class="aviso">Proposta · Ensaio</p><p>Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.</p>
+<p class="aviso">Estudo · Artigo<br>Publicado em <time datetime="2026-12-19">19/12/2026</time> · leitura estimada: 27 min</p><p>A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</p>
 </article></li>
 <li><article class="box">
 <h3><a href="/boutique-empresarial-showcase.html">Boutique Empresarial</a></h3>
-<p class="aviso">Experiência · Case técnico</p><p>Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.</p>
+<p class="aviso">Experiência · Case técnico<br>Publicado em <time datetime="2026-11-14">14/11/2026</time> · leitura estimada: 4 min</p><p>Showcase da arquitetura estática MPA, metodologia SDD, pipeline agêntico multi-modelo e Quality Gate determinístico por trás de um projeto real.</p>
+</article></li>
+<li><article class="box">
+<h3><a href="/especificacao-conversacional.html">Especificação Conversacional Estruturada</a></h3>
+<p class="aviso">Proposta · Ensaio<br>Publicado em <time datetime="2026-10-10">10/10/2026</time> · leitura estimada: 21 min</p><p>Um workflow proposto para usar IA na elicitação de requisitos sob autoridade humana, com divergências rastreáveis entre documentação, testes e código — e o que ainda não foi avaliado.</p>
+</article></li>
+<li><article class="box">
+<h3><a href="/develop-engineering.html">Deterministic Grounding</a></h3>
+<p class="aviso">Estudo · Artigo<br>Publicado em <time datetime="2026-09-18">18/09/2026</time> · leitura estimada: 19 min</p><p>Como ancorar contexto, restringir ações e validar mudanças de agentes em software sem confundir um resultado verde com correção global.</p>
+</article></li>
+<li><article class="box">
+<h3><a href="/agent-ready.html">Agent Ready</a></h3>
+<p class="aviso">Experiência · Tutorial<br>Publicado em <time datetime="2026-09-07">07/09/2026</time> · leitura estimada: 35 min</p><p>Como tornar um site legível, descobrível e utilizável por agentes de IA: Link headers, Markdown negociado, Content Signals, API Catalog, MCP e Agent Skills — com o código real deste domínio.</p>
+</article></li>
+<li><article class="box">
+<h3><a href="/apresentacao.html">Arquitetura de IA auditável</a></h3>
+<p class="aviso">Referência · Apresentação<br>Publicado em <time datetime="2026-07-23">23/07/2026</time> · leitura estimada: 7 min</p><p>GraphRAG, Spec-Driven Development e DevOps Salesforce em duas leituras da mesma verdade: a executiva, medida em risco e retorno; a de engenharia, em cobertura e latência.</p>
 </article></li>
 <li><article class="box">
 <h3><a href="/salesforce-agentic-dev.html">Agentic DevOps for Salesforce</a></h3>
-<p class="aviso">Referência · Guia prático</p><p>Portal de treinamento em Spec-Driven Development e agentes autônomos para desenvolvimento eficiente e sem débito técnico.</p>
+<p class="aviso">Referência · Guia prático<br>Publicado em <time datetime="2026-04-20">20/04/2026</time> · leitura estimada: 19 min</p><p>Portal de treinamento em Spec-Driven Development e agentes autônomos para desenvolvimento eficiente e sem débito técnico.</p>
 </article></li>
-</ul>
-<h2>Vídeos</h2>
-<p class="meta">32 vídeos</p>
-<ul class="lista">
-<li data-temas="especificacao-e-desenvolvimento ferramentas-de-ia" data-artigo="1" data-data="2026-12-19" data-vistos="0"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/SX_bgp6Dpxw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>9:25</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/rattle-verificacao-formal">Rattle, uma linguagem de programação experimental da Anthropic</a></h3></div>
-</article></li>
+</ul></section>
+<section aria-labelledby="h-com-artigo"><h2 id="h-com-artigo">Vídeos com artigo <span class="n">(19)</span></h2>
+<ul class="lista compacta">
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-12-17" data-vistos="0"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/M51Ij1ntOUI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:05</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem">O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem">O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-12-17">17/12/2026</time> · leitura do artigo: 6 min</p></div>
 </article></li>
 <li data-temas="ferramentas-de-ia especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-12-17" data-vistos="0"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/Q42oAVE1LZw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:08</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/archify-diagramas-interativos-diagnostico-de-codigo-e">Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/archify-diagramas-interativos-diagnostico-de-codigo-e">Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-12-17">17/12/2026</time> · leitura do artigo: 6 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento ferramentas-de-ia" data-artigo="1" data-data="2026-12-03" data-vistos="0"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/4wtkWNNTe3g/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>5:12</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo">Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo">Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-12-03">03/12/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-10-19" data-vistos="91"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/mRFqnOktQH4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:07</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso">Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso">Como os Agentes de IA Quebraram o Git na Anthropic | O Caso Scion</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-19">19/10/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento engenharia-agentica" data-artigo="1" data-data="2026-10-17" data-vistos="59"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/5rzZYy5JODM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:34</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de">Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-10-12" data-vistos="3"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/vz9n5iKti9c/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:57</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-intencao-do-negocio-especificacao-conversacional">A Intenção do Negócio: Especificação Conversacional Estruturada com IA</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/pode-a-inteligencia-artificial-manter-e-depurar-bases-de">Pode a Inteligência Artificial manter e depurar bases de código complexas de forma autônoma?</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-17">17/10/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-09-21" data-vistos="227"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/5LtvpFMRUvw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>9:32</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura">Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura">Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-09-21">21/09/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento cloud-e-confiabilidade" data-artigo="1" data-data="2026-09-11" data-vistos="93"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/Qk8zM-SpbUY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:41</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/padrao-saga-e-transactional-outbox-em-microsservicos">Padrão Saga e Transactional Outbox em Microsserviços</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/padrao-saga-e-transactional-outbox-em-microsservicos">Padrão Saga e Transactional Outbox em Microsserviços</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-09-11">11/09/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento ferramentas-de-ia" data-artigo="1" data-data="2026-08-26" data-vistos="38"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/O_dku8xoMWY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:01</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos">Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos">Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-08-26">26/08/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento engenharia-agentica" data-artigo="1" data-data="2026-08-18" data-vistos="31"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/OHuaGTCPe8c/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:57</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do">Por que Go é a linguagem ideal para a era da IA? (Visão do Google)</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-08-07" data-vistos="6"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/yNfs2pFXdUc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:35</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em">Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do">Por que Go é a linguagem ideal para a era da IA? (Visão do Google)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-08-18">18/08/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-08-04" data-vistos="68"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/dKKzbWiNyM4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>10:10</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador">O Fim do Programador Tradicional? Entenda o Orquestrador Cognitivo 🚀</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-fim-do-programador-tradicional-entenda-o-orquestrador">O Fim do Programador Tradicional? Entenda o Orquestrador Cognitivo 🚀</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-08-04">04/08/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-06-21" data-vistos="35"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/0fkru6v1O-c/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>10:27</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como">A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como">A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-06-21">21/06/2026</time> · leitura do artigo: 5 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-06-19" data-vistos="52"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/UxaaQN-csvA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:43</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de">Engenharia de Agentes de IA: Da &quot;Magia&quot; à Arquitetura de Produção</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de">Engenharia de Agentes de IA: Da &quot;Magia&quot; à Arquitetura de Produção</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-06-19">19/06/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-05-21" data-vistos="21"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/uPJUQKIlzFM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:52</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event">Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços</a></h3></div>
+<li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-05-24" data-vistos="26"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/-Qw7clMLTYg/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>7:07</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia">Desvendando o AHP: O Novo Protocolo para Agentes de IA</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-24">24/05/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
-<li data-temas="especificacao-e-desenvolvimento gestao-e-estrategia" data-artigo="0" data-data="2026-05-04" data-vistos="4"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/NDoM4KfL1vs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:12</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-hexagonal-roi">Arquitetura Hexagonal  ROI</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-05-04" data-vistos="8"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/QtjIEo0xe6g/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:22</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/prompts-e-notebooks">Prompts e Notebooks</a></h3></div>
+<li data-temas="especificacao-e-desenvolvimento cloud-e-confiabilidade" data-artigo="1" data-data="2026-05-21" data-vistos="21"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/uPJUQKIlzFM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:52</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event">Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-21">21/05/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento engenharia-agentica" data-artigo="1" data-data="2026-04-26" data-vistos="28"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/g3JWoT7EGYs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:27</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-seu-site-esta-pronto-para-ia">O Seu Site Está Pronto para IA?</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-seu-site-esta-pronto-para-ia">O Seu Site Está Pronto para IA?</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-04-26">26/04/2026</time> · leitura do artigo: 4 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="1" data-data="2026-01-23" data-vistos="70"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/Y67ZceRro4Y/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>5:57</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e">Inversão de Controle (IoC) explicada de forma simples e prática</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-01-11" data-vistos="5"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/1cEWmhG2BI4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:01</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/guia-pratico-do-c4-model">Guia Prático do C4 Model</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-17" data-vistos="12"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/3kbR-35NbcA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:19</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do">Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-15" data-vistos="8"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/zAdmPzMvGZg/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:54</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/desmistificando-a-api-do-notion-o-guia-essencial-para">DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração</a></h3></div>
-</article></li>
-<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-05" data-vistos="6"><article class="card">
-<div class="card-thumb"><img src="https://i.ytimg.com/vi/gadXIDNVQ04/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:04</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-linguagem-java-esta-completando-30-anos">A linguagem Java está completando 30 anos!</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e">Inversão de Controle (IoC) explicada de forma simples e prática</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-23">23/01/2026</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento ferramentas-de-ia" data-artigo="1" data-data="2025-12-04" data-vistos="39"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/2COb_TFaySQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>4:47</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que">CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que">CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-04">04/12/2025</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento engenharia-agentica" data-artigo="1" data-data="2025-12-03" data-vistos="50"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/jcFFT-W1vE4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>6:56</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software">SPECS &amp; IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software">SPECS &amp; IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-03">03/12/2025</time> · leitura do artigo: 3 min</p></div>
 </article></li>
 <li data-temas="engenharia-agentica especificacao-e-desenvolvimento" data-artigo="1" data-data="2025-12-03" data-vistos="54"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/nQfTaS__IVA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="selo">Artigo</span><span class="dur"><span class="sr">Duração </span>1:57</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven">O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven">O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-03">03/12/2025</time> · leitura do artigo: 2 min</p></div>
+</article></li>
+</ul></section>
+<section aria-labelledby="h-sem-artigo"><h2 id="h-sem-artigo">Vídeos sem artigo <span class="n">(13)</span></h2>
+<details><summary>Mostrar 13 vídeos com descrição e transcrição</summary>
+<ul class="lista compacta">
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-10-12" data-vistos="3"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/vz9n5iKti9c/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>8:57</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-intencao-do-negocio-especificacao-conversacional">A Intenção do Negócio: Especificação Conversacional Estruturada com IA</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-10-12">12/10/2026</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-08-07" data-vistos="6"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/yNfs2pFXdUc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:35</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em">Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-08-07">07/08/2026</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento gestao-e-estrategia" data-artigo="0" data-data="2026-05-04" data-vistos="4"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/NDoM4KfL1vs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:12</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-hexagonal-roi">Arquitetura Hexagonal  ROI</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-04">04/05/2026</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-05-04" data-vistos="8"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/QtjIEo0xe6g/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:22</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/prompts-e-notebooks">Prompts e Notebooks</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-05-04">04/05/2026</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2026-01-11" data-vistos="5"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/1cEWmhG2BI4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:01</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/guia-pratico-do-c4-model">Guia Prático do C4 Model</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2026-01-11">11/01/2026</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-17" data-vistos="12"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/3kbR-35NbcA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:19</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do">Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-17">17/12/2025</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-15" data-vistos="8"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/zAdmPzMvGZg/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:54</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/desmistificando-a-api-do-notion-o-guia-essencial-para">DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-15">15/12/2025</time></p></div>
+</article></li>
+<li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-12-05" data-vistos="6"><article class="card">
+<div class="card-thumb"><img src="https://i.ytimg.com/vi/gadXIDNVQ04/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:04</span></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-linguagem-java-esta-completando-30-anos">A linguagem Java está completando 30 anos!</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-12-05">05/12/2025</time></p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-11-12" data-vistos="3"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/quYsFLeQLSE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:28</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-corporativa">Arquitetura Corporativa</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-corporativa">Arquitetura Corporativa</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-12">12/11/2025</time></p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-11-12" data-vistos="3"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/sNAScFJE8tI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>6:15</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/build-an-ai-tool-with-spring-ai">Build an AI Tool with Spring AI</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/build-an-ai-tool-with-spring-ai">Build an AI Tool with Spring AI</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-12">12/11/2025</time></p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-11-08" data-vistos="8"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/e_rTtRbxcas/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:38</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-integracoes">Arquitetura de Integrações</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/arquitetura-de-integracoes">Arquitetura de Integrações</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-08">08/11/2025</time></p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-11-06" data-vistos="3"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/q0hx71uNYNw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>7:02</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/a-filosofia-do-codigo-limpo">A Filosofia do Código Limpo</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/a-filosofia-do-codigo-limpo">A Filosofia do Código Limpo</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-11-06">06/11/2025</time></p></div>
 </article></li>
 <li data-temas="especificacao-e-desenvolvimento" data-artigo="0" data-data="2025-10-23" data-vistos="1"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/qkfWOrs8o9k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="dur"><span class="sr">Duração </span>5:41</span></div>
-<div class="card-corpo"><h3><a class="card-link" href="/videos/nossa-doc-esta-pronta-para-ia">Nossa Doc está pronta para IA</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="/videos/nossa-doc-esta-pronta-para-ia">Nossa Doc está pronta para IA</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="2025-10-23">23/10/2025</time></p></div>
 </article></li>
-</ul>
+</ul></details></section>
+<section aria-labelledby="h-vizinhos"><h2 id="h-vizinhos">Temas próximos</h2>
+<ul class="chips"><li><a href="/temas/engenharia-agentica">Engenharia agêntica</a></li><li><a href="/temas/ferramentas-de-ia">Ferramentas de IA</a></li><li><a href="/temas/cloud-e-confiabilidade">Cloud e confiabilidade</a></li></ul></section>
 </main>
 <footer class="foot"><div class="wrap"><a href="/privacidade">Privacidade</a><a href="/cookies">Cookies</a><a href="/termos">Termos</a><a href="https://www.youtube.com/channel/UC551iKrIXGmAB9UcBzHtLhw" rel="noopener">Canal no YouTube</a></div></footer>
 <script type="module" src="/js/cookie-consent.js"></script>

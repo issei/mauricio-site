@@ -21,8 +21,8 @@ Se o português mudou, a ordem é `gen`, tradução e `gen` de novo: a busca e o
 | `src/videos/**`, `public/videos/**`, `src/videos.html`, `public/videos.md` | `gen-videos.mjs` | `content/videos/*.md` |
 | `src/temas/**`, `public/temas/**` | `gen-videos.mjs` | `content/temas.yml` |
 | `src/busca.html`, `public/busca/*.json` | `gen-busca.mjs` | páginas, YAML e vídeos |
-| `public/catalogo.md` | `gen-catalogo.mjs` | `specs/ecosystem.nav.yaml` |
-| `public/index.md` | `home/gen-home.mjs` | `cv.json`, YAML e `scripts/home/home.data.mjs` |
+| `public/catalogo.md` | `gen-catalogo.mjs` | `specs/ecosystem.nav.yaml` (conteúdos e trilhas) e, nos recentes, `content/videos/` |
+| `public/index.md` | `home/gen-home.mjs` | `cv.json`, YAML, `scripts/home/home.data.mjs` e os recentes por data (`scripts/catalogo/metadados.mjs`) |
 | `public/<slug>.md` das páginas de `scripts/seo/pages.mjs` | `seo/build-aeo.mjs` | `<main>` da página e `pages.mjs` |
 | `public/curriculo.md` | `gen-portfolio.mjs` | `cv.json` |
 | `public/img/**` com variante de tamanho | `gen-imagens.mjs` | `assets-fonte/` e imagens de compartilhamento |

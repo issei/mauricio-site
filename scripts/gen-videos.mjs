@@ -34,6 +34,7 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { aplicar as aplicarCabecalho } from './gen-cabecalho.mjs';
 import { loadEcossistema, NATUREZAS } from './catalogo/dados.mjs';
+import { metaDoNo, metaDoVideo, dataCurta } from './catalogo/metadados.mjs';
 import { build as buildFeed } from './gen-feed.mjs';
 
 const { eco: ECO } = loadEcossistema();
@@ -344,9 +345,14 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .dur{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:6px;background:#0d1117;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
 .card-corpo{padding:10px 12px 14px}
 .card h3{font-size:1rem;line-height:1.35;margin:0 0 4px}.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.card-meta{margin:0;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
 .card-link::after{content:"";position:absolute;inset:0}
 .card-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .selo{position:absolute;left:8px;top:8px;padding:1px 9px;border:1px solid var(--accent);border-radius:999px;background:#0d1117;color:var(--accent);font-size:.78rem;font-weight:600}
+.n{color:var(--muted);font-weight:400;font-size:.85em}
+.inicio{margin:1.4em 0;padding:14px 18px;border:1px solid var(--accent);border-radius:12px;background:var(--bg-2)}
+.inicio h2{margin:0 0 .3em;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.inicio p{margin:0}.inicio .card-meta{display:block;margin-top:.2em}
 .filtro{margin:0 0 1.2em;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .filtro select{font:inherit;color:var(--text);background:var(--bg-2);border:1px solid var(--border);border-radius:8px;padding:6px 10px}
 .filtro label{font-size:.95rem}
@@ -387,7 +393,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;color:#fff}
 .fontes li{margin:0 0 .8em}.fontes .sustenta{display:block;color:var(--muted);font-size:.92rem}
 .revisao{color:var(--muted);font-size:.9rem;margin:1.6em 0 0}
 @media (max-width:760px){.hero{grid-template-columns:1fr}}
-@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}}
+@media (max-width:640px){.trilho>li{flex-basis:70%}.lista{grid-template-columns:1fr}.compacta{gap:10px}.compacta .card{flex-direction:row}.compacta .card-thumb{flex:0 0 38%;aspect-ratio:auto;min-height:84px}.compacta .card-corpo{flex:1;min-width:0;padding:8px 12px}.compacta .card h3{font-size:.92rem}.compacta .selo{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.yt-play:hover,.card:hover,.card:focus-within{transform:none}}
 `.trim();
 
@@ -584,9 +590,12 @@ export function cartao(v, temas) {
   const y = v.youtube;
   const dur = duracaoRelogio(y.duracao);
   const artigo = temArtigo(v);
+  const data = isoDate(y.publicado_em);
+  const { minutos } = metaDoVideo(v);
   return `<li data-temas="${esc((v.temas ?? []).join(' '))}" data-artigo="${artigo ? 1 : 0}" data-data="${isoDate(y.publicado_em)}" data-vistos="${Number(y.visualizacoes) || 0}"><article class="card">
 <div class="card-thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180">${artigo ? '<span class="selo">Artigo</span>' : ''}${dur ? `<span class="dur"><span class="sr">Duração </span>${dur}</span>` : ''}</div>
-<div class="card-corpo"><h3><a class="card-link" href="${rotaVideo(v)}">${esc(y.titulo)}</a></h3></div>
+<div class="card-corpo"><h3><a class="card-link" href="${rotaVideo(v)}">${esc(y.titulo)}</a></h3>
+<p class="card-meta"><span class="sr">Publicado em </span><time datetime="${data}">${dataCurta(data)}</time>${minutos ? ` · leitura do artigo: ${minutos} min` : ''}</p></div>
 </article></li>`;
 }
 
@@ -709,39 +718,89 @@ ${listaFontes}<p class="revisao">Revisado por ${esc(v.revisado_por)} em <time da
 }
 
 /**
- * Artigos do site por tema (F5a, D7 b): os nós de specs/ecosystem.nav.yaml com `temas`.
- * Cada item: { titulo, href, natureza, formato, descricao, temas }. Fica fora de build()
- * para os testes com fixture não dependerem do YAML.
+ * Artigos do site por tema (F5a, D7 b): os nós de specs/ecosystem.nav.yaml com `temas` e com
+ * cartão, do mais novo para o mais antigo. Item: { rota, titulo, href, natureza, formato,
+ * descricao, temas, data, minutos }. Fica fora de build() para os testes com fixture não
+ * dependerem do YAML.
  */
 export function artigosDoYaml() {
   const { eco } = loadEcossistema();
-  return Object.values(eco.nodes).filter((n) => n.temas?.length).map((n) => ({
+  return Object.entries(eco.nodes).filter(([, n]) => n.temas?.length && n.catalogo !== false).map(([, n]) => ({
+    rota: `/${n.file.replace(/\.html$/, '')}`,
     titulo: n.cartao_titulo || n.label || n.title,
     href: `/${n.file}`,
     natureza: NATUREZAS[n.natureza] ?? '',
     formato: n.kind ?? '',
     descricao: n.descricao ?? '',
     temas: n.temas,
-  }));
+    ...metaDoNo(n),
+  })).sort((a, b) => (b.data ?? '').localeCompare(a.data ?? '') || a.rota.localeCompare(b.rota));
+}
+
+/**
+ * O acervo de um tema, contado uma vez só (NAV-01, NAV-10, CA-09). O catálogo e a página do tema
+ * usam esta função, e por isso mostram os mesmos números. O vídeo que vive em uma página do tema
+ * (`pagina`) já está nela.
+ */
+export function acervoDoTema(tema, videos, artigos) {
+  const paginas = artigos.filter((a) => a.temas.includes(tema));
+  const rotas = new Set(paginas.map((a) => a.rota));
+  const doTema = videos
+    .filter((v) => v.status !== 'removido' && v.temas?.includes(tema) && !(v.pagina && rotas.has(v.pagina)))
+    .sort(recentes);
+  return { paginas, comArtigo: doTema.filter(temArtigo), semArtigo: doTema.filter((v) => !temArtigo(v)) };
+}
+
+const contagem = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+
+/** "16 páginas · 58 vídeos, 42 com artigo" */
+export function resumoDoAcervo({ paginas, comArtigo, semArtigo }) {
+  const n = comArtigo.length + semArtigo.length;
+  const artigo = comArtigo.length === n ? `${n === 1 ? '' : 'todos '}com artigo` : `${comArtigo.length} com artigo`;
+  return [
+    paginas.length && contagem(paginas.length, 'página', 'páginas'),
+    n && `${contagem(n, 'vídeo', 'vídeos')}${comArtigo.length ? `, ${artigo}` : ''}`,
+  ].filter(Boolean).join(' · ');
+}
+
+/** O "Comece por aqui" do tema (content/temas.yml): { titulo, href, formato, minutos }; null se não houver. */
+export function inicioDoTema(tema, videos, artigos) {
+  if (!tema.inicio) return null;
+  const v = videos.find((x) => `videos/${x.slug}` === tema.inicio && x.status === 'publicado');
+  if (v) return { titulo: v.youtube.titulo, href: rotaVideo(v), formato: 'Vídeo com artigo', temas: v.temas, minutos: metaDoVideo(v).minutos };
+  return artigos.find((a) => a.rota === `/${tema.inicio}`) ?? null;
+}
+
+/** Os três temas que mais dividem conteúdo com este. */
+export function temasVizinhos(chave, temas, itens) {
+  const juntos = {};
+  for (const it of itens) if (it.temas?.includes(chave)) for (const t of it.temas) if (t !== chave) juntos[t] = (juntos[t] ?? 0) + 1;
+  const ordem = Object.keys(temas);
+  return Object.keys(juntos).sort((a, b) => juntos[b] - juntos[a] || ordem.indexOf(a) - ordem.indexOf(b)).slice(0, 3);
 }
 
 function itemArtigo(a) {
   const meta = [a.natureza, a.formato].filter(Boolean).map(esc).join(' · ');
+  const quando = [
+    a.data && `Publicado em <time datetime="${a.data}">${dataCurta(a.data)}</time>`,
+    a.minutos && `leitura estimada: ${a.minutos} min`,
+  ].filter(Boolean).join(' · ');
   return `<li><article class="box">
 <h3><a href="${esc(a.href)}">${esc(a.titulo)}</a></h3>
-${meta ? `<p class="aviso">${meta}</p>` : ''}${a.descricao ? `<p>${esc(a.descricao)}</p>` : ''}
+${meta ? `<p class="aviso">${meta}${quando ? `<br>${quando}` : ''}</p>` : ''}${a.descricao ? `<p>${esc(a.descricao)}</p>` : ''}
 </article></li>`;
 }
 
-export function renderTema(chave, tema, lista, temas, artigos = []) {
+export function renderTema(chave, tema, { paginas, comArtigo, semArtigo }, temas, { inicio = null, vizinhos = [] } = {}) {
   const rota = rotaTema(chave);
-  const oque = artigos.length ? 'Artigos e vídeos' : 'Vídeos';
+  const lista = [...comArtigo, ...semArtigo];
+  const oque = paginas.length ? 'Artigos e vídeos' : 'Vídeos';
   const descricao = resumo(tema.resumo) || `${oque} de ${AUTOR} sobre ${tema.nome}.`;
   const jsonld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage', name: tema.nome, description: descricao,
     url: `${SITE}${rota}`, inLanguage: 'pt-BR',
     hasPart: [
-      ...artigos.map((a) => ({ '@type': 'WebPage', name: a.titulo, url: `${SITE}${a.href}` })),
+      ...paginas.map((a) => ({ '@type': 'WebPage', name: a.titulo, url: `${SITE}${a.href}` })),
       // WebPage, não VideoObject: o tema é página de categoria, não de exibição.
       // VideoObject aqui, sem miniatura nem player, gera "O vídeo não está em uma
       // página de exibição" no Search Console (2026-11-22). O VideoObject completo
@@ -749,32 +808,44 @@ export function renderTema(chave, tema, lista, temas, artigos = []) {
       ...lista.map((v) => ({ '@type': 'WebPage', name: v.youtube.titulo, url: `${SITE}${rotaVideo(v)}` })),
     ],
   };
-  const contagem = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
-  const blocoArtigos = artigos.length
-    ? `<h2>Artigos e páginas</h2>
-<p class="meta">${contagem(artigos.length, 'página do site', 'páginas do site')} sobre este assunto.</p>
+  const total = resumoDoAcervo({ paginas, comArtigo, semArtigo });
+  const cartoes = (vs) => `<ul class="lista compacta">
+${vs.map((v) => cartao(v, temas)).join('\n')}
+</ul>`;
+  const secoes = [
+    inicio && `<section class="inicio" aria-labelledby="h-inicio"><h2 id="h-inicio">Comece por aqui</h2>
+<p><a href="${esc(inicio.href)}">${esc(inicio.titulo)}</a><span class="card-meta">${esc(inicio.formato)}${inicio.minutos ? ` · leitura estimada: ${inicio.minutos} min` : ''}</span></p></section>`,
+    paginas.length && `<section aria-labelledby="h-paginas"><h2 id="h-paginas">Páginas e artigos <span class="n">(${paginas.length})</span></h2>
 <ul class="lista">
-${artigos.map(itemArtigo).join('\n')}
-</ul>
-<h2>Vídeos</h2>
-`
-    : '';
+${paginas.map(itemArtigo).join('\n')}
+</ul></section>`,
+    comArtigo.length && `<section aria-labelledby="h-com-artigo"><h2 id="h-com-artigo">Vídeos com artigo <span class="n">(${comArtigo.length})</span></h2>
+${cartoes(comArtigo)}</section>`,
+    // Agrupados e fechados: têm só a descrição e a transcrição. Sem JS, o <details> abre igual.
+    semArtigo.length && `<section aria-labelledby="h-sem-artigo"><h2 id="h-sem-artigo">Vídeos sem artigo <span class="n">(${semArtigo.length})</span></h2>
+<details${paginas.length + comArtigo.length ? '' : ' open'}><summary>Mostrar ${contagem(semArtigo.length, 'vídeo', 'vídeos')} com descrição e transcrição</summary>
+${cartoes(semArtigo)}</details></section>`,
+    vizinhos.length && `<section aria-labelledby="h-vizinhos"><h2 id="h-vizinhos">Temas próximos</h2>
+<ul class="chips">${vizinhos.map((t) => `<li><a href="${rotaTema(t)}">${esc(temas[t].nome)}</a></li>`).join('')}</ul></section>`,
+  ].filter(Boolean);
   // A página de assunto reúne artigos e vídeos do site e é alcançada pela home
   // e pelo catálogo; por isso a trilha leva a Conteúdos, não ao índice de vídeos
   // (o cabeçalho marca a mesma área, ver areaDe em scripts/gen-cabecalho.mjs).
-  const corpo = `<p class="crumb"><a href="/catalogo">Conteúdos</a></p>
+  const corpo = `<p class="crumb"><a href="/catalogo">Conteúdos</a> › <span aria-current="page">${esc(tema.nome)}</span></p>
 <h1>${esc(tema.nome)}</h1>
 ${tema.resumo ? `<p>${esc(tema.resumo)}</p>` : ''}
-${blocoArtigos}<p class="meta">${contagem(lista.length, 'vídeo', 'vídeos')}</p>
-<ul class="lista">
-${lista.map((v) => cartao(v, temas)).join('\n')}
-</ul>`;
+<p class="meta">${total}</p>
+${secoes.join('\n')}`;
   const html = pagina({ titulo: `${tema.nome} — ${oque.toLowerCase()}`, descricao, rota, robots: 'index, follow', jsonld, corpo, larga: true });
-  const md = [`# ${tema.nome}`, '', tema.resumo ?? '', '',
-    ...(artigos.length ? ['## Artigos e páginas', '',
-      ...artigos.map((a) => `- [${a.titulo}](${SITE}${a.href}) — ${[a.natureza, a.formato].filter(Boolean).join(' · ')}. ${a.descricao}`.trimEnd()),
-      '', '## Vídeos', ''] : []),
-    ...lista.map((v) => `- [${v.youtube.titulo}](${SITE}${rotaVideo(v)}) — ${dataPt(v.youtube.publicado_em)}`), ''].join('\n');
+  const itemMd = (v) => `- [${v.youtube.titulo}](${SITE}${rotaVideo(v)}) — ${dataPt(v.youtube.publicado_em)}`;
+  const md = [`# ${tema.nome}`, '', tema.resumo ?? '', '', `${total}.`, '',
+    ...(inicio ? ['## Comece por aqui', '', `- [${inicio.titulo}](${SITE}${inicio.href.replace(/\.html$/, '')})`, ''] : []),
+    ...(paginas.length ? ['## Páginas e artigos', '',
+      ...paginas.map((a) => `- [${a.titulo}](${SITE}${a.href}) — ${[a.natureza, a.formato].filter(Boolean).join(' · ')}. ${a.descricao}`.trimEnd()), ''] : []),
+    ...(comArtigo.length ? ['## Vídeos com artigo', '', ...comArtigo.map(itemMd), ''] : []),
+    ...(semArtigo.length ? ['## Vídeos sem artigo', '', ...semArtigo.map(itemMd), ''] : []),
+    ...(vizinhos.length ? ['## Temas próximos', '', ...vizinhos.map((t) => `- [${temas[t].nome}](${SITE}${rotaTema(t)})`), ''] : []),
+  ].join('\n');
   return { html, md };
 }
 
@@ -871,6 +942,13 @@ export function build(content, opcoes = {}) {
   for (const a of artigos) for (const t of a.temas) {
     if (!(t in content.temas)) erros.push(`YAML: ${a.href}: tema "${t}" não existe em content/temas.yml`);
   }
+  // Sem a lista de páginas (fixtures), só o início que é vídeo pode ser conferido.
+  for (const [chave, t] of Object.entries(content.temas)) {
+    if (!t?.inicio || (!artigos.length && !String(t.inicio).startsWith('videos/'))) continue;
+    const alvo = inicioDoTema(t, content.videos, artigos);
+    if (!alvo) erros.push(`temas.yml: "${chave}": inicio "${t.inicio}" não é página com cartão nem artigo publicado`);
+    else if (!alvo.temas?.includes(chave)) erros.push(`temas.yml: "${chave}": inicio "${t.inicio}" não tem este tema`);
+  }
   if (erros.length) throw new Error(`conteúdo inválido:\n  - ${erros.join('\n  - ')}`);
   const { temas } = content;
   const vivos = content.videos.filter((v) => v.status !== 'removido').sort(recentes);
@@ -887,8 +965,9 @@ export function build(content, opcoes = {}) {
   }
   const temasUsados = Object.keys(temas).filter((t) => vivos.some((v) => v.temas?.includes(t)));
   for (const t of temasUsados) {
-    const doTema = artigos.filter((a) => a.temas.includes(t));
-    const { html, md } = renderTema(t, temas[t], vivos.filter((v) => v.temas?.includes(t)), temas, doTema);
+    const { html, md } = renderTema(t, temas[t], acervoDoTema(t, vivos, artigos), temas, {
+      inicio: inicioDoTema(temas[t], vivos, artigos), vizinhos: temasVizinhos(t, temas, [...artigos, ...vivos]),
+    });
     out[`src/temas/${t}.html`] = html;
     out[`public/temas/${t}.md`] = md;
   }

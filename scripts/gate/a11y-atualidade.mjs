@@ -12,8 +12,46 @@ const ultimo = (git, ...caminhos) => {
 };
 
 /**
+ * Publicar um artigo também muda, nestas páginas, trechos gerados que mostram dados e não interface:
+ * - no bloco CATALOGO, as contagens por tema ("65 vídeos, 51 com artigo");
+ * - nas listas "Recentes" do catálogo e da página inicial, quais itens aparecem.
+ * Commit que só muda isso não é mudança de interface. Marcação, classe, número de itens,
+ * outro texto ou qualquer coisa fora desses trechos continua sendo.
+ */
+const soEstrutura = (lista) => lista.replace(/ (href|datetime)="[^"]*"/g, '').replace(/>[^<]+</g, '><');
+const NEUTROS = {
+  'src/catalogo.html': (html) => html.replace(/<!-- CATALOGO:START -->[\s\S]*?<!-- CATALOGO:END -->/, (bloco) => bloco
+    .replace(/(<section id="recentes"[\s\S]*?)(<ul[\s\S]*?<\/ul>)/, (_, antes, lista) => antes + soEstrutura(lista))
+    .replace(/\d+/g, '#')),
+  'src/index.html': (html) => html.replace(/<!-- HM:START[\s\S]*?<!-- HM:END -->/, (bloco) => bloco
+    .replace(/<ul class="recentes"[\s\S]*?<\/ul>/, soEstrutura)),
+};
+const MISTAS = Object.keys(NEUTROS);
+
+/** O commit, nas páginas mistas, só mudou trechos de dados? */
+const soDados = (git, sha) => MISTAS.every((f) => {
+  const [antes, depois] = [`${sha}^`, sha].map((r) => git('show', `${r}:${f}`));
+  return antes === depois || Boolean(antes && depois && NEUTROS[f](antes) === NEUTROS[f](depois));
+});
+
+/** Último commit com mudança autoral em src/. */
+function ultimaInterface(git) {
+  const fora = GERADOS.map((g) => `:(exclude)${g}`);
+  const resto = ultimo(git, 'src', ...fora, ...MISTAS.map((f) => `:(exclude)${f}`));
+  // Só interessam os commits das páginas mistas mais novos que o último commit do resto da interface.
+  const desde = resto ? [`${resto.sha}..HEAD`] : ['HEAD'];
+  const shas = (git('log', '--format=%H %cI', ...desde, '--', ...MISTAS) || '').split('\n').filter(Boolean);
+  const autoral = shas.map((l) => l.split(' ')).find(([sha]) => !soDados(git, sha));
+  if (!autoral) return resto;
+  // Branches paralelas: vale a data mais nova, não a ordem do histórico.
+  if (resto && new Date(resto.data) > new Date(autoral[1])) return resto;
+  return { sha: autoral[0], data: autoral[1] };
+}
+
+/**
  * Refaz o critério de atualidade do REPORT.md.
  * - commits que só tocam arquivos gerados (GERADOS) não contam como mudança de interface;
+ * - commit que, no catálogo e na página inicial, só muda contagens e itens recentes também não conta (NEUTROS);
  * - num clone raso, um commit de fronteira parece tocar todos os arquivos: se a resposta
  *   depende dele, o resultado é NÃO VERIFICADO (aviso), nunca aprovado nem reprovado.
  * @param {string} texto  saída do verify-a11y.py
@@ -29,7 +67,7 @@ export function reavaliarAtualidade(texto, git) {
   // Sem o freshness, o "declara PASS mas achou N" só continua verdadeiro se sobrar outro erro.
   const descontarFresh = temFresh ? 1 + (declarouPass && outros === 0 ? 1 : 0) : 0;
 
-  const ui = ultimo(git, 'src', ...GERADOS.map((g) => `:(exclude)${g}`));
+  const ui = ultimaInterface(git);
   const rep = ultimo(git, 'REPORT.md');
   if (!ui || !rep) return { descontar: 0, aviso: null }; // sem git: vale o veredito do script
 

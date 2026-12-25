@@ -1,9 +1,65 @@
 # Atenção Sequencial  "O Foco da IA"
 
+O vídeo explica a Sequential Attention, técnica do Google Research para seleção de características: por que escolher o subconjunto certo de dados é um problema NP-difícil, como a abordagem gulosa resolve mas custa caro, como os pesos de atenção fazem a seleção num único treinamento e onde isso se aplica, de genômica a modelos de linguagem.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 13 de fevereiro de 2026 (5 min 10 s).
 Assistir: https://www.youtube.com/watch?v=e-6l2XB6fmQ
 
-Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura)
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## A agulha no palheiro digital
+
+Como a inteligência artificial acha uma agulha num palheiro digital gigantesco? O vídeo mostra como as máquinas aprendem a focar no que importa e ignorar o resto [00:00].
+
+Num oceano de informação, como saber o que é relevante [00:20]? O problema tem nome: seleção de características (*feature selection*), a arte de achar as poucas informações críticas no meio de muitos dados. A maior parte do que uma IA vê é ruído [00:20].
+
+## O dilema do palheiro
+
+Testar cada combinação possível de dados é um problema NP-difícil, segundo a ciência da computação [00:43]. O post do Google Research confirma: a seleção de características é NP-difícil. Conforme os dados crescem, o tempo para resolver por força bruta explode e fica impossível [01:04]. O vídeo compara a abrir um cofre infinito testando uma chave de cada vez [01:04].
+
+## A abordagem gulosa
+
+A primeira saída foi a abordagem gulosa (*greedy*), que funciona como um alpinista cauteloso [01:26]. A cada passo, ela escolhe a característica que dá a maior melhora imediata na precisão do modelo, sem olhar o mapa da montanha inteira [01:26].
+
+Ela acha um bom caminho, mas o custo é alto. Para os modelos grandes de hoje, fica lenta e cara: eficaz, mas ineficiente [01:48]. O método clássico exige um treinamento completo para cada característica nova [02:10]. Segundo o Google Research, é preciso retreinar ou reavaliar o modelo para cada candidata a cada passo.
+
+## A atenção sequencial
+
+A Sequential Attention faz a seleção dentro de um único treinamento, por isso lida com volumes de dados muito maiores [02:10]. A pergunta dos pesquisadores foi se dava para ter o mesmo resultado de forma muito mais rápida [02:31].
+
+Em vez de treinar o modelo muitas vezes, a técnica usa os pesos de atenção como uma bússola interna: o próprio modelo aprende o que é importante [02:31]. Esses sinais funcionam como um detector de metais para escolher a próxima característica sem recomeçar do zero [02:53].
+
+Segundo o vídeo, as escolhas da atenção sequencial são quase idênticas às do método guloso, com correlação estatística muito alta [03:14]. O post do Google Research fala em resultados competitivos ou de ponta em vários benchmarks e mostra que, na regressão linear, a técnica equivale ao algoritmo Orthogonal Matching Pursuit [03:35].
+
+O processo é um ciclo [03:35]:
+
+1. Focar: calcular a atenção sobre as características que restam [03:35].
+2. Selecionar: escolher a melhor e travá-la [03:35].
+3. Repetir: refocar nos dados que sobraram para ver o que ficou importante [03:35].
+
+## Onde isso se aplica
+
+Esse tipo de algoritmo já ajuda em problemas complexos [03:55]: analisar DNA para achar o gene ligado a uma doença, desenvolver remédios e otimizar os grandes modelos de linguagem [04:15]. O post do Google Research cita seleção de características, poda de LLMs, sistemas de recomendação, descoberta de remédios e genômica.
+
+O objetivo é uma IA mais eficiente: a mesma capacidade de resolver problemas com um custo computacional muito menor [04:37]. A pergunta final: se a IA já consegue focar num único gene, que outros sinais escondidos ainda vai encontrar [04:37]?
+
+## Perguntas frequentes
+
+### O que é seleção de características?
+
+É escolher, entre muitos dados de entrada, o pequeno conjunto que realmente importa para o modelo, descartando o ruído [00:20].
+
+### Por que a Sequential Attention é mais rápida que a abordagem gulosa?
+
+Porque faz a seleção num único treinamento, usando os pesos de atenção do próprio modelo, em vez de treinar o modelo de novo para cada característica candidata [02:10].
+
+## Fontes
+
+- [Sequential Attention: Making AI models leaner and faster without sacrificing accuracy](https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/): Post do Google Research (4/2/2026), de Thomas Fu e Kyriakos Axiotis. Sustenta que a seleção de características é NP-difícil, que a seleção gulosa padrão exige retreinar ou reavaliar o modelo para cada característica candidata a cada passo, que a Sequential Attention faz a seleção dentro de um único treinamento, adicionando de forma permanente a característica com maior peso de atenção, os resultados competitivos ou de ponta em benchmarks, a equivalência com o Orthogonal Matching Pursuit na regressão linear e as aplicações em seleção de características, poda de LLMs, sistemas de recomendação, descoberta de remédios e genômica.
+
+Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
+
+Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)
 
 ## Sobre o vídeo
 

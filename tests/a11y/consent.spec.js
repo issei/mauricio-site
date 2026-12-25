@@ -18,7 +18,7 @@ test.describe('Consentimento de cookies — acessibilidade (T7)', () => {
     expect(active).toBe('BODY');
     await expect(page.locator('#cc-live')).toHaveText(/Aviso de cookies/);
     expect(await page.locator('dialog').count()).toBe(0);
-    // o botão fixo fica atrás da faixa: não pode ser alcançável por Tab enquanto ela existe
+    // o botão do fim da página repete a faixa: não aparece enquanto ela existe
     await expect(page.locator('.cc-fab')).toBeHidden();
   });
 
@@ -82,7 +82,7 @@ test.describe('Consentimento de cookies — acessibilidade (T7)', () => {
     await expect(necessary).toHaveAccessibleDescription(/Não podem ser desativados/);
   });
 
-  test('salvar: grava a escolha, atualiza o Consent Mode, anuncia e leva o foco ao botão fixo', async ({ page }) => {
+  test('salvar: grava a escolha, atualiza o Consent Mode, anuncia e leva o foco ao conteúdo', async ({ page }) => {
     await page.getByRole('button', { name: 'Personalizar', exact: true }).click();
     await page.getByRole('checkbox', { name: 'Análise e desempenho' }).check();
     await page.getByRole('button', { name: 'Salvar preferências' }).click();
@@ -90,8 +90,9 @@ test.describe('Consentimento de cookies — acessibilidade (T7)', () => {
     await expect(page.locator('dialog')).toHaveCount(0);
     await expect(page.getByRole('region', { name: 'Aviso de cookies' })).toHaveCount(0);
     await expect(page.locator('#cc-live')).toHaveText('Preferências de cookies salvas.');
-    // o gatilho (banner) sumiu: o foco vai ao botão fixo, não ao <body>
-    await expect(page.locator('.cc-fab')).toBeFocused();
+    // o gatilho (banner) sumiu: o foco vai ao começo do conteúdo, não ao <body>, e a página não rola
+    await expect(page.locator('main')).toBeFocused();
+    expect(await page.evaluate(() => scrollY)).toBe(0);
 
     const saved = await page.evaluate(() => window.cookieConsent.get().categories);
     expect(saved).toEqual({ necessary: true, analytics: true, marketing: false, personalization: false });
@@ -100,6 +101,22 @@ test.describe('Consentimento de cookies — acessibilidade (T7)', () => {
     );
     expect(update[2].analytics_storage).toBe('granted');
     expect(update[2].ad_storage).toBe('denied');
+  });
+
+  test('o botão de preferências fica no fim da página, sem cobrir texto ao rolar (NAV-08)', async ({ page }) => {
+    await page.getByRole('button', { name: 'Recusar todos', exact: true }).click();
+    const fab = page.getByRole('button', { name: 'Preferências de cookies' });
+    await expect(fab).toHaveCount(1);
+    for (const parte of [0, 0.5]) {
+      await page.evaluate((x) => scrollTo(0, document.documentElement.scrollHeight * x), parte);
+      await expect(fab).not.toBeInViewport();
+    }
+    await fab.scrollIntoViewIfNeeded();
+    const b = await fab.boundingBox();
+    expect(b.height).toBeGreaterThanOrEqual(44);
+    expect(await fab.evaluate((el) => getComputedStyle(el.parentElement).position)).toBe('static');
+    const fimDoConteudo = await page.locator('main').evaluate((el) => el.getBoundingClientRect().bottom);
+    expect(b.y).toBeGreaterThanOrEqual(fimDoConteudo - 1);
   });
 
   test('abrir e fechar várias vezes não vaza diálogo nem listener', async ({ page }) => {
