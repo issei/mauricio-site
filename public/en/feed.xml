@@ -9,11 +9,39 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Analysis Lambda Web Adapter  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Video analyzes AWS Lambda Web Adapter, open source tool running applications common web on AWS Lambda without changing the code: the conflict between...</description>
+    </item>
+    <item>
+      <title>Attention Sequential &quot;O IA&quot; Focus  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the Sequential Attention, Google Research technique for selecting features: why choosing the right subset of data is a...</description>
+    </item>
+    <item>
+      <title>Cognitive Autonomy: How to Retake Control of Yours Mind in a World of Distractions Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video deals with cognitive autonomy in the digital environment: persuasive design and the line between persuasion and manipulation, dark patterns, the cycle of...</description>
+    </item>
+    <item>
       <title>Discover the anatomy of a Modern AI based on Skills and Playbooks.  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video mounts, piece by piece, the architecture of a modern AI: the error of the unique agent, the skills as blocks of knowledge with progressive revelation,...</description>
+    </item>
+    <item>
+      <title>Prompt Engineering  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/engenharia-de-prompts</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/engenharia-de-prompts</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video presents prompt engineering: the difference between vague request and specific instruction, the ingredients of a good prompt (task, context,...</description>
     </item>
     <item>
       <title>IA in Education: Why can giving students access be a mistake? (Capacity before Access) Maurício Yokoyama Issei</title>
@@ -42,6 +70,13 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video features the Stateful Serverless standard, which puts the orchestration of long workflows within the application code itself: the replay model with...</description>
+    </item>
+    <item>
+      <title>Who is in charge of your mind: you or your automatic reactions?  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Short video about the interior architect: given the excess of information, the way out is to treat the mind as a living architecture, with the distancing of the...</description>
     </item>
     <item>
       <title>01 - The Cognitive Crisis Maurício Yokoyama Issei</title>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>The video runs through Trust Engineering in four modules: the silent crash, the failure of intention that does not generate error; the mapping of the real system...</description>
-    </item>
-    <item>
-      <title>The Age of Gemini: How New Google Cloud Agents Will Transform Work  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes Gemini&apos;s ads at Work 2026: the passage from conversational AI to agents performing tasks. Shows the reasoning cycle of...</description>
-    </item>
-    <item>
-      <title>THE ILLUSSION OF IDEA: What Science Really Says About Creativity and Brainstorming  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video dismantles the myth of free brainstorming and creativity as sudden inspiration. It presents ideation as a structured process in four...</description>
-    </item>
-    <item>
-      <title>Amazon Bedrock AgentCore: From Prototype to Scale Production with agentic AI!</title>
-      <link>https://mauricio.issei.com.br/en/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features Amazon Bedrock AgentCore, the AWS platform to bring AA agents from the prototype to production. Explains the gap between the laptop and the...</description>
-    </item>
-    <item>
-      <title>Real Learning: The Self-regulated Learning Cycle  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains why rereading gives a false sense of domain and proposes the Self-regulated Learning Cycle: summary to find gaps, search...</description>
-    </item>
-    <item>
-      <title>Social ArchitectureSelling: AI for SEM Leads Infrastructure costs!  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the architecture of SocialSelling, an AI engine that prioritizes B2B leads without database and without cloud: memory in local JSON with writing...</description>
     </item>
   </channel>
 </rss>
