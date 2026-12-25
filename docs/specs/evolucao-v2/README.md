@@ -13,7 +13,7 @@
 | 4. Metadados e cartões | No ar desde 24/12/2026 (PR #267) |
 | 5. Temas e trilhas | No ar desde 24/12/2026 (PR #268). Curadoria (4 trilhas e 10 inícios) aceita pelo Issei no mesmo dia |
 | 6. Busca | No ar desde 24/12/2026 (PR #269) |
-| 7. Navegação transversal | Implementado |
+| 7. Navegação transversal | No ar desde 24/12/2026 (PR #270) |
 
 ## Lote 1: critérios de aceite
 
@@ -24,7 +24,8 @@
 | CA-05 | `deploy.yml` não depende do gate (`tests/deploy.test.mjs`) |
 | CA-06 | Segredo de teste e exclusão indevida reprovados (`tests/deploy.test.mjs`). A role de deploy não aplica infraestrutura do repositório |
 | CA-07 | Publicação, retorno e objeto removido ensaiados em um S3 simulado (moto). Na AWS: versionamento ligado com 90 dias (24/12/2026) e role sem `s3:DeleteObjectVersion`. **Falta** ensaiar o retorno da função de borda |
-| CA-08 | Fila única e recusa de release obsoleta. **Falta** ver dois merges próximos em produção |
+| CA-08 | Fila única e recusa de release obsoleta. Visto em produção: merges próximos publicados em ordem (PRs #271 e #272, e #273 e #274) |
+| DEP-12 | `tests/aviso-falha.test.mjs`: a falha do deploy ou do Quality Gate na `main` abre uma issue com commit, relatório, etapa, causa, impacto e correção. **Falta** ver a primeira falha real |
 
 ## Lote 2: critério de aceite
 

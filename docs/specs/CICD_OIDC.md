@@ -100,6 +100,22 @@ O retorno não recupera `static/`, que não está no Git, nem desfaz a exposiç�
 Se o job falhou depois de "Enviar ao S3", o bucket pode ter arquivos das duas versões. `/release.json` ainda mostra o SHA antigo.
 Leia a causa e use **Re-run failed jobs**, ou volte para a release anterior.
 
+### Aviso de falha
+
+O workflow [`aviso-falhas.yml`](../../.github/workflows/aviso-falhas.yml) atende o DEP-12. Quando o deploy ou o Quality Gate da `main` falha, ele abre uma issue atribuída ao dono do repositório.
+A issue traz o commit, o link do relatório, a etapa, a causa, o impacto e o caminho de correção. O aviso não bloqueia nem desfaz a publicação.
+
+| Situação | O que acontece |
+| :-- | :-- |
+| Primeira falha | Abre uma issue. Há no máximo uma por workflow |
+| Falha de novo em outro commit | Atualiza a issue e comenta |
+| Um commit mais novo passa | Comenta e fecha a issue |
+| O mesmo commit do Quality Gate passa na repetição | Comenta que o teste é instável. A issue fica aberta até alguém analisar e fechar |
+| O mesmo commit do deploy passa na repetição | Comenta e fecha. O deploy depende de serviço externo, e repetir resolve |
+| Execução cancelada, ou de PR | Nada |
+
+O repositório é público, e a issue também. Ela só repete o que o log do Actions já mostra.
+
 ## Manutenção
 
 ### Se o deploy falhar na etapa de autenticação:

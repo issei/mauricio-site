@@ -1,0 +1,43 @@
+name: Aviso de falha na main
+
+# DEP-12 (docs/specs/evolucao-v2/ESPECIFICACAO.md; regra em docs/specs/CICD_OIDC.md).
+# Falha do deploy ou do Quality Gate na main abre uma issue atribuída ao dono do repositório.
+# Só avisa: não publica, não volta release e não bloqueia nada.
+on:
+  workflow_run:
+    workflows: ['CI/CD - Deploy to AWS (OIDC)', 'CI - Quality Gate']
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  actions: read
+  checks: read
+  issues: write
+
+# Um aviso por vez em cada workflow. Se vários esperam, vale o mais novo, que é o estado atual.
+concurrency:
+  group: aviso-falhas-${{ github.event.workflow_run.workflow_id }}
+  cancel-in-progress: false
+
+jobs:
+  aviso:
+    name: Abrir, atualizar ou fechar a issue
+    # Um fork também pode ter uma branch chamada main: PR e outro repositório ficam fora.
+    if: >-
+      github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Neste gatilho, o checkout traz a branch padrão, e não o código do run que falhou.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Avisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gate/aviso-falha.mjs
