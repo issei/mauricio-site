@@ -9,11 +9,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
-- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article · published on 24/12/2026 · estimated reading: 5 min
-- [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 24/12/2026 · estimated reading: 5 min
-- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 24/12/2026 · estimated reading: 4 min
-- [LEARNING TO LEARN: The Definitive Guide to Metacognition and Computational Thinking](https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Video with article · published on 24/12/2026 · estimated reading: 4 min
-- [AWS Transit Gateway](https://mauricio.issei.com.br/en/videos/aws-transit-gateway) — Video with article · published on 24/12/2026 · estimated reading: 3 min
+- [Discover the anatomy of a Modern AI based on Skills and Playbooks.](https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [IA in Education: Why can giving students access be a mistake? (Capacity before Access)](https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Video with article · published on 25/12/2026 · estimated reading: 5 min
+- [The NotebookLM](https://mauricio.issei.com.br/en/videos/o-notebooklm) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [The Sovereign Orchestrator: End of Code and Hazards of Vibe Coding](https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — Video with article · published on 25/12/2026 · estimated reading: 5 min
+- [The Stateful Serverless Pattern](https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 
 ## Tracks
 

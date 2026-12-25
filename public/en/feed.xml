@@ -5,9 +5,44 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Discover the anatomy of a Modern AI based on Skills and Playbooks.  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video mounts, piece by piece, the architecture of a modern AI: the error of the unique agent, the skills as blocks of knowledge with progressive revelation,...</description>
+    </item>
+    <item>
+      <title>IA in Education: Why can giving students access be a mistake? (Capacity before Access) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video defends the ability before access in the use of generative AI in early childhood education and years: the result depends on the pedagogical design,...</description>
+    </item>
+    <item>
+      <title>The NotebookLM  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-notebooklm</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-notebooklm</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features Google&apos;s NotebookLM as an AI that only reads the person&apos;s documents: a comparison with generalist assistants like ChatGPT, a...</description>
+    </item>
+    <item>
+      <title>The Sovereign Orchestrator: End of Code and Hazards of Vibe Coding  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video analyzes the passage from syntax to intent in programming: the rise of vibe coding, the illusion of productivity and technical debt, the cost...</description>
+    </item>
+    <item>
+      <title>The Stateful Serverless Pattern Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features the Stateful Serverless standard, which puts the orchestration of long workflows within the application code itself: the replay model with...</description>
+    </item>
     <item>
       <title>01 - The Cognitive Crisis Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva</link>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>The video explains the architecture of SocialSelling, an AI engine that prioritizes B2B leads without database and without cloud: memory in local JSON with writing...</description>
-    </item>
-    <item>
-      <title>Automation of Incidents in Practice: AWS DevOps Agent &amp; Amazon CloudWatch  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video shows how to get out of the manual incident investigation for an automatic flow with AWS DevOps Agent and Amazon CloudWatch. It goes through the tags that...</description>
-    </item>
-    <item>
-      <title>AWS GLUE: Optimize your Jobs Spark and Reduce Costs (Practical Guide for Beginners) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>Video is a guide for those who start on AWS Glue: When choosing Glue instead of Amazon EMR, how to set up the job (worker type and execution class),...</description>
-    </item>
-    <item>
-      <title>CODE WIKI: The End of Unupdated Documentation? The AI that Writes its Docs Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes Code Wiki, the Google Cloud tool that generates live documentation from the repository: every change, scans the code, remakes...</description>
-    </item>
-    <item>
-      <title>How to Map Any Legacy Code Base in Seconds! Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video features Understand Anything, an open source plugin that combines language models and static analysis to assemble an interactive map of...</description>
-    </item>
-    <item>
-      <title>Like the AI agents. They broke Git in Anthropic  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>The video shows how the volume of code generated by AI agents overloaded the traditional version control. It tells how Anthropic created Scion, a...</description>
     </item>
   </channel>
 </rss>

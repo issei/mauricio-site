@@ -35,9 +35,9 @@ The tools have changed; the questions have not.
 
 Today I study AI agents asking the same question as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
-- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article
-- [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article
-- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article
+- [Discover the anatomy of a Modern AI based on Skills and Playbooks.](https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Video with article
+- [IA in Education: Why can giving students access be a mistake? (Capacity before Access)](https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Video with article
+- [The NotebookLM](https://mauricio.issei.com.br/en/videos/o-notebooklm) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 
