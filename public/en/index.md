@@ -35,9 +35,9 @@ The tools have changed; the questions have not.
 
 Today I study AI agents asking the same question as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
+- [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article
 - [Analysis Lambda Web Adapter](https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter) — Video with article
-- [Sequential Attention "IA Focus"](https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia) — Video with article
-- [Cognitive Autonomy: How to Retake Control of Your Mind in a World of Distractions](https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Video with article
+- [The Two Stories of Anxiety](https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 
