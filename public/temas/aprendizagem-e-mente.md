@@ -2,7 +2,7 @@
 
 Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.
 
-4 páginas · 33 vídeos, 23 com artigo.
+4 páginas · 32 vídeos, 23 com artigo.
 
 ## Comece por aqui
 
@@ -43,7 +43,6 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 
 ## Vídeos sem artigo
 
-- [25 de setembro de 2026](https://mauricio.issei.com.br/videos/25-de-setembro-de-2026) — 25 de setembro de 2026
 - [Como o Erro Constrói a Consistência](https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia) — 3 de setembro de 2026
 - [A Postura Estratégica: Domine sua Rotina e seus Relacionamentos](https://mauricio.issei.com.br/videos/a-postura-estrategica-domine-sua-rotina-e-seus) — 29 de junho de 2026
 - [07 - Industrialização Cognitiva](https://mauricio.issei.com.br/videos/07-industrializacao-cognitiva) — 18 de maio de 2026
