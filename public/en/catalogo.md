@@ -9,11 +9,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
+- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article · published on 24/12/2026 · estimated reading: 5 min
 - [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 24/12/2026 · estimated reading: 5 min
 - [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 24/12/2026 · estimated reading: 4 min
 - [LEARNING TO LEARN: The Definitive Guide to Metacognition and Computational Thinking](https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Video with article · published on 24/12/2026 · estimated reading: 4 min
 - [AWS Transit Gateway](https://mauricio.issei.com.br/en/videos/aws-transit-gateway) — Video with article · published on 24/12/2026 · estimated reading: 3 min
-- [Blue Lock: The Philosophy of Success and How to Apply It in Your Career](https://mauricio.issei.com.br/en/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — Video with article · published on 24/12/2026 · estimated reading: 4 min
 
 ## Tracks
 

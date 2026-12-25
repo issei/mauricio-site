@@ -2,7 +2,7 @@
 
 Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.
 
-7 páginas · 32 vídeos, 18 com artigo.
+7 páginas · 32 vídeos, 19 com artigo.
 
 ## Comece por aqui
 
@@ -33,6 +33,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 - [A Engenharia da Confiança: Por que sua IA falha (e como construir sistemas que aguentam produção)](https://mauricio.issei.com.br/videos/a-engenharia-da-confianca-por-que-sua-ia-falha-e-como) — 21 de junho de 2026
 - [Engenharia de Agentes de IA: Da "Magia" à Arquitetura de Produção](https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de) — 19 de junho de 2026
 - [Desvendando o AHP: O Novo Protocolo para Agentes de IA](https://mauricio.issei.com.br/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia) — 24 de maio de 2026
+- [Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços](https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event) — 21 de maio de 2026
 - [O Seu Site Está Pronto para IA?](https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia) — 26 de abril de 2026
 - [Inversão de Controle (IoC) explicada de forma simples e prática](https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e) — 23 de janeiro de 2026
 - [CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs](https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que) — 4 de dezembro de 2025
@@ -43,7 +44,6 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 
 - [A Intenção do Negócio: Especificação Conversacional Estruturada com IA](https://mauricio.issei.com.br/videos/a-intencao-do-negocio-especificacao-conversacional) — 12 de outubro de 2026
 - [Arquitetura de Dependências: A Ética dos Vínculos em Sistemas Complexos](https://mauricio.issei.com.br/videos/arquitetura-de-dependencias-a-etica-dos-vinculos-em) — 7 de agosto de 2026
-- [Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços](https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event) — 21 de maio de 2026
 - [Arquitetura Hexagonal  ROI](https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi) — 4 de maio de 2026
 - [Prompts e Notebooks](https://mauricio.issei.com.br/videos/prompts-e-notebooks) — 4 de maio de 2026
 - [Guia Prático do C4 Model](https://mauricio.issei.com.br/videos/guia-pratico-do-c4-model) — 11 de janeiro de 2026

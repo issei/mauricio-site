@@ -9,6 +9,15 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>01 - A Crise Cognitiva</title>
+      <link>https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Primeiro episódio da série Arquitetura da Cognição: o gargalo do trabalho intelectual passou a ser a mente. O vídeo mostra a ilusão do tempo livre com a IA, a fadiga de supervisionar o que a máquina gera (AI brain fry), os limites da memória de trabalho, o fechamento das vagas de entrada, a terceirização cognitiva e o framework EPOCH do MIT Sloan. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Aprendizagem e mente</category>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
       <title>04 - A Ilusão do Pensamento</title>
       <link>https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento</guid>
@@ -69,6 +78,14 @@
       <category>Engenharia agêntica</category>
     </item>
     <item>
+      <title>Computação Quântica  A Espada de Dois Gumes</title>
+      <link>https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta a computação quântica como espada de dois gumes: a ameaça do algoritmo de Shor à criptografia atual, as promessas em medicamentos, finanças e logística, a diferença entre bit e qubit, superposição e emaranhamento, o algoritmo de Grover, a corrida global, o acesso por Qiskit e Amazon Braket e os desafios da decoerência e da era NISQ. Vídeo publicado no YouTube em 28 de outubro de 2025.</description>
+      <category>Tecnologia e cultura</category>
+    </item>
+    <item>
       <title>DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel</title>
       <link>https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/da11y-md-acessibilidade-no-figma-antes-do-primeiro-pixel</guid>
@@ -122,6 +139,15 @@
       <category>Dados e decisão</category>
     </item>
     <item>
+      <title>Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços</title>
+      <link>https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica CQRS e Event Sourcing como uma máquina do tempo do software: separar comandos de consultas, guardar cada mudança como evento imutável, reconstruir estados passados, aplicar isso a auditoria e rastreabilidade, montar a arquitetura serverless na AWS e respeitar o alerta de Martin Fowler sobre complexidade. Vídeo publicado no YouTube em 21 de maio de 2026.</description>
+      <category>Especificação e desenvolvimento</category>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
       <title>NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!</title>
       <link>https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</guid>
@@ -145,6 +171,15 @@
       <description>O vídeo propõe três pilares para uma IA confiável: a arquitetura FTI, que separa os pipelines de atributos, treinamento e inferência; uma taxonomia de transformações de dados contra a diferença entre treino e produção; e a correção por construção, com verificação formal antes do código. Vídeo publicado no YouTube em 17 de janeiro de 2026.</description>
       <category>Cloud e confiabilidade</category>
       <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)</title>
+      <link>https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o paradoxo do artífice: especialistas técnicos excelentes perdem visibilidade nas empresas porque a lógica do ofício e a lógica corporativa medem coisas diferentes. Trata do refinamento invisível e do conhecimento tácito, do desalinhamento de expectativas e de caminhos de valorização, como a carreira em Y real e a validação vinda do próprio ofício. Vídeo publicado no YouTube em 7 de agosto de 2026.</description>
+      <category>Gestão e estratégia</category>
+      <category>Aprendizagem e mente</category>
     </item>
     <item>
       <title>O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo</title>
@@ -172,6 +207,15 @@
       <description>O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código. Vídeo publicado no YouTube em 18 de agosto de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Por Que Sua IA Falha? (O Custo Oculto do &quot;Crash Silencioso&quot;)</title>
+      <link>https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o crash silencioso, a falha de IA que passa nos testes e corrói o resultado em produção, e mostra que a causa raiz vem antes do código: o modelo mental do líder, a estrutura da organização, a especificação vaga e a arquitetura de dados. Propõe metacognição, especificação testável e a arquitetura FTI, com três ações práticas. Vídeo publicado no YouTube em 11 de abril de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+      <category>Gestão e estratégia</category>
     </item>
     <item>
       <title>Primeiro ano do canal no Youtube @MauricioIssei</title>
@@ -404,51 +448,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-os-agentes-de-ia-quebraram-o-git-na-anthropic-o-caso</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
       <description>O vídeo mostra como o volume de código gerado por agentes de IA sobrecarregou o controle de versão tradicional. Conta como a Anthropic criou o Scion, um sistema próprio, e como a Cloudflare respondeu com o Artifacts. Termina com o próximo gargalo, a revisão e a aprovação do código. Vídeo publicado no YouTube em 19 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>Decifrando People Analytics: Como Transformar Dados em Decisões Estratégicas de RH</title>
-      <link>https://mauricio.issei.com.br/videos/decifrando-people-analytics-como-transformar-dados-em</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/decifrando-people-analytics-como-transformar-dados-em</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o People Analytics, a análise de dados aplicada à gestão de pessoas. Mostra a diferença entre relatório e analytics, os quatro níveis de análise, um exemplo de salto na rotatividade e os cuidados com ética, privacidade e a confusão entre correlação e causalidade. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
-      <category>Dados e decisão</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>DevOps Salesforce: Integrando Devin AI, Flosum e GitHub para Rastreabilidade Total</title>
-      <link>https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra uma esteira de DevOps para Salesforce que junta o Devin, um agente de IA que programa no GitHub, com a governança do Flosum. Explica os componentes, o formato SFDX, o ciclo de uma tarefa até a revisão humana, o Smart Merge e por onde começar com baixo risco. Vídeo publicado no YouTube em 6 de março de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Salesforce e vendas</category>
-    </item>
-    <item>
-      <title>Digital Workplace Agêntico: Como Evoluir do Portal Corporativo ao Agente de IA</title>
-      <link>https://mauricio.issei.com.br/videos/digital-workplace-agentico-como-evoluir-do-portal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/digital-workplace-agentico-como-evoluir-do-portal</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra o que precisa existir antes de pôr um agente de IA em produção num portal corporativo. Passa pela escada de maturidade, pela cadeia do conhecimento, pelos protocolos MCP, A2A e AG-UI e pela identidade delegada, e defende que ações financeiras, legais ou de RH fiquem no nível 2 de autonomia, com aprovação humana. Vídeo publicado no YouTube em 3 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>ECC: Ferramentas Agênticas — Como Otimizar Agentes de IA para Engenharia de Software</title>
-      <link>https://mauricio.issei.com.br/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ecc-ferramentas-agenticas-como-otimizar-agentes-de-ia-para</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o ECC, um conjunto de ferramentas de código aberto para organizar o trabalho de assistentes de código com IA. Mostra os componentes (subagentes, skills, hooks e regras), o ciclo de planejar, testar, revisar, lembrar e melhorar, a memória entre sessões, a verificação de segurança com o AgentShield e os planos para equipes. Vídeo publicado no YouTube em 9 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>Engenharia de Agentes de IA: Da &quot;Magia&quot; à Arquitetura de Produção</title>
-      <link>https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/engenharia-de-agentes-de-ia-da-magia-a-arquitetura-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo resume a engenharia de agentes de IA: tratar o modelo de linguagem como um componente, e não como o piloto, num pipeline determinístico. Passa pelo resíduo interpretativo, pela separação entre cérebro e vitrine, pelos contratos rígidos, pela hipótese do mundo aberto, pelo FinOps e pela governança com BDD e IA explicável. Vídeo publicado no YouTube em 19 de junho de 2026.</description>
       <category>Engenharia agêntica</category>
       <category>Especificação e desenvolvimento</category>
     </item>

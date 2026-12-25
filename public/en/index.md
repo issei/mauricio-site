@@ -35,9 +35,9 @@ The tools have changed; the questions have not.
 
 Today I study AI agents asking the same question as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
+- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article
 - [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article
 - [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article
-- [LEARNING TO LEARN: The Definitive Guide to Metacognition and Computational Thinking](https://mauricio.issei.com.br/en/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 
