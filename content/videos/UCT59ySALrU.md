@@ -10,7 +10,7 @@ fontes:
     titulo: "Frequently asked questions - Gemini Notebook Help"
     sustenta: "Perguntas frequentes da central de ajuda do Google, que hoje usa o nome Gemini Notebook para o produto. Sustenta o limite de 500.000 palavras por fonte, ou 200 MB por arquivo enviado, sem limite de páginas, e que os dados não são compartilhados pelo produto. O limite de fontes por caderno citado no vídeo não está nesta página."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: O NotebookLM
@@ -71,7 +71,7 @@ O roteiro define essa IA, compara com as ferramentas conhecidas, mostra a tecnol
 
 ## O que é o NotebookLM
 
-A ferramenta que materializa a ideia é o NotebookLM, do Google [01:02]. Em vez de um oceano de informação com um centímetro de profundidade, ele é um poço fundo, mas só sobre o universo de documentos da pessoa. Cria uma bolha de informação confiável e trabalha dentro dela [01:25].
+A ferramenta que materializa a ideia é o NotebookLM, do Google [01:02], que a central de ajuda hoje chama de Gemini Notebook. Em vez de um oceano de informação com um centímetro de profundidade, ele é um poço fundo, mas só sobre o universo de documentos da pessoa. Cria uma bolha de informação confiável e trabalha dentro dela [01:25].
 
 Por trás estão os modelos Gemini, do Google [01:25]. Segundo o vídeo, ele aceita PDFs, sites, transcrições do YouTube e arquivos de áudio [01:47]. A central de ajuda do Google informa o limite de 500.000 palavras por fonte, sem limite de páginas.
 
@@ -79,7 +79,7 @@ Por trás estão os modelos Gemini, do Google [01:25]. Segundo o vídeo, ele ace
 
 Para entender o NotebookLM, o vídeo o compara com um assistente generalista como o ChatGPT. São ferramentas para trabalhos diferentes [01:47].
 
-- O generalista foi treinado com a internet inteira e é bom para começar do zero, diante da tela em branco [02:07].
+- O generalista, na descrição do vídeo, foi treinado com a internet inteira e é bom para começar do zero, diante da tela em branco [02:07].
 - O especialista organiza e analisa só o material da pessoa [02:07].
 
 Um é o artista; o outro, o bibliotecário. Os dois são úteis, em momentos diferentes [02:30]. Segundo o vídeo, um usuário do Reddit resumiu assim: o canivete suíço faz de tudo um pouco; o terno sob medida serve para uma ocasião, mas serve como uma luva. É a diferença entre versatilidade e precisão [02:30].
@@ -112,7 +112,7 @@ Um livro pode virar áudio para ouvir na academia. Para pesquisadores, dezenas d
 
 O vídeo propõe um guia simples [05:18]. Para analisar e entender o que já existe, o NotebookLM. Para criar algo do zero e gerar ideias, o ChatGPT. A pergunta que separa os dois: o trabalho é com conhecimento que já existe ou com conhecimento novo [05:18]?
 
-Há limites. Segundo o vídeo, a versão gratuita permite 50 fontes por caderno: suficiente para notas de aula ou resumos de livros, mas um obstáculo para uma tese ou um caso jurídico com centenas de fontes. Nesses casos, a versão paga é essencial [05:40].
+Há limites. Segundo o vídeo, a versão gratuita permite 50 fontes por caderno: suficiente para notas de aula ou resumos de livros, mas que pode ser um obstáculo para uma tese ou um caso jurídico com centenas de fontes. Nesses casos, a versão paga é essencial [05:40].
 
 ## Uma equipe de IAs
 
@@ -124,7 +124,7 @@ A pergunta final: o que vai ser mais poderoso, uma única IA onisciente ou a sab
 
 ### Por que o NotebookLM alucina menos que um assistente generalista?
 
-Porque ele responde só com base nos documentos que a pessoa carregou e mostra a citação de cada resposta. Essa ancoragem reduz o risco de inventar fatos, mas não o elimina [03:32].
+Porque ele responde só com base nos documentos que a pessoa carregou e mostra de onde tirou a informação [03:32]. A central de ajuda avisa que nem sempre há um trecho citado: com uma fonte curta, ele remete ao documento inteiro. Segundo o vídeo, essa ancoragem reduz o risco de inventar fatos, mas não o elimina [03:58].
 
 ### Quando usar o NotebookLM e quando usar o ChatGPT?
 

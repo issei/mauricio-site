@@ -4,18 +4,18 @@ slug: datadog-do-caos-a-clareza
 status: publicado
 temas:
   - cloud-e-confiabilidade
-resumo: "O vídeo mostra como a observabilidade unificada do Datadog enfrenta a complexidade dos microsserviços: monitoramento de infraestrutura, APM e logs correlacionados, táticas contra a fadiga de alertas, SLOs ligados à experiência do cliente e uso de IA para anomalias e custos de nuvem."
+resumo: "O vídeo mostra como a observabilidade unificada do Datadog enfrenta a complexidade dos microsserviços: monitoramento de infraestrutura, APM e logs correlacionados, táticas contra a fadiga de alertas, SLOs ligados à experiência do cliente e o uso de IA, nas plataformas mais modernas, para anomalias e custos de nuvem."
 fontes:
   - url: https://www.datadoghq.com/product/log-management/
     titulo: "Log Management & Analytics | Datadog"
     sustenta: "Página do produto de gestão de logs do Datadog. Sustenta a coleta e a análise de grandes volumes de logs, a análise sem linguagem de consulta complexa e a correlação de logs com métricas, traces e sinais de segurança numa só visão."
     verificada: true
-  - url: https://www.datadoghq.com/product/incident-management/
+  - url: https://www.datadoghq.com/product/incident-response/
     titulo: "Datadog Incident Management | Datadog"
     sustenta: "Página do produto de gestão de incidentes do Datadog. Sustenta a correlação de alertas de mais de mil integrações, o monitor e a telemetria que explicam por que o alerta disparou e o acompanhamento de MTTD e MTTR."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Datadog  Do Caos à Clareza
   publicado_em: 2025-10-31
@@ -156,9 +156,9 @@ Segundo o vídeo, isso reduz em 60% o ruído dos alertas, o que muda a qualidade
 
 ## O impacto no negócio
 
-O conceito central aqui são os SLOs, objetivos de nível de serviço [04:35]. Em vez de olhar só o uso de CPU, a equipe define metas que refletem a experiência do cliente. O exemplo do vídeo: 99,9% dos logins em menos de 200 milissegundos. Isso alinha o trabalho técnico ao que o negócio espera [04:55].
+Um conceito-chave aqui são os SLOs, objetivos de nível de serviço [04:52]. Em vez de olhar só o uso de CPU, a equipe define metas que refletem a experiência do cliente. O exemplo do vídeo: 99,9% dos logins em menos de 200 milissegundos. Isso alinha o trabalho técnico ao que o negócio espera [04:55].
 
-Além da confiabilidade, há o custo. Segundo o vídeo, as plataformas usam IA para achar anomalias e também para otimizar gastos de nuvem, apontando recursos ligados sem necessidade e prevendo picos de demanda [05:16].
+Além da confiabilidade, há o custo. Segundo o vídeo, as plataformas mais modernas usam IA para achar anomalias e também para otimizar gastos de nuvem, apontando recursos ligados sem necessidade e prevendo picos de demanda [05:16].
 
 O negócio ganha três coisas: sistemas mais confiáveis e alinhados ao cliente, problemas resolvidos mais rápido e controle dos custos de nuvem [05:37]. A mudança de mentalidade é sair do ciclo de apagar incêndio e projetar sistemas que já nascem mais resilientes [05:58].
 

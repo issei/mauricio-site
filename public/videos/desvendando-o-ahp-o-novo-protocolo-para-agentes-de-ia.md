@@ -15,11 +15,11 @@ O vídeo passa por seis pontos: sessões com vários clientes, a base em JSON-RP
 
 O cenário: um ambiente de desenvolvimento com IA e uma interface de linha de comando conversam com o mesmo agente ao mesmo tempo [00:44]. Manter as duas telas iguais é difícil. A pergunta é como vários clientes compartilham uma sessão sem colisões no estado [01:05].
 
-O AHP dá a cada canal uma árvore de estado imutável, parecida com a arquitetura Redux. O estado só muda por ações que passam por redutores puros [01:26]. Cada cliente aplica as próprias ações na hora e as reconcilia quando o servidor as devolve [01:26].
+O AHP organiza a sessão numa árvore de estado imutável, parecida com a arquitetura Redux. O vídeo fala em uma árvore para cada cliente; a especificação, em uma por canal. O estado só muda por ações que passam por redutores puros [01:26]. Cada cliente aplica as próprias ações na hora e as reconcilia quando o servidor as devolve [01:26].
 
 ## A base em JSON-RPC 2.0
 
-O AHP é construído sobre o JSON-RPC 2.0 e não depende do transporte [01:46]. Toda mensagem é de um de dois tipos [01:46]:
+O AHP é construído sobre o JSON-RPC 2.0 [01:46] e não depende do transporte [02:37]. O vídeo separa as mensagens em dois tipos [01:46]:
 
 - Requisição: tem id e espera exatamente uma resposta [02:08].
 - Notificação: não tem id e não recebe resposta [02:08].
@@ -30,7 +30,7 @@ Do JSON-RPC vem também o tratamento de erros, com códigos negativos fixos, com
 
 Segundo o vídeo, a inovação central do protocolo são os canais [02:52]. Em vez de endpoints soltos, toda interação é uma assinatura de um canal. Cada comando e cada notificação levam o URI do canal no nível superior [02:52].
 
-Assim, a mensagem é roteada só pelo par método e canal, sem ler o conteúdo inteiro. Servidores intermediários roteiam sem decodificar, e os clientes carregam dados sob demanda [03:15].
+Assim, a mensagem é roteada só pelo par método e canal, sem ler o conteúdo inteiro. Servidores intermediários roteiam sem desserializar o conteúdo de cada método, e os clientes carregam dados sob demanda [03:15].
 
 ## Os canais principais
 
@@ -46,7 +46,7 @@ Há uma exceção no canal de terminal. Segundo o vídeo, a reconciliação otim
 
 ## Autenticação e reconexão
 
-O AHP deixa a autenticação fora do estado global [04:41]. Ele usa os fluxos do OAuth 2.0: o cliente lê os metadados, obtém um token e o envia por conta própria [05:02]. Os requisitos podem ser por agente: na mesma conexão, um agente pede um token do GitHub e outro, credenciais da AWS [05:02].
+Segundo o vídeo, o AHP deixa a autenticação fora do estado global [04:41]. Ele usa os fluxos do OAuth 2.0: o cliente lê os metadados, obtém um token e o envia por conta própria [05:02]. Os requisitos podem ser por agente. No exemplo do vídeo, na mesma conexão, um agente pede um token do GitHub e outro, credenciais da AWS [05:02].
 
 Conexões caem. Na reconexão, o servidor reenvia as ações que o cliente perdeu, a partir de um buffer [05:23]. Se o tempo fora passar do tamanho do buffer, o servidor manda um instantâneo novo do estado. As notificações do protocolo são efêmeras e nunca são reenviadas [05:44].
 
@@ -54,7 +54,7 @@ Conexões caem. Na reconexão, o servidor reenvia as ações que o cliente perde
 
 No aperto de mão inicial, o cliente envia a lista das versões que aceita, em ordem. O servidor escolhe a maior versão que entende [05:44], e ela vale até o fim da conexão. Assim, clientes novos conversam com servidores antigos [06:04].
 
-Os recursos novos chegam primeiro como capacidades opcionais, em vez de versões principais que quebram tudo [06:04]. Segundo o vídeo, isso evita a dependência de versão e deixa todos experimentarem antes de o recurso virar obrigatório [06:26].
+Segundo o vídeo, os recursos novos chegam primeiro como capacidades opcionais, em vez de versões principais que quebram tudo [06:17]. Isso evita a dependência de versão e deixa todos experimentarem antes de o recurso virar obrigatório [06:26].
 
 A reflexão final pergunta que ambientes colaborativos vão surgir quando o estado de um agente puder ser compartilhado entre vários clientes sem colisões [06:26].
 
@@ -62,7 +62,7 @@ A reflexão final pergunta que ambientes colaborativos vão surgir quando o esta
 
 ### Como o AHP evita colisões entre clientes?
 
-Cada canal tem uma árvore de estado imutável, que só muda por ações em redutores puros. O cliente aplica a própria ação na hora e a reconcilia quando o servidor a confirma junto com as ações dos outros [01:26].
+O estado fica numa árvore imutável (uma por canal, segundo a especificação), que só muda por ações em redutores puros. O cliente aplica a própria ação na hora e a reconcilia quando o servidor a confirma junto com as ações dos outros [01:26].
 
 ### O que acontece quando a conexão cai?
 
@@ -70,11 +70,11 @@ O cliente pede a reconexão e o servidor reenvia as ações perdidas. Se a falta
 
 ## Fontes
 
-- [What is AHP? — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp.html): Guia da especificação (Microsoft, licença MIT). Sustenta a definição do AHP como protocolo entre um servidor de sessões portátil e seus clientes, com visão sincronizada das sessões de agentes, e o estado imutável no estilo Redux, alterado só por ações em redutores puros, com uma árvore por canal.
-- [Specification Overview — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/overview): Visão geral da especificação. Sustenta a base em JSON-RPC 2.0, independente do transporte, a diferença entre requisição (com id e resposta) e notificação (sem resposta), os canais por URI (ahp-root, ahp-session, ahp-terminal, ahp-otlp e outros), o campo channel no topo de cada mensagem para rotear por método e canal sem ler o resto, a reconciliação otimista, a autenticação por token Bearer (RFC 9728 e RFC 6750) e os objetos de capacidade.
-- [Lifecycle — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/lifecycle): Ciclo de vida da conexão. Sustenta a negociação de versão (o cliente envia a lista em ordem de preferência, o servidor escolhe a maior compatível e ela vale até o fim da conexão) e a reconexão: o servidor reenvia as ações perdidas do buffer ou manda um instantâneo se a falta passar do buffer; as notificações do protocolo não são reenviadas.
+- [What is the Agent Host Protocol?](https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp.html): Guia da especificação (Microsoft, licença MIT). Sustenta a definição do AHP como protocolo entre um servidor de sessões portátil e seus clientes, com visão sincronizada das sessões de agentes, e o estado imutável no estilo Redux, alterado só por ações em redutores puros, com uma árvore por canal, a reconciliação otimista das ações do próprio cliente, os canais por URI e a versão do protocolo ligada a um objeto de capacidades que o cliente consulta antes de usar um recurso.
+- [Specification Overview — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/overview): Visão geral da especificação. Sustenta a base em JSON-RPC 2.0, independente do transporte, a diferença entre requisição (com id e resposta) e notificação (sem resposta), os canais por URI, o campo channel no topo dos parâmetros de cada comando e notificação para rotear por método e canal sem desserialização específica de cada método e a autenticação segundo as RFCs 9728 e 6750.
+- [Connection Lifecycle](https://microsoft.github.io/agent-host-protocol/specification/lifecycle): Ciclo de vida da conexão. Sustenta a obtenção e o envio do token Bearer pelo cliente, com recursos protegidos declarados por agente, a negociação de versão (o cliente envia a lista em ordem de preferência, o servidor escolhe a maior compatível e ela vale até o fim da conexão) e a reconexão: o servidor reenvia as ações perdidas do buffer ou manda um instantâneo se a falta passar do buffer; as notificações do protocolo não são reenviadas.
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica), [Especificação e desenvolvimento](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento)
 

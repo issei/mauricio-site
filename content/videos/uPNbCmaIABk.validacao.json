@@ -1,0 +1,33 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 2,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "Com as marcações SSML dá para sussurrar uma frase [...], pôr uma risada num chatbot ou usar um tom de sarcasmo [03:55]",
+        "problema": "Artigo sem fontes. Fato externo discutível dito como certo: esses efeitos dependem de extensões do fornecedor ou da voz, não do SSML em geral. Devia estar como \"segundo o vídeo\".",
+        "evidencia": "Sem fonte listada; avaliação do revisor, não conferida em página"
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "[SSML] controla como o texto é falado: velocidade, volume, tom, pausas e efeitos como sussurro (FAQ)",
+        "problema": "Mesmo problema: sussurro apresentado como recurso geral do SSML, sem atribuição ao vídeo.",
+        "evidencia": "Sem fonte listada; avaliação do revisor, não conferida em página"
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Os sistemas modernos não só leem palavras: interpretam o contexto, a emoção e a intenção do texto [02:29]",
+        "problema": "Afirmação discutível sobre a capacidade dos modelos, dita como certa. Devia estar como \"segundo o vídeo\".",
+        "evidencia": "Sem fonte listada"
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "c4702966e3bb8b0c89fd2d3e17afe3261fbddf777cf8a4f6fe4331e02a063812"
+}

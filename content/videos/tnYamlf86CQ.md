@@ -9,7 +9,7 @@ resumo: "O vídeo conta a origem da arquitetura Transformer: o gargalo das redes
 fontes:
   - url: https://arxiv.org/abs/1409.0473
     titulo: "Neural Machine Translation by Jointly Learning to Align and Translate"
-    sustenta: "Artigo de Bahdanau, Cho e Bengio (2014). Sustenta que comprimir a frase num vetor de tamanho fixo é um gargalo para o modelo codificador-decodificador."
+    sustenta: "Artigo de Bahdanau, Cho e Bengio (2014). Sustenta a hipótese de que comprimir a frase num vetor de tamanho fixo é um gargalo para o modelo codificador-decodificador."
     verificada: true
   - url: https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
     titulo: "Attention Is All You Need"
@@ -25,7 +25,7 @@ fontes:
     verificada: true
   - url: https://arxiv.org/abs/2103.03874
     titulo: "Measuring Mathematical Problem Solving With the MATH Dataset"
-    sustenta: "Artigo de Hendrycks et al. (2021). Sustenta que aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático e que a escala não está resolvendo o MATH."
+    sustenta: "Artigo de Hendrycks et al. (2021). Sustenta que, mantidas as tendências de escala, aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático e que a escala não está resolvendo o MATH."
     verificada: true
   - url: https://arxiv.org/abs/2210.03057
     titulo: "Language Models are Multilingual Chain-of-Thought Reasoners"
@@ -33,10 +33,10 @@ fontes:
     verificada: true
   - url: https://arxiv.org/abs/2403.17887
     titulo: "The Unreasonable Ineffectiveness of the Deeper Layers"
-    sustenta: "Artigo de Gromov et al. (2024). Sustenta a remoção de até metade das camadas com pouca perda em benchmarks de perguntas e respostas, depois de um ajuste fino pequeno (QLoRA), e as duas explicações que os autores deixam em aberto: o pré-treino não aproveita bem as camadas profundas, ou as camadas rasas guardam o conhecimento."
+    sustenta: "Artigo de Gromov et al. (2024). Sustenta a remoção de até metade das camadas, em alguns modelos, com pouca perda em benchmarks de perguntas e respostas, depois de um ajuste fino pequeno (QLoRA); a piora das tarefas de raciocínio com qualquer remoção; e as duas explicações que o resumo deixa em aberto: o pré-treino não aproveita bem as camadas profundas, ou as camadas rasas guardam o conhecimento."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "A Origem do Transformer: A Revolução que Criou a IA Moderna"
   publicado_em: 2026-03-18
@@ -193,9 +193,9 @@ O roteiro passa pelo gargalo sequencial, pela solução do Transformer, pelo pod
 
 ## O gargalo sequencial
 
-Antes de 2017, a IA de linguagem processava o texto palavra por palavra [00:42]. Como uma pessoa que lê um parágrafo longo e esquece o começo, o modelo perdia os detalhes iniciais [01:04].
+Segundo o vídeo, antes de 2017 a IA de linguagem processava o texto palavra por palavra [01:02]. Como uma pessoa que lê um parágrafo longo e esquece o começo, o modelo perdia os detalhes iniciais [01:04].
 
-Um artigo de 2014, de Bahdanau, Cho e Bengio, descreveu o problema: usar um vetor de tamanho fixo para guardar toda a frase é um gargalo [01:04].
+Um artigo de 2014, de Bahdanau, Cho e Bengio, levantou a hipótese que descreve o problema: usar um vetor de tamanho fixo para guardar toda a frase é um gargalo [01:21].
 
 ## A revolução do Transformer
 
@@ -205,7 +205,7 @@ O diagrama do artigo tem duas partes: o codificador, que lê e entende a entrada
 
 O centro do Transformer é a autoatenção. O modelo olha para todas as palavras da frase ao mesmo tempo e aprende quais são mais importantes umas para as outras [02:08]. A atenção multicabeça analisa essas relações de vários ângulos de uma só vez [02:30].
 
-A diferença está no caminho do sinal. Num modelo recorrente, ligar a primeira e a última palavra exige n passos; com a autoatenção, o número de passos é constante [02:50]. Isso resolve o problema de memória e permite paralelizar o treino, com modelos maiores e mais rápidos [02:50].
+A diferença está no caminho do sinal. Num modelo recorrente, ligar a primeira e a última palavra exige n passos; com a autoatenção, o número de passos é constante [02:50]. Isso resolve o problema de memória e permite paralelizar o treino, que fica mais rápido e aceita modelos maiores [02:50].
 
 ## O poder da escala
 
@@ -219,7 +219,7 @@ Mas tamanho não é tudo. O LLaMA-13B superou o GPT-3, de 175 bilhões de parâm
 
 A era da escala revelou falhas e sucessos inesperados [04:16].
 
-O primeiro lado: em 2021, o estudo do conjunto MATH concluiu que aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático [04:37].
+O primeiro lado: em 2021, o estudo do conjunto MATH concluiu que, se as tendências de escala continuassem, aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático [04:37].
 
 O outro lado: com a cadeia de pensamento, que faz o modelo raciocinar passo a passo, surgiram habilidades de raciocínio fortes [04:59]. Um estudo de 2022 mostrou que isso vale também em idiomas com poucos recursos, como bengali e suaíli [04:59].
 
@@ -231,9 +231,9 @@ O foco da pesquisa passou da escala pura para a eficiência da arquitetura [05:1
 
 Um artigo de 2024, "The Unreasonable Ineffectiveness of the Deeper Layers", investigou como o conhecimento se distribui dentro do modelo [06:02].
 
-O experimento: remover um bloco de camadas do meio da rede, até metade delas, e fazer um ajuste fino pequeno para reparar as conexões. O desempenho em perguntas e respostas quase não mudou [06:23].
+O experimento: remover um bloco de camadas, em alguns modelos até metade delas, e fazer um ajuste fino pequeno para reparar as conexões. O desempenho em perguntas e respostas quase não mudou [06:23].
 
-Para o vídeo, o conhecimento factual pode estar concentrado nas camadas iniciais, e as camadas profundas fazem algo em grande parte dispensável [06:44]. O artigo deixa duas explicações em aberto: o pré-treino não aproveita bem as camadas profundas, ou as camadas rasas guardam o conhecimento.
+Para o vídeo, o conhecimento factual pode estar concentrado nas camadas iniciais, e as camadas profundas podem fazer algo em grande parte dispensável [06:44]. O artigo traz uma ressalva que o vídeo não cita: nas tarefas de raciocínio, qualquer remoção de camadas piora o resultado. No resumo, os autores deixam duas explicações em aberto: o pré-treino não aproveita bem as camadas profundas, ou as camadas rasas guardam o conhecimento.
 
 Uma solução para um gargalo técnico virou algo cujo funcionamento interno ainda começa a ser entendido [07:04]. Se boa parte do modelo sai sem apagar o conhecimento, a compreensão de como esses modelos guardam informação pode estar errada [07:04].
 

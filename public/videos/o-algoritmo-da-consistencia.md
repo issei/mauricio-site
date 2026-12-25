@@ -11,17 +11,17 @@ _O vídeo e a transcrição estão em português. Os minutos entre colchetes, co
 
 Algumas pessoas continuam, dia após dia, enquanto muitas desistem no meio do caminho. O vídeo pergunta qual é o segredo delas [00:00]. Elas aparecem e fazem o que precisa ser feito, com motivação ou sem, e parece que nasceram assim [00:22].
 
-A resposta mais comum é força de vontade e disciplina, como se fosse um superpoder [00:43]. Segundo o vídeo, a ciência aponta outra coisa: a consistência depende de um sistema, da forma como o cérebro e o ambiente funcionam juntos [00:43].
+A resposta mais comum é força de vontade e disciplina, como se fosse um superpoder [00:43]. O vídeo propõe outra hipótese: a consistência depende de um sistema, da forma como o cérebro e o ambiente funcionam juntos [00:43].
 
 O plano tem cinco partes: derrubar o mito da força de vontade, entender o cérebro, ver as emoções como aliadas, analisar o ambiente e montar um novo algoritmo para a consistência [01:04].
 
-A batalha interna para dar o primeiro passo esgota qualquer pessoa [01:24]. Se a consistência depende de vencer uma guerra contra si mesmo todo dia, a derrota é quase certa. O problema não é falta de força, é estratégia errada [01:44].
+Para o vídeo, a batalha interna para dar o primeiro passo esgota qualquer pessoa [01:40]. Se a consistência depende de vencer uma guerra contra si mesmo todo dia, a derrota é quase certa. O problema não é falta de força, é estratégia errada [01:44].
 
 ## O cérebro que prevê
 
-A estratégia certa começa por entender a máquina. O cérebro não espera instruções: tenta prever a próxima curva para economizar energia. Ele é, em essência, uma máquina de previsões [01:44].
+A estratégia certa começa por entender a máquina. Segundo o vídeo, o cérebro não espera instruções: tenta prever a próxima curva para economizar energia. Ele é, em essência, uma máquina de previsões [02:06].
 
-O conceito central é o erro de predição. O cérebro aposta que algo vai acontecer de um jeito, e acontece de outro [02:06]. Essa diferença não é fracasso: é o principal sinal de aprendizado, o momento em que o cérebro ajusta o mapa para a próxima vez [02:28].
+O conceito central é o erro de predição. O cérebro aposta que algo vai acontecer de um jeito, e acontece de outro [02:06]. Para o vídeo, essa diferença não é fracasso: é o principal sinal de aprendizado, o momento em que o cérebro ajusta o mapa para a próxima vez [02:28].
 
 O processo é físico. Como na inteligência artificial, o cérebro aprende fortalecendo as conexões entre neurônios. Cada repetição pavimenta um caminho neural, que fica mais fácil e mais rápido na vez seguinte [02:50].
 
@@ -65,13 +65,13 @@ Para o vídeo, consistência não é empurrar uma pedra morro acima, é construi
 
 ### Por que a força de vontade não sustenta a consistência?
 
-Porque depender dela é travar uma batalha interna todo dia, e essa batalha esgota. Segundo o vídeo, o problema não é falta de força, é a estratégia [01:44].
+Segundo o vídeo, porque depender dela é travar uma batalha interna todo dia, e essa batalha esgota. O problema não é falta de força, é a estratégia [01:44].
 
 ### O que é o erro de predição?
 
 É a diferença entre o que o cérebro previu e o que aconteceu. O vídeo trata essa diferença como o principal sinal de aprendizado, não como fracasso [02:28].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

@@ -2,7 +2,7 @@
 
 Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.
 
-7 páginas · 32 vídeos, 19 com artigo.
+7 páginas · 32 vídeos, 20 com artigo.
 
 ## Comece por aqui
 
@@ -36,6 +36,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 - [Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços](https://mauricio.issei.com.br/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event) — 21 de maio de 2026
 - [O Seu Site Está Pronto para IA?](https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia) — 26 de abril de 2026
 - [Inversão de Controle (IoC) explicada de forma simples e prática](https://mauricio.issei.com.br/videos/inversao-de-controle-ioc-explicada-de-forma-simples-e) — 23 de janeiro de 2026
+- [Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento](https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do) — 17 de dezembro de 2025
 - [CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs](https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que) — 4 de dezembro de 2025
 - [SPECS & IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)](https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software) — 3 de dezembro de 2025
 - [O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)](https://mauricio.issei.com.br/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven) — 3 de dezembro de 2025
@@ -47,7 +48,6 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 - [Arquitetura Hexagonal  ROI](https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi) — 4 de maio de 2026
 - [Prompts e Notebooks](https://mauricio.issei.com.br/videos/prompts-e-notebooks) — 4 de maio de 2026
 - [Guia Prático do C4 Model](https://mauricio.issei.com.br/videos/guia-pratico-do-c4-model) — 11 de janeiro de 2026
-- [Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento](https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do) — 17 de dezembro de 2025
 - [DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração](https://mauricio.issei.com.br/videos/desmistificando-a-api-do-notion-o-guia-essencial-para) — 15 de dezembro de 2025
 - [A linguagem Java está completando 30 anos!](https://mauricio.issei.com.br/videos/a-linguagem-java-esta-completando-30-anos) — 5 de dezembro de 2025
 - [Arquitetura Corporativa](https://mauricio.issei.com.br/videos/arquitetura-corporativa) — 12 de novembro de 2025

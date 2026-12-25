@@ -1,0 +1,27 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 2,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "O custo marginal de pôr uma tarefa para rodar cai para quase zero, e a IA deixa de ser um oráculo passivo para virar força de trabalho",
+        "problema": "Afirmação econômica discutível apresentada como fato, sem fonte e sem \"segundo o vídeo\".",
+        "evidencia": "A única fonte do artigo (Vaswani et al., 2017) trata só da arquitetura Transformer: \"We propose a new simple network architecture, the Transformer\"."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Em 2026, começam os agentes autônomos, capazes de executar fluxos de trabalho complexos",
+        "problema": "Marco de data discutível apresentado como fato, sem fonte e sem \"segundo o vídeo\".",
+        "evidencia": "A única fonte é de 2017 (\"31st Conference on Neural Information Processing Systems (NIPS 2017)\") e não sustenta o marco de 2026."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "dff52b2d52b86a902c13576e8ce1ef9d9530da3792cc5d7d878a2b9e33e45c73"
+}

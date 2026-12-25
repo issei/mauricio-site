@@ -1,0 +1,33 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "Terceirizar decisões importantes sem questionar atrofia o pensamento crítico [07:41]",
+        "problema": "Relação causal discutível dita como certa (repetida na segunda pergunta frequente), sem \"segundo o vídeo\".",
+        "evidencia": "Artigo sem campo fontes; a frase não traz atribuição."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "sob estresse ou excesso de informação o cortisol sobe e a amígdala assume, desligando a análise profunda",
+        "problema": "Simplificação neurológica discutível apresentada como fato, sem \"segundo o vídeo\".",
+        "evidencia": "Artigo sem campo fontes; a frase não traz atribuição."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Sem esse senso de contexto, ela tenta preencher lacunas e inventa coisas: as alucinações [03:51]",
+        "problema": "Explica as alucinações pelo problema da moldura como fato certo; é uma interpretação discutível e devia estar como \"segundo o vídeo\".",
+        "evidencia": "Artigo sem campo fontes; a frase não traz atribuição."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "ee26af18d8957461098a32efbdc94ce8034037c6e59c63b755a8e3080e5c126b"
+}

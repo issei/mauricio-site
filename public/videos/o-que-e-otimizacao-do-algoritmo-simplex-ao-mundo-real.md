@@ -28,11 +28,11 @@ A modelagem funciona como uma tradução: reescreve o problema numa linguagem pr
 
 Testar todas as possibilidades seria impraticável. O algoritmo precisa de um caminho eficiente para chegar ao topo da montanha sem mapear a cordilheira inteira [02:08].
 
-O Simplex começa num ponto inicial, na origem, e se move de forma sistemática de canto em canto da região viável, sempre pelo caminho que melhora o resultado [02:30]. Quando não dá mais para melhorar, encontrou a solução [02:30]. Essa caminhada é formalizada num fluxograma que o computador executa da mesma forma, vez após vez [02:51].
+O Simplex começa num ponto inicial (a origem, no exemplo do vídeo) e se move de forma sistemática de canto em canto da região viável, sempre pelo caminho que melhora o resultado [02:30]. Quando não dá mais para melhorar, encontrou a solução [02:30]. Essa caminhada é formalizada num fluxograma que o computador executa da mesma forma, vez após vez [02:51].
 
 ## Problemas não lineares
 
-Muitos problemas do mundo real são não lineares: as relações entre as coisas são curvas e cheias de nuances, e não linhas retas [02:51]. Para lidar com essas curvas, os pesquisadores criam algoritmos avançados. Alguns são gulosos (*greedy*): fazem a melhor escolha possível a cada passo e constroem um caminho bom, mesmo que não seja uma linha reta [03:12].
+Muitos problemas do mundo real são não lineares: as relações entre as coisas são curvas e cheias de nuances, e não linhas retas [03:03]. Para lidar com essas curvas, os pesquisadores criam algoritmos avançados. Alguns são gulosos (*greedy*): fazem a melhor escolha possível a cada passo e constroem um caminho ótimo, segundo o vídeo, mesmo que não seja uma linha reta [03:12].
 
 Segundo o vídeo, um artigo científico recente mostrou um algoritmo não linear que limpa imagens de ultrassom com ruído melhor que os métodos anteriores, o que pode levar a diagnósticos mais precisos [03:34].
 
@@ -50,7 +50,7 @@ A função objetivo é o que se quer maximizar ou minimizar, como o lucro. As re
 
 Ele parte de um ponto inicial e anda de canto em canto da região de soluções possíveis, sempre melhorando o resultado, até não conseguir melhorar mais [02:30].
 
-Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)
 

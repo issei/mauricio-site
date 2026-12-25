@@ -70,7 +70,7 @@ A metacognição organiza a mente por dentro: planejar, regular e avaliar o pró
 
 Uma transferência de controle do professor para os alunos. Conforme dominaram a estratégia, os alunos passaram a conduzir o próprio trabalho, e o professor foi ficando desnecessário [04:38].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

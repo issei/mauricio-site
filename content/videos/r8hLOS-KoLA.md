@@ -6,8 +6,8 @@ temas:
   - gestao-e-estrategia
   - aprendizagem-e-mente
 resumo: "O vídeo lê o anime Blue Lock como método de carreira em cinco pontos: a ruptura com a harmonia a qualquer custo, o egoísmo positivo, a evolução contínua com flow e mentalidade de crescimento, a fórmula de ouro que transforma acertos em processo e a colaboração entre protagonistas."
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira"
   publicado_em: 2026-07-17
@@ -97,7 +97,7 @@ A reflexão final pergunta se a pessoa entra no jogo da carreira para vencer ou 
 
 ### O que é o egoísmo positivo em Blue Lock?
 
-É tratar o ego como ferramenta, não como arrogância: confiar no próprio potencial e assumir a própria visão, mesmo sob pressão [02:46].
+É tratar o ego como ferramenta, não como arrogância: confiar no próprio potencial, com autenticidade [03:01].
 
 ### O que é a fórmula de ouro?
 

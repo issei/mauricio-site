@@ -9,10 +9,10 @@ resumo: "O vídeo apresenta a prontidão de agentes, a capacidade de um site ser
 fontes:
   - url: https://blog.cloudflare.com/agent-readiness/
     titulo: "Introducing the Agent Readiness score. Is your site agent-ready?"
-    sustenta: "Post do blog da Cloudflare (17/4/2026). Sustenta as quatro dimensões da nota de prontidão (descoberta com robots.txt, sitemap.xml e cabeçalhos Link; conteúdo com Markdown e negociação de conteúdo; controle de acesso com Content Signals ai-train, ai-input e search; capacidades com Agent Skills, catálogo de APIs, descoberta de OAuth, MCP e WebMCP), a redução de até 80% nos tokens com Markdown em alguns casos, os dados do Cloudflare Radar sobre os 200 mil domínios mais visitados (78% com robots.txt, 4% com Content Signals, 3,9% com negociação de Markdown), a ferramenta isitagentready.com e os prompts que ela entrega para o agente de código corrigir cada falha."
+    sustenta: "Post do blog da Cloudflare (17/4/2026). Sustenta as quatro dimensões da nota de prontidão (descoberta com robots.txt, sitemap.xml e cabeçalhos Link; conteúdo com Markdown e negociação de conteúdo; controle de acesso com Content Signals ai-train, ai-input e search; capacidades com Agent Skills, catálogo de APIs, descoberta de OAuth, MCP e WebMCP), a redução de até 80% nos tokens com Markdown em alguns casos, os dados do Cloudflare Radar sobre domínios escolhidos entre os 200 mil mais visitados, sem as categorias em que a prontidão para agentes não importa (78% com robots.txt, 4% com Content Signals, 3,9% com negociação de Markdown), a ferramenta isitagentready.com e os prompts que ela entrega para o agente de código corrigir cada falha."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: O Seu Site Está Pronto para IA?
   publicado_em: 2026-04-26
@@ -31,7 +31,7 @@ A web passou por duas fases: foi lida por pessoas e depois por mecanismos de bus
 
 O roteiro do vídeo explora o que um site precisa para conversar com a IA, passa pelas dimensões da prontidão de agentes e termina com um jeito de testar o próprio site [00:20].
 
-A pergunta é se um site está preparado para essa nova geração de visitantes. A forma de consumir informação muda rápido, e quem não se prepara fica para trás [00:42]. Segundo o vídeo, os agentes de IA são os novos visitantes de um site, e para recebê-los é preciso falar a língua deles [01:03].
+A pergunta é se um site está preparado para essa nova geração de visitantes. A forma de consumir informação muda rápido, e, segundo o vídeo, quem não se prepara pode ficar para trás [00:54]. Os agentes de IA são os novos visitantes de um site, e para recebê-los é preciso falar a língua deles [01:03].
 
 A prontidão de agentes se divide em quatro dimensões, que definem se um site está otimizado para a era da IA [01:24]. No post da Cloudflare, elas são descoberta, conteúdo, controle de acesso e capacidades.
 
@@ -51,15 +51,15 @@ Para uma máquina, o HTML é poluído, como um livro em que cada palavra tem fon
 
 ## Controle de acesso
 
-Os Content Signals ampliam o "pode e não pode" do `robots.txt`: dizem como a IA pode usar o conteúdo [02:50]. São três permissões [03:11]:
+Os Content Signals ampliam o "pode e não pode" do `robots.txt`: dizem como a IA pode usar o conteúdo [03:07]. São três permissões [03:11]:
 
 - `ai-train`: se o conteúdo pode treinar modelos futuros [03:11].
-- `ai-input`: se pode ser usado em tempo real para responder uma pergunta [03:11].
+- `ai-input`: se pode ser usado em tempo real para responder uma pergunta [03:28].
 - `search`: a permissão de busca, sem incluir os resumos gerados por IA [03:33].
 
 ## Capacidades
 
-A terceira dimensão sai da leitura passiva. A pergunta passa a ser como o agente interage com o site e faz tarefas sozinho [03:33].
+A última dimensão, a das capacidades, sai da leitura passiva. A pergunta passa a ser como o agente interage com o site e faz tarefas sozinho [03:33].
 
 As Agent Skills são kits de funcionalidades que o site oferece. Em vez de adivinhar, o agente recebe um manual estruturado: para fazer a tarefa X, siga estes passos e use estas ferramentas [03:54].
 
@@ -69,7 +69,7 @@ Segundo o vídeo, outros padrões surgem para o agente descobrir as APIs do site
 
 ## Como medir a prontidão
 
-Os dados do Cloudflare Radar mostram que a maioria dos sites tem o básico, como o `robots.txt`, mas a adoção dos padrões para IA é baixa [04:57]. No post, 78% dos domínios analisados têm `robots.txt`, 4% declaram Content Signals e 3,9% aceitam a negociação de Markdown. Para o vídeo, isso é uma oportunidade de sair na frente [05:19].
+Os dados do Cloudflare Radar mostram que a maioria dos sites tem o básico, como o `robots.txt`, mas a adoção dos padrões para IA é baixa [05:12]. No post, 78% dos domínios analisados têm `robots.txt`, 4% declaram Content Signals e 3,9% aceitam a negociação de Markdown. Para o vídeo, isso é uma oportunidade de sair na frente [05:19].
 
 A Cloudflare oferece um diagnóstico em isitagentready.com: basta informar a URL para receber a nota de prontidão [05:39]. A ferramenta aponta o que melhorar e entrega os prompts para um agente de código fazer as correções [05:39].
 
@@ -83,4 +83,4 @@ Porque o Markdown tem só o conteúdo, sem a marcação visual do HTML. O agente
 
 ### O que são os Content Signals?
 
-São declarações no `robots.txt` que dizem como a IA pode usar o conteúdo: para treinar modelos (`ai-train`), para responder em tempo real (`ai-input`) e para busca (`search`) [03:11].
+São uma evolução do `robots.txt` (segundo o post da Cloudflare, declaradas nesse mesmo arquivo) que diz como a IA pode usar o conteúdo: para treinar modelos (`ai-train`), para responder em tempo real (`ai-input`) e para busca (`search`) [03:11].

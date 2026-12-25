@@ -1,0 +1,21 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 2,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "Enquanto a inteligência artificial domina os dados, a vantagem fica com quem domina a si mesmo",
+        "problema": "Artigo sem fontes: tese externa discutível dita como fato, sem \"segundo o vídeo\".",
+        "evidencia": "O campo `fontes` não existe no artigo; as frases vizinhas usam \"Para o vídeo\", esta não."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "f1e44119f4c3107298bdf4a32acfd1d13b8a1b63c8f5ceb013bd1316559c3e15"
+}

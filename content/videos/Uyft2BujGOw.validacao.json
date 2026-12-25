@@ -1,0 +1,21 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "A linguagem das provas é a lógica temporal linear proposicional (PLTL).",
+        "problema": "Afirmação sem atribuição e sem fonte. A correção por construção não depende de uma única lógica: a PLTL é a escolha do método mostrado no vídeo. Falta 'segundo o vídeo'.",
+        "evidencia": "A única fonte (post da Hopsworks) não trata de correção por construção, verificação formal nem PLTL."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "7d6db857d42508af8a9efac753b8c6e855578c90d7c0c5e6e573098e78f87be6"
+}

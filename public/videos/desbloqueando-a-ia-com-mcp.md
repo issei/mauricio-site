@@ -26,7 +26,7 @@ Em vez de muitas pontes frágeis, uma única estrada universal: essa é a promes
 O antes é um emaranhado de integrações frágeis, cada uma feita de um jeito. Com o MCP, as ferramentas se ligam a qualquer IA compatível [02:32]. Os benefícios são quatro [02:52]:
 
 - Padronização, que reduz a complexidade [02:52].
-- Eficiência, com conversas mais bem informadas [02:52].
+- Eficiência, com conversas mais inteligentes [02:52].
 - Extensibilidade, para criar coisas novas [02:52].
 - Facilidade de uso [02:52].
 
@@ -40,7 +40,7 @@ A arquitetura tem três peças [03:14]:
 
 Essa estrutura padroniza a comunicação: o aplicativo descobre quais ferramentas estão disponíveis e como usá-las [03:56].
 
-O primeiro exemplo é da AWS. Antes, tirar uma informação de um data warehouse exigia dominar SQL. Com um servidor MCP, a pessoa pergunta em português: "mostre os 10 clientes que mais compraram" [03:56]. O MCP traduz o pedido numa consulta SQL segura, busca o dado e devolve a resposta [04:17].
+O primeiro exemplo é da AWS. Antes, tirar uma informação de um data warehouse exigia dominar SQL. Com um servidor MCP, a pessoa pergunta em português: "mostre os 10 clientes que mais compraram" [03:56]. Segundo o vídeo, o MCP traduz o pedido numa consulta SQL segura, busca o dado e devolve a resposta [04:20].
 
 O segundo exemplo é da Salesforce. Em vez de decorar comandos longos de terminal, a pessoa pede ao assistente: "suba as classes Apex novas para a minha org" [04:17]. Isso economiza tempo e reduz o cansaço mental e a chance de erro [04:37].
 
@@ -57,7 +57,7 @@ A documentação descreve esse transporte local (stdio), entre processos na mesm
 
 ## Adoção
 
-Segundo o vídeo, a comunidade já criou mais de 16.000 servidores MCP [05:41]. Grandes empresas também aderiram, como Visual Studio Code, Salesforce, AWS, OpenAI e Cloudflare [06:01].
+Segundo o vídeo, a comunidade já criou mais de 16.000 servidores MCP [05:41]. O vídeo cita também a adesão de empresas como Salesforce, AWS, OpenAI e Cloudflare e de produtos como o Visual Studio Code [06:01].
 
 ## Do falar ao agir
 
@@ -82,7 +82,7 @@ O host, que é a aplicação de IA; o cliente, que fica dentro do host e fala o 
 - [What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro): Documentação oficial do MCP. Sustenta a definição do MCP como padrão de código aberto para ligar aplicações de IA a sistemas externos, a comparação com uma porta USB-C para aplicações de IA e o suporte em assistentes como Claude e ChatGPT e em ferramentas de desenvolvimento como Visual Studio Code e Cursor.
 - [Architecture overview — Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture): Documentação oficial do MCP. Sustenta os três papéis (o host é a aplicação de IA, que cria um cliente para cada servidor; o servidor é o programa que fornece contexto), o exemplo do VS Code como host, o transporte stdio entre processos locais na mesma máquina e o HTTP para servidores remotos, com recomendação de OAuth para os tokens.
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica), [Ferramentas de IA](https://mauricio.issei.com.br/temas/ferramentas-de-ia)
 

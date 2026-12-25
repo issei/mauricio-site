@@ -6,8 +6,8 @@ temas:
   - tecnologia-e-cultura
   - aprendizagem-e-mente
 resumo: "O vídeo lê a série alemã Dark como um quebra-cabeça filosófico: os símbolos alquímicos e o hermetismo por trás do lema Sic Mundus Creatus Est, o princípio do macrocosmo e do microcosmo, o herói que aprende a lição na tradição da ficção científica e o paralelo com o transumanismo, que busca superar os limites humanos pela tecnologia."
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo"
   publicado_em: 2026-01-07
@@ -37,13 +37,13 @@ A própria série deixa pistas, como o fio de Ariadne da mitologia grega, símbo
 
 ## Os fãs como detetives
 
-O vídeo destaca o papel de quem assistia, que virou uma espécie de detetive [01:23]. Foram os fãs que identificaram referências à alquimia, como o nigredo, a fase de escuridão e dissolução [01:43]. Eles notaram a repetição do número 33 e ligaram a sociedade secreta da série e a máquina do tempo aos conceitos do hermetismo [01:43].
+O vídeo destaca o papel de quem assistia, que virou uma espécie de detetive [01:37]. Segundo o vídeo, foram os fãs que identificaram referências à alquimia, como o nigredo, a fase de escuridão e dissolução [01:43]. Eles notaram a repetição do número 33 e ligaram a sociedade secreta da série e a máquina do tempo aos conceitos do hermetismo [01:43].
 
 Daí surgiu a hipótese central: a viagem no tempo seria uma distração, e a chave para entender a série estaria na filosofia, não na física [02:04].
 
 ## "O que está em cima é como o que está embaixo"
 
-O lema da sociedade secreta, Sic Mundus Creatus Est ("assim o mundo foi criado"), não foi inventado pela série. Segundo o vídeo, ele vem de um texto antigo chamado Tábua de Esmeralda [02:04]. Do mesmo texto vem o ditado hermético "o que está em cima é como o que está embaixo" [02:26].
+O lema da sociedade secreta, Sic Mundus Creatus Est ("assim o mundo foi criado"), não foi inventado pela série. Segundo o vídeo, ele vem de um texto antigo chamado Tábua de Esmeralda [02:26]. Do mesmo texto vem o ditado hermético "o que está em cima é como o que está embaixo" [02:26].
 
 Para o vídeo, esse princípio é o esqueleto da série [02:26]:
 
@@ -76,7 +76,7 @@ A pergunta final: à medida que a tecnologia alcança o que a ficção imaginava
 
 ### De onde vem o lema "Sic Mundus Creatus Est" usado em Dark?
 
-Segundo o vídeo, de um texto hermético antigo chamado Tábua de Esmeralda. É do mesmo texto que vem o ditado "o que está em cima é como o que está embaixo" [02:04].
+Segundo o vídeo, de um texto hermético antigo chamado Tábua de Esmeralda. É do mesmo texto que vem o ditado "o que está em cima é como o que está embaixo" [02:34].
 
 ### O que o transumanismo tem a ver com a série?
 

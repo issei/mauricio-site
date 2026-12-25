@@ -1,0 +1,39 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 4,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "A teórica Lauren Berlant tem o conceito de otimismo cruel. Ele explica por que profissionais excelentes continuam entregando excelência em papéis que não valorizam isso formalmente",
+        "problema": "Apresenta como certo que o conceito explica esse caso. A aplicação ao especialista técnico é do vídeo; devia estar como 'segundo o vídeo'.",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "O filósofo Byung-Chul Han descreve a armadilha da sociedade do desempenho: internalizar falhas de design do sistema como se fossem falhas morais pessoais",
+        "problema": "A formulação em termos de 'falhas de design do sistema' é paráfrase do vídeo, atribuída direto ao autor sem ressalva nem fonte.",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Profissionais que chegam ao nível máximo no seu ofício, como na engenharia de software, acabam perdendo visibilidade nas estruturas de poder",
+        "problema": "Generalização empírica discutível afirmada como fato; devia estar como 'segundo o vídeo'.",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Mudar o eixo de validação para dentro devolve a autonomia sobre o próprio ofício e melhora a saúde mental",
+        "problema": "Efeito sobre a saúde mental afirmado como certo, sem fonte e sem 'segundo o vídeo'.",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "a6fd76e74339c765e34638a7b650594af67b96c92598e71c9a41404e42714617"
+}
