@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 65 vídeos, 53 com artigo.
+16 páginas · 65 vídeos, 54 com artigo.
 
 ## Comece por aqui
 
@@ -82,6 +82,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [GOOGLE ANTIGRAVITY: O Fim do Copiloto? O Futuro da Programação com Agentes de IA](https://mauricio.issei.com.br/videos/google-antigravity-o-fim-do-copiloto-o-futuro-da) — 19 de novembro de 2025
 - [VERTEX AI AGENTES DE AÇÃO: Construindo Agentes de IA que Realmente Agem (ReAct e OpenAPI)](https://mauricio.issei.com.br/videos/vertex-ai-agentes-de-acao-construindo-agentes-de-ia-que) — 12 de novembro de 2025
 - [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
+- [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025
 
 ## Vídeos sem artigo
 
@@ -96,7 +97,6 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [IA  de Copiloto a Visão Futura](https://mauricio.issei.com.br/videos/ia-de-copiloto-a-visao-futura) — 8 de novembro de 2025
 - [A Equipe de IA  Sonho e Ruína](https://mauricio.issei.com.br/videos/a-equipe-de-ia-sonho-e-ruina) — 27 de outubro de 2025
 - [Kit do Arquiteto de IA](https://mauricio.issei.com.br/videos/kit-do-arquiteto-de-ia) — 23 de outubro de 2025
-- [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025
 
 ## Temas próximos
 

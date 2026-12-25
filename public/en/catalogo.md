@@ -9,11 +9,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
+- [Analysis Lambda Web Adapter](https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [Sequential Attention "IA Focus"](https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia) — Video with article · published on 25/12/2026 · estimated reading: 3 min
+- [Cognitive Autonomy: How to Retake Control of Your Mind in a World of Distractions](https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 - [Discover the anatomy of a Modern AI based on Skills and Playbooks.](https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [IA in Education: Why can giving students access be a mistake? (Capacity before Access)](https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Video with article · published on 25/12/2026 · estimated reading: 5 min
-- [The NotebookLM](https://mauricio.issei.com.br/en/videos/o-notebooklm) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [The Sovereign Orchestrator: End of Code and Hazards of Vibe Coding](https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do) — Video with article · published on 25/12/2026 · estimated reading: 5 min
-- [The Stateful Serverless Pattern](https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [Prompt Engineering](https://mauricio.issei.com.br/en/videos/engenharia-de-prompts) — Video with article · published on 25/12/2026 · estimated reading: 3 min
 
 ## Tracks
 

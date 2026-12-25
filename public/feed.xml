@@ -9,11 +9,46 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Análise  Lambda Web Adapter</title>
+      <link>https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/analise-lambda-web-adapter</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo analisa o AWS Lambda Web Adapter, ferramenta de código aberto que roda aplicações web comuns no AWS Lambda sem mudar o código: o conflito entre servidor web e função de curta duração, a extensão que traduz eventos em requisições HTTP, a compatibilidade com frameworks, a mesma imagem no Lambda e no Fargate, e recursos como streaming e gatilhos que não são HTTP. Vídeo publicado no YouTube em 26 de abril de 2026.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Atenção Sequencial  &quot;O Foco da IA&quot;</title>
+      <link>https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a Sequential Attention, técnica do Google Research para seleção de características: por que escolher o subconjunto certo de dados é um problema NP-difícil, como a abordagem gulosa resolve mas custa caro, como os pesos de atenção fazem a seleção num único treinamento e onde isso se aplica, de genômica a modelos de linguagem. Vídeo publicado no YouTube em 13 de fevereiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações</title>
+      <link>https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo trata da autonomia cognitiva no ambiente digital: o design persuasivo e a linha entre persuasão e manipulação, os padrões sombrios, o ciclo de dopamina, o descarregamento cognitivo e a neuroplasticidade digital. Propõe higiene mental com metacognição e atrito proposital, e no plano coletivo rótulos de nutrição digital e regulação como a Lei de Serviços Digitais da União Europeia. Vídeo publicado no YouTube em 13 de fevereiro de 2026.</description>
+      <category>Aprendizagem e mente</category>
+      <category>Tecnologia e cultura</category>
+    </item>
+    <item>
       <title>Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.</title>
       <link>https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills. Vídeo publicado no YouTube em 19 de março de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Engenharia de Prompts</title>
+      <link>https://mauricio.issei.com.br/videos/engenharia-de-prompts</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/engenharia-de-prompts</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta a engenharia de prompts: a diferença entre pedido vago e instrução específica, os ingredientes de um bom prompt (tarefa, contexto, exemplos e formato), as instruções de sistema, zero-shot e few-shot, a cadeia de pensamento e suas variações, o RAG, o interesse medido no Prompt Engineering Guide e a automação com otimizadores de prompt. Vídeo publicado no YouTube em 23 de outubro de 2025.</description>
+      <category>Ferramentas de IA</category>
       <category>Engenharia agêntica</category>
     </item>
     <item>
@@ -48,6 +83,14 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
       <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Quem está no comando da sua mente: você ou as suas reações automáticas?</title>
+      <link>https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
+      <category>Aprendizagem e mente</category>
     </item>
     <item>
       <title>01 - A Crise Cognitiva</title>
@@ -402,50 +445,6 @@
       <description>O vídeo percorre a Engenharia da Confiança em quatro módulos: o crash silencioso, a falha de intenção que não gera erro; o mapeamento do sistema real antes de modernizar; a arquitetura determinística, com separação entre cérebro e vitrine e o limiar de 98% de certeza; e a orquestração da intenção com desenvolvimento orientado a especificações. Vídeo publicado no YouTube em 21 de junho de 2026.</description>
       <category>Engenharia agêntica</category>
       <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>A Era Agêntica do Gemini: Como os Novos Agentes do Google Cloud Vão Transformar o Trabalho</title>
-      <link>https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-era-agentica-do-gemini-como-os-novos-agentes-do-google</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa os anúncios do Gemini at Work 2026: a passagem da IA conversacional para agentes que executam tarefas. Mostra o ciclo de raciocínio do agente, o sandbox isolado, a identidade e o gateway para segurança, os controles de custo, a memória do agente no trabalho e casos como a seguradora Sompo e um satélite da NASA. Vídeo publicado no YouTube em 10 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming</title>
-      <link>https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo desmonta o mito do brainstorming livre e da criatividade como inspiração repentina. Apresenta a ideação como um processo estruturado em quatro camadas (condições, construção do problema, geração e avaliação), em que avaliar acontece durante a criação e o problema muda junto com a solução. Vídeo publicado no YouTube em 1 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!</title>
-      <link>https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Amazon Bedrock AgentCore, a plataforma da AWS para levar agentes de IA do protótipo à produção. Explica o abismo entre o laptop e o sistema corporativo e os módulos Runtime, Gateway, Memory, Identity e Policy, com sessões isoladas, ferramentas no padrão MCP e regras que bloqueiam ações na fonte. Vídeo publicado no YouTube em 27 de setembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>Aprendizagem Real: O Ciclo da Aprendizagem Autorregulada</title>
-      <link>https://mauricio.issei.com.br/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica por que reler dá uma falsa sensação de domínio e propõe o Ciclo da Aprendizagem Autorregulada: resumo para achar lacunas, busca orientada, prática de recuperação, autoexplicação e espaçamento. Separa o que tem evidência forte do que ainda é especulativo e fecha com um protocolo de estudo de 45 a 60 minutos. Vídeo publicado no YouTube em 8 de outubro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>Arquitetura SocialSelling: IA para Leads SEM Custos de Infraestrutura!</title>
-      <link>https://mauricio.issei.com.br/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/arquitetura-socialselling-ia-para-leads-sem-custos-de</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a arquitetura do SocialSelling, um motor de IA que prioriza leads B2B sem banco de dados e sem nuvem: memória em JSON local com escrita atômica, controle de gastos com degradação graciosa, um pipeline de cinco módulos que separa evidência de inferência, um cartão de lead explicável, aprendizado por feedback com regressão logística e o modelo Dia Humano, Noite IA. Vídeo publicado no YouTube em 6 de junho de 2026.</description>
-      <category>Salesforce e vendas</category>
-      <category>Engenharia agêntica</category>
     </item>
   </channel>
 </rss>

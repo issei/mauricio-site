@@ -2,7 +2,7 @@
 
 Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
 
-4 páginas · 26 vídeos, 24 com artigo.
+4 páginas · 27 vídeos, 25 com artigo.
 
 ## Comece por aqui
 
@@ -41,6 +41,7 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — 27 de outubro de 2025
 - [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 - [Galaxy AI  Assistente de Chamada](https://mauricio.issei.com.br/videos/galaxy-ai-assistente-de-chamada) — 27 de outubro de 2025
+- [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025
 
 ## Vídeos sem artigo
 
