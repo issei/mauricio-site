@@ -25,7 +25,7 @@ O índice de toda a documentação é [`docs/README.md`](docs/README.md).
 
 ## 2. Limites
 
-1. **Trabalhe em branch e abra PR.** Não envie direto para a `main`: o merge na `main` publica o site. O merge é do Issei.
+1. **Trabalhe em branch e abra PR.** Não envie direto para a `main`: o merge na `main` publica o site. O merge é do Issei. **Única exceção:** lote de artigos de vídeo, com `node scripts/videos/lote.mjs merge <pr>` e as condições da [SDD da fase 2, §11](docs/specs/pages/videos-youtube/SDD-fase-2.md).
 2. **Não edite arquivo gerado.** Mude a fonte e rode `npm run gen`. A lista está em [`docs/ARTEFATOS-GERADOS.md`](docs/ARTEFATOS-GERADOS.md).
 3. **Não traduza com LLM.** O `/en/` sai do Argos (seção 5).
 4. **Não pule, desligue nem afrouxe teste** para o gate ficar verde. A catraca de acessibilidade só desce.
