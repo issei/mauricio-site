@@ -4,13 +4,13 @@ slug: desvendando-machine-learning-conceitos-aplicacoes-e
 status: publicado
 temas:
   - dados-e-decisao
-resumo: "O vídeo explica o que é machine learning e como ele difere da programação tradicional, os aprendizados supervisionado e não supervisionado com regressão linear e k-means, o fluxo de trabalho de um modelo, o equilíbrio entre underfitting e overfitting, os hiperparâmetros e o debate entre modelos caixa-preta e modelos interpretáveis."
+resumo: O vídeo explica o que é machine learning e como ele difere da programação tradicional, os aprendizados supervisionado e não supervisionado com regressão linear e k-means, o fluxo de trabalho de um modelo, o equilíbrio entre underfitting e overfitting, os hiperparâmetros e o debate entre modelos caixa-preta e modelos interpretáveis.
 fontes:
   - url: https://arxiv.org/abs/1811.10154v3
-    titulo: "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead"
-    sustenta: "Artigo de Cynthia Rudin (arXiv, versão 3 de 22/9/2019). Sustenta que tentar explicar modelos caixa-preta, em vez de criar modelos interpretáveis desde o início, tende a perpetuar más práticas em decisões de alto risco, e que o caminho é projetar modelos que já nasçam interpretáveis. O resumo do artigo não trata da troca entre precisão e interpretabilidade."
+    titulo: Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead
+    sustenta: Artigo de Cynthia Rudin (arXiv, versão 3 de 22/9/2019). Sustenta que tentar explicar modelos caixa-preta, em vez de criar modelos interpretáveis desde o início, tende a perpetuar más práticas em decisões de alto risco, e que o caminho é projetar modelos que já nasçam interpretáveis. O resumo do artigo não trata da troca entre precisão e interpretabilidade.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Desvendando Machine Learning: conceitos, aplicações e impactos reais"
@@ -47,6 +47,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Como as máquinas aprendem
 
 O vídeo propõe entender o machine learning, ou aprendizado de máquina, e como as máquinas aprendem [00:00]. O ponto de partida é cotidiano: o serviço de streaming que parece adivinhar o filme ou a música que a pessoa quer naquele momento [00:00]. Boa parte dessa recomendação vem do machine learning [00:21].

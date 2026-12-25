@@ -5,7 +5,7 @@ status: publicado
 temas:
   - dados-e-decisao
 resumo: "O vídeo explica o que é otimização: encontrar a melhor solução respeitando limites, traduzir um problema real em função objetivo e restrições, como o algoritmo Simplex caminha de canto em canto até o ótimo, como lidar com problemas não lineares e onde a otimização trabalha nos bastidores, da logística às finanças."
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O que é Otimização? Do Algoritmo Simplex ao Mundo Real
@@ -26,6 +26,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma força invisível
 
 Por trás de muitas decisões do dia a dia e de sistemas complexos, existe uma força invisível: a otimização [00:00]. Perguntas sobre como encontrar o melhor resultado possível são o ponto de partida para resolver muitos desafios [00:00].

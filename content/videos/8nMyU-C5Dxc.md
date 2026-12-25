@@ -8,14 +8,14 @@ temas:
 resumo: "Primeiro episódio da série Arquitetura da Cognição: o gargalo do trabalho intelectual passou a ser a mente. O vídeo mostra a ilusão do tempo livre com a IA, a fadiga de supervisionar o que a máquina gera (AI brain fry), os limites da memória de trabalho, o fechamento das vagas de entrada, a terceirização cognitiva e o framework EPOCH do MIT Sloan."
 fontes:
   - url: https://www.bcg.com/news/5march2026-when-using-ai-leads-brain-fry
-    titulo: "When Using AI Leads to \"Brain Fry\""
-    sustenta: "Notícia do BCG (5/3/2026) sobre artigo de Julie Bedard, Matthew Kropp e outros na Harvard Business Review. Sustenta que o uso excessivo ou a supervisão constante de ferramentas de IA pode causar fadiga mental, chamada de AI brain fry, com base num estudo do BCG com 1.488 trabalhadores dos Estados Unidos, e que isso pode aumentar os erros, a sobrecarga de decisões e a intenção de pedir demissão. A página não traz o número de 33% citado no vídeo."
+    titulo: When Using AI Leads to "Brain Fry"
+    sustenta: Notícia do BCG (5/3/2026) sobre artigo de Julie Bedard, Matthew Kropp e outros na Harvard Business Review. Sustenta que o uso excessivo ou a supervisão constante de ferramentas de IA pode causar fadiga mental, chamada de AI brain fry, com base num estudo do BCG com 1.488 trabalhadores dos Estados Unidos, e que isso pode aumentar os erros, a sobrecarga de decisões e a intenção de pedir demissão. A página não traz o número de 33% citado no vídeo.
     verificada: true
   - url: https://mitsloan.mit.edu/press/new-mit-sloan-research-suggests-ai-more-likely-to-complement-not-replace-human-workers
-    titulo: "New MIT Sloan research suggests that AI is more likely to complement, not replace, human workers"
-    sustenta: "Comunicado do MIT Sloan (17/3/2025) sobre o artigo de Roberto Rigobon e Isabella Loaiza, The EPOCH of AI. Sustenta as cinco capacidades humanas do framework EPOCH (empatia e inteligência emocional; presença e conexão; opinião, julgamento e ética; criatividade e imaginação; esperança, visão e liderança) e a conclusão de que a IA tende mais a complementar do que a substituir o trabalho humano."
+    titulo: New MIT Sloan research suggests that AI is more likely to complement, not replace, human workers
+    sustenta: Comunicado do MIT Sloan (17/3/2025) sobre o artigo de Roberto Rigobon e Isabella Loaiza, The EPOCH of AI. Sustenta as cinco capacidades humanas do framework EPOCH (empatia e inteligência emocional; presença e conexão; opinião, julgamento e ética; criatividade e imaginação; esperança, visão e liderança) e a conclusão de que a IA tende mais a complementar do que a substituir o trabalho humano.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: 01 - A Crise Cognitiva
@@ -30,6 +30,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma ruptura no trabalho intelectual
 
 O vídeo abre a série Arquitetura da Cognição com um diagnóstico: não estamos diante de mais uma ferramenta de produtividade, mas de uma ruptura na base do trabalho intelectual [00:00]. O gargalo econômico deixou de ser a produção física e a distribuição de informação. O novo gargalo é a nossa cognição [00:20].

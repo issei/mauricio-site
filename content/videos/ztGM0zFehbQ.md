@@ -8,14 +8,14 @@ temas:
 resumo: "O vídeo apresenta a engenharia de prompts: a diferença entre pedido vago e instrução específica, os ingredientes de um bom prompt (tarefa, contexto, exemplos e formato), as instruções de sistema, zero-shot e few-shot, a cadeia de pensamento e suas variações, o RAG, o interesse medido no Prompt Engineering Guide e a automação com otimizadores de prompt."
 fontes:
   - url: https://github.com/dair-ai/Prompt-Engineering-Guide
-    titulo: "dair-ai/Prompt-Engineering-Guide"
-    sustenta: "Repositório da DAIR.AI no GitHub (licença MIT), com guias, artigos, aulas e notebooks sobre engenharia de prompts, engenharia de contexto, RAG e agentes de IA. Sustenta o guia com zero-shot, few-shot, cadeia de pensamento e geração aumentada por recuperação e mostra 80 mil estrelas na cópia lida (11/2026); o vídeo, mais antigo, cita mais de 65 mil."
+    titulo: dair-ai/Prompt-Engineering-Guide
+    sustenta: Repositório da DAIR.AI no GitHub (licença MIT), com guias, artigos, aulas e notebooks sobre engenharia de prompts, engenharia de contexto, RAG e agentes de IA. Sustenta o guia com zero-shot, few-shot, cadeia de pensamento e geração aumentada por recuperação e mostra 80 mil estrelas na cópia lida (11/2026); o vídeo, mais antigo, cita mais de 65 mil.
     verificada: true
   - url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-optimizer
-    titulo: "Optimize prompts | Google Cloud Documentation"
-    sustenta: "Documentação do Google Cloud. Sustenta que o otimizador de prompts melhora de forma automática o desempenho dos prompts ao reescrever as instruções de sistema, com um otimizador zero-shot, para um prompt em tempo real, e um otimizador orientado a dados, que roda o modelo em exemplos rotulados e pontua as respostas com métricas definidas pela pessoa."
+    titulo: Optimize prompts | Google Cloud Documentation
+    sustenta: Documentação do Google Cloud. Sustenta que o otimizador de prompts melhora de forma automática o desempenho dos prompts ao reescrever as instruções de sistema, com um otimizador zero-shot, para um prompt em tempo real, e um otimizador orientado a dados, que roda o modelo em exemplos rotulados e pontua as respostas com métricas definidas pela pessoa.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Engenharia de Prompts
@@ -58,6 +58,7 @@ youtube:
     - https://www.youtube.com/watch?v=ztGM0zFehbQ](https://www.youtube.com/watch?v=ztGM0zFehbQ
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A pergunta certa
 
 E se a habilidade mais importante do futuro não for ter todas as respostas, mas saber fazer as perguntas certas [00:00]? O vídeo trata da arte e da ciência de conversar com a inteligência artificial: a engenharia de prompts [00:00].

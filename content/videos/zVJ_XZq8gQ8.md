@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo explica o AWS Transit Gateway, o roteador regional que troca a teia de conexões ponto a ponto entre VPCs por um modelo hub-and-spoke: anexos como portas, tabelas de rotas como controle central e um exemplo de saída para a internet por uma VPC de inspeção."
 fontes:
   - url: https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html
-    titulo: "What is AWS Transit Gateway for Amazon VPC?"
+    titulo: What is AWS Transit Gateway for Amazon VPC?
     sustenta: "Documentação da AWS. Sustenta a definição do Transit Gateway como hub de trânsito de rede que interliga VPCs e redes locais, e os tipos de anexo: VPC, VPN, gateway do Direct Connect, Connect e peering com outro Transit Gateway."
     verificada: true
   - url: https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html
-    titulo: "How AWS Transit Gateway works"
-    sustenta: "Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões, a cobrança por hora de anexo e por tráfego processado e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança."
+    titulo: How AWS Transit Gateway works
+    sustenta: Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões, a cobrança por hora de anexo e por tráfego processado e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: AWS Transit Gateway
@@ -45,6 +45,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Quando a rede vira bagunça
 
 Quando a infraestrutura na nuvem cresce, a rede pode virar uma bagunça. O vídeo apresenta o AWS Transit Gateway como solução: um maestro que faz todas as redes conversarem de forma organizada [00:00].

@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo defende a capacidade antes do acesso no uso de IA generativa na educação infantil e nos anos iniciais: o resultado depende do desenho pedagógico, não da ferramenta. Trata dos dois domínios de idade, das quatro camadas da competência do adulto, do estudo de Bastani e colegas sobre substituição cognitiva e da diretriz da Noruega como desenho de política ainda sem eficácia comprovada."
 fontes:
   - url: https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/
-    titulo: "Without Guardrails, Generative AI Can Harm Education"
-    sustenta: "Artigo da Knowledge at Wharton (27/8/2024) sobre o estudo de Hamsa Bastani e colegas com cerca de mil alunos de matemática do ensino médio na Turquia. Sustenta os dois tutores (GPT Base, parecido com o ChatGPT-4, e GPT Tutor, que dá dicas em vez de respostas), a melhora na prática de 48% e de 127% em relação ao grupo de controle, o desempenho 17% pior do grupo GPT Base no exame sem IA e o resultado do GPT Tutor parecido com o do controle no exame."
+    titulo: Without Guardrails, Generative AI Can Harm Education
+    sustenta: Artigo da Knowledge at Wharton (27/8/2024) sobre o estudo de Hamsa Bastani e colegas com cerca de mil alunos de matemática do ensino médio na Turquia. Sustenta os dois tutores (GPT Base, parecido com o ChatGPT-4, e GPT Tutor, que dá dicas em vez de respostas), a melhora na prática de 48% e de 127% em relação ao grupo de controle, o desempenho 17% pior do grupo GPT Base no exame sem IA e o resultado do GPT Tutor parecido com o do controle no exame.
     verificada: true
   - url: https://chibe.upenn.edu/publications/generative-ai-without-guardrails-can-harm-learning-evidence-from-high-school-mathematics
     titulo: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
-    sustenta: "Página do CHIBE (Universidade da Pensilvânia, 25/6/2025). Sustenta a publicação do estudo na revista PNAS em 2025 e a autoria de Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı e Rei Mariman."
+    sustenta: Página do CHIBE (Universidade da Pensilvânia, 25/6/2025). Sustenta a publicação do estudo na revista PNAS em 2025 e a autoria de Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı e Rei Mariman.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)"
@@ -60,6 +60,7 @@ youtube:
     - https://claude.com/solutions/teachers
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A pergunta errada
 
 O vídeo trata da integração da IA generativa na educação infantil e nos anos iniciais do ensino fundamental, um tema que pede mais do que o senso comum oferece [00:00].

@@ -7,10 +7,10 @@ temas:
 resumo: "O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills."
 fontes:
   - url: https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills
-    titulo: "Equipping agents for the real world with Agent Skills"
-    sustenta: "Post de engenharia da Anthropic (16/10/2025), de Barry Zhang, Keith Lazuka e Mahesh Murag. Sustenta a definição de Agent Skills como pastas organizadas de instruções, scripts e recursos que o agente descobre e carrega sob demanda, o arquivo SKILL.md com front matter YAML de nome e descrição, a revelação progressiva em três níveis (nome e descrição no início, o SKILL.md completo quando relevante, os arquivos extras só se necessário) e a comparação de criar uma skill com montar um guia de onboarding para um funcionário novo."
+    titulo: Equipping agents for the real world with Agent Skills
+    sustenta: Post de engenharia da Anthropic (16/10/2025), de Barry Zhang, Keith Lazuka e Mahesh Murag. Sustenta a definição de Agent Skills como pastas organizadas de instruções, scripts e recursos que o agente descobre e carrega sob demanda, o arquivo SKILL.md com front matter YAML de nome e descrição, a revelação progressiva em três níveis (nome e descrição no início, o SKILL.md completo quando relevante, os arquivos extras só se necessário) e a comparação de criar uma skill com montar um guia de onboarding para um funcionário novo.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.
@@ -34,6 +34,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Arquitetura antes dos nomes
 
 Quem constrói sistemas de IA enfrenta um mar de termos: agentes, playbooks, skills. Mas é a arquitetura por trás desses nomes que decide se o sistema escala ou falha [00:00].

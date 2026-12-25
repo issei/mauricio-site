@@ -6,7 +6,7 @@ temas:
   - ferramentas-de-ia
   - acessibilidade-e-design
 resumo: "O vídeo explica como a conversão de texto em fala (TTS) com deep learning trocou as vozes robóticas por vozes naturais: o motor em duas partes, a arquitetura com serviços de nuvem e API, a personalização com SSML, o uso em acessibilidade e os riscos dos deepfakes de áudio."
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: "DANDO VOZ À TECNOLOGIA: A Revolução do Text-to-Speech com Inteligência Artificial"
@@ -30,6 +30,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Vozes que soam humanas
 
 O vídeo mostra como a inteligência artificial moderna está dando voz aos sistemas digitais e tornando-os mais acessíveis [00:00]. Por décadas, as vozes de computador foram robóticas e sem vida. Agora são tão realistas que transmitem emoção, resultado de uma revolução na IA [00:22].

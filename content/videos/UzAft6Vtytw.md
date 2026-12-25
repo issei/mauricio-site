@@ -7,26 +7,26 @@ temas:
 resumo: "O vídeo explica o Reef, infraestrutura de código aberto para agentes que melhoram com o uso: o agente como modelo mais harness, o ciclo servir, observar, crescer e consolidar, o treino dos pesos com GPU, a evolução do harness sem GPU local, as receitas prontas e a publicação de versões sem parar o serviço."
 fontes:
   - url: https://github.com/Human-Agent-Society/reef
-    titulo: "Human-Agent-Society/reef"
-    sustenta: "Repositório do projeto (licença Apache-2.0). Sustenta que o Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente, o ciclo em quatro passos (servir e registrar as interações com um recibo; associar o feedback ao registro; produzir uma atualização; avaliar e publicar a versão aceita), os dois caminhos de aprendizado (treino de pesos com GPU e Slime; otimização do harness com um endpoint de modelo, tarefas e um avaliador, sem GPU local) e as receitas SAO, TTT-Discover e GEPA."
+    titulo: Human-Agent-Society/reef
+    sustenta: Repositório do projeto (licença Apache-2.0). Sustenta que o Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente, o ciclo em quatro passos (servir e registrar as interações com um recibo; associar o feedback ao registro; produzir uma atualização; avaliar e publicar a versão aceita), os dois caminhos de aprendizado (treino de pesos com GPU e Slime; otimização do harness com um endpoint de modelo, tarefas e um avaliador, sem GPU local) e as receitas SAO, TTT-Discover e GEPA.
     verificada: true
   - url: https://reefinfra.ai/docs/
-    titulo: "Reef — documentação"
-    sustenta: "Documentação oficial. Sustenta o Reef como servidor entre o agente e o modelo, que registra as chamadas e o feedback, treina uma nova versão do modelo ou do harness e a serve no mesmo endpoint; a definição de harness como o código, os prompts, as regras, as skills e as ferramentas que executam a tarefa; o uso da versão atual pelas requisições seguintes sem reiniciar; e a guarda de toda versão como artefato, o que permite voltar a uma anterior."
+    titulo: Reef — documentação
+    sustenta: Documentação oficial. Sustenta o Reef como servidor entre o agente e o modelo, que registra as chamadas e o feedback, treina uma nova versão do modelo ou do harness e a serve no mesmo endpoint; a definição de harness como o código, os prompts, as regras, as skills e as ferramentas que executam a tarefa; o uso da versão atual pelas requisições seguintes sem reiniciar; e a guarda de toda versão como artefato, o que permite voltar a uma anterior.
     verificada: true
   - url: https://arxiv.org/abs/2607.07508
-    titulo: "Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning"
-    sustenta: "Artigo de Hou et al. (julho de 2026). Sustenta o SAO, que troca a amostragem em grupo por uma única execução por prompt."
+    titulo: Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning
+    sustenta: Artigo de Hou et al. (julho de 2026). Sustenta o SAO, que troca a amostragem em grupo por uma única execução por prompt.
     verificada: true
   - url: https://arxiv.org/abs/2601.16175
-    titulo: "Learning to Discover at Test Time"
-    sustenta: "Artigo de Yuksekgonul et al. (janeiro de 2026). Sustenta o TTT-Discover, treino em tempo de teste para descoberta em problemas difíceis."
+    titulo: Learning to Discover at Test Time
+    sustenta: Artigo de Yuksekgonul et al. (janeiro de 2026). Sustenta o TTT-Discover, treino em tempo de teste para descoberta em problemas difíceis.
     verificada: true
   - url: https://arxiv.org/abs/2603.10165
     titulo: "OpenClaw-RL: Train Any Agent Simply by Talking"
-    sustenta: "Artigo de Wang et al. (março de 2026). Sustenta que o OpenClaw-RL faz o agente melhorar só por ser usado, a partir das respostas, correções e feedback dos usuários."
+    sustenta: Artigo de Wang et al. (março de 2026). Sustenta que o OpenClaw-RL faz o agente melhorar só por ser usado, a partir das respostas, correções e feedback dos usuários.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-24
 youtube:
   titulo: Como o Reef Treina Agentes de IA Autônomos em Tempo Real!
@@ -86,6 +86,7 @@ youtube:
     - https://arxiv.org/abs/2603.10165
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Agentes que melhoram a cada execução
 
 O vídeo explica como o Reef treina agentes de IA que não são estáticos: evoluem e aprendem com o tempo [00:00]. O roteiro tem cinco partes: o que é o Reef, o ciclo principal de aprendizado, o treino dos pesos do modelo, a evolução do harness e o lançamento contínuo [00:21].

@@ -5,7 +5,7 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento."
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Quem está no comando da sua mente: você ou as suas reações automáticas?"
@@ -35,6 +35,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Clareza no meio do ruído
 
 Estamos afogados em informação e famintos por clareza estratégica. Reagir ao ruído não basta [00:00]. A proposta do vídeo é transformar a mente numa arquitetura viva, que une o distanciamento do estoicismo e o fluxo natural do taoísmo [00:00]. Assim se deixa de lutar contra os sintomas e se trabalha a causa raiz [00:00].

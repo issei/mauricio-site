@@ -7,10 +7,10 @@ temas:
 resumo: "O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas."
 fontes:
   - url: https://support.google.com/notebooklm/answer/16269187?hl=en
-    titulo: "Frequently asked questions - Gemini Notebook Help"
-    sustenta: "Perguntas frequentes da central de ajuda do Google, que hoje usa o nome Gemini Notebook para o produto. Sustenta o limite de 500.000 palavras por fonte, ou 200 MB por arquivo enviado, sem limite de páginas, e que os dados não são compartilhados pelo produto. O limite de fontes por caderno citado no vídeo não está nesta página."
+    titulo: Frequently asked questions - Gemini Notebook Help
+    sustenta: Perguntas frequentes da central de ajuda do Google, que hoje usa o nome Gemini Notebook para o produto. Sustenta o limite de 500.000 palavras por fonte, ou 200 MB por arquivo enviado, sem limite de páginas, e que os dados não são compartilhados pelo produto. O limite de fontes por caderno citado no vídeo não está nesta página.
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O NotebookLM
@@ -61,6 +61,7 @@ youtube:
     - https://comunidade.hostnet.com.br/`**
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma IA que só lê o que você entrega
 
 O vídeo propõe uma IA que não tenta adivinhar respostas na internet inteira. Ela lê os seus documentos, artigos e anotações e vira especialista no seu conhecimento [00:00].
