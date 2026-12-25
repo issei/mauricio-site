@@ -2,7 +2,7 @@
 
 AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.
 
-3 páginas · 30 vídeos, 16 com artigo.
+3 páginas · 30 vídeos, 17 com artigo.
 
 ## Comece por aqui
 
@@ -26,6 +26,7 @@ AWS, infraestrutura como código, serverless e a engenharia de confiabilidade qu
 - [Automação de Incidentes na Prática: AWS DevOps Agent & Amazon CloudWatch](https://mauricio.issei.com.br/videos/automacao-de-incidentes-na-pratica-aws-devops-agent-amazon) — 5 de maio de 2026
 - [Por Que Sua IA Falha? (O Custo Oculto do "Crash Silencioso")](https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso) — 11 de abril de 2026
 - [O Blueprint para IA Confiável](https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel) — 17 de janeiro de 2026
+- [O Padrão Stateful Serverless](https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless) — 16 de janeiro de 2026
 - [WebRTC  A Magia da Comunicação em Tempo Real](https://mauricio.issei.com.br/videos/webrtc-a-magia-da-comunicacao-em-tempo-real) — 6 de janeiro de 2026
 - [IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)](https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre) — 5 de dezembro de 2025
 - [AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)](https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia) — 18 de novembro de 2025
@@ -40,7 +41,6 @@ AWS, infraestrutura como código, serverless e a engenharia de confiabilidade qu
 - [Análise  Lambda Web Adapter](https://mauricio.issei.com.br/videos/analise-lambda-web-adapter) — 26 de abril de 2026
 - [Produção Fora do Ar](https://mauricio.issei.com.br/videos/producao-fora-do-ar) — 4 de fevereiro de 2026
 - [Rompendo o Limite Serverless](https://mauricio.issei.com.br/videos/rompendo-o-limite-serverless) — 29 de janeiro de 2026
-- [O Padrão Stateful Serverless](https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless) — 16 de janeiro de 2026
 - [TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)](https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy) — 25 de novembro de 2025
 - [AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)](https://mauricio.issei.com.br/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e) — 23 de novembro de 2025
 - [AWS CloudFormation](https://mauricio.issei.com.br/videos/aws-cloudformation) — 21 de novembro de 2025

@@ -34,9 +34,9 @@ As ferramentas mudaram; as perguntas, não.
 
 Hoje estudo agentes de IA perguntando o mesmo de sempre: quem vai operar, o que pode falhar, como saber se funciona. Escrevo e gravo o que ainda estou tentando entender.
 
-- [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — Vídeo com artigo
-- [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo
-- [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Vídeo com artigo
+- [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Vídeo com artigo
+- [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Vídeo com artigo
+- [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — Vídeo com artigo
 
 Todos os conteúdos: https://mauricio.issei.com.br/catalogo · Vídeos do canal: https://mauricio.issei.com.br/videos
 
