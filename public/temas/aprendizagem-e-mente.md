@@ -2,7 +2,7 @@
 
 Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.
 
-4 páginas · 33 vídeos, 22 com artigo.
+4 páginas · 33 vídeos, 23 com artigo.
 
 ## Comece por aqui
 
@@ -39,6 +39,7 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [O Algoritmo da Consistência](https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia) — 19 de dezembro de 2025
 - [O Treinamento Galateia: O Guia Definitivo para Moldar o Seu Próprio Potencial](https://mauricio.issei.com.br/videos/o-treinamento-galateia-o-guia-definitivo-para-moldar-o-seu) — 7 de dezembro de 2025
 - [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — 18 de novembro de 2025
+- [As Duas Histórias da Ansiedade](https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade) — 29 de outubro de 2025
 
 ## Vídeos sem artigo
 
@@ -48,7 +49,6 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [07 - Industrialização Cognitiva](https://mauricio.issei.com.br/videos/07-industrializacao-cognitiva) — 18 de maio de 2026
 - [06 - A Revelação Sistêmica](https://mauricio.issei.com.br/videos/06-a-revelacao-sistemica) — 18 de maio de 2026
 - [A Jornada](https://mauricio.issei.com.br/videos/a-jornada) — 18 de março de 2026
-- [As Duas Histórias da Ansiedade](https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade) — 29 de outubro de 2025
 - [Ganhando a Guerra pela Atenção](https://mauricio.issei.com.br/videos/ganhando-a-guerra-pela-atencao) — 29 de outubro de 2025
 - [A Mentalidade do Arquiteto](https://mauricio.issei.com.br/videos/a-mentalidade-do-arquiteto) — 28 de outubro de 2025
 - [Duas Formas de Pensar](https://mauricio.issei.com.br/videos/duas-formas-de-pensar) — 27 de outubro de 2025

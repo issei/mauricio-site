@@ -2,7 +2,7 @@
 
 Ciência, história da IA, computação quântica e as ideias por trás da tecnologia.
 
-3 páginas · 15 vídeos, 11 com artigo.
+3 páginas · 15 vídeos, 12 com artigo.
 
 ## Comece por aqui
 
@@ -24,13 +24,13 @@ Ciência, história da IA, computação quântica e as ideias por trás da tecno
 - [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — 18 de março de 2026
 - [Atenção Sequencial  "O Foco da IA"](https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia) — 13 de fevereiro de 2026
 - [Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações](https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — 13 de fevereiro de 2026
+- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — 1 de fevereiro de 2026
 - [O Segredo Filosófico da série Dark: Do Hermetismo ao Transumanismo](https://mauricio.issei.com.br/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao) — 7 de janeiro de 2026
 - [WebRTC  A Magia da Comunicação em Tempo Real](https://mauricio.issei.com.br/videos/webrtc-a-magia-da-comunicacao-em-tempo-real) — 6 de janeiro de 2026
 - [Computação Quântica  A Espada de Dois Gumes](https://mauricio.issei.com.br/videos/computacao-quantica-a-espada-de-dois-gumes) — 28 de outubro de 2025
 
 ## Vídeos sem artigo
 
-- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — 1 de fevereiro de 2026
 - [A Gramática da Narrativa Visual](https://mauricio.issei.com.br/videos/a-gramatica-da-narrativa-visual) — 29 de janeiro de 2026
 - [O Segredo Oculto dos QR Codes: De Pixels a Obras de Arte](https://mauricio.issei.com.br/videos/o-segredo-oculto-dos-qr-codes-de-pixels-a-obras-de-arte) — 9 de janeiro de 2026
 - [IA em PT BR  A Evolução](https://mauricio.issei.com.br/videos/ia-em-pt-br-a-evolucao) — 29 de outubro de 2025

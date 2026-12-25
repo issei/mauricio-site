@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 65 vídeos, 54 com artigo.
+16 páginas · 66 vídeos, 55 com artigo.
 
 ## Comece por aqui
 
@@ -75,6 +75,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — 19 de março de 2026
 - [DevOps Salesforce: Integrando Devin AI, Flosum e GitHub para Rastreabilidade Total](https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para) — 6 de março de 2026
 - [PaperBanana: IA para Análise e Revisão de Artigos Científicos](https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos) — 3 de fevereiro de 2026
+- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — 1 de fevereiro de 2026
 - [O Fim do "Chat" na IA? Conheça o A2UI, a Revolução Visual do Google para 2026!](https://mauricio.issei.com.br/videos/o-fim-do-chat-na-ia-conheca-o-a2ui-a-revolucao-visual-do) — 23 de dezembro de 2025
 - [MCP DO NOTION: Briefing de Arquitetura para Automação e Agentes de IA](https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e) — 15 de dezembro de 2025
 - [SPECS & IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)](https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software) — 3 de dezembro de 2025
