@@ -2,6 +2,7 @@
 
 > **Status:** código no PR 2A (regras, modelo, skill e testes); artigos nos PRs 2B a 2E. **Data:** 2026-11-08.
 > **Origem:** [PROPOSTA-arquitetura.md](PROPOSTA-arquitetura.md) §3.2, §3.3 e §6, decisões D3, D5, D8 e D9.
+> **Desde 2026-12-25:** os lotes são autônomos (§11). Onde o §2, o §5, o §7 e o §9 pedem a revisão, a publicação ou o merge do Issei, vale o §11.
 > **Depende de:** [SDD-fase-1.md](SDD-fase-1.md), no ar desde 2026-11-07 (PRs #135 a #141).
 
 ## 1. Objetivo
@@ -48,8 +49,8 @@ fontes:
   - url: https://example.com/artigo
     titulo: "Título da fonte, como está na página dela"
     sustenta: "Qual afirmação do artigo esta fonte sustenta."
-    verificada: false        # só o Issei muda para true
-revisado_por: ""             # preenchido pelo Issei ao publicar
+    verificada: false        # true só depois do revisor de fontes (§11)
+revisado_por: ""             # quem revisou de fato (§11)
 revisado_em: ""              # AAAA-MM-DD
 youtube: { … }               # bloco da coleta, sem mudança
 ---
@@ -181,3 +182,41 @@ Aprovadas pelo Issei em 2026-11-08, todas no padrão sugerido.
 | F2-1 | Âncora obrigatória em todo parágrafo, ou só nas afirmações? | todo parágrafo: é a única regra que a máquina consegue conferir |
 | F2-2 | Lotes de 5 artigos por PR, ou outro tamanho? | 5 |
 | F2-3 | Páginas de vídeo e de assunto carregam o GTM (com o banner de cookies)? | sim, a partir da primeira página publicada, para medir se os artigos trazem visita |
+| F2-4 | Quem revisa, publica e faz o merge dos lotes restantes? | decisão de 2026-12-25: o agente, com o processo do §11 |
+
+## 11. Lotes autônomos
+
+Decisão do Issei em 2026-12-25: ele delega ao agente a revisão, o merge e a publicação dos
+artigos de vídeo. A delegação vale **só** para lotes de vídeo. O passo a passo está na skill
+`video-artigo`; as travas estão em `scripts/videos/lote.mjs`.
+
+**Quem revisa.** Quem escreve não aprova. Dois revisores, em contexto novo e sem ver a conversa
+de quem escreveu, conferem cada artigo:
+
+- **transcrição:** cada frase contra o trecho citado;
+- **fontes:** abre cada URL e confere o campo `sustenta` e as frases que usam a fonte.
+
+O resultado fica em `content/videos/<id>.validacao.json`, com o hash do texto revisado. Se o
+texto muda depois da revisão, o merge para. Artigo reprovado depois de 2 rodadas de correção
+fica em `rascunho`.
+
+**O que o leitor vê.** `revisado_por` diz a verdade: "processo automatizado com IA, sob
+responsabilidade de Maurício Yokoyama Issei". O nome dele sozinho só entra quando ele leu.
+
+**Condições do merge** (`lote.mjs merge`): só arquivos de vídeo e gerados, risco R1, branch em
+dia com a `main`, Quality Gate verde no commit exato, deploy e gate da `main` verdes e os dois
+relatórios aprovados.
+
+**Depois do merge** (`lote.mjs no-ar`): deploy e gate completo verdes, `release.json` no commit
+certo e cada página no ar em português e em inglês. Só então entra o próximo lote.
+
+**Reavaliação.** O primeiro lote é piloto e é auditado inteiro. Depois, a cada 3 lotes, um
+revisor novo audita 5 artigos publicados. Erro factual para os merges até a correção, a busca do
+mesmo erro nos outros artigos e o ajuste da skill.
+
+**Quando parar e avisar o Issei:** site com problema depois do deploy (voltar à release anterior
+e abrir o PR de reversão); gate vermelho duas vezes pelo mesmo motivo; 2 ou mais artigos
+reprovados no lote; mudança necessária fora do escopo de um lote.
+
+**Limite:** o processo reduz erro de fato e de fonte. Não garante que o texto diga o que o Issei
+diria.
