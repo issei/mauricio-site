@@ -2,7 +2,7 @@
 
 Dados, métricas, aprendizado de máquina e modelos para transformar informação em decisão.
 
-2 páginas · 21 vídeos, 13 com artigo.
+2 páginas · 22 vídeos, 14 com artigo.
 
 ## Comece por aqui
 
@@ -24,6 +24,7 @@ Dados, métricas, aprendizado de máquina e modelos para transformar informaçã
 - [turbovec e a Evolução Vetorial: Busca Local Mais Rápida que o FAISS](https://mauricio.issei.com.br/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que) — 8 de junho de 2026
 - [O Mistério da Segunda Lei: A Jornada de 50 Anos de Stephen Wolfram](https://mauricio.issei.com.br/videos/o-misterio-da-segunda-lei-a-jornada-de-50-anos-de-stephen) — 6 de junho de 2026
 - [OpenKB - Criando sua base de conhecimento inteligente](https://mauricio.issei.com.br/videos/openkb-criando-sua-base-de-conhecimento-inteligente) — 7 de maio de 2026
+- [Atenção Sequencial  "O Foco da IA"](https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia) — 13 de fevereiro de 2026
 - [O Blueprint para IA Confiável](https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel) — 17 de janeiro de 2026
 - [IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)](https://mauricio.issei.com.br/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre) — 5 de dezembro de 2025
 - [AWS GLUE: Otimize seus Jobs Spark e Reduza Custos (Guia Prático para Iniciantes)](https://mauricio.issei.com.br/videos/aws-glue-otimize-seus-jobs-spark-e-reduza-custos-guia) — 18 de novembro de 2025

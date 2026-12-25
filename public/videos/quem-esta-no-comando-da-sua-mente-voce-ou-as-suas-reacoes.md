@@ -1,7 +1,37 @@
 # Quem está no comando da sua mente: você ou as suas reações automáticas?
 
+Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 23 de setembro de 2026 (1 min 9 s).
 Assistir: https://www.youtube.com/watch?v=SLSaXV6j6I0
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## Clareza no meio do ruído
+
+Estamos afogados em informação e famintos por clareza estratégica. Reagir ao ruído não basta [00:00]. A proposta do vídeo é transformar a mente numa arquitetura viva, que une o distanciamento do estoicismo e o fluxo natural do taoísmo [00:00]. Assim se deixa de lutar contra os sintomas e se trabalha a causa raiz [00:00].
+
+## A ponte com as pessoas
+
+A lógica pura desmorona sem as pessoas. Para o vídeo, o pensamento estratégico é a ponte entre a empatia e a ação [00:21]. A benevolência confucionista ajuda a entender comportamentos e a formar alianças reais [00:21]. Com esforço direcionado, o líder prioriza o essencial e organiza o conhecimento para que ele chegue a toda a organização [00:21].
+
+## A metacognição no topo
+
+O topo da obra é a metacognição: a capacidade de pensar sobre o próprio pensamento [00:21]. É o arquiteto interior que observa o sistema de cima, evita vieses e ajusta a rota em tempo real [00:43]. A descrição do vídeo resume o método em três passos: planejar (definir o problema verdadeiro), monitorar (ler o contexto sem o ruído interno) e avaliar (olhar a intenção e o esforço, não só o resultado) [00:43].
+
+Enquanto a inteligência artificial domina os dados, a vantagem fica com quem domina a si mesmo [00:43]. A pergunta final: qual desses pilares falta na sua arquitetura interior [00:43]?
+
+## Perguntas frequentes
+
+### O que é metacognição?
+
+É a capacidade de pensar sobre o próprio pensamento: observar como se pensa, perceber vieses e ajustar a rota enquanto se decide [00:43].
+
+### Por que a lógica sozinha não basta?
+
+Porque decisões acontecem entre pessoas. Para o vídeo, o pensamento estratégico liga a empatia à ação [00:21].
+
+Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

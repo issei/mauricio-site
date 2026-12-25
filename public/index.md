@@ -34,9 +34,9 @@ As ferramentas mudaram; as perguntas, não.
 
 Hoje estudo agentes de IA perguntando o mesmo de sempre: quem vai operar, o que pode falhar, como saber se funciona. Escrevo e gravo o que ainda estou tentando entender.
 
-- [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — Vídeo com artigo
-- [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — Vídeo com artigo
-- [O NotebookLM](https://mauricio.issei.com.br/videos/o-notebooklm) — Vídeo com artigo
+- [Análise  Lambda Web Adapter](https://mauricio.issei.com.br/videos/analise-lambda-web-adapter) — Vídeo com artigo
+- [Atenção Sequencial  "O Foco da IA"](https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia) — Vídeo com artigo
+- [Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações](https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Vídeo com artigo
 
 Todos os conteúdos: https://mauricio.issei.com.br/catalogo · Vídeos do canal: https://mauricio.issei.com.br/videos
 
