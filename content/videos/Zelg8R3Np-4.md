@@ -9,9 +9,9 @@ resumo: "O vídeo explica a IA corpórea: modelos que recebem uma instrução, o
 fontes:
   - url: https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/
     titulo: "RT-2: New model translates vision and language into action"
-    sustenta: "Post do Google DeepMind (Yevgen Chebotar e Tianhe Yu, 28/7/2023). Sustenta que o Robotic Transformer 2 (RT-2) é um modelo de visão, linguagem e ação (VLA) que aprende com dados da web e de robótica, e que o trabalho parte do Robotic Transformer 1 (RT-1)."
+    sustenta: Post do Google DeepMind (Yevgen Chebotar e Tianhe Yu, 28/7/2023). Sustenta que o Robotic Transformer 2 (RT-2) é um modelo de visão, linguagem e ação (VLA) que aprende com dados da web e de robótica, e que o trabalho parte do Robotic Transformer 1 (RT-1).
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: A IA Ganha um Corpo
@@ -37,6 +37,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Do texto à ação
 
 A inteligência artificial já é boa com palavras e imagens. A pergunta do vídeo é o que acontece quando ela pode arrumar uma cama, montar uma estante ou preparar um café [00:00]. É a era da IA com corpo, em que o código ganha braços e pernas para interagir com o mundo físico [00:00].

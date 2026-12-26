@@ -7,10 +7,10 @@ temas:
 resumo: "O vídeo analisa o AWS Lambda Web Adapter, ferramenta de código aberto que roda aplicações web comuns no AWS Lambda sem mudar o código: o conflito entre servidor web e função de curta duração, a extensão que traduz eventos em requisições HTTP, a compatibilidade com frameworks, a mesma imagem no Lambda e no Fargate, e recursos como streaming e gatilhos que não são HTTP."
 fontes:
   - url: https://aws.github.io/aws-lambda-web-adapter
-    titulo: "AWS Lambda Web Adapter User Guide"
-    sustenta: "Guia do projeto (repositório aws/aws-lambda-web-adapter). Sustenta que a ferramenta roda aplicações web feitas com frameworks conhecidos no Lambda sem mudar o código, que roda como extensão do Lambda, que converte os eventos do Lambda em requisições HTTP enviadas à aplicação, os frameworks citados (Express.js, Next.js, Flask, Spring Boot, ASP.NET, Laravel e qualquer aplicação que fale HTTP 1.1/1.0), que a mesma imagem Docker roda no Lambda, no EC2, no Fargate e na máquina local, e os recursos de streaming de resposta, gatilhos que não são HTTP (SQS, SNS, S3, DynamoDB, Kinesis, Kafka, EventBridge), desligamento organizado e várias requisições simultâneas com Lambda Managed Instances. Os limites de 6 MB e 2 MB/s citados no vídeo não estão nesta página."
+    titulo: AWS Lambda Web Adapter User Guide
+    sustenta: Guia do projeto (repositório aws/aws-lambda-web-adapter). Sustenta que a ferramenta roda aplicações web feitas com frameworks conhecidos no Lambda sem mudar o código, que roda como extensão do Lambda, que converte os eventos do Lambda em requisições HTTP enviadas à aplicação, os frameworks citados (Express.js, Next.js, Flask, Spring Boot, ASP.NET, Laravel e qualquer aplicação que fale HTTP 1.1/1.0), que a mesma imagem Docker roda no Lambda, no EC2, no Fargate e na máquina local, e os recursos de streaming de resposta, gatilhos que não são HTTP (SQS, SNS, S3, DynamoDB, Kinesis, Kafka, EventBridge), desligamento organizado e várias requisições simultâneas com Lambda Managed Instances. Os limites de 6 MB e 2 MB/s citados no vídeo não estão nesta página.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Análise  Lambda Web Adapter
@@ -24,6 +24,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma aplicação web no Lambda sem reescrever
 
 O vídeo trata de rodar qualquer aplicação web num ambiente serverless sem mudar uma linha de código. A ferramenta para isso é o AWS Lambda Web Adapter, de código aberto [00:00].

@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo apresenta a prontidão de agentes, a capacidade de um site ser encontrado, lido e operado por agentes de IA, em quatro dimensões: descoberta, conteúdo, controle de acesso e capacidades. Mostra o ganho do Markdown sobre o HTML, os Content Signals, as Agent Skills e a ferramenta de diagnóstico da Cloudflare."
 fontes:
   - url: https://blog.cloudflare.com/agent-readiness/
-    titulo: "Introducing the Agent Readiness score. Is your site agent-ready?"
-    sustenta: "Post do blog da Cloudflare (17/4/2026). Sustenta as quatro dimensões da nota de prontidão (descoberta com robots.txt, sitemap.xml e cabeçalhos Link; conteúdo com Markdown e negociação de conteúdo; controle de acesso com Content Signals ai-train, ai-input e search; capacidades com Agent Skills, catálogo de APIs, descoberta de OAuth, MCP e WebMCP), a redução de até 80% nos tokens com Markdown em alguns casos, os dados do Cloudflare Radar sobre domínios escolhidos entre os 200 mil mais visitados, sem as categorias em que a prontidão para agentes não importa (78% com robots.txt, 4% com Content Signals, 3,9% com negociação de Markdown), a ferramenta isitagentready.com e os prompts que ela entrega para o agente de código corrigir cada falha."
+    titulo: Introducing the Agent Readiness score. Is your site agent-ready?
+    sustenta: Post do blog da Cloudflare (17/4/2026). Sustenta as quatro dimensões da nota de prontidão (descoberta com robots.txt, sitemap.xml e cabeçalhos Link; conteúdo com Markdown e negociação de conteúdo; controle de acesso com Content Signals ai-train, ai-input e search; capacidades com Agent Skills, catálogo de APIs, descoberta de OAuth, MCP e WebMCP), a redução de até 80% nos tokens com Markdown em alguns casos, os dados do Cloudflare Radar sobre domínios escolhidos entre os 200 mil mais visitados, sem as categorias em que a prontidão para agentes não importa (78% com robots.txt, 4% com Content Signals, 3,9% com negociação de Markdown), a ferramenta isitagentready.com e os prompts que ela entrega para o agente de código corrigir cada falha.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O Seu Site Está Pronto para IA?
@@ -25,6 +25,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A web lida por agentes
 
 A web passou por duas fases: foi lida por pessoas e depois por mecanismos de busca. Agora começa a ser lida e operada por agentes de inteligência artificial [00:00].

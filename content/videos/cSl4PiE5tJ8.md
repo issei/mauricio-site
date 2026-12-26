@@ -7,10 +7,10 @@ temas:
 resumo: "O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens."
 fontes:
   - url: https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html
-    titulo: "Lambda durable functions - AWS Lambda"
+    titulo: Lambda durable functions - AWS Lambda
     sustenta: "Guia do desenvolvedor do AWS Lambda. Sustenta que as durable functions criam aplicações e workflows de vários passos que rodam por até um ano, usam checkpoints para acompanhar o progresso e se recuperam de falhas por replay, reexecutando do começo e pulando o trabalho já feito, que as esperas suspendem a execução sem cobrança de computação, as linguagens suportadas e a comparação com o Step Functions: durable functions para workflows acoplados à lógica de negócio dentro do Lambda; Step Functions para orquestrar vários serviços da AWS com DSL em grafo ou designer visual."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O Padrão Stateful Serverless
@@ -42,6 +42,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O desafio dos workflows longos
 
 Quem trabalha com serverless sabe que processos longos são difíceis: workflows que pausam por dias, esperam uma ação humana e precisam se recuperar de falhas [00:00]. O vídeo apresenta um padrão que muda essas regras [00:00].
