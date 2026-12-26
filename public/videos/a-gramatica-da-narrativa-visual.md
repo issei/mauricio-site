@@ -1,7 +1,77 @@
 # A Gramática da Narrativa Visual
 
+O vídeo apresenta os movimentos de câmera como uma gramática para contar histórias com imagens: pan e tilt, com a câmera fixa num ponto; dolly e tracking, com a câmera em deslocamento; a diferença entre dolly e zoom; e como escolher o movimento pela emoção que a cena precisa transmitir.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 29 de janeiro de 2026 (4 min 58 s).
 Assistir: https://www.youtube.com/watch?v=8CQS5LTKt1s
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## A câmera como linguagem
+
+Às vezes uma cena parece parada, sem vida. Para o vídeo, a causa está em como a câmera se move, ou em como ela não se move [00:07].
+
+O vídeo compara o movimento da câmera a uma gramática, usada para contar histórias com imagens. Entender esses movimentos ajuda a fazer o público sentir o que a cena pretende [00:22].
+
+## Movimentos com a câmera num ponto fixo
+
+### Pan
+
+O pan é o movimento horizontal. A câmera gira no próprio eixo, sem sair do lugar, como quem vira a cabeça de um lado para o outro [00:49].
+
+Ele serve para seguir um carro, mostrar o tamanho de uma paisagem ou criar suspense, ao revelar aos poucos o que o personagem vê [01:03].
+
+### Tilt
+
+O tilt é o movimento vertical, para cima e para baixo, também com a base parada [01:23].
+
+Para cima, num prédio alto, ele transmite o tamanho da construção. Um personagem filmado de baixo para cima parece poderoso; visto de cima, pode parecer pequeno e vulnerável [01:30].
+
+## Movimentos com a câmera em deslocamento
+
+Quando a câmera inteira sai do lugar, a cena ganha sensação de profundidade [01:52].
+
+### Dolly
+
+No dolly, a câmera se move para a frente ou para trás e se aproxima ou se afasta do que está sendo filmado [02:05].
+
+O dolly in, uma aproximação lenta do rosto de alguém, cria intimidade. O dolly out, o afastamento, pode mostrar que o personagem está sozinho num lugar enorme [02:20].
+
+### Tracking
+
+No tracking, a câmera se move para os lados e acompanha o assunto em paralelo [02:41]. O vídeo o indica para cenas de pessoas que andam e conversam [02:48].
+
+Com a câmera andando de lado, o que está na frente parece se mover mais rápido que o fundo. Esse efeito se chama paralaxe e dá sensação de três dimensões [02:56].
+
+## Dolly não é zoom
+
+O vídeo diz que muitos iniciantes confundem os dois [03:19].
+
+- **Dolly:** a câmera viaja pelo espaço e leva o público junto. O resultado é imersivo [03:26].
+- **Zoom:** só a lente trabalha. A câmera fica parada, o fundo parece achatado e a sensação é de observar de longe [03:33].
+
+## Escolher pelo sentimento
+
+Com esse vocabulário, dá para ligar cada movimento a uma intenção [03:47]:
+
+- Para aproximar o público de um personagem, dolly in [04:02].
+- Para mostrar que ele está perdido e sozinho, dolly out [04:09].
+
+A ideia que resume o vídeo é que o movimento da câmera precisa servir à história. Ele revela algo, dá ênfase, aproxima ou isola um personagem; não é enfeite [04:16].
+
+A pergunta que fica é como usar essa linguagem para mover também as emoções de quem assiste [04:43].
+
+## Perguntas frequentes
+
+### Qual é a diferença entre pan e tracking?
+
+No pan, a câmera gira no próprio eixo e não sai do lugar [00:57]. No tracking, a câmera inteira se desloca para os lados [02:41].
+
+### Qual é a diferença entre dolly e zoom?
+
+O dolly é um movimento físico da câmera. No zoom, a câmera fica parada e só a lente trabalha [03:26].
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura)
 
