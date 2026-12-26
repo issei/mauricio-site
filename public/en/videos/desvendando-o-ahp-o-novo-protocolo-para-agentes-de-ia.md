@@ -6,7 +6,7 @@ The video explains Agent Host Protocol (AHP), Microsoft's specification for mult
 Video by Maurício Yokoyama Issei, published on May 24, 2026 (7 min 7 s).
 Watch: https://www.youtube.com/watch?v=-Qw7clMLTYg
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The problem of shared sessions
 
@@ -16,11 +16,11 @@ The video goes through six points: sessions with multiple customers, the basis o
 
 The scenario: a development environment with AI and a command line interface chat with the same agent at the same time [00:44]. Keeping both screens equal is hard. The question is how several customers share a session without collisions in the state [01:05].
 
-AHP gives each channel an unchanging state tree, similar to the Redux architecture. The state only changes by actions that go through pure reducers [01:26]. Each client applies their actions on time and reconciles them when the server returns them [01:26].
+AHP organizes the session in an unchanging state tree, similar to the Redux architecture. The video speaks in a tree for each client; the specification, in one per channel. The state only changes by actions that go through pure reducers [01:26]. Each client applies their actions on time and reconciles them when the server returns them [01:26].
 
 ## The basis at JSON-RPC 2.0
 
-The AHP is built on JSON-RPC 2.0 and does not depend on transport [01:46]. Every message is from one of two types [01:46]:
+AHP is built on JSON-RPC 2.0 [01:46] and does not depend on transport [02:37]. The video separates the messages into two types [01:46]:
 
 - Request: has id and expects exactly an answer [02:08].
 - Notification: no id and no response [02:08].
@@ -31,7 +31,7 @@ From JSON-RPC also comes the treatment of errors, with fixed negative codes such
 
 According to the video, the central innovation of the protocol is the channels [02:52]. Instead of loose endpoints, every interaction is a channel signature. Each command and each notification take the channel URI at the top level [02:52].
 
-Thus, the message is routed only by method and channel pair, without reading the entire content. Intermediate servers route without decoding, and customers carry data on demand [03:15].
+Thus, the message is routed only by method and channel pair, without reading the entire content. Intermediate servers would route without deserializing the content of each method, and customers carry data on demand [03:15].
 
 ## The main channels
 
@@ -47,7 +47,7 @@ There's an exception on the terminal channel. According to the video, optimistic
 
 ## Authentication and reconnection
 
-AHP leaves authentication out of the global state [04:41]. It uses OAuth 2.0 streams: the client reads the metadata, gets a token and sends it on his own [05:02]. The requirements may be by agent: on the same connection, one agent requests a GitHub token and another, AWS credentials [05:02].
+According to the video, AHP leaves authentication out of the global state [04:41]. It uses OAuth 2.0 streams: the client reads the metadata, gets a token and sends it on his own [05:02]. The requirements may be by agent. In the example of the video, in the same connection, one agent asks for a GitHub token and another, AWS credentials [05:02].
 
 Connections fall. In the reconnection, the server resends the actions the client lost, from a buffer [05:23]. If the time goes by the buffer size, the server sends a new snapshot of the state. Protocol notifications are ephemeral and are never sent back [05:44].
 
@@ -55,7 +55,7 @@ Connections fall. In the reconnection, the server resends the actions the client
 
 In the initial handshake, the client sends the list of versions he accepts in order. The server chooses the largest version it understands [05:44], and it is worth until the end of the connection. Thus, new customers talk to old servers [06:04].
 
-New features come first as optional capabilities, rather than major versions that break everything [06:04]. According to the video, this avoids version dependency and lets everyone experience before the feature becomes mandatory [06:26].
+According to the video, new features arrive first as optional capabilities, rather than main versions that break everything [06:17]. This avoids version dependency and lets everyone try it before the feature becomes mandatory [06:26].
 
 The final reflection asks what collaborative environments will arise when the status of an agent can be shared among several customers without collisions [06:26].
 
@@ -63,7 +63,7 @@ The final reflection asks what collaborative environments will arise when the st
 
 ### How does AHP prevent collisions between customers?
 
-Each channel has an unchanging state tree, which only changes by actions in pure reducers. The client applies the action itself on time and reconciles it when the server confirms it along with the actions of others [01:26].
+The state is in an immutable tree (one per channel, according to specification), which only changes by actions in pure reducers. The client applies the action itself on time and reconciles it when the server confirms it along with the actions of others [01:26].
 
 ### What happens when the connection falls?
 
@@ -71,11 +71,11 @@ The client asks for reconnection and the server forwards the lost actions. If th
 
 ## Fonts
 
-- [What is AHP? — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp.html): Specification Guide (Microsoft, MIT license). It supports the definition of AHP as a protocol between a portable session server and its customers, with synchronized view of agent sessions, and the unchangeable status in Redux style, changed only by actions in pure reducers, with a tree per channel.
-- [Specification Overview — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/overview): Overview of specification. Supports the basis on JSON-RPC 2.0, regardless of transport, the difference between request (with id and response) and notification (without response), channels by URI (ahp-root, ahp-session, ahp-terminal, ahp-otlp and others), the channel field at the top of each message to route by method and channel without reading the rest, optimistic reconciliation, authentication by token Bearer (RFC 9728 and RFC 6750) and objects of capacity.
-- [Lifecycle — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/lifecycle): Lifecycle of the connection. Sustain version negotiation (the client sends the list in order of preference, the server chooses the largest compatible and it is valid until the end of the connection) and the reconnection: the server resends the lost buffer actions or sends a snapshot if the missing buffer is passed; protocol notifications are not resent.
+- [What's the Agent Host Protocol?](https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp.html): Specification Guide (Microsoft, MIT license). It supports the definition of AHP as a protocol between a portable session server and its customers, with synchronized view of agent sessions, and the unchangeable status in the Redux style, changed only by actions in pure reducers, with a channel tree, optimistic reconciliation of the client's own actions, URI channels and the protocol version linked to an object of capabilities that the client consults before using a resource.
+- [Specification Overview — Agent Host Protocol](https://microsoft.github.io/agent-host-protocol/specification/overview): Overview of specification. It supports the basis in JSON-RPC 2.0, regardless of transport, the difference between request (with id and response) and notification (no response), channels by URI, channel field at the top of the parameters of each command and notification to route by method and channel without specific deserialization of each method and authentication according to RFCs 9728 and 6750.
+- [Connection Lifecycle](https://microsoft.github.io/agent-host-protocol/specification/lifecycle): Lifecycle of the connection. Sustains customer obtaining and sending the token Bearer, with assets protected by agent, version negotiation (the client sends the list in order of preference, the server chooses the largest compatible and it is valid until the end of the connection) and reconnection: the server resends lost buffer actions or sends a snapshot if missing from the buffer; protocol notifications are not resent.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica), [Specification and development](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento)
 

@@ -6,7 +6,7 @@ The video explains the craftsman's paradox: excellent technical experts lose vis
 Video by Maurício Yokoyama Issei, published on August 7, 2026 (6 min 43 s).
 Watch: https://www.youtube.com/watch?v=FJ4NEOgw_SY
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The Enigma of the Invisible Expert
 
@@ -16,7 +16,7 @@ The script has five points: the paradox of the craftsman, different work logics,
 
 ## The paradox of the craftsman
 
-Professionals who reach the maximum level in their craft, as in software engineering, end up losing visibility in power structures [00:41]. The video calls this the paradox of invisible mastery [00:41].
+According to the video, professionals who reach the maximum level in their craft, as in software engineering, end up losing visibility in power structures [00:41]. The video calls this the paradox of invisible mastery [00:56].
 
 Without looking guilty, the point is it's a design flaw of the structure. Accumulating intellectual capital and mastering the technique does not always become political capital in a traditional structure [01:03].
 
@@ -39,13 +39,13 @@ Organizations measure external and visible markers, such as promotions or number
 
 ## The misalignment of expectations
 
-Theoretician Lauren Berlant has the concept of cruel optimism. He explains why excellent professionals continue to deliver excellence in roles that do not formally value this: the belief that excellent work alone guarantees career advancement [03:08].
+Theoretician Lauren Berlant has the concept of cruel optimism. The video uses this concept to explain why excellent professionals continue to deliver excellence in roles that sometimes do not formally value this: the belief that excellent work alone guarantees career advancement [03:08].
 
 The result is the rupture of the psychological contract. The expectation that deep work generates progression is in front of a system of immediate results [03:30]. Understanding this as a reflection of the system avoids looking for villains [03:51].
 
-Hence what the video calls leadership extraction: senior professionals absorb, organically, critical functions such as mentoring and crisis management [03:51]. It is a vital work for the company, but it does not appear in the organization chart [04:12].
+For the video, the contrast between a model focused on agility and the maturation of a talent can generate leadership extraction: senior professionals absorb, organically, critical functions such as mentoring and crisis management [03:55]. It is a vital work for the company, but that sometimes does not appear in the organization chart [04:12].
 
-Philosopher Byung-Chul Han describes the trap of the performance society: internalizing system design flaws as if they were personal moral flaws [04:12]. The professional wonders where he was wrong, when it was the structure that needed adjustment [04:34].
+The video uses philosopher Byung-Chul Han to talk about the trap of the performance society, which summarizes as follows: internalizing system design flaws as if they were personal moral flaws [04:12]. The professional wonders where he was wrong, when it was the structure that needed adjustment [04:34].
 
 ## Valuation paths
 
@@ -57,7 +57,7 @@ For individuals, the video proposes three practical steps [05:15]:
 - Embrace the fundamentals of the craft [05:15].
 - Reject blame for faults that are of the structure [05:15].
 
-Changing the validation axis inside returns autonomy over the profession itself and improves mental health [05:37]. Back to the core of technical execution is not defeat: it is to resume the territory of mastery [05:37].
+For the video, changing the validation axis inside returns autonomy over the craft itself and improves mental health [05:37]. Back to the core of technical execution is not defeat: it is to resume the territory of mastery [05:37].
 
 Real heritage is not the place in the organization chart, but people and solutions [05:57]. The final provocation: How to realign the metrics of success to recognize the invisible craftsmen working alongside us [06:19]?
 
@@ -69,9 +69,9 @@ It is the continuous improvement of the expert: it solves increasingly complex p
 
 ### What's a career in Y?
 
-It is a career trail in which technical depth counts as a legitimate path of growth. For the video, it needs to be real, and not just exist on paper [04:54].
+It is a career trail in which technical depth counts as a legitimate path of growth [04:54].
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Management and strategy](https://mauricio.issei.com.br/temas/gestao-e-estrategia), [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

@@ -6,7 +6,7 @@ The video explains Reef, an open source infrastructure for agents that improve w
 Video by Maurício Yokoyama Issei, published on September 11, 2026 (7 min 24 s).
 Watch: https://www.youtube.com/watch?v=UzAft6Vtytw
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Agents who improve each execution
 
@@ -14,7 +14,7 @@ The video explains how Reef trains non-static AI agents: they evolve and learn o
 
 ## What is Reef
 
-Reef presents itself as the first open source infrastructure for continually improving agents [00:42]. It unites in a continuous flow the agent's inference, the receiving of feedback, the learning and delivery of the new version [00:42].
+According to the video, Reef is the first open source infrastructure focused on unifying this cycle [00:45]. The project repository today describes itself without the word "first". Reef unites in a continuous stream the agent's inference, feedback, learning and delivery of the new version [00:42].
 
 In Reef, the agent is not only the language model: it is the complete system [01:03]. It has two parts [01:03]:
 
@@ -25,14 +25,14 @@ This division explains how learning happens [01:25].
 
 ## The main cycle
 
-Everything revolves around four steps: serving, observing, growing and consolidating (*commit*) [01:45]. The video uses the analogy of a school [01:45]:
+Everything revolves around four steps: serving, observing, growing and consolidating (*commit*) [01:45]. The current project README gives other names to the steps. The video uses the analogy of a school [02:03]:
 
 1. Serving is the student taking the test: the agent meets the request, and the system records the interaction as if it issued a receipt [02:08].
 2. Observe is the correcting teacher: the system receives feedback from a person or an automatic validation, and associates it to the receipt [02:08].
 3. Growing up is the student studying where he missed: Reef uses the data with a note to generate an update of the system [02:29].
 4. Consolidate is the final test: the system evaluates the update and, if approved, publishes the new version [02:29].
 
-Learning follows two paths, one for each part of the agent [02:50]. Model weight training requires GPU [02:50]. Harness evolution does not require local GPU: it uses hosted models to update skills and prompts [03:11].
+Learning follows two paths, one for each part of the agent [02:50]. According to the video, model weight training requires GPU [02:50]. The current documentation provides an alternative to non-GPU machines: the Tinker service, used with an API key. Harness evolution does not require local GPU: it uses hosted models to update skills and prompts [03:11].
 
 ## Training weights
 
@@ -46,13 +46,13 @@ There are ready recipes [03:55]:
 
 ## Evolve Harness
 
-If GPU is missing, or if the intention is to change the environment and not the model, the path is the harness [04:15]. According to the video, a proposer looks at the history of errors and suggests changes in the rules or skills of the agent [04:15]. Then, an evaluator runs simulated episodes in isolated and disposable environments, to see if the change improves the score before approving it [04:36].
+If GPU is missing, or if the intention is to change the environment and not the model, the path is the harness [04:15]. According to the video, a proposer looks at the history of errors and suggests changes in the rules or skills of the agent [04:32]. Then, an evaluator runs simulated episodes in isolated and disposable environments, to see if the change improves the score before approving it [04:36].
 
-Harness also has revenues [04:57]. According to the video, SkillClaw uses operating errors to improve agent tools [04:57]. The GEPA examines scores and transcripts to optimize instructions and prompts [04:57]. All this uses common template APIs without local GPU cluster [05:18].
+Harness also has revenues [04:57]. According to the video, SkillClaw uses operating errors to improve agent tools [04:57]; this recipe no longer appears in the current documentation menu. The GEPA examines scores and transcripts to optimize instructions and prompts [04:57]. All this uses common template APIs without local GPU cluster [05:18].
 
 ## Launch and continuous improvement
 
-According to the video, the four steps correspond to software packages, each one responsible for a step [05:38].
+According to the video, the four steps correspond to software packages, each one responsible for one step [05:38].
 
 Accepted versions enter the service without stopping time: the agent keeps responding, and the following requests use the new version [06:00]. According to the video, an interaction that began in the old version ends in it, not to break the context [06:21]. The documentation says that Reef stores every version as an artifact, which allows us to return to a previous one.
 
@@ -68,17 +68,17 @@ It is all that runs the task around the model: the control cycle, the tools, the
 
 ### Can you use Reef without GPU?
 
-Yes, on the path of harness evolution. It uses API hosted templates to change prompts, rules and skills, without local GPU cluster [03:11].
+Yes, on the path of harness evolution. It uses API hosted templates to change prompts, rules and skills, without local GPU cluster [03:11]. For weight training, the current documentation offers the Tinker service as an alternative to the GPU itself.
 
 ## Fonts
 
-- [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef): Project Repository (Apache-2.0 license). It maintains that Reef presents itself as the first open source infrastructure for agents that continuously improve, the four-step cycle (serving and recording interactions with a receipt; associating feedback with the registry; producing an update; evaluating and publishing the accepted version), the two learning paths (weight training with GPU and Slime; optimization of the skills with a model endpoint, tasks and an evaluator, without local GPU) and the recipes SAO, TTT-Discover and GEPA.
-- [Reef — documentation](https://reefinfra.ai/docs/): Official documentation. It supports Reef as a server between the agent and the model, which records calls and feedback, trains a new version of the model or the hardware and serves it in the same endpoint; the definition of harness as the code, prompts, rules, skills and tools that perform the task; the use of the current version by the following requests without restarting; and the guard of every version as an artifact, which allows you to return to a previous one.
-- [Single-Rollout Asianronous Optimization for Agent Reinforcement Learning](https://arxiv.org/abs/2607.07508): Article by Hou et al. (July 2026). Supports the OAS, which exchanges group sampling for a single performance by prompt.
+- [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef): Project Repository (Apache-2.0 license). It supports Reef as infrastructure for agents that continuously improve, a four-step cycle (in the current README: inference, sampling, training and evaluation), the two learning paths (weight training with own GPU, with Slime and SGLang, or by the Tinker service; Harness optimization with a model endpoint, tasks and an evaluator, without local GPU) and revenues SAO, TTT-Discover and GEPA.
+- [Reef — documentation](https://reefinfra.ai/docs/): Official documentation. Supports Reef as a server between the agent and the model, which records calls and feedback, trains a new version of the model or the harness, and serves it in the same endpoint; the definition of harness as code, prompts, rules, skills, and tools that perform the task. The Use Reef tab, of the same documentation, supports the guard of every version as an artifact, which allows you to return to a previous one.
+- [Single-Rollout Asianronous Optimization for Agent Reinforcement Learning](https://arxiv.org/abs/2607.07508): Article by Hou et al. (July 2026). Sustains the OAS, which exchanges group sampling for a single prompt execution.
 - [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175): Article by Yuksekgonul et al. (January 2026). Supports TTT-Discover, test time training for discovery in difficult problems.
 - [OpenClaw-RL: Train Any Agent Simply by Talking](https://arxiv.org/abs/2603.10165): Article by Wang et al. (March 2026). Supports that OpenClaw-RL makes the agent better just by being used, from user responses, corrections and feedback.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica)
 
@@ -129,7 +129,7 @@ In this explanatory video, we detailed the Reef architecture and showed how it c
 
 _Automatic transcript, not revised._
 
-[0:00] What's up, guys? Today we're going to untangle an absurdly fascinating business. Just like the RIF trains artificial intelligence agents. For those who have already wondered how it is possible to create systems that are not static, but that really evolve and learn alone with time, our dive today is the right place. Our route to this analysis is super direct. First, what is the reif? Then, the main cycle of learning, such as training the weights of the model, the evolution of the agent's harness and to close, launch and continuous improvement. Come on. Starting with session one, what's reif? After all, what is the exact bottleneck that this tool promises to solve in the machine and learning ecosystem we know? Agents who improve every execution. That phrase sums up the soul of business. RIF arrives as the first open source infrastructure explicitly focused on unifying things. The inference of the agent, the receiving of feedback, the learning itself and the delivery of the new
+[0:00] What's up, guys? Today we're going to untangle an absurdly fascinating business. Just like the RIF trains artificial intelligence agents. For those who have already wondered how it is possible to create systems that are not static, but that really evolve and learn alone with time, our dive today is the right place. Our route to this analysis is super direct. First, what is the reif? Then, the main cycle of learning, such as training the weights of the model, the evolution of the agent's harness and to close, launch and continuous improvement. Come on. Starting with session one, what is reif? After all, what is the exact bottleneck that this tool promises to solve in the machine and learning ecosystem we know? Agents who improve every execution. That phrase sums up the soul of business. RIF arrives as the first open source infrastructure explicitly focused on unifying things. The inference of the agent, the receiving of feedback, the learning itself and the delivery of the new
 
 [1:00] version. All this going on in a continuous stream, nonstop. But what's an agent about that look? It's not just the language template running loose on a server, it's not the whole system. In reef, the agent is defined as the sum of the model with what they call harness. The model delivers the neural weights, the behaviors. Harness is the control loop, the tools available, the rules, the arrangements. Having this clear division is the cat's leap to understand how learning happens from now on. And that brings us to session two, the main cycle of learning. Let's understand the mental model of how the RIF takes little interaction from day to day and turns into real evolution. Everything revolves around four very direct steps, which are the backbone of architecture. Serve, observe, grow and consolidate. Also called the comit. It is this constantly spinning motor that ensures that the real world experience becomes new knowledge in production.
 
@@ -137,7 +137,7 @@ _Automatic transcript, not revised._
 
 [3:03] model weights requiring heavy GPU integrates with Ray Slime and changes network biology. On the other side we have the evolution of the Horness. The balcony here no GPU is required. RIF uses hosted templates to actively update skills and promises. It's genius and super accessible. Let's dive on the first path. Session three, training model weights. How does the deep neural network change in practice in this flow? Here, instead of relying on those giant static databases of the past, what feeds the optimizer is live traffic, the feedback that just arrived. The Ref orchestrates an entire infrastructure compatible with GPU, talking directly with Ruslime to rewrite the neural weights on time, using the agent's own experience. And they deliver recipes ready to facilitate that. There is the SA, which learns directly from individual executions that received a note. There's TTT. Discover training by repeating attempts on the same task
 
-[4:05] Right. And there's OpenCla RL, which is amazing. He learns organically, just analyzing the agent's conversations, without needing manual reports. I gained absurd autonomy to arrest, regardless of the type of signal from the environment. But what if there's no GPU? Or if the intention is to change the environment and not the inner brain? Then we switch tracks and enter section four, evolving the agent's harness. The engineering of that is very clever. The system introduces a purposer that looks at the history of errors and suggests structural changes in the rules or skills of the agent. Then comes the evaluator who takes this idea and runs completely isolated simulated episodes in disposable environments. He tests massively to see if the change improves or worsens the overall score before approving. As in the model, the evolution of the harness has its own recipes ready. The skill claw focuses on operational errors and uses this to cut the agent's tools. The
+[4:05] Right. And there's OpenCla RL, which is amazing. He learns organically, just analyzing the agent's conversations, without needing manual reports. I gained absurd autonomy to arrest, regardless of the type of signal from the environment. But what if there's no GPU? Or if the intention is to change the environment and not the inner brain? Then we change tracks and enter section four, evolving the agent's harness. The engineering of that is very clever. The system introduces a purposer that looks at the history of errors and suggests structural changes in the rules or skills of the agent. Then comes the evaluator who takes this idea and runs completely isolated simulated episodes in disposable environments. He tests massively to see if the change improves or worsens the overall score before approving. As in the model, the evolution of the harness has its own recipes ready. The skill claw focuses on operational errors and uses this to cut the agent's tools. The
 
 [5:06] JEPA is purely reflective. It examines entire scores and transcripts to optimize the initial instructions and prompts. And it's worth repeating the coolest part. All this happens by calling normal language APIs. Zero need for local GPU cluster for training. Change the game completely. Reaching our final stretch, the CCO session, launch and continuous improvement. How does RIF take all this validated learning and play in the real world safely? It's really nice to see the theory turning into code. Those four basic steps, they're the software packages. Serving happens in the RIF/rtime package. The observation archive is in RIF/records. The heavy math of growing up is in RIF Train. And the publication of the improvement, the commit is the responsibility of RIF/Actifact. It is an organized ecosystem with impressive clarity. And this consolidation stage has a super delivery
 

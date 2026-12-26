@@ -6,7 +6,7 @@ Video analyzes AWS Lambda Web Adapter, open source tool running applications com
 Video by Maurício Yokoyama Issei, published on April 26, 2026 (6 min 31 s).
 Watch: https://www.youtube.com/watch?v=flnY1QZyab8
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## A web application in Lambda without rewrite
 
@@ -20,7 +20,7 @@ A traditional web server is connected all the time, waiting for HTTP requests: i
 
 ## The adapter
 
-The Lambda Web Adapter is the bridge between the two worlds [01:01]. The analogy is a universal socket adapter: instead of opening the device and touching the wiring, the person uses an adapter [01:22]. Web Adapter takes Lambda's JSON event and translates it into a standard HTTP request, which the application already understands [01:22].
+The Lambda Web Adapter is the bridge between the two worlds [01:01]. The analogy is a universal socket adapter: instead of opening the device and touching the wiring, the person uses an adapter [01:22]. Web Adapter takes the Lambda JSON event and translates it into a standard HTTP request, which the application already understands [01:22].
 
 The adapter is not part of the function code. It runs as an extension of Lambda, an auxiliary process that AWS starts along with the function in the same environment [01:44]. Therefore, it manages to intercept communication before it reaches the main code [02:04].
 
@@ -33,7 +33,7 @@ The flow has four steps [02:04]:
 
 ## The Benefits
 
-The main gain is freedom and flexibility [02:46]. O *handler* It's the Lambda function entry port, the code written just to tell Lambda what to do with the event. The adapter eliminates this part [02:46]. In practice, this means less repetitive code and more portability: the application code runs as if it were on a common server [03:07].
+The main gain is freedom and flexibility [02:46]. O *handler* It's the Lambda function input port, the code written just to tell Lambda what to do with the event. The adapter eliminates this part [02:46]. In practice, this means less repetitive code and more portability: the application code runs as if it were on a common server [03:07].
 
 The compatibility is broad: the adapter works with almost any web framework such as Express, Flask, Spring Boot and Laravel [03:28]. The rule is simple: if the application listens to a port and responds to HTTP requests, it works [03:28].
 
@@ -41,18 +41,18 @@ The compatibility is broad: the adapter works with almost any web framework such
 
 The adapter only comes into action within the Lambda environment. Therefore, the same container image can run on multiple seamless platforms [03:48]: in Lambda, by the serverless scale; in AWS Fargate, for longer tasks; or on the local machine, to develop [04:08].
 
-According to the video, integration is simple [04:08]:
+According to the video, integration is simple [04:21]:
 
-- With container, it is an extra line in the Dockerfile [04:08].
-- With zip package, attach a *layer* Lambda public and configure an environment variable [04:29].
+- With container, it is an extra line in the Dockerfile [04:25].
+- With zip package, it is attaching a *layer* Lambda public and configure an environment variable [04:29].
 
 ## Advanced resources
 
-The adapter does more than translate [04:29]:
+The adapter does more than translate [04:48]:
 
 - Response Streaming, which makes the page start loading faster [04:51].
 - Triggers that are not HTTP, like a message in an SQL queue, delivered to the application as request [04:51].
-- Organized shutdown and processing of various requests at the same time [04:51].
+- Organized shutdown and processing of various requests at the same time [05:05]. According to the project guide, simultaneous requests depend on Lambda Managed Instances.
 
 According to the video, in the response stream, what goes past 6 Initial MB has maximum rate of 2 MB per second. It is a point of attention for applications that send many data at once [05:11].
 
@@ -76,7 +76,7 @@ Yeah. The adapter only acts inside the Lambda, then the same container image run
 
 - [AWS Lambda Web Adapter User Guide](https://aws.github.io/aws-lambda-web-adapter): Project guide (aws/aws-lambda-web-adapter) Supports the tool runs applications web made with known frameworks in Lambda without changing code, which runs as Lambda extension, which converts Lambda events into requests HTTP sent to the application, the aforementioned frameworks (Express.js, Next.js, Flask, Spring Boot, ASP.NET, Laravel and any application that speaks HTTP 1.1/1.0), that the same Docker image runs on Lambda, EC2, Fargate and local machine, and the response streaming features, triggers that are not HTTP (SQS, SNS, S3, DynamoDB, Kinesis, Kafka, EventBridge), organized shutdown and multiple simultaneous requests with Lambda Managed Installations. Limits of 6 MB and 2 MB/s cited in the video are not on this page.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Cloud and reliability](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 
@@ -88,7 +88,7 @@ No description.
 
 _Automatic transcript, not revised._
 
-[0:00] Hey, what's up? Have you thought about running a web application, anyone, in a serverless environment, without having to change a single line of code? Yeah, today we're gonna dive into an open source tool that does exactly that, the AWS Lambda Web Adapter. Let's start with the question that a lot of people in the development area ask when they think about going to CELIS. What if it was possible to take an already ready web application and simply run on the lambda without having to rewrite everything? The idea sounds great, right? But there is a problem, a conflict, actually, between the way traditional web applications work and how AWS Lambda was designed to operate. Okay? Let's understand this incompatibility. Just think, on the one hand, a traditional web server, it's designed to stay on all the time, you know? Listening, waiting for HTTP requests. It's a long-term process. Now look at AWS Lambda. It's an opposite. It was made for short executions. He gets an event, does his job and hangs up. This one.
+[0:00] Hey, what's up? Have you thought about running a web application, anyone, in a serverless environment, without having to change a single line of code? Yeah, today we're gonna dive into an open source tool that does just that, the AWS Lambda Web Adapter. Let's start with the question that a lot of people in the development area are asking when they think about going to CELIS. What if it was possible to take an already ready web application and simply run on the lambda without having to rewrite everything? The idea sounds great, right? But there is a problem, a conflict, actually, between the way traditional web applications work and how AWS Lambda was designed to operate. Okay? Let's understand this incompatibility. Just think, on the one hand, a traditional web server, it's meant to stay on all the time, you know? Listening, waiting for HTTP requests. It's a long-term process. Now look at AWS Lambda. It's an opposite. It was made for short executions. He gets an event, does his job and hangs up. This one.
 
 [1:01] difference of philosophy is what we call impedance mismet. Basically they don't speak the same language. And it's right there to settle this conversation that doesn't add up the lambda web adapter. It works like a bridge connecting these two worlds. So what is this web adapter? The best analogy is a universal socket adapter. Imagine someone has a device with a plug of one guy, but the plug on the wall is another. Instead of opening the device and messing with the wiring, which would be chaos, the person simply uses an adapter. That's what the web adapter is. It takes the Lambda Jon event and translates to a standard HTTP request that the application already knows how to understand. Just like that. But how does this magic happen? Let's take a quick look backstage to see how the web adapter does this translation. The big balcony is that the adapter is not part of the function code itself. It spins like an extension of the lamp. Think of it as an auxiliary process, a partner that AWS starts with the function in
 

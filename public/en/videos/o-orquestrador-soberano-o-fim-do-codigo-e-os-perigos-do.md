@@ -6,7 +6,7 @@ The video analyzes the passage from syntax to intention in programming: the rise
 Video by Maurício Yokoyama Issei, published on May 18, 2026 (10 min 30 s).
 Watch: https://www.youtube.com/watch?v=HlgRNYHvOtg
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## From syntax to intention
 
@@ -40,9 +40,9 @@ But that's what the video calls *trade-off* between flow and debt: the flow of n
 
 The price of automation is not only paid in the code, but also in the brain [04:32]. According to the video, in an MIT study, 83% of participants who used AI extensively failed to remember a sentence from the text they had just produced [04:53]. The MIT Media Lab page confirms that whoever used the model had difficulty quoting the text itself, without giving this percentage.
 
-It is technical success on the screen and conceptual failure in the mind of those who operated the tool [05:14]. According to the video, literature uses the metaphor of GPS: London taxi drivers outsourcing navigation would lose space memory capacity [05:14].
+It is technical success on the screen and conceptual failure in the mind of those who operated the tool [05:14]. According to the video, literature uses the GPS metaphor: London taxi drivers outsourcing navigation would lose gray mass volume in the space memory area [05:32].
 
-The video cites a 17% drop measured by Anthropic [05:36]. In the published survey, 52 engineers, mostly junior, learned a new Python library: whoever used AI had a 17% lower score in the comprehension test and finished only about two minutes before [05:36]. The effect described is to create something that works on time and lose the ability to solve failures later, because the architecture is not clear in the head [05:36].
+The video cites a 17% drop measured by Anthropic and assigns it to experienced developers [05:42]. The published research says something else about the group: there were 52 engineers, mostly juniors, learning a Python library they didn't know. Those who used AI had an average score of 50% in the comprehension test, against 67% of those who did not use it, a difference of 17 percentage points. The group with AI ended about two minutes earlier, a difference without statistical significance. The effect described by the video is to create something that works on time and lose the ability to solve failures later, because the architecture is not clear in the head [05:36].
 
 The video distinguishes two risks [05:56]:
 
@@ -53,7 +53,7 @@ The video distinguishes two risks [05:56]:
 
 What happens when this fragile code accumulates in companies [06:38]? The video calls it structural entropy. Without limits, the AI regenerates entire files, the system disorganizes and loses semantic provenance: the reason for each piece of code to exist [06:38]. Without knowing why, maintenance collapses [07:00].
 
-The risks mentioned are the dispersion of credentials and the *slopsquatting*, when the AI refers to vulnerable or non-existent libraries [07:21]. Uncoordinated regenerations create phantom modules and duplicate functions. Without clear limits, automation amplifies architectural failures [07:21].
+The risks cited by the video are the dispersion of credentials and the *slopsquatting*, which he describes as the AI refer to vulnerable or non-existent libraries [07:21]. Uncoordinated regenerations create phantom modules and duplicate functions. Without clear limits, automation amplifies architectural failures [07:36].
 
 ## Engineering of intent
 
@@ -81,14 +81,14 @@ It is programming describing the desired behavior in natural language and lettin
 
 ### What's the difference between atrophy and cognitive exclusion?
 
-Atrophy is the loss of skill of those who already knew and delegated too much; it is reversible. Exclusion is who never built the base because it delegated from the beginning [05:56].
+According to the video, atrophy is the loss of skill of those who already knew and delegated too much, and it is still reversible [05:56]. Exclusion is who never built the base because he delegated from the beginning [06:12].
 
 ## Fonts
 
-- [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://www.media.mit.edu/publications/your-brain-on-chatgpt/): Publication of MIT Media Lab (10/6/2025), Nataliya Kosmyna and colleagues. It supports the study with 54 participants who wrote essays with and without an AI assistant, the idea of cognitive debt and the finding that those who used the model had difficulty citing precisely the text itself. The percentage of 83% quoted in the video is not on this page.
-- [How AI assistance impacts the formation of coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills): Anthropic research (29/1/2026) by Judy Hanwen Shen and Alex Tamkin. Supports the experiment with 52 software engineers, mostly junior, learning the Python Trio library: the group with AI had a 17% lower score in the comprehension test (50% versus 67%) and ended only about two minutes before, difference without statistical significance.
+- [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://www.media.mit.edu/publications/your-brain-on-chatgpt/): Publication of MIT Media Lab (10/6/2025), Nataliya Kosmyna and colleagues. It supports the study with 54 participants divided into three groups (with an AI assistant, with a searcher and without tools) who wrote essays, the idea of cognitive debt and the finding that those who used the model had difficulty quoting precisely the text itself. The percentage of 83% quoted in the video is not on this page.
+- [How AI assistance impacts the formation of coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills): Anthropic research (29/1/2026) by Judy Hanwen Shen and Alex Tamkin. It supports the experiment with 52 software engineers, mostly junior, learning the Python Trio library: the group with AI scored 17 percentage points lower in the comprehension test (50% versus 67%) and ended only about two minutes earlier, difference without statistical significance.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica), [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

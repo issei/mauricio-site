@@ -6,7 +6,7 @@ The video presents quantum computing as a two-edged sword: the threat of Shor's 
 Video by Maurício Yokoyama Issei, published on October 28, 2025 (6 min 31 s).
 Watch: https://www.youtube.com/watch?v=xtdMdwdRvp4
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## A two-edged technology
 
@@ -59,13 +59,13 @@ The final question of the video: Will quantum computing bring first healing or c
 
 ### Why does quantum computing threaten encryption?
 
-Because the current encryption depends on mathematical problems that classic computers do not solve in time. Shor's algorithm, on a quantum computer large enough, would solve these problems [00:42].
+According to the video, because the current encryption depends on mathematical problems that classic computers do not solve in time. Shor's algorithm, on a quantum computer large enough, would solve these problems [00:42].
 
 ### What is the NISQ era?
 
-It is the current phase: quantum computers with hundreds of qubits, powerful for research, but noisy and subject to error for large-scale commercial applications [05:19].
+According to the video, it is the current phase: quantum computers with hundreds of qubits, powerful for research, but noisy and subject to too much error for many large-scale commercial applications [05:19].
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura)
 

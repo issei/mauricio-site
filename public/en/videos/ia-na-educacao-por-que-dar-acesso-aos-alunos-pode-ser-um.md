@@ -6,13 +6,13 @@ The video defends the ability before access in the use of AI in early childhood 
 Video by Maurício Yokoyama Issei, published on August 29, 2026 (8 min 9 s).
 Watch: https://www.youtube.com/watch?v=TwDkaniVQPg
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The Wrong Question
 
 The video deals with the integration of AI in early childhood education and in the early years of elementary school, a theme that calls for more than common sense offers [00:00].
 
-The public debate fell into a false binarism: prohibit everything or release everything in the classroom [00:20]. For the video, the best available evidence shows that focusing only on access ignores the center of the issue [00:20].
+The public debate fell into a false binarism: prohibit everything or release everything in the classroom [00:20]. For the video, the best available evidence shows that focusing only on access ignores the center of the issue [00:38].
 
 The script has five points: the false debate, the two domains, the four layers of the adult, the risk of cognitive replacement and a new governance model [00:42].
 
@@ -23,7 +23,7 @@ The educational result does not depend on the tool, but on the pedagogical desig
 The video compares the same AI model in two scenarios [01:23]:
 
 - Scene A, substitution: the child asks, the AI gives the answer ready and the child copies. The reasoning was outsourced [01:23].
-- Scenario B, enlargement: the teacher proposes a problem, the child formulates a hypothesis and the AI only offers a counterexample, which leads the teacher to question more the reasoning of the child [01:23].
+- Scenario B, enlargement: the teacher proposes a problem, the child formulates a hypothesis and the AI only offers a counterexample, which leads the teacher to question more the reasoning of the child [01:41].
 
 The same system produces opposite results. The AI can cancel or expand learning, according to the cognitive function it receives [01:45].
 
@@ -31,10 +31,10 @@ The same system produces opposite results. The AI can cancel or expand learning,
 
 The most common error in educational technology policies is to treat early childhood education and the beginning of the fundamental as a single block [02:08].
 
-- Domain A, from 0 to 6 years: the direct use of the tool by the child is minimal. The focus is on adult competence [02:08].
+- Domain A, from 0 to 6 years: the direct use of the tool by the child is minimal. The focus is on adult competence [02:26].
 - Domain B, from 6 to 13 years: the child is in literacy and mathematical literacy. Use is restricted and very mediated [02:28].
 
-Evidence of one domain does not transfer to another [02:50].
+For the video, evidence of one domain does not transfer to the other [02:50].
 
 ## The four layers of the adult
 
@@ -51,17 +51,17 @@ According to the video, the research usually measures only the first layer, but 
 
 ## The risk of cognitive replacement
 
-The problem appears when downloading a task turns to nullify the thinking process [04:13]. The warning comes from the study of Hamsa Bastani and colleagues, published in the PNAS in 2025 [04:13].
+The problem appears when downloading a task turns to nullify the thinking process [04:13]. The warning comes from the study by Hamsa Bastani and colleagues, published in the PNAS in 2025 [04:28].
 
-The researchers accompanied about a thousand high school math students in Turkey [04:36]. The group with free access to a ChatGPT-4-like model was 48% better than the control group during practice [04:36]. In the final exam, without the tool, it was 17% under control. They outsourced thought [04:56].
+The video speaks in teenagers studying mathematics [04:44]. According to Wharton's article, there were about a thousand high school students in Turkey, age above the two domains the video deals with, and the tool was similar to ChatGPT-4. The group with free access was 48% better than the control group during practice [04:44]. In the final exam, without the tool, it was 17% under control. They outsourced thought [04:56].
 
-The other group used the same AI with pedagogical safeguards: the tutor gave tips and did not deliver the prompt answer. The improvement in practice was 127% [04:56], and the result in the examination without the machine was similar to that of the control, without the loss of the first group [05:18].
+The other group used the same AI with pedagogical safeguards: the tutor gave tips and did not deliver the prompt answer. The improvement in practice was 127% [05:14]. The video says that this gain remained in the examination without the machine [05:16]. The Wharton article is more contained: in the examination, this group looked like control, without the loss of the first group.
 
-The video also drops a myth: if banning the cell phone works, banning the AI would work for the same reason [05:18]. The mechanisms are different. Cell phones and social networks undermine attention, distract and affect the social side [05:18]. Generating AI reaches cognitive production: it facilitates outsourcing reasoning and automating writing [05:39]. Different problems ask for different solutions [05:39].
+The video also contests an idea: if banning the cell phone works, banning the AI would work for the same reason [05:18]. For the video, the mechanisms are different. Cell phones and social networks undermine attention, distract and affect the social side [05:37]. Generating AI reaches cognitive production: it facilitates outsourcing reasoning and automating writing [05:39]. Different problems ask for different solutions [05:39].
 
 ## A new governance model
 
-The key is to abandon extreme measures and adopt a continuous governance scale [06:02]. The case study is Norway’s official guideline for 2026 [06:02].
+The key is to abandon extreme measures and adopt a continuous governance scale [06:02]. The case study of the video is what it presents as Norway's official guideline for 2026 [06:02].
 
 According to the video, the Norwegian model is additive [06:22]:
 
@@ -69,9 +69,9 @@ According to the video, the Norwegian model is additive [06:22]:
 - From 6 to 13 years, the environment is very restricted [06:22].
 - From 14 to 16, the use is gradually released, conditioned to the teacher already have certified competence, and not only to the age of the student [06:22].
 
-Integration adds three conditions: minimum age, guaranteed teaching competence and clear pedagogical purpose [06:44].
+According to the video, integration adds three conditions: minimum age, guaranteed teaching competence and clear pedagogical purpose [06:44].
 
-The video makes an important reservation. Norway shows a policy design (*policy design*) coherent, but there is still no evidence of effectiveness (*Policy effectiveness*) in practice and in the long term [06:44]. It is early for longitudinal data: it is a bet with strong reasoning, not a proven result [07:05].
+The video makes an important reservation. For him, Norway shows a political design (*policy design*) coherent, but there is still no evidence of effectiveness (*Policy effectiveness*) in practice and in the long term [07:00]. It is early for longitudinal data: it is a bet with strong reasoning, not a proven result [07:05].
 
 The final provocation: What conditions of governance and pedagogical design make AI expand reasoning rather than replacing it [07:26]? Conditioning access to installed human capacity seems to be the first step [07:48].
 
@@ -90,7 +90,7 @@ With free access to AI, the students were better in practice, but were 17% below
 - [Without Guardians, Generating AI Can Harm Education](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/): Article from Knowledge at Wharton (27/8/2024) on the study of Hamsa Bastani and colleagues with about a thousand high school math students in Turkey. Supports the two tutors (GPT Base, similar to ChatGPT-4, and GPT Tutor, which gives tips instead of answers), the improvement in practice of 48% and 127% in relation to the control group, the poorer performance 17% of the GPT Group based on the examination without AI and the result of the GPT Tutor similar to the control on the exam.
 - [Generating AI without guardrails can harm learning: Evidence from high school mathematics](https://chibe.upenn.edu/publications/generative-ai-without-guardrails-can-harm-learning-evidence-from-high-school-mathematics): CHIBE Page (University of Pennsylvania, 25/6/2025). It supports the publication of the study in the magazine PNAS in 2025 and the authorship of Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı and King Mariman.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

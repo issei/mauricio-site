@@ -6,7 +6,7 @@ First episode of the series Architecture of Cognition: the neck of intellectual 
 Video by Maurício Yokoyama Issei, published on May 18, 2026 (8 min 42 s).
 Watch: https://www.youtube.com/watch?v=8nMyU-C5Dxc
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## A break in intellectual work
 
@@ -14,7 +14,7 @@ The video opens the Cognition Architecture series with a diagnosis: we are not f
 
 ## The paradox of the AI
 
-The promise was to adopt AI, reduce workload and end stress [00:41]. On the surface, the AI removes friction from starting and performing a task. But what you see in companies is an unprecedented mental breakdown [00:41]. The work did not shrink: it became denser [01:03].
+The promise was to adopt AI, reduce workload and end stress [00:41]. On the surface, the AI removes friction from starting and performing a task. But according to the video, what is seen in companies is an unprecedented mental breakdown [00:41]. The work did not shrink: it became denser [01:03].
 
 The identity of those who work with knowledge has changed. The value was in manual implementation: enter the code line by line, write the report word by word [01:03]. According to the video, data from GitHub and software engineering show the quick transition to the role of orchestrator: define the intention, resolve ambiguities, delegate and above all validate what the machine generated [01:25].
 
@@ -24,7 +24,7 @@ Speed has no precedent. The Industrial Revolution has replaced physical strength
 
 The promise of free time was a mirage [02:29]. The space opened by the AI was filled by high complexity mental demands [02:29].
 
-Researchers from the Boston Consulting Group (BCG), in an article in Harvard Business Review, called the phenomenon *AI brain fry*, the cerebral frying by AI [02:29]. The study, with 1,488 US workers, links mental fatigue to excessive use or constant supervision of AI tools [02:49]. The AI generates code or text with great confidence, and the person becomes a full-time auditor, hunting subtle errors [02:49].
+Researchers from the Boston Consulting Group (BCG), in an article in Harvard Business Review, called the phenomenon *AI brain fry*, the cerebral frying by AI [02:29]. The BCG report reports that the study heard 1,488 workers from the United States and links mental fatigue to excessive use or constant supervision of AI tools. The AI generates code or text with great confidence, and the person becomes a full-time auditor, hunting subtle errors [02:49].
 
 According to the video, those who spend the day supervising AI systems report 33% more decision fatigue at the end of the day, as well as mental confusion and headache [03:10]. The BCG source speaks of more errors, overload of decisions and intention to resign, without this percentage. The cost of producing fell, but the weight passed to those who coordinate and review [03:32].
 
@@ -70,7 +70,7 @@ Because it automates the basic tasks that were the gateway, such as abstracts an
 - [When Using AI Leads to "Brain Fry"](https://www.bcg.com/news/5march2026-when-using-ai-leads-brain-fry): BCG News (5/3/2026) on article by Julie Bedard, Matthew Kropp and others at Harvard Business Review. It maintains that excessive use or constant supervision of AI tools can cause mental fatigue, called AI brain fry, based on a BCG study of 1,488 U.S. workers, and that this can increase errors, decision overload and intention to resign. The page does not contain the 33% number quoted in the video.
 - [New MIT Sloan research suggestions that AI is more likely to complement, not replace, human workers](https://mitsloan.mit.edu/press/new-mit-sloan-research-suggests-ai-more-likely-to-complement-not-replace-human-workers): Communiqué from MIT Sloan (17/3/2025) on the article by Roberto Rigobon and Isabella Loaiza, The EPACH of AI. It supports the five human capabilities of the EPACH framework (empathy and emotional intelligence; presence and connection; opinion, judgment and ethics; creativity and imagination; hope, vision and leadership) and the conclusion that AI tends more to complement than to replace human work.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente), [Management and strategy](https://mauricio.issei.com.br/temas/gestao-e-estrategia)
 
