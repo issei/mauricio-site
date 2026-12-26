@@ -158,6 +158,14 @@ test('atualidade: no catálogo, só a contagem gerada mudar não envelhece o rel
   assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 2);
 });
 
+test('atualidade: o último vídeo do tema ganhar artigo ("5" vira "todos") não envelhece o relatório', () => {
+  const de = catalogo('<p>6 vídeos, 5 com artigo</p>');
+  const d = historico('src/a.html', de, 'REPORT.md', catalogo('<p>6 vídeos, todos com artigo</p>'));
+  assert.equal(reavaliarAtualidade(FRESH, gitDe(d)).descontar, 2);
+  const outro = historico('src/a.html', de, 'REPORT.md', catalogo('<p>todos os vídeos, 5 com artigo</p>'));
+  assert.equal(reavaliarAtualidade(FRESH, gitDe(outro)).descontar, 0);
+});
+
 test('atualidade: texto, marcação ou número fora do bloco do catálogo continua reprovando', () => {
   const antes = catalogo('<p>65 vídeos</p>', 'Conteúdos 1');
   for (const depois of [catalogo('<p>65 textos</p>', 'Conteúdos 1'), catalogo('<b>65 vídeos</b>', 'Conteúdos 1'), catalogo('<p>65 vídeos</p>', 'Conteúdos 2')]) {
