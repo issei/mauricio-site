@@ -2,7 +2,7 @@
 
 Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.
 
-9 páginas · 26 vídeos, 13 com artigo.
+9 páginas · 26 vídeos, 14 com artigo.
 
 ## Comece por aqui
 
@@ -35,6 +35,7 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — 18 de maio de 2026
 - [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — 18 de maio de 2026
 - [Por Que Sua IA Falha? (O Custo Oculto do "Crash Silencioso")](https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso) — 11 de abril de 2026
+- [REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente](https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing) — 23 de novembro de 2025
 
 ## Vídeos sem artigo
 
@@ -50,7 +51,6 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [O Grande Rebalanceamento](https://mauricio.issei.com.br/videos/o-grande-rebalanceamento) — 17 de janeiro de 2026
 - [Sua Empresa é uma Fábrica ou uma Cozinha Viva?](https://mauricio.issei.com.br/videos/sua-empresa-e-uma-fabrica-ou-uma-cozinha-viva) — 13 de janeiro de 2026
 - [Por que copiar a "Fórmula do Sucesso" vai destruir sua empresa?](https://mauricio.issei.com.br/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa) — 12 de janeiro de 2026
-- [REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente](https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing) — 23 de novembro de 2025
 
 ## Temas próximos
 

@@ -1,0 +1,21 @@
+{
+  "rodadas": 3,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "A documentação da AWS é mais específica: no modo padrão, o CloudFormation espera até a instância entrar no estado `running`.",
+        "problema": "\"Mais específica\" apresenta como detalhe do mesmo critério o que é um critério diferente. No vídeo, a espera vai até o fim dos scripts e das verificações de integridade; a documentação, como citada no artigo, só fala do estado running, que não exige o fim dessas etapas. O leitor pode concluir que as duas descrições coincidem.",
+        "evidencia": "01:20-01:27: \"ainda precisa rodar scripts de inicialização, passar por verificações de integridade e só depois disso é que ela fica ativa\""
+      }
+    ],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "hash": "db815146194bd682b5f74f43d700807b304494dd61d5cd07b55e1418972512d9"
+}
