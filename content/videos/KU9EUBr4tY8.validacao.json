@@ -1,0 +1,39 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "Projetos de IA e automação que levavam meses agora entram em produção em semanas, e agentes resolvem problemas em dias [01:02]",
+        "problema": "Generalização empírica discutível dita como fato; devia estar como \"segundo o vídeo\".",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "A precificação por resultado alinha os interesses de cliente e fornecedor [06:03]",
+        "problema": "Tese do vídeo afirmada como certa, sem \"segundo o vídeo\".",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Com custo direto tão alto, cobrar por uso deixa de ser tendência e vira questão de sobrevivência [08:33]",
+        "problema": "Conclusão discutível do vídeo afirmada como certa, sem atribuição.",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "a produtividade cresceu e o modelo tradicional ruiu [09:35]",
+        "problema": "Dá como fato que o modelo tradicional já ruiu; é opinião do vídeo e contrasta com o próprio artigo, que diz que os contratos continuam presos ao modelo antigo [01:24].",
+        "evidencia": "Artigo sem fontes; nenhuma página para conferir."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "047656e7294ae2dffb1788c790b0fd49729d657ce4a699605a9d1bbd1f4fce54"
+}

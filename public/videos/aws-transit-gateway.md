@@ -29,7 +29,7 @@ O Transit Gateway troca a teia por um modelo centralizado [01:24]. Na documenta�
 
 O Transit Gateway tem dois componentes principais [02:06].
 
-Os anexos (*attachments*) são as portas de entrada e saída do hub. Toda rede que se liga ao Transit Gateway faz isso por um anexo [02:27]. Os tipos são [02:49]:
+Os anexos (*attachments*) são as portas de entrada e saída do hub. Toda rede que se liga ao Transit Gateway faz isso por um anexo [02:27]. O vídeo cita estes tipos [02:49]:
 
 - VPCs [02:49].
 - Túneis VPN que vêm do escritório [02:49].
@@ -45,7 +45,7 @@ A diferença está no escopo [03:09]:
 
 ## Um caso de uso
 
-O cenário é comum [03:31]. Duas VPCs de aplicação, A e B, não têm acesso direto à internet. Todo tráfego para a web passa por uma terceira VPC, C, com os firewalls e o NAT gateway. É um padrão clássico de segurança [03:52].
+O cenário é comum [03:49]. Duas VPCs de aplicação, A e B, não têm acesso direto à internet. Todo tráfego para a web passa por uma terceira VPC, C, com os firewalls e o NAT gateway. É um padrão clássico de segurança [03:52].
 
 O caminho do pacote [04:13]:
 
@@ -61,7 +61,7 @@ O resumo tem três ganhos [04:55]:
 - O controle fica centralizado, com um ponto único para monitorar [04:55].
 - Fica fácil compartilhar recursos, o que economiza tempo e dinheiro [04:55].
 
-Para o vídeo, o Transit Gateway é uma mudança na forma de pensar a rede: tratar a conectividade regional como serviço central, não como um monte de conexões gerenciadas à mão [05:15]. A pergunta final é onde um hub central poria ordem na sua própria infraestrutura [05:37].
+O vídeo cita uma frase que atribui ao guia oficial da AWS: o Transit Gateway não é só uma ferramenta, é uma mudança na forma de pensar a rede. A ideia é tratar a conectividade regional como serviço central, não como um monte de conexões gerenciadas à mão [05:15]. A pergunta final é onde um hub central poria ordem na sua própria infraestrutura [05:37].
 
 ## Perguntas frequentes
 
@@ -75,10 +75,10 @@ A da VPC decide o tráfego dentro dela e manda o resto para o Transit Gateway. A
 
 ## Fontes
 
-- [What is AWS Transit Gateway for Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html): Documentação da AWS. Sustenta a definição do Transit Gateway como hub de trânsito de rede que interliga VPCs e redes locais, e os tipos de anexo: VPC, VPN, gateway do Direct Connect, Connect e peering com outro Transit Gateway.
-- [How AWS Transit Gateway works](https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html): Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões, a cobrança por hora de anexo e por tráfego processado e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança.
+- [What is AWS Transit Gateway for Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html): Documentação da AWS. Sustenta a definição do Transit Gateway como hub de trânsito de rede que interliga VPCs e redes locais, os tipos de anexo, entre eles VPC, VPN, gateway do Direct Connect, Connect e peering com outro Transit Gateway, e a cobrança por hora de anexo e por tráfego processado.
+- [How AWS Transit Gateway works](https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html): Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança.
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Cloud e confiabilidade](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 

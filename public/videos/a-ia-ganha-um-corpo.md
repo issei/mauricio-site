@@ -25,7 +25,7 @@ No centro dessa tecnologia estão os modelos de visão, linguagem e ação (VLA,
 
 O vídeo compara o VLA ao sistema nervoso central de um robô: recebe os sinais das câmeras e as instruções de voz e os traduz em impulsos que movem os músculos do robô [02:06].
 
-O fluxo tem três entradas e uma saída [02:27]:
+O fluxo tem duas entradas, um decodificador e uma saída [02:39]:
 
 1. O VLA absorve o ambiente pelos dados visuais, as imagens [02:27].
 2. Ao mesmo tempo, recebe uma instrução em linguagem natural [02:27].
@@ -49,7 +49,7 @@ A tecnologia é resultado de décadas de pesquisa em campos que corriam em paral
 - RT-1: o passo seguinte, aberto por essa ligação entre imagem e texto [04:32].
 - 2023: o RT-2 junta as peças num só modelo e dá nome ao campo dos VLA [04:32].
 
-O post do Google DeepMind sobre o RT-2 confirma que ele é um modelo de visão, linguagem e ação, treinado com dados da web e de robótica, e que parte do RT-1 [04:32].
+O RT-2 é o último marco do vídeo [04:45]. O post do Google DeepMind confirma que ele é um modelo de visão, linguagem e ação, treinado com dados da web e de robótica, e que parte do RT-1.
 
 ## O que ainda falta
 
@@ -70,13 +70,13 @@ A reflexão final: quando a IA pode mexer nas coisas do mundo físico, a pergunt
 
 ### Por que a IA corpórea é mais difícil que a IA digital?
 
-Porque ela precisa lidar com o mundo real, que é imprevisível: gravidade, obstáculos e superfícies irregulares [01:23]. Também faltam dados de robôs no mundo real e é preciso responder em tempo real [05:14].
+Porque ela precisa lidar com o mundo real, que é imprevisível: gravidade, obstáculos e superfícies irregulares [01:23]. Também é difícil e caro coletar dados de robôs no mundo real, e o robô precisa responder em tempo real [05:31].
 
 ## Fontes
 
-- [RT-2: New model translates vision and language into action](https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/): Post do Google DeepMind (Yevgen Chebotar e Tianhe Yu, 28/7/2023). Sustenta que o Robotic Transformer 2 (RT-2) é um modelo de visão, linguagem e ação (VLA) que aprende com dados da web e de robótica, e que o trabalho parte do Robotic Transformer 1 (RT-1).
+- [RT-2: New model translates vision and language into action](https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/): Post do Google DeepMind (Yevgen Chebotar e Tianhe Yu, 28/7/2023). Sustenta que o Robotic Transformer 2 (RT-2) é um modelo de visão, linguagem e ação (VLA) que aprende com dados da web e de robótica, e que o trabalho parte do Robotic Transformer 1 (RT-1).
 
-Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

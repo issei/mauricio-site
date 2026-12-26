@@ -6,21 +6,21 @@ The video tells the origin of Transformer architecture: the neck of sequential n
 Video by Maurício Yokoyama Issei, published on March 18, 2026 (7 min 32 s).
 Watch: https://www.youtube.com/watch?v=tnYamlf86CQ
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## An idea that changed everything
 
-Models like ChatGPT did not come out of nowhere: they are the result of a change in architecture, the Transformer, and the video tells the origin of this idea [00:00].
+Models like ChatGPT did not come out of nowhere: they are the result of a change of architecture, the Transformer, and the video tells the origin of this idea [00:00].
 
-The problem of the old models was to understand the context of an entire sentence, especially a long sentence, without getting lost in the way [00:21].
+The problem with old models was to understand the context of an entire sentence, especially a long sentence, without getting lost in the way [00:21].
 
 The script goes through the sequential bottleneck, the Transformer's solution, the power of the scale, the limits and abilities that emerged, the search for more efficient models and a recent mystery [00:21].
 
 ## The sequential neck
 
-Before 2017, the language AI processed the text word by word [00:42]. As a person who reads a long paragraph and forgets the beginning, the model lost the initial details [01:04].
+According to the video, before 2017 the language AI processed the text word by word [01:02]. As a person who reads a long paragraph and forgets the beginning, the model lost the initial details [01:04].
 
-A 2014 article by Bahdanau, Cho and Bengio described the problem: using a fixed size vector to store the whole sentence is a bottleneck [01:04].
+A 2014 article by Bahdanau, Cho and Bengio raised the hypothesis that describes the problem: using a fixed size vector to store the entire sentence is a bottleneck [01:21].
 
 ## The Transformer Revolution
 
@@ -30,21 +30,21 @@ The diagram of the article has two parts: the encoder, which reads and understan
 
 Transformer's center is self-attention. The model looks at all the words of the phrase at the same time and learns which are most important to each other [02:08]. Multi-head attention analyzes these relationships from various angles at once [02:30].
 
-The difference is in the way of the signal. In a recurring model, connecting the first and last word requires n steps; with self-attention, the number of steps is constant [02:50]. This solves the memory problem and allows to parallelize the training, with larger and faster models [02:50].
+The difference is in the way of the signal. In a recurring model, connecting the first and last word requires n steps; with self-attention, the number of steps is constant [02:50]. This solves the memory problem and allows to parallelize the training, which gets faster and accepts larger models [02:50].
 
-## The power of scale
+## The power of the scale
 
 With the new architecture, the question changed: what happens if the model becomes giant [03:12]? In 2020, a study by Kaplan and colleagues showed that performance improves predictably when model size, data and computing grow [03:12]. Loss falls as a power law [03:33].
 
 The numbers are big. According to the LLaMA article, the models were trained with trillions of tokens [03:33].
 
-But size isn't everything. The LLaMA-13B surpassed the GPT-3 of 175 billion parameters in most benchmarks [03:55]. For the video, this shows that data quality and longer training may weigh more than the number of parameters [04:16].
+But size isn't everything. The LLaMA-13B surpassed the GPT-3, of 175 billion parameters, in most benchmarks [03:55]. For the video, this shows that data quality and longer training may weigh more than the number of parameters [04:16].
 
 ## Limits and skills
 
 The age of scale revealed unexpected failures and successes [04:16].
 
-The first side: in 2021, the study of the MATH set concluded that increasing budget and parameters would be impractical for good mathematical reasoning [04:37].
+The first side: in 2021, the study of the MATH set concluded that if scaling trends continued, increasing budget and parameters would be impractical for good mathematical reasoning [04:37].
 
 The other side: with the chain of thought, which makes the model reason step by step, strong reasoning skills arose [04:59]. A study of 2022 showed that this also applies in languages with few resources, such as Bengali and Swahili [04:59].
 
@@ -54,11 +54,11 @@ The focus of the research went from pure scale to efficiency of architecture [05
 
 ## The mystery of the deep layers
 
-An article from 2024, "The Unreasonable Infectiveness of the Deeper Layers", investigated how knowledge is distributed within the model [06:02].
+An article from 2024, "The Unreasonable Ineffectiveness of the Deeper Layers", investigated how knowledge is distributed within the model [06:02].
 
-The experiment: remove a block of layers from the middle of the net, up to half of them, and make a small fine tuning to repair the connections. The performance in questions and answers has hardly changed [06:23].
+The experiment: remove a block of layers, in some models up to half of them, and make a small fine tuning to repair the connections. The performance in questions and answers has hardly changed [06:23].
 
-For the video, factual knowledge can be concentrated in the initial layers, and deep layers do something largely expendable [06:44]. The article leaves two explanations open: the pre-training does not take advantage of the deep layers well, or the shallow layers keep the knowledge.
+For the video, factual knowledge can be concentrated in the initial layers, and deep layers can do something largely expendable [06:44]. The article contains a statement that the video does not mention: in reasoning tasks, any layer removal worsens the result. In the summary, the authors leave two explanations open: the pre-training does not take advantage of the deep layers well, or the shallow layers guard the knowledge.
 
 A solution to a technical bottleneck has become something whose internal functioning is still beginning to be understood [07:04]. If much of the model leaves without erasing knowledge, understanding how these models store information may be wrong [07:04].
 
@@ -74,15 +74,15 @@ That the performance of a language model improves in a predictable way when the 
 
 ## Fonts
 
-- [Neural Machine Translation by Jointly Learning to Allign and Translate](https://arxiv.org/abs/1409.0473): Article of Bahdanau, Cho and Bengio (2014). It maintains that compressing the phrase in a fixed size vector is a bottleneck for the encoder-decoder model.
-- [Attention Is All You Need](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf): Article by Vaswani et al. (NeurIPS 2017). It supports the architecture based only on attention, without recurrence or convolution, with encoder and decoder, and the table where self-attention connects any positions with a constant number of operations, against O(n) of the recurrent layer.
+- [Neural Machine Translation by Jointly Learning to Allign and Translate](https://arxiv.org/abs/1409.0473): Article of Bahdanau, Cho and Bengio (2014). It supports the hypothesis that compressing the phrase in a fixed-size vector is a bottleneck for the encoder-decoder model.
+- [Attention Is All You Need](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf): Article by Vaswani et al. (NeurIPS 2017). It supports the architecture based only on attention, without recurrence or convolution, with encoder and decoder, and the table where self-attention connects any positions with a constant number of operations against O(n) of the recurrent layer.
 - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361): Article by Kaplan et al. (2020). It maintains that loss falls as power law with model size, data size, and computing used in training.
 - [LLaMA: Open and Efficient Foundation Language Models](https://arxiv.org/abs/2302.13971): Article by Touvron et al. (2023). Supports the training with trillions of tokens and that LLaMA-13B surpasses GPT-3 (175B) in most benchmarks.
-- [Measuring Mathematical Problem Solving With the MATH Dataset](https://arxiv.org/abs/2103.03874): Article by Hendrycks et al. (2021). It maintains that increasing budget and parameters would be impractical for good mathematical reasoning and that the scale is not solving MATH.
+- [Measuring Mathematical Problem Solving With the MATH Dataset](https://arxiv.org/abs/2103.03874): Article by Hendrycks et al. (2021). It maintains that maintaining the scaling trends, increasing budget and parameters would be impractical for good mathematical reasoning and that the scale is not solving MATH.
 - [Language Models are Multilingual Chain-of-Thought Reasoners](https://arxiv.org/abs/2210.03057): Article by Shi et al. (2022). It maintains that, with a chain of thought, models reason well in several languages, including languages with few resources, such as Bengali and Swahili.
-- [The Unreasonable Ineffectiveness of the Deeper Layers](https://arxiv.org/abs/2403.17887): Article by Gromov et al. (2024). It supports the removal of up to half of the layers with little loss in questions and answers benchmarks, after a small fine-tuning (QLORA), and the two explanations that the authors leave open: the pre-training does not take advantage of the deep layers well, or the shallow layers keep the knowledge.
+- [The Unreasonable Ineffectiveness of the Deeper Layers](https://arxiv.org/abs/2403.17887): Article by Gromov et al. (2024). It supports the removal of up to half of the layers, in some models, with little loss in question and answer benchmarks, after a small fine tuning (QLORA); the worsening of reasoning tasks with any removal; and the two explanations that the abstract leaves open: the pre-training does not take advantage of the deep layers well, or the shallow layers keep the knowledge.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [AI tools](https://mauricio.issei.com.br/temas/ferramentas-de-ia)
 
@@ -187,15 +187,15 @@ _Automatic transcript, not revised._
 
 [0:00] You know those EA models that are changing our world, like the GPT chat? Well, they didn't come out of nowhere, did they? They are the result of a revolution in architecture, an idea that has changed absolutely everything. Today we will tell the origin story of this idea, Transformer architecture. To understand this whole revolution, first we need to understand what the problem was. The big question that held the old A models was that. How could they understand the context of a whole sentence, especially a long sentence, without getting lost in the middle of the way? Our journey today begins with the sequential neck, which was the problem it was holding. Then we will see the revolution transform, the genius solution to break this bottleneck. Then we will explore the power of scale and the limits and abilities that were born of this new era. Let's see how the focus changed to models. smarter, not bigger. And finally, let's dive into a very recent mystery, the ghost in the machine. Come on. It all starts with a limitation.
 
-[1:02] Before 2017, the way language I processed text created a fundamental problem, a real bottleneck. Think of it, if a person reads a phrase word for word, when he arrives at the end of a huge paragraph, he may have forgotten the details of the beginning. Yeah, the models had exactly the same problem. A 2014 article identified this perfectly, saying that compressing all the information of a sentence into a fixed-length vector is a bottleneck. The model just lost context. And then, in 2017, came the key turn, a totally new architecture project that abandoned this sequential approach for good. The boldness of this proposal is what makes it so incredible. This quote from the original article is practically a declaration of war against the old way of doing things. They weren't just improving a technique, they were throwing everything away and starting from scratch with a single central idea, the attention. And here it is. This is the diagram of the article that changed everything. It may seem
+[1:02] Before 2017, the way language I processed text created a fundamental problem, a real bottleneck. Think of it, if a person has read a phrase word for word, when he arrives at the end of a huge paragraph, he may have forgotten the details of the beginning. Yeah, the models had exactly the same problem. A 2014 article identified this perfectly, saying that compressing all the information of a sentence into a fixed-length vector is a bottleneck. The model just lost context. And then, in 2017, came the key turn, a totally new architecture project that abandoned this sequential approach for good. The audacity of this proposal is what makes it so incredible. This quote from the original article is practically a declaration of war against the old way of doing things. They weren't just improving a technique, they were throwing everything away and starting from scratch with a single central idea, attention. And here it is. This is the diagram of the article that changed everything. It may seem
 
 [2:04] complex, full of boxes, but the central idea is a genius simplicity. To the left is the encoder, which reads and understands the input, and to the right the decoder, which generates the output. The real magic, however, is what happens inside them. Transformer's heart is self-care. Instead of reading word for word, the model looks at all the words of the phrase at the same time. He learns to create connections between them, deciding which ones are more important to each other. And multi-head attention is like giving the model several pairs of eyes so that it can analyze these relationships from different angles, all at once. The sequential neck had been broken. So this is the cat's jump. This table shows why the high voltage was a watershed. For an old model to connect the first and last word of a sentence, the signal had to go through n steps. With high attention, this number of steps is constant, only one. This not only solves the memory problem, but also makes the process massively
 
-[3:05] parallelizable, which allows training much larger models and much faster. With this new super powerful architecture in hand, the research community has entered a new phase. The question changed how can we build a better model for what happens if we just leave this giant model? In 2020, researchers discovered something surprising. The laws of scale. Basically they saw that if they increased the size of the model, the amount of data and computing power, performance would improve in a predictable way. It was almost like a law of physics for artificial intelligence, but it was just better. And when we talk about scale, we're talking about astronomical numbers. Models such as mud, for example, have been trained with more than a trillion tokens, which are little pieces of words. The amount of information processed is something we can hardly imagine. But then something curious happened. The researchers found it wasn't just about raw size. This slide shows
+[3:05] parallelizable, which allows training much larger models and much faster. With this new super powerful architecture in hand, the research community has entered a new phase. The question changed how can we build a better model for what happens if we just leave this giant model? In 2020, researchers discovered something surprising. The laws of scale. Basically they saw that if they increased the size of the model, the amount of data, and the power of computing, performance improved in a predictable way. It was almost like a law of physics for artificial intelligence, but it was just better. And when we talk about scale, we're talking about astronomical numbers. Models like mud, for example, have been trained with more than a trillion tokens, which are little pieces of words. The amount of information processed is something we can hardly imagine. But then something curious happened. The researchers found it wasn't just about raw size. This slide shows
 
-[4:07] That's brilliant. The mud model with only 13 billion parameters exceeded the GPT3 of 175 billion parameters in many tasks. This proved that data quality and longer and more efficient training could be more important than just the number of parameters. This era of scale ended up revealing both the failures and unexpected successes of Transformer architecture. We found out where she stumbled and where she showed skills that no one expected. And here's the first side of the coin. In 2021, a study on solving math problems found that brute force was not working. Simply leaving the larger models did not make them much better in complex reasoning. There was a limit to what the pure scale could do. And this is the other side. By teaching models to think step by step, a technique called chain of thought, they suddenly developed reasoning skills
+[4:07] That's brilliant. The mud model with only 13 billion parameters exceeded the GPT3 of 175 billion parameters in many tasks. This proved that data quality and longer and more efficient training could be more important than just the number of parameters. This era of scale ended up revealing both the failures and unexpected successes of Transformer architecture. We found out where she stumbled and where she showed skills that no one expected. And here's the first side of the coin. In 2021, a study on solving math problems found that brute force was not working. Simply leaving the larger models did not make them much better at complex thinking. There was a limit to what the pure scale could do. And this is the other side. By teaching models to think step by step, a technique called chain of thought, they suddenly developed reasoning skills
 
-[5:09] impressive. And the most surprising thing is that this skill extended to languages with few resources in which the model had barely been trained, which suggests that he was learning something much more fundamental than just language patterns. These findings led to a new change. The focus of cutting-edge research is now moving from pure scale to the elegance and efficiency of architecture. The question became: How can we refine the original project? What we see here is a flood of recent innovations. We don't need to go into every detail, but the main idea is clear. Researchers are refining the original 2017 project. They're finding ways to get more performance with less parameters. making core pieces, such as memory and attention, much more efficient. And that brings us to the border of our knowledge. There is a recent discovery, which is as deep as mysterious and makes us question what we really understand about these networks. This provocative title of an article of 2024 already
+[5:09] impressive. And the most surprising thing is that this ability extended to languages with few resources in which the model had barely been trained, which suggests that he was learning something much more fundamental than just language patterns. These discoveries led to a new change. The focus of cutting edge research is now moving from pure scale to the elegance and efficiency of architecture. The question became: How can we refine the original project? What we see here is a flood of recent innovations. We don't need to go into every detail, but the main idea is clear. Researchers are refining the original 2017 project. They are finding ways to achieve more performance with fewer parameters. making core pieces, such as memory and attention, much more efficient. And that brings us to the border of our knowledge. There is a recent discovery, which is as deep as mysterious and makes us question what we really understand about these networks. This provocative title of an article of 2024 already
 
 [6:10] prepares the ground perfectly. Researchers decided to investigate how knowledge is distributed within a Transformer model. And what they found was disconcerting. The experiment was simple, but powerful. They took a fully trained language model, removed a huge block of layers right from the middle, in some cases up to half the entire network, and then made only a small fine-tuning to heal the connections that were broken. The result, the performance of the model in knowledge tasks almost did not change. The implication of this is shocking. For years, we assumed that knowledge was distributed throughout the network, but this experiment suggests that most of the factual knowledge of a model may be concentrated in the initial layers. The deeper layers may be doing something completely different, something that is apparently largely expendable. That leaves us with this final question which is very profound. The architecture that started as an elegant solution to a technical bottleneck evolved
 

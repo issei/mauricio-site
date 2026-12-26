@@ -1,6 +1,6 @@
 # Por que Go é a linguagem ideal para a era da IA? (Visão do Google)
 
-O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, compatibilidade de longo prazo e skills que impedem o agente de complicar o código.
+O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, e compatibilidade de longo prazo. Também indica skills para o agente não complicar o código.
 
 Vídeo de Maurício Yokoyama Issei, publicado em 18 de agosto de 2026 (7 min 57 s).
 Assistir: https://www.youtube.com/watch?v=OHuaGTCPe8c
@@ -21,7 +21,7 @@ O vídeo percorre seis pontos: a nova era da programação, engenharia contra pr
 
 Como a IA gera código válido em segundos, as ferramentas precisam priorizar o trabalho conjunto de pessoas e máquinas de forma segura e transparente, não atalhos para digitar mais rápido [01:46].
 
-Essa ideia casa com a origem do Go. Rob Pike, Robert Griesemer e Ken Thompson criaram a linguagem no Google, há mais de 20 anos, pensando em trabalho em equipe [02:08]. Programar é resolver um problema com um código isolado; engenharia de software é uma disciplina colaborativa de longo prazo, em que o sistema passa por muitas mãos ao longo dos anos [02:08].
+Essa ideia casa com a origem do Go. Rob Pike, Robert Griesemer e Ken Thompson criaram a linguagem no Google pensando em trabalho em equipe [02:08]. Programar é resolver um problema com um código isolado; engenharia de software é uma disciplina colaborativa de longo prazo, em que o sistema passa por muitas mãos ao longo dos anos [02:08].
 
 Segundo o vídeo, a linguagem se apoia em quatro pilares, e eles são justamente o que um agente de IA precisa para não errar em produção [02:29].
 
@@ -48,9 +48,9 @@ O terceiro e o quarto pilares tratam de segurança e de durar em produção [04:
 
 ## A regra de ouro
 
-Para aplicar isso no dia a dia, o vídeo cita um repositório de skills para Go no GitHub [05:59]. Os modelos leem a internet inteira e tendem a trazer arquiteturas pesadas de outras linguagens, como Java, com diretórios sem fim e frameworks desnecessários [06:21].
+Para aplicar isso no dia a dia, o vídeo cita um repositório de skills para Go no GitHub [06:14]. Para o vídeo, os modelos leem a internet inteira e tendem a trazer arquiteturas pesadas de outras linguagens, como Java, com diretórios sem fim e frameworks desnecessários [06:21].
 
-As regras desse repositório interceptam esse comportamento. Elas levam o modelo a usar a concorrência nativa e os testes da biblioteca padrão, evitando superengenharia [06:42].
+Segundo o vídeo, as regras desse repositório interceptam esse comportamento. Elas levam o modelo a usar a concorrência nativa e os testes da biblioteca padrão, evitando superengenharia [06:42].
 
 A regra de ouro: claro é melhor do que esperto. Código previsível é mais seguro de manter, não importa quem ou o que o escreveu; na dúvida, retire a abstração [07:03]. Com o volume de código gerado por máquinas crescendo, o vídeo pergunta se as equipes estão prontas para essa mudança e se os sistemas de hoje vão durar [07:26].
 
@@ -68,7 +68,7 @@ Significa preferir código simples e previsível a abstrações engenhosas. Cód
 
 - [Why Go is an Ideal Language for AI-Assisted Software Engineering](https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/): Post do Google Developers Blog (11/8/2026), de Cameron Balahan e Richard Seroter. Sustenta a mudança de escrever para revisar, a origem do Go com Rob Pike, Robert Griesemer e Ken Thompson, a diferença entre engenharia de software e programação, o formatador, os testes e o gerenciador de dependências nativos, o govulncheck, o sistema de tipos estático como rede de segurança com ciclo de autocorreção, a promessa de compatibilidade (não haverá Go 2.0), o go fix com modernizadores, a cultura que prefere simplicidade a esperteza e a citação de um repositório comunitário de skills.
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Especificação e desenvolvimento](https://mauricio.issei.com.br/temas/especificacao-e-desenvolvimento), [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

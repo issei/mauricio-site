@@ -11,8 +11,8 @@ fontes:
     titulo: "Attention Is All You Need"
     sustenta: "Artigo de Vaswani et al. (NeurIPS 2017). Sustenta que a arquitetura Transformer foi apresentada em 2017."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Primeiro ano do canal no Youtube @MauricioIssei
   publicado_em: 2026-10-23
@@ -51,13 +51,13 @@ A retrospectiva tem cinco partes: a origem e a escala, o paradoxo da crise cogni
 
 ## A origem e a escala
 
-A evolução da IA foi rápida e profunda [01:01]. Em 2017, o artigo "Attention Is All You Need" apresentou a arquitetura Transformer [01:23]. Cinco anos depois, em 2022, a IA generativa entrou no cotidiano. Em 2026, começam os agentes autônomos, capazes de executar fluxos de trabalho complexos [01:23].
+A evolução da IA foi rápida e profunda [01:01]. Em 2017, o artigo "Attention Is All You Need" apresentou a arquitetura Transformer [01:23]. Cinco anos depois, em 2022, a IA generativa entrou no cotidiano. Para o vídeo, 2026 marca o começo dos agentes autônomos, capazes de executar fluxos de trabalho complexos [01:23].
 
 ## O paradoxo da crise cognitiva
 
 Todo esse poder trouxe um efeito colateral [01:44]. A expectativa era que a IA fizesse o trabalho pesado e desse mais tempo livre [02:05]. Ela removeu o atrito de começar do zero, mas o espaço livre foi tomado por uma avalanche de microdecisões complexas [02:05].
 
-Em vez de descanso, a mente passou a supervisionar e validar respostas sem parar, e a fadiga de decisão aumentou [02:26]. Atuar como auditor de algoritmos, caçando alucinações, causa o que o vídeo chama de *AI brain fry*, uma exaustão cognitiva profunda [02:47].
+Em vez de descanso, a mente passou a supervisionar e validar respostas sem parar, e a fadiga de decisão aumentou [02:26]. Atuar como auditor de algoritmos, caçando alucinações, causa, segundo o vídeo, o que especialistas chamam de *AI brain fry*, uma exaustão cognitiva profunda [02:47].
 
 O perigo é a complacência [02:47]. Sob fadiga, o engajamento crítico cai e a pessoa passa a confiar no que a IA entrega só porque parece certo. É a terceirização cognitiva, o *vibe coding* [03:08]. Isso cria uma dívida cognitiva e enfraquece a inteligência da operação [03:30].
 
@@ -69,7 +69,7 @@ O pensamento humano roda em hardware biológico. Segundo o vídeo, o cérebro ga
 
 ## A era dos agentes
 
-O mercado deixa de conversar com chatbots e passa à execução ativa [04:12]. Protocolos como o Model Context Protocol (MCP) permitem que os modelos interajam com sistemas reais [04:35]. O custo marginal de pôr uma tarefa para rodar cai para quase zero, e a IA deixa de ser um oráculo passivo para virar força de trabalho [04:35].
+O mercado deixa de conversar com chatbots e passa à execução ativa [04:12]. Protocolos como o Model Context Protocol (MCP) permitem que os modelos interajam com sistemas reais [04:35]. Segundo o vídeo, o custo marginal de pôr uma tarefa para rodar cai para quase zero, e a IA deixa de ser um oráculo passivo para virar força de trabalho [04:35].
 
 ## O paradigma da orquestração
 

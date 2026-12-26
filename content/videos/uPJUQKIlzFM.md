@@ -11,8 +11,8 @@ fontes:
     titulo: "CQRS"
     sustenta: "Texto de Martin Fowler (bliki, 14/7/2011). Sustenta que o CQRS divide o modelo conceitual em modelos separados para atualizar e para exibir, que a abordagem dominante trata os dados como CRUD e que muitos sistemas cabem nesse modelo, que o CQRS é um salto mental significativo, que para a maioria dos sistemas ele traz complexidade arriscada, que deve ser usado só em partes do sistema (um bounded context) e que combina com Event Sourcing."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços"
   publicado_em: 2026-05-21
@@ -53,17 +53,17 @@ Nos sistemas tradicionais de criar, ler, atualizar e excluir (CRUD), e nas filas
 
 A pergunta do vídeo: e se a aplicação pudesse voltar a qualquer estado do passado, em vez de mostrar só o dado atual que acabou de ser sobrescrito [01:03]?
 
-O CRUD usa uma única representação conceitual para ler e para gravar. Esse modelo quebra quando as regras e as validações ficam complexas [01:23]. O CQRS separa os modelos de atualização e de exibição [01:23].
+O CRUD usa uma única representação conceitual para ler e para gravar. Para o vídeo, esse modelo quebra quando as regras e as validações ficam complexas [01:23]. O CQRS separa os modelos de atualização e de exibição [01:23].
 
 ## CQRS: comandos e consultas
 
-CQRS (Command Query Responsibility Segregation) é a segregação de responsabilidade entre comando e consulta [01:45]. A regra é simples: uma operação retorna um estado ou altera esse estado, nunca as duas coisas [01:45].
+CQRS (Command Query Responsibility Segregation) é a segregação de responsabilidade entre comando e consulta [01:45]. A regra, segundo o vídeo, é simples: uma operação retorna um estado ou altera esse estado, nunca as duas coisas [01:45].
 
 Separar comandos (que alteram) de consultas (que leem) dá flexibilidade e permite escalar cada lado de forma independente [02:05].
 
 ## Event Sourcing como memória
 
-Em vez de guardar só o estado atual e jogar o resto fora, o Event Sourcing trata cada mudança de estado como um evento imutável, um fato que aconteceu [02:25]. Os eventos vão para um log que só aceita acréscimos (*append-only*). O estado atual é derivado da reprodução de todos os eventos ao longo do tempo [02:25].
+Em vez de guardar só o estado atual e jogar o resto fora, o Event Sourcing trata cada mudança de estado como um evento imutável, um fato que aconteceu [02:25]. Os eventos vão para um log que só aceita acréscimos (*append-only*). O estado atual é derivado da reprodução de todos os eventos ao longo do tempo [02:42].
 
 A diferença para uma fila de mensagens é importante. A fila é um buffer temporário que descarta a mensagem depois do consumo. O armazenamento de eventos guarda tudo [02:46]. Vários consumidores podem ler os mesmos dados em tempos e ritmos diferentes, sem perda de informação [03:06].
 
@@ -77,7 +77,7 @@ O vídeo lista três ganhos [03:06]:
 
 ## Aplicações em farma e conformidade
 
-Segundo o vídeo, a Mint Medical, empresa de software para ensaios clínicos, defende o princípio de não deixar nenhum dado para trás [03:48]. Num ensaio clínico, entender por que uma medição mudou é tão importante quanto o valor final, e gravar cada passo como evento preserva o ciclo de vida da informação [04:11].
+Segundo o vídeo, a Mint Medical, empresa de software para ensaios clínicos, defende o princípio de não deixar nenhum dado para trás [04:08]. Num ensaio clínico, entender por que uma medição mudou é tão importante quanto o valor final, e gravar cada passo como evento preserva o ciclo de vida da informação [04:11].
 
 Segundo o vídeo, regras da FDA como a 21 CFR Parte 11 ficam mais fáceis de atender. As tabelas de auditoria tradicionais podem ter bugs e sair de sincronia com os dados reais. O log de eventos já é a trilha de auditoria: gerado por computador, com data e hora, e inalterável [04:33].
 
@@ -88,7 +88,7 @@ Na logística de medicamentos, cada ação vira um evento: matéria-prima recebi
 Num ambiente serverless na AWS, o vídeo divide o fluxo em etapas [05:15]:
 
 - Funções Lambda de comando processam e gravam as alterações [05:36].
-- O DynamoDB Streams é a camada de sincronização, com o registro ordenado de tudo o que mudou [05:36].
+- O DynamoDB Streams é a camada de sincronização, que o vídeo descreve como o registro ordenado do que mudou [05:36].
 - Funções Lambda de consulta alimentam os bancos de leitura de forma independente, o que isola o tráfego e melhora o desempenho [05:36].
 
 ## O alerta sobre complexidade
@@ -105,4 +105,4 @@ CQRS separa os modelos de gravação (comandos) e de leitura (consultas) [01:45]
 
 ### Quando não usar CQRS?
 
-Quando o domínio funciona bem com CRUD simples. Nesse caso, o CQRS aumenta a complexidade e o risco sem trazer ganho [05:57].
+Quando o domínio funciona bem com CRUD simples. Nesse caso, forçar o CQRS pode atrasar a equipe e trazer um risco desnecessário [06:13].

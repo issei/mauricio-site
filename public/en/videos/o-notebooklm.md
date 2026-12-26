@@ -6,7 +6,7 @@ The video features Google's NotebookLM as an AI that only reads the person's doc
 Video by Maurício Yokoyama Issei, published on October 27, 2025 (7 min 13 s).
 Watch: https://www.youtube.com/watch?v=UCT59ySALrU
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## An AI that only reads what you deliver
 
@@ -18,7 +18,7 @@ The script defines this AI, compared with the known tools, shows the technology 
 
 ## What NotebookLM is
 
-The tool that materializes the idea is Google's NotebookLM [01:02]. Instead of an ocean of information with an inch of depth, it is a deep well, but only about the universe of documents of the person. Creates a reliable information bubble and works inside it [01:25].
+The tool that materializes the idea is Google's NotebookLM [01:02], which the help center today calls Gemini Notebook. Instead of an ocean of information with an inch of depth, it is a deep well, but only about the universe of documents of the person. Creates a reliable information bubble and works inside it [01:25].
 
 Behind are Google’s Gemini models [01:25]. According to the video, it accepts PDFs, websites, YouTube transcripts and audio files [01:47]. Google's help center reports the limit of 500,000 words per font, without page limit.
 
@@ -26,7 +26,7 @@ Behind are Google’s Gemini models [01:25]. According to the video, it accepts 
 
 To understand NotebookLM, the video compares it to a generalist assistant like ChatGPT. They are tools for different works [01:47].
 
-- The generalist was trained with the entire internet and is good to start from scratch, before the blank screen [02:07].
+- The generalist, in the description of the video, was trained with the entire internet and is good to start from scratch, before the blank screen [02:07].
 - The specialist organizes and analyzes only the material of the person [02:07].
 
 One is the artist; the other is the librarian. Both are useful at different times [02:30]. According to the video, a Reddit user summed it up: the Swiss knife does everything a bit; the custom suit serves for an occasion, but serves as a glove. It is the difference between versatility and precision [02:30].
@@ -59,7 +59,7 @@ A book can turn to audio to listen at the gym. For researchers, dozens of scient
 
 The video proposes a simple guide [05:18]. To analyze and understand what already exists, NotebookLM. To create something from scratch and generate ideas, ChatGPT. The question that separates the two: is work with knowledge that already exists or with new knowledge [05:18]?
 
-There are limits. According to the video, the free version allows 50 sources per notebook: enough for class notes or book summaries, but an obstacle to a thesis or legal case with hundreds of sources. In such cases, the paid version is essential [05:40].
+There are limits. According to the video, the free version allows 50 sources per notebook: enough for class notes or book summaries, but it may be an obstacle to a thesis or legal case with hundreds of sources. In such cases, the paid version is essential [05:40].
 
 ## An AI team
 
@@ -71,7 +71,7 @@ The final question: what will be more powerful, a single omniscient AI or the wi
 
 ### Why does NotebookLM hallucinate less than a generalist assistant?
 
-Because he answers only on the basis of the documents that the person carried and shows the quote of each answer. This anchoring reduces the risk of inventing facts, but does not eliminate it [03:32].
+Because he answers only on the basis of the documents that the person carried and shows where he got the information [03:32]. The help center warns that there is not always a quoted excerpt: with a short source, it refers to the entire document. According to the video, this anchoring reduces the risk of inventing facts, but does not eliminate it [03:58].
 
 ### When to use NotebookLM and when to use ChatGPT?
 
@@ -81,7 +81,7 @@ NotebookLM serves to analyze and understand material that already exists. ChatGP
 
 - [Frequently asked questions - Gemini Notebook Help](https://support.google.com/notebooklm/answer/16269187?hl=en): Frequently asked questions from Google Help Center, which today uses the name Gemini Notebook for the product. It supports the limit of 500,000 words per font, or 200 MB per uploaded file, without page limit, and that the data is not shared by the product. The limit of fonts per notebook quoted in the video is not on this page.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [AI tools](https://mauricio.issei.com.br/temas/ferramentas-de-ia)
 

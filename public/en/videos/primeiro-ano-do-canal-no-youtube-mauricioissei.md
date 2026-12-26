@@ -6,7 +6,7 @@ Retrospective of the first year of the @MauricioIssei channel: from Transformer 
 Video by Maurício Yokoyama Issei, published on October 23, 2026 (8 min 21 s).
 Watch: https://www.youtube.com/watch?v=x80stmMjSzw
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## A year of channel
 
@@ -18,13 +18,13 @@ The retrospective has five parts: the origin and scale, the paradox of cognitive
 
 ## Origin and scale
 
-The evolution of the AI was rapid and profound [01:01]. In 2017, the article "Attention Is All You Need" presented Transformer architecture [01:23]. Five years later, in 2022, the generative AI entered daily life. In 2026, autonomous agents begin, able to perform complex workflows [01:23].
+The evolution of the AI was rapid and profound [01:01]. In 2017, the article "Attention Is All You Need" presented Transformer architecture [01:23]. Five years later, in 2022, the generative AI entered daily life. For the video, 2026 marks the beginning of autonomous agents, able to perform complex workflows [01:23].
 
 ## The paradox of cognitive crisis
 
 All this power brought a side effect [01:44]. The expectation was that the AI would do the heavy work and give more free time [02:05]. It removed friction from starting from scratch, but free space was taken by an avalanche of complex microdecisions [02:05].
 
-Instead of rest, the mind began to supervise and validate non-stop answers, and decision fatigue increased [02:26]. Acting as an algorithm auditor, hunting hallucinations, causes what the video calls *AI brain fry*, a deep cognitive exhaustion [02:47].
+Instead of rest, the mind began to supervise and validate non-stop answers, and decision fatigue increased [02:26]. Acting as an algorithm auditor, hunting hallucinations, causes, according to the video, what experts call *AI brain fry*, a deep cognitive exhaustion [02:47].
 
 The danger is complacency [02:47]. Under fatigue, critical engagement falls and the person starts to trust what the AI delivers just because it feels right. It's cognitive outsourcing, *vibe coding* [03:08]. This creates a cognitive debt and weakens the intelligence of the operation [03:30].
 
@@ -36,7 +36,7 @@ Human thinking revolves around biological hardware. According to the video, the 
 
 ## The Age of Agents
 
-The market stops talking to chatbots and goes to active execution [04:12]. Protocols such as Model Context Protocol (MCP) allow models to interact with real systems [04:35]. The marginal cost of putting a task to run drops to almost zero, and the AI ceases to be a passive oracle to become a workforce [04:35].
+The market stops talking to chatbots and goes to active execution [04:12]. Protocols such as Model Context Protocol (MCP) allow models to interact with real systems [04:35]. According to the video, the marginal cost of putting a task to run drops to almost zero, and the AI ceases to be a passive oracle to become a workforce [04:35].
 
 ## The paradigm of orchestration
 
@@ -76,7 +76,7 @@ It is a division of work, from bottom to top: data and infrastructure, agents th
 
 - [Attention Is All You Need](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf): Article by Vaswani et al. (NeurIPS 2017). Supports that Transformer architecture was presented in 2017.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

@@ -2,7 +2,7 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-119 de 192 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+124 de 192 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
@@ -30,13 +30,13 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 - [Kant: Fundamentação da Metafísica dos Costumes](https://mauricio.issei.com.br/videos/kant-fundamentacao-da-metafisica-dos-costumes) — 14 de novembro de 2026
 - [A ARTE DO ESFORÇO: Filosofia e Superação Intelectual](https://mauricio.issei.com.br/videos/a-arte-do-esforco-filosofia-e-superacao-intelectual) — 13 de novembro de 2026
 - [Aprendizagem Real: O Ciclo da Aprendizagem Autorregulada](https://mauricio.issei.com.br/videos/aprendizagem-real-o-ciclo-da-aprendizagem-autorregulada) — 8 de outubro de 2026
-- [25 de setembro de 2026](https://mauricio.issei.com.br/videos/25-de-setembro-de-2026) — 25 de setembro de 2026
 - [Quem está no comando da sua mente: você ou as suas reações automáticas?](https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes) — 23 de setembro de 2026
 - [A Arquitetura da Mente: Filosofia, Metacognição e Liderança Estratégica](https://mauricio.issei.com.br/videos/a-arquitetura-da-mente-filosofia-metacognicao-e-lideranca) — 23 de setembro de 2026
 - [O Efeito Pigmaleão  Como Expectativas Moldam Resultados](https://mauricio.issei.com.br/videos/o-efeito-pigmaleao-como-expectativas-moldam-resultados) — 3 de setembro de 2026
 - [Como o Erro Constrói a Consistência](https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia) — 3 de setembro de 2026
 - [Taxonomia de Bloom  Como Dominar Qualquer Assunto](https://mauricio.issei.com.br/videos/taxonomia-de-bloom-como-dominar-qualquer-assunto) — 3 de setembro de 2026
 - [A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming](https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre) — 1 de setembro de 2026
+- [IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)](https://mauricio.issei.com.br/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um) — 29 de agosto de 2026
 
 ## Especificação e desenvolvimento
 

@@ -6,7 +6,7 @@ The video assembles, piece by piece, the architecture of a modern AI: the error 
 Video by Maurício Yokoyama Issei, published on March 19, 2026 (8 min 43 s).
 Watch: https://www.youtube.com/watch?v=E5YpNQufkJI
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Architecture before names
 
@@ -30,7 +30,7 @@ Not every problem needs an agent [01:23]:
 
 The exit of the neck begins with modularity [02:05]. The first layer is the skills, building blocks of specialized knowledge [02:05].
 
-According to the video, a phrase by Deborah Folone summarizes the change of mentality: the agents did not die, but their role changed. The capacity of a modern AI is in the skill library, not the agent [02:27].
+The video quotes a provocative phrase by Deborah Folone, without reading it aloud, and makes the reservation: the agents did not die, but their role changed [02:20]. The capacity of a modern AI is in the skill library, not the agent [02:27].
 
 The best analogy is the onboarding manual of a new employee: a knowledge package that teaches AI to do something specific, such as analyzing sales data or deploying an application [02:49]. Anthropic uses the same comparison. The IA consults this manual only when it needs [02:49].
 
@@ -51,7 +51,7 @@ What makes skills efficient is progressive revelation (*progressive disclosure*)
 
 The following layer organizes the skills in various steps: the playbooks [03:53]. A playbook is a recipe: run a skill A; with the result, call skill B; if condition X happens, use skill C [04:15]. It works like a *system prompt* reusable, which ensures that complex and repetitive tasks are always done in the same way [04:36].
 
-The practical rule to choose [04:36]:
+The practical rule of video to choose [04:36]:
 
 - Specific instructions for a repository, such as running the tests of this project, are a skill [04:36].
 - A generic process, applicable to several projects or teams, such as generating a weekly performance report, is a playbook [04:57].
@@ -86,7 +86,7 @@ In a sentence: few agents like conductors, many playbooks like sheet music and a
 
 ### What's the difference between skill and playbook?
 
-The skill holds specific knowledge, often from a repository, such as running the tests of a project. Playbook is a generic process that chain several skills and serves several projects [04:36].
+According to the video, the skill holds specific knowledge, often from a repository, such as running the tests of a project. Playbook is a generic process that chain several skills and serves several projects [04:36].
 
 ### What is progressive revelation?
 
@@ -94,9 +94,9 @@ It's to carry the instructions slowly. The AI only knows the name and descriptio
 
 ## Fonts
 
-- [Equipment agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills): Anthropic engineering post (16/10/2025), by Barry Zhang, Keith Lazuka and Mahesh Murag. Supports the definition of Agent Skills as organized folders of instructions, scripts and features that the agent discovers and loads on demand, the SKILL.md file with YAML front matter name and description, the progressive revelation on three levels (name and description at the beginning, the full SKILL.md when relevant, the extra files only if necessary) and the comparison of creating a skill with mounting an onboarding guide for a new employee.
+- [Equipment agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills): Anthropic engineering post (16/10/2025), by Barry Zhang, Keith Lazuka and Mahesh Murag. Supports the definition of Agent Skills as organized folders of instructions, scripts and features that the agent discovers and loads on demand, the SKILL.md file with YAML front matter name and description, the progressive revelation on three levels (name and description at the beginning, the full SKILL.md when relevant, the extra files only if necessary) and the comparison of creating a skill with mounting an onboarding guide for a new employee.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

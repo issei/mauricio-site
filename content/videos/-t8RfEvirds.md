@@ -6,7 +6,7 @@ temas:
   - cloud-e-confiabilidade
 resumo: "O vídeo é um guia para quando a produção cai: as fases do ciclo de vida de um incidente, a fadiga de alertas e o alerta pela dor do usuário, a matriz de severidade, o relato do usuário como sinal, o raio de explosão, a correlação com mudanças, os papéis de comando, a comunicação, a remediação sem atalhos e o postmortem sem culpa."
 fontes:
-  - url: https://sre.google/sre-book/incident-response/
+  - url: https://sre.google/sre-book/managing-incidents/
     titulo: "Chapter 14 - Managing Incidents (Site Reliability Engineering)"
     sustenta: "Capítulo do livro de SRE do Google (Andrew Stribblehill, 2017). Sustenta a separação recursiva de responsabilidades num incidente, com os papéis de comando do incidente, trabalho operacional, comunicação e planejamento, que o comandante mantém a visão geral e distribui as responsabilidades, que só a equipe de operações deve mudar o sistema durante o incidente, a passagem de comando explícita e o documento vivo do estado do incidente."
     verificada: true
@@ -14,7 +14,7 @@ fontes:
     titulo: "Chapter 15 - Postmortem Culture: Learning from Failure (Site Reliability Engineering)"
     sustenta: "Capítulo do livro de SRE do Google (John Lunney e Sue Lueder, 2017). Sustenta que o postmortem sem culpa foca nas causas que contribuíram para o incidente sem acusar pessoa ou equipe, e a ideia de que não se consertam pessoas, mas se consertam sistemas e processos para apoiar as pessoas a fazer as escolhas certas."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: Produção Fora do Ar
@@ -96,14 +96,12 @@ Uma das técnicas de diagnóstico mais fortes é a correlação de eventos: o qu
 
 Num incidente grave, o caos chega rápido: dezenas de pessoas numa chamada, todos falando ao mesmo tempo. A saída é uma estrutura clara de comando e comunicação [04:52].
 
-O vídeo cita frameworks como o ITIL e o modelo de SRE do Google, com papéis claros [05:13]:
+O vídeo cita frameworks como o ITIL e o modelo de SRE do Google, com papéis claros [05:13]. O livro de SRE do Google descreve uma divisão parecida: comando, trabalho operacional, comunicação e planejamento, com um documento vivo do estado do incidente. No vídeo, os papéis são:
 
 - Comandante do incidente: não escreve código; coordena a resposta e protege a equipe de distrações [05:13].
 - Líder técnico: foca em resolver o problema [05:13].
 - Gerente de comunicação: é a ponte com o resto da empresa [05:34].
 - Escriba: documenta tudo para a análise posterior [05:34].
-
-O livro de SRE do Google descreve uma divisão parecida: comando, trabalho operacional, comunicação e planejamento, com um documento vivo do estado do incidente [05:34].
 
 A primeira comunicação externa mantém a confiança dos interessados. Ela não precisa trazer a solução, mas precisa reconhecer o problema, confirmar que há investigação e dizer quando sai a próxima atualização [05:34]. Isso reduz a ansiedade e evita que a engenharia seja interrompida a cada 5 minutos [05:55].
 

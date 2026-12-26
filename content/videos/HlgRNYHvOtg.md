@@ -9,13 +9,13 @@ resumo: "O vídeo analisa a passagem da sintaxe para a intenção na programaç�
 fontes:
   - url: https://www.media.mit.edu/publications/your-brain-on-chatgpt/
     titulo: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task"
-    sustenta: "Publicação do MIT Media Lab (10/6/2025), de Nataliya Kosmyna e colegas. Sustenta o estudo com 54 participantes que escreveram redações com e sem um assistente de IA, a ideia de dívida cognitiva e a constatação de que quem usou o modelo teve dificuldade para citar com precisão o próprio texto. O percentual de 83% citado no vídeo não está nesta página."
+    sustenta: "Publicação do MIT Media Lab (10/6/2025), de Nataliya Kosmyna e colegas. Sustenta o estudo com 54 participantes divididos em três grupos (com um assistente de IA, com um buscador e sem ferramentas) que escreveram redações, a ideia de dívida cognitiva e a constatação de que quem usou o modelo teve dificuldade para citar com precisão o próprio texto. O percentual de 83% citado no vídeo não está nesta página."
     verificada: true
   - url: https://www.anthropic.com/research/AI-assistance-coding-skills
     titulo: "How AI assistance impacts the formation of coding skills"
-    sustenta: "Pesquisa da Anthropic (29/1/2026), de Judy Hanwen Shen e Alex Tamkin. Sustenta o experimento com 52 engenheiros de software, a maioria júnior, aprendendo a biblioteca Python Trio: o grupo com IA teve nota 17% menor no teste de compreensão (50% contra 67%) e terminou só cerca de dois minutos antes, diferença sem significância estatística."
+    sustenta: "Pesquisa da Anthropic (29/1/2026), de Judy Hanwen Shen e Alex Tamkin. Sustenta o experimento com 52 engenheiros de software, a maioria júnior, aprendendo a biblioteca Python Trio: o grupo com IA teve nota 17 pontos percentuais menor no teste de compreensão (50% contra 67%) e terminou só cerca de dois minutos antes, diferença sem significância estatística."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: "O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding"
@@ -83,9 +83,9 @@ O porém é o que o vídeo chama de *trade-off* entre fluxo e dívida: a fluidez
 
 O preço da automação não se paga só no código, mas também no cérebro [04:32]. Segundo o vídeo, num estudo do MIT, 83% dos participantes que usaram IA de forma extensiva não conseguiram lembrar uma frase do texto que tinham acabado de produzir [04:53]. A página do MIT Media Lab confirma que quem usou o modelo teve dificuldade para citar o próprio texto, sem dar esse percentual.
 
-É o sucesso técnico na tela e o fracasso conceitual na mente de quem operou a ferramenta [05:14]. Segundo o vídeo, a literatura usa a metáfora do GPS: taxistas de Londres que terceirizam a navegação perderiam capacidade de memória espacial [05:14].
+É o sucesso técnico na tela e o fracasso conceitual na mente de quem operou a ferramenta [05:14]. Segundo o vídeo, a literatura usa a metáfora do GPS: taxistas de Londres que terceirizam a navegação perderiam volume de massa cinzenta na área da memória espacial [05:32].
 
-O vídeo cita uma queda de 17% medida pela Anthropic [05:36]. Na pesquisa publicada, 52 engenheiros, a maioria júnior, aprenderam uma biblioteca Python nova: quem usou IA teve nota 17% menor no teste de compreensão e terminou só cerca de dois minutos antes [05:36]. O efeito descrito é criar algo que funciona na hora e perder a capacidade de resolver falhas depois, porque a arquitetura não está clara na cabeça [05:36].
+O vídeo cita uma queda de 17% medida pela Anthropic e a atribui a desenvolvedores experientes [05:42]. A pesquisa publicada diz outra coisa sobre o grupo: eram 52 engenheiros, a maioria júnior, aprendendo uma biblioteca Python que não conheciam. Quem usou IA teve nota média de 50% no teste de compreensão, contra 67% de quem não usou, uma diferença de 17 pontos percentuais. O grupo com IA terminou cerca de dois minutos antes, diferença sem significância estatística. O efeito descrito pelo vídeo é criar algo que funciona na hora e perder a capacidade de resolver falhas depois, porque a arquitetura não está clara na cabeça [05:36].
 
 O vídeo distingue dois riscos [05:56]:
 
@@ -96,7 +96,7 @@ O vídeo distingue dois riscos [05:56]:
 
 O que acontece quando esse código frágil se acumula nas empresas [06:38]? O vídeo chama de entropia estrutural. Sem limites, a IA regenera arquivos inteiros, o sistema se desorganiza e perde a proveniência semântica: o motivo de cada trecho de código existir [06:38]. Sem saber o porquê, a manutenção desmorona [07:00].
 
-Os riscos citados são a dispersão de credenciais e o *slopsquatting*, quando a IA referencia bibliotecas vulneráveis ou que nem existem [07:21]. As regenerações sem coordenação criam módulos fantasmas e funções duplicadas. Sem limites claros, a automação amplifica as falhas de arquitetura [07:21].
+Os riscos citados pelo vídeo são a dispersão de credenciais e o *slopsquatting*, que ele descreve como a IA referenciar bibliotecas vulneráveis ou que nem existem [07:21]. As regenerações sem coordenação criam módulos fantasmas e funções duplicadas. Sem limites claros, a automação amplifica as falhas de arquitetura [07:36].
 
 ## Engenharia de intenção
 
@@ -124,4 +124,4 @@ A reflexão final: a tecnologia democratizou a criação, mas, ao automatizar o 
 
 ### Qual a diferença entre atrofia e exclusão cognitiva?
 
-Atrofia é a perda de habilidade de quem já sabia e delegou demais; é reversível. Exclusão é quem nunca construiu a base porque delegou desde o início [05:56].
+Segundo o vídeo, atrofia é a perda de habilidade de quem já sabia e delegou demais, e ainda é reversível [05:56]. Exclusão é quem nunca construiu a base porque delegou desde o início [06:12].

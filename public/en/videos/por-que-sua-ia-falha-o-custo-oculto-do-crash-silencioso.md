@@ -6,7 +6,7 @@ The video explains the silent crash, the AI failure that passes the tests and co
 Video by Maurício Yokoyama Issei, published on April 11, 2026 (8 min 2 s).
 Watch: https://www.youtube.com/watch?v=wGqhobVa4gU
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Why so many AI projects fail
 
@@ -34,7 +34,7 @@ The video cites three common traps [02:29]:
 
 ## Second layer: the organization
 
-The structure of the organization is the foundation where the AI is built [03:12]. Most companies function as assembly line, focusing on control and repetition. The AI needs a living system, focusing on feedback and adaptation [03:12]. A rigid factory model produces a fragile AI, which does not deal with a world that changes all the time [03:34].
+The structure of the organization is the foundation where the AI is built [03:12]. According to the video, most companies act as assembly line, focusing on control and repetition. The AI needs a living system, focusing on feedback and adaptation [03:12]. A rigid factory model produces a fragile AI, which does not deal with a world that changes all the time [03:34].
 
 The phrase of the video: the structure of the company determines the resilience of the AI systems. An organization that does not learn does not build an AI that learns [03:54].
 
@@ -46,7 +46,7 @@ Hence the golden rule: when something goes wrong, the instinct is to run to the 
 
 The last layer is the invisible plumbing of the house: the data architecture [04:57]. According to the video, a single data error that could not be traced in a forecast model cost $4 million [04:57].
 
-One solution is the FTI architecture, which separates the system into three pipelines: attributes (*features*), training and inference [05:19]. The video highlights the transformations that depend on the model (MDT). The comparison is with the recipe of a cake: use a recipe to train and another, a little different, in production causes the most expensive silent crashes [05:19].
+One solution is FTI architecture. The video says that it divides data preparation into three types and highlights the middle one, which calls only by the acronym MDT [05:26]. In the Hopsworks post, FTI separates the system into three pipelines: attributes (*features*), training and inference. The comparison of the video is with the recipe of a cake: use a recipe to train and another, a little different, in production causes the most expensive silent crashes [05:32].
 
 It all comes down to this: traceability is the basis of trust. If you cannot follow the path of a data from source to decision, you cannot trust the system [05:40].
 
@@ -74,13 +74,13 @@ It is the difference between the data used to train the model and the data it re
 
 ### Why go back to the specification when the AI fails?
 
-Because correcting the intention solves the current problem and prevents it from repeating itself: the failure becomes learning the organization, and not just a patch in the code [04:16].
+Because correcting the intention solves the current problem and goes beyond: the failure becomes learning the organization, and not just a patch in the code [04:41].
 
 ## Fonts
 
 - [From MLOps to ML Systems with Feature/Training/Inference Pipelines](https://hopsworks.ai/post/mlops-to-ml-systems-with-fti-pipelines): Jim Dowling Post (Hopsworks, 13/9/2023). It supports the definition of the FTI architecture as three pipelines developed and operated independently (attributes, training and inference), the shared layer formed by the feature store and the registration of models, and the risk of losing the consistency of attributes between training and production. The acronym MDT quoted in the video is not on this page.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Cloud and reliability](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade), [Management and strategy](https://mauricio.issei.com.br/temas/gestao-e-estrategia)
 

@@ -15,7 +15,7 @@ O roteiro tem cinco pontos: o paradoxo do artífice, as lógicas de trabalho dif
 
 ## O paradoxo do artífice
 
-Profissionais que chegam ao nível máximo no seu ofício, como na engenharia de software, acabam perdendo visibilidade nas estruturas de poder [00:41]. O vídeo chama isso de paradoxo da maestria invisível [00:41].
+Segundo o vídeo, profissionais que chegam ao nível máximo no seu ofício, como na engenharia de software, acabam perdendo visibilidade nas estruturas de poder [00:41]. O vídeo chama isso de paradoxo da maestria invisível [00:56].
 
 Sem procurar culpados, o ponto é que se trata de uma falha de design da estrutura. Acumular capital intelectual e dominar a técnica nem sempre vira capital político numa estrutura tradicional [01:03].
 
@@ -38,13 +38,13 @@ As organizações medem marcadores externos e visíveis, como promoções ou nú
 
 ## O desalinhamento de expectativas
 
-A teórica Lauren Berlant tem o conceito de otimismo cruel. Ele explica por que profissionais excelentes continuam entregando excelência em papéis que não valorizam isso formalmente: a crença de que o trabalho excelente, por si só, garante o avanço na carreira [03:08].
+A teórica Lauren Berlant tem o conceito de otimismo cruel. O vídeo usa esse conceito para explicar por que profissionais excelentes continuam entregando excelência em papéis que às vezes não valorizam isso formalmente: a crença de que o trabalho excelente, por si só, garante o avanço na carreira [03:08].
 
 O resultado é a ruptura do contrato psicológico. A expectativa de que o trabalho profundo gera progressão bate de frente com um sistema de resultados imediatos [03:30]. Entender isso como reflexo do sistema evita procurar vilões [03:51].
 
-Daí vem o que o vídeo chama de extrativismo de liderança: profissionais seniores absorvem, de forma orgânica, funções críticas como mentoria e gestão de crises [03:51]. É um trabalho vital para a empresa, mas que não aparece no organograma [04:12].
+Para o vídeo, o contraste entre um modelo focado em agilidade e o amadurecimento de um talento pode gerar o extrativismo de liderança: profissionais seniores absorvem, de forma orgânica, funções críticas como mentoria e gestão de crises [03:55]. É um trabalho vital para a empresa, mas que às vezes não aparece no organograma [04:12].
 
-O filósofo Byung-Chul Han descreve a armadilha da sociedade do desempenho: internalizar falhas de design do sistema como se fossem falhas morais pessoais [04:12]. O profissional se pergunta onde errou, quando era a estrutura que precisava de ajuste [04:34].
+O vídeo recorre ao filósofo Byung-Chul Han para falar da armadilha da sociedade do desempenho, que resume assim: internalizar falhas de design do sistema como se fossem falhas morais pessoais [04:12]. O profissional se pergunta onde errou, quando era a estrutura que precisava de ajuste [04:34].
 
 ## Caminhos de valorização
 
@@ -56,7 +56,7 @@ Para os indivíduos, o vídeo propõe três passos práticos [05:15]:
 - Abraçar os fundamentos do ofício [05:15].
 - Rejeitar a culpa por falhas que são da estrutura [05:15].
 
-Mudar o eixo de validação para dentro devolve a autonomia sobre o próprio ofício e melhora a saúde mental [05:37]. Voltar ao núcleo da execução técnica não é derrota: é retomar o território da maestria [05:37].
+Para o vídeo, mudar o eixo de validação para dentro devolve a autonomia sobre o próprio ofício e melhora a saúde mental [05:37]. Voltar ao núcleo da execução técnica não é derrota: é retomar o território da maestria [05:37].
 
 O patrimônio real não é o lugar no organograma, mas as pessoas e as soluções [05:57]. A provocação final: como realinhar as métricas de sucesso para reconhecer os artífices invisíveis que trabalham ao nosso lado [06:19]?
 
@@ -68,9 +68,9 @@ O patrimônio real não é o lugar no organograma, mas as pessoas e as soluçõe
 
 ### O que é uma carreira em Y?
 
-É uma trilha de carreira em que a profundidade técnica conta como caminho legítimo de crescimento. Para o vídeo, ela precisa ser real, e não só existir no papel [04:54].
+É uma trilha de carreira em que a profundidade técnica conta como caminho legítimo de crescimento [04:54].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Gestão e estratégia](https://mauricio.issei.com.br/temas/gestao-e-estrategia), [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

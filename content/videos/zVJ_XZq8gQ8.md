@@ -8,14 +8,14 @@ resumo: "O vídeo explica o AWS Transit Gateway, o roteador regional que troca a
 fontes:
   - url: https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html
     titulo: "What is AWS Transit Gateway for Amazon VPC?"
-    sustenta: "Documentação da AWS. Sustenta a definição do Transit Gateway como hub de trânsito de rede que interliga VPCs e redes locais, e os tipos de anexo: VPC, VPN, gateway do Direct Connect, Connect e peering com outro Transit Gateway."
+    sustenta: "Documentação da AWS. Sustenta a definição do Transit Gateway como hub de trânsito de rede que interliga VPCs e redes locais, os tipos de anexo, entre eles VPC, VPN, gateway do Direct Connect, Connect e peering com outro Transit Gateway, e a cobrança por hora de anexo e por tráfego processado."
     verificada: true
   - url: https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html
     titulo: "How AWS Transit Gateway works"
-    sustenta: "Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões, a cobrança por hora de anexo e por tráfego processado e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança."
+    sustenta: "Documentação da AWS. Sustenta o Transit Gateway como roteador virtual regional, a tabela de rotas padrão e as adicionais, cada anexo associado a uma única tabela, a propagação de rotas de VPC, VPN e Direct Connect, as rotas estáticas na VPC apontando para o Transit Gateway, o peering entre regiões e os exemplos de saída centralizada para a internet e de inspeção numa VPC com appliance de segurança."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: AWS Transit Gateway
   publicado_em: 2025-11-04
@@ -67,7 +67,7 @@ O Transit Gateway troca a teia por um modelo centralizado [01:24]. Na documenta�
 
 O Transit Gateway tem dois componentes principais [02:06].
 
-Os anexos (*attachments*) são as portas de entrada e saída do hub. Toda rede que se liga ao Transit Gateway faz isso por um anexo [02:27]. Os tipos são [02:49]:
+Os anexos (*attachments*) são as portas de entrada e saída do hub. Toda rede que se liga ao Transit Gateway faz isso por um anexo [02:27]. O vídeo cita estes tipos [02:49]:
 
 - VPCs [02:49].
 - Túneis VPN que vêm do escritório [02:49].
@@ -83,7 +83,7 @@ A diferença está no escopo [03:09]:
 
 ## Um caso de uso
 
-O cenário é comum [03:31]. Duas VPCs de aplicação, A e B, não têm acesso direto à internet. Todo tráfego para a web passa por uma terceira VPC, C, com os firewalls e o NAT gateway. É um padrão clássico de segurança [03:52].
+O cenário é comum [03:49]. Duas VPCs de aplicação, A e B, não têm acesso direto à internet. Todo tráfego para a web passa por uma terceira VPC, C, com os firewalls e o NAT gateway. É um padrão clássico de segurança [03:52].
 
 O caminho do pacote [04:13]:
 
@@ -99,7 +99,7 @@ O resumo tem três ganhos [04:55]:
 - O controle fica centralizado, com um ponto único para monitorar [04:55].
 - Fica fácil compartilhar recursos, o que economiza tempo e dinheiro [04:55].
 
-Para o vídeo, o Transit Gateway é uma mudança na forma de pensar a rede: tratar a conectividade regional como serviço central, não como um monte de conexões gerenciadas à mão [05:15]. A pergunta final é onde um hub central poria ordem na sua própria infraestrutura [05:37].
+O vídeo cita uma frase que atribui ao guia oficial da AWS: o Transit Gateway não é só uma ferramenta, é uma mudança na forma de pensar a rede. A ideia é tratar a conectividade regional como serviço central, não como um monte de conexões gerenciadas à mão [05:15]. A pergunta final é onde um hub central poria ordem na sua própria infraestrutura [05:37].
 
 ## Perguntas frequentes
 

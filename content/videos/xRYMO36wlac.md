@@ -5,8 +5,8 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "O vídeo apresenta uma estratégia para aprender a aprender que une metacognição (planejar, regular e avaliar o próprio aprendizado) e pensamento computacional (decompor, reconhecer padrões, abstrair e criar algoritmos). A pesquisa que ele resume chama a união de EMPPC e a testou no treino de alunos do ensino fundamental para a Olimpíada Brasileira de Robótica."
-revisado_por: "Maurício Yokoyama Issei"
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional"
   publicado_em: 2025-11-18

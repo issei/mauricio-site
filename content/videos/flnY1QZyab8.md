@@ -10,7 +10,7 @@ fontes:
     titulo: "AWS Lambda Web Adapter User Guide"
     sustenta: "Guia do projeto (repositório aws/aws-lambda-web-adapter). Sustenta que a ferramenta roda aplicações web feitas com frameworks conhecidos no Lambda sem mudar o código, que roda como extensão do Lambda, que converte os eventos do Lambda em requisições HTTP enviadas à aplicação, os frameworks citados (Express.js, Next.js, Flask, Spring Boot, ASP.NET, Laravel e qualquer aplicação que fale HTTP 1.1/1.0), que a mesma imagem Docker roda no Lambda, no EC2, no Fargate e na máquina local, e os recursos de streaming de resposta, gatilhos que não são HTTP (SQS, SNS, S3, DynamoDB, Kinesis, Kafka, EventBridge), desligamento organizado e várias requisições simultâneas com Lambda Managed Instances. Os limites de 6 MB e 2 MB/s citados no vídeo não estão nesta página."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: Análise  Lambda Web Adapter
@@ -57,18 +57,18 @@ A compatibilidade é ampla: o adaptador funciona com quase qualquer framework we
 
 O adaptador só entra em ação dentro do ambiente Lambda. Por isso, a mesma imagem de contêiner pode rodar em várias plataformas sem mudança [03:48]: no Lambda, pela escala do serverless; no AWS Fargate, para tarefas mais longas; ou na máquina local, para desenvolver [04:08].
 
-Segundo o vídeo, a integração é simples [04:08]:
+Segundo o vídeo, a integração é simples [04:21]:
 
-- Com contêiner, é uma linha a mais no Dockerfile [04:08].
+- Com contêiner, é uma linha a mais no Dockerfile [04:25].
 - Com pacote zip, é anexar uma *layer* pública do Lambda e configurar uma variável de ambiente [04:29].
 
 ## Recursos avançados
 
-O adaptador faz mais do que traduzir [04:29]:
+O adaptador faz mais do que traduzir [04:48]:
 
 - Streaming de resposta, que faz a página começar a carregar mais rápido [04:51].
 - Gatilhos que não são HTTP, como uma mensagem numa fila SQS, entregues à aplicação como requisição [04:51].
-- Desligamento organizado e processamento de várias requisições ao mesmo tempo [04:51].
+- Desligamento organizado e processamento de várias requisições ao mesmo tempo [05:05]. Segundo o guia do projeto, as requisições simultâneas dependem do Lambda Managed Instances.
 
 Segundo o vídeo, no streaming de resposta, o que passa dos 6 MB iniciais tem taxa máxima de 2 MB por segundo. É um ponto de atenção para aplicações que enviam muitos dados de uma vez [05:11].
 

@@ -10,7 +10,7 @@ fontes:
     titulo: "Lambda durable functions - AWS Lambda"
     sustenta: "Guia do desenvolvedor do AWS Lambda. Sustenta que as durable functions criam aplicações e workflows de vários passos que rodam por até um ano, usam checkpoints para acompanhar o progresso e se recuperam de falhas por replay, reexecutando do começo e pulando o trabalho já feito, que as esperas suspendem a execução sem cobrança de computação, as linguagens suportadas e a comparação com o Step Functions: durable functions para workflows acoplados à lógica de negócio dentro do Lambda; Step Functions para orquestrar vários serviços da AWS com DSL em grafo ou designer visual."
     verificada: true
-revisado_por: "Maurício Yokoyama Issei"
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: O Padrão Stateful Serverless
@@ -79,7 +79,7 @@ O exemplo é um fluxo de aprovação de despesas: validar o relatório, esperar 
 
 ## Custo e testes
 
-Segundo o vídeo, num cenário de 50.000 execuções por mês, a orquestração custaria cerca de 25 dólares com Step Functions e cerca de 4,50 dólares com durable functions, uma redução de 82% [04:35]. O motivo principal é não pagar computação durante as esperas longas [04:57].
+Segundo o vídeo, num cenário de 50.000 execuções por mês, a orquestração custaria cerca de 25 dólares com Step Functions e cerca de 4,50 dólares com durable functions, uma redução de 82% [04:35]. Para o vídeo, o motivo principal é não pagar computação durante as esperas longas [04:57].
 
 Para o vídeo, a maior mudança está nos testes [04:57]. Se o workflow é só código, dá para testá-lo localmente com as ferramentas de sempre. É possível simular o workflow de uma semana inteira e rodar o teste em milissegundos, sem subir nada para a nuvem [05:18].
 
@@ -96,10 +96,10 @@ Para o vídeo, o padrão é uma nova forma de pensar arquitetura: simplifica o d
 
 ## Perguntas frequentes
 
-### Como uma função serverless pausa por dias sem custo?
+### Como uma função serverless pausa por dias sem custo de computação?
 
 Pelo modelo de replay: na pausa, o serviço grava um checkpoint e desliga a função. Na retomada, a função roda de novo e pula o que já foi feito [02:49].
 
 ### Quando o Step Functions é a melhor escolha?
 
-Quando é preciso orquestrar vários serviços da AWS, quando o fluxo visual ajuda na auditoria ou quando a ramificação é complexa demais para ler só no código [06:00].
+Quando é preciso orquestrar vários serviços da AWS, quando o fluxo visual ajuda na auditoria ou quando a ramificação é tão complexa que um diagrama ajuda muito [06:16].

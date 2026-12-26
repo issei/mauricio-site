@@ -29,7 +29,7 @@ Nem todo problema precisa de agente [01:23]:
 
 A saída do gargalo começa pela modularidade [02:05]. A primeira camada são as skills, blocos de construção de conhecimento especializado [02:05].
 
-Segundo o vídeo, uma frase de Débora Folone resume a mudança de mentalidade: os agentes não morreram, mas o papel deles mudou. A capacidade de uma IA moderna está na biblioteca de skills, não no agente [02:27].
+O vídeo cita uma frase provocativa de Débora Folone, sem lê-la em voz alta, e faz a ressalva: os agentes não morreram, mas o papel deles mudou [02:20]. A capacidade de uma IA moderna está na biblioteca de skills, não no agente [02:27].
 
 A melhor analogia é o manual de onboarding de um funcionário novo: um pacote de conhecimento que ensina a IA a fazer algo específico, como analisar dados de vendas ou fazer o deploy de uma aplicação [02:49]. A Anthropic usa a mesma comparação. A IA consulta esse manual só quando precisa [02:49].
 
@@ -50,7 +50,7 @@ O que torna as skills eficientes é a revelação progressiva (*progressive disc
 
 A camada seguinte organiza as skills em processos de vários passos: os playbooks [03:53]. Um playbook é uma receita: execute a skill A; com o resultado, chame a skill B; se a condição X acontecer, use a skill C [04:15]. Ele funciona como um *system prompt* reutilizável, que garante que tarefas complexas e repetitivas sejam feitas sempre do mesmo jeito [04:36].
 
-A regra prática para escolher [04:36]:
+A regra prática do vídeo para escolher [04:36]:
 
 - Instruções específicas de um repositório, como rodar os testes deste projeto, são uma skill [04:36].
 - Um processo genérico, aplicável a vários projetos ou equipes, como gerar um relatório semanal de desempenho, é um playbook [04:57].
@@ -85,7 +85,7 @@ Numa frase: poucos agentes como maestros, muitos playbooks como partituras e uma
 
 ### Qual a diferença entre skill e playbook?
 
-A skill guarda conhecimento específico, muitas vezes de um repositório, como rodar os testes de um projeto. O playbook é um processo genérico que encadeia várias skills e serve a vários projetos [04:36].
+Segundo o vídeo, a skill guarda conhecimento específico, muitas vezes de um repositório, como rodar os testes de um projeto. O playbook é um processo genérico que encadeia várias skills e serve a vários projetos [04:36].
 
 ### O que é revelação progressiva?
 
@@ -93,9 +93,9 @@ A skill guarda conhecimento específico, muitas vezes de um repositório, como r
 
 ## Fontes
 
-- [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills): Post de engenharia da Anthropic (16/10/2025), de Barry Zhang, Keith Lazuka e Mahesh Murag. Sustenta a definição de Agent Skills como pastas organizadas de instruções, scripts e recursos que o agente descobre e carrega sob demanda, o arquivo SKILL.md com front matter YAML de nome e descrição, a revelação progressiva em três níveis (nome e descrição no início, o SKILL.md completo quando relevante, os arquivos extras só se necessário) e a comparação de criar uma skill com montar um guia de onboarding para um funcionário novo.
+- [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills): Post de engenharia da Anthropic (16/10/2025), de Barry Zhang, Keith Lazuka e Mahesh Murag. Sustenta a definição de Agent Skills como pastas organizadas de instruções, scripts e recursos que o agente descobre e carrega sob demanda, o arquivo SKILL.md com front matter YAML de nome e descrição, a revelação progressiva em três níveis (nome e descrição no início, o SKILL.md completo quando relevante, os arquivos extras só se necessário) e a comparação de criar uma skill com montar um guia de onboarding para um funcionário novo.
 
-Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

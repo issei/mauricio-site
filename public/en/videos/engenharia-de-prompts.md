@@ -6,7 +6,7 @@ The video features prompt engineering: the difference between vague request and 
 Maurício Yokoyama Issei video, published on October 23, 2025 (5 min 5 s).
 Watch: https://www.youtube.com/watch?v=ztGM0zFehbQ
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The right question
 
@@ -37,13 +37,13 @@ From it came more advanced techniques [02:48]:
 
 - The line of thought (*thread of thought*), which helps not to get lost in chaotic information [03:09].
 - The chain of contrastive thought, which teaches with examples of right and wrong reasoning [03:09].
-- The RAG, increased generation by recovery, which gives the AI the power to seek external information to ensure correct answers [03:09].
+- The RAG, increased generation by recovery, which gives AI the power to seek external information to improve responses [03:26].
 
-## Where's that going?
+## Where does this go?
 
 The skill evolves quickly, and the industry already creates tools for it [03:31]. According to the video, the Prompt Engineering Guide repository in GitHub had already passed 65,000 stars, an interest comparable to that of large open source projects [03:51]. In the copy read for this article, in November 2026, there were 80 thousand.
 
-Create the perfect prompt by hand all the time weary: it is the fatigue of prompt [04:11]. So automation is the next bet. The video cites the Google Vertex AI Prompt Optimizer, which tests and refines prompts systematically [04:11]. The Google Cloud documentation describes two modes: a zero-shot optimizer, for a real-time prompt, and a data-oriented prompt, which scores the answers with metrics defined by the person [04:11].
+Create the perfect prompt by hand all the time weary: it is the fatigue of prompt [04:11]. So automation is the next bet. The video cites Google's Vertex AI Prompt Optimizer, which tests and refines prompts systematically [04:21]. The current Google Cloud documentation describes three modes: a zero-shot optimizer, for a real-time prompt; a few-shot, which part of examples of answers that did not meet expected; and a data-oriented one, which scores the responses with metrics defined by the person.
 
 Instead of a person testing variations for hours, the machine does so in minutes [04:33]. The final reflection: as the AI becomes more intelligent, the most important human ability may no longer be to have the answer and become to ask the right question [04:54].
 
@@ -60,9 +60,9 @@ It is asking the model to show the reasoning step by step before the final answe
 ## Fonts
 
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): DAIR Repository.AI at GitHub (MIT License), with guides, articles, classes and notebooks on prompt engineering, context engineering, RAG and AI agents. Supports the guide with zero-shot, few-shot, chain of thought and increased generation by recovery and shows 80,000 stars in the copy read (11/2026); the older video cites more than 65 thousand.
-- [Optimize prompts ](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-optimizer): Google Cloud Documentation. It supports that the prompt optimizer automatically improves the performance of the prompts by rewriting the system instructions, with a zero-shot optimiser, for a real-time prompt, and a data-oriented optimiser, which runs the model in labeled examples and scores the responses with metrics defined by the person.
+- [Optimize prompts ](https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-optimizer): Google Cloud Documentation. Sustains that the prompt optimizer automatically improves the performance of the prompts by rewriting the system instructions, with a zero-shot optimiser, for a real-time prompt, a few-shot, which refines the instructions from examples of responses that did not meet expected, and a data-oriented one, which runs the model in labeled examples and scores the responses with metrics defined by the person.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [AI tools](https://mauricio.issei.com.br/temas/ferramentas-de-ia), [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica)
 
@@ -101,7 +101,7 @@ Do you like the contents? Leave your like, share with those who need to learn to
 
 _Automatic transcript, not revised._
 
-You know, what if the most important skill in the future isn't having all the answers, but knowing how to ask the right questions? That's what we're gonna talk about today. Let's dive into the art and science of talking to artificial intelligence, an area people call pronte engineering. Look at that phrase, it's just James Bond asking for a drink, right? But actually that's the perfect analogy for one of the most crucial skills in technology today, the one in ready engineering. Think about it, it's the difference between coming and ordering coffee and ordering an oatmeal can with an extra dose of espresso. A vague request gives you a generic standard result. Already a very specific instruction. Oh, that gives you exactly what you want. And that's where the cat jumps, the essence of engineering prontes. Okay, cool. But how do we get out of a vague request and get into this super specific instruction? The secret is to think of the prompt, as if
+You know, what if the most important skill in the future isn't having all the answers, but knowing how to ask the right questions? That's what we're gonna talk about today. Let's dive into the art and science of talking to artificial intelligence, an area people call pronte engineering. Look at that phrase, it's just James Bond asking for a drink, right? But that's actually the perfect analogy for one of the most crucial skills in technology today, the one in ready engineering. Think about it, it's the difference between coming in and ordering coffee and ordering an oatmeal can with an extra dose of espresso. A vague request gives you a generic standard result. Already a very specific instruction. Oh, that gives you exactly what you want. And that's where the cat jumps, the essence of engineering prontes. Okay, cool. But how do we get out of a vague request and get into this super specific instruction? The secret is to think of the prompt, as if
 
 [1:01] was a recipe, you know? With some essential ingredients. All good promise. First the task, which is basic, what you want the AI to do, simple and direct. Then, to refine the thing, we can add context, like, give her background information. And if we want to be even more precise, then the examples come in to show exactly what is expected. And finally, the format, how the answer should be delivered. And there's a very powerful way to give that context, which is system instructions. They're like the rules of the game we define before the conversation even begins. It's like saying to an assistant: "Look, from now on, act like an expert in medieval history" or whatever, just answer me in the form of high kai. These instructions basically create the personality of there even before the first question. Okay? Let's get to the practical part now. Let's see how to give examples of such shots. You can change from water to wine to AI's response. And here
 
@@ -109,4 +109,4 @@ You know, what if the most important skill in the future isn't having all the an
 
 [3:03] the thinking cabia was only the beginning of history. From it, a lot of other advanced techniques began to appear, each designed to solve even more hairy problems. For example, it has the line of thought that helps not to get lost in the midst of chaotic information. Already the chain of thought contrasts. It teaches there to learn from mistakes, showing examples of what is right thinking and wrong thinking. And there's also HG, which basically gives AI the power to research external information in real time, as a human researcher to ensure that the answers are correct, okay? And where is all this going? The main point is that this skill is evolving at an incredible and clear speed, the industry is already looking into it, creating tools to make everything even more powerful. And the scale of this is huge. To get a sense of it, a GitHub repository called Prompts Engineering Guide has passed 65,000 1 star developers. That, guys, is a level of interest that hits head-on with
 
-[4:04] some of the world's largest open source projects. It's a lot, just that we're going to combine, keep creating the perfect prompt every time in the hand gets tired, right? It's what people call prompt fatigue. And that's precisely why automation is becoming the next big bet in the area. There are already tools for this, such as Vertex AI Prompt Optimizer from Google. They follow a very systematic process to automatically test and refine prompt. What does that mean in practice? That instead of a person spending hours testing variations, the machine does it in minutes. The process is optimized, ensuring the best possible result and in a much faster way. And all this leads us to a final reflection, right? As the AI becomes more and more intelligent, will the most important human ability no longer be having the answer, but mastering the art of asking the right question?
+[4:04] some of the world's largest open source projects. It's a lot, just that we're going to combine, keep creating the perfect prompt every time in the hand it gets tired, right? It's what people call prompt fatigue. And that's precisely why automation is becoming the next big bet in the area. There are already tools for this, such as Vertex AI Prompt Optimizer from Google. They follow a very systematic process to automatically test and refine prompt. What does that mean in practice? That instead of a person spending hours testing variations, the machine does it in minutes. The process is optimized, ensuring the best possible result and in a much faster way. And all this leads us to a final reflection, right? As the AI becomes more and more intelligent, will the most important human ability no longer be having the answer, but mastering the art of asking the right question?

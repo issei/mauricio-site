@@ -6,21 +6,21 @@ The video explains what machine learning is and how it differs from traditional 
 Video by Maurício Yokoyama Issei, published on January 4, 2026 (6 min 42 s).
 Watch: https://www.youtube.com/watch?v=flpk6JCiMvc
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## How Machines Learn
 
-The video proposes to understand machine learning, or machine learning, and how machines learn [00:00]. The starting point is everyday: the streaming service that seems to guess the film or music that the person wants at that time [00:00]. Much of this recommendation comes from machine learning [00:21].
+The video proposes to understand machine learning, or machine learning, and how machines learn [00:00]. The starting point is everyday: the streaming service that seems to guess the film or music that the person wants at that moment [00:15]. Much of this recommendation comes from machine learning [00:21].
 
 ## What changes in relation to traditional programming
 
-Machine learning is a way to teach computers how to learn. Instead of strict instructions, the machine receives a lot of data and discovers patterns alone. It is a branch of artificial intelligence [00:41].
+Machine learning is a way to teach computers how to learn. Instead of rigid instructions, the machine receives a lot of data and discovers patterns by itself. It is a branch of artificial intelligence [00:41].
 
 In traditional programming, the developer writes the rule: "If X happens, do Y". Everything is explicit [01:04]. In machine learning, the computer receives thousands of examples of X and Y and learns the relationship between them. It is the difference between receiving an instruction manual and learning from experience [01:04].
 
 ## Supervised and unsupervised
 
-Most approaches fit into two categories, and the difference is in the data [01:24]:
+Most approaches fit into two categories, and the difference is in the data [01:37]:
 
 - Supervised learning: each data already comes with the right answer, a label, as a teacher who gives examples with the feedback [01:46].
 - Unsupervised learning: the machine receives raw data, without label, and needs to find a structure alone, such as grouping similar things [01:46].
@@ -29,14 +29,14 @@ A classic example of supervised learning is linear regression. With historical s
 
 Unsupervised side is k-means. It does not try to predict a value: it organizes the data and finds natural groups without anyone telling which groups to look for [02:28].
 
-This is what streaming services do: they use clustering algorithms (*clustering*), like k-means, to gather people with similar tastes. If many people in a group liked a movie, other people in the same group have a great chance of liking it too [02:49].
+According to the video, this is what streaming services do: they use clustering algorithms (*clustering*), like k-means, to gather people with similar tastes. If many people in a group liked a movie, other people in the same group have a great chance of liking it too [02:49].
 
 ## The workflow of a model
 
 Creating a template is a structured process [03:11]. The flow usually has four steps [03:11]:
 
 1. Prepare the data, which almost always need cleaning [03:11].
-2. Choose the right algorithm for the problem, among dozens of options [03:11].
+2. Choose the right algorithm for the problem, among dozens of options [03:25].
 3. Make fine tuning to optimize the model [03:32].
 4. Evaluate, to make sure that the model works in the real world [03:32].
 
@@ -44,9 +44,9 @@ As an example of iterative process, the video shows a genetic algorithm, inspire
 
 ## Underfitting and overfitting
 
-One of the greatest challenges of adjustment is balance [03:53]:
+One of the biggest challenges of adjustment is balance [03:53]:
 
-- Underfitting: the model is too simple and ignores important information [03:53].
+- Underfitting: the model is too simple and ignores important information [04:05].
 - Overfitting: the model is too complex, decorates training data, including noise, and does not work well with new data [04:15].
 
 The key to balance is in hyperparameters. They are not learned from data; they are defined before training [04:15]. The video compares them to the buttons of a radio, adjusted until it finds the cleanest signal, that is, the best performance [04:37].
@@ -66,7 +66,7 @@ Hence the debate between two types of model [05:18]:
 
 For a long time, the general idea was that there is an exchange: maximum precision would require the complexity of a black box, and understanding the model would require less precision [06:00].
 
-According to the video, more recent research argues that this exchange can be a myth, and the new frontier is to seek precise and transparent models at the same time [06:00]. Cynthia Rudin's article goes in this direction: it argues that, in high-risk decisions, explaining black-box models tends to perpetuate bad practices, and that the way is to design interpretable models from the beginning.
+According to the video, more recent research argues that this exchange can be a myth, and the new frontier is to seek precise and transparent models at the same time [06:00]. Cynthia Rudin's article goes in this direction: the full text calls myth the mandatory exchange between precision and interpretability and argues that, in high-risk decisions, explaining black box models tends to perpetuate bad practices, and that the way is to design interpretable models from the beginning.
 
 The question remains: how to build systems in which one trusts not only the result, but also the process [06:21]?
 
@@ -82,9 +82,9 @@ It is when the model becomes too complex, decorates training data, including noi
 
 ## Fonts
 
-- [Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead](https://arxiv.org/abs/1811.10154v3): Cynthia Rudin's article (arXiv, version 3 of 22/9/2019). It maintains that trying to explain black box models, instead of creating interpretable models from the beginning, tends to perpetuate bad practices in high-risk decisions, and that the way is to design models that are already born interpretable. The abstract of the article does not deal with the exchange between precision and interpretability.
+- [Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead](https://arxiv.org/abs/1811.10154v3): Cynthia Rudin's article (arXiv, version 3 of 22/9/2019). It maintains that trying to explain black box models, instead of creating interpretable models from the beginning, tends to perpetuate bad practices in high-risk decisions, and that the way is to design models that are already born interpretable. The summary of the article does not deal with the exchange between precision and interpretability.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Data and decision-making](https://mauricio.issei.com.br/temas/dados-e-decisao)
 
@@ -118,7 +118,7 @@ If you want to go beyond the “buzzword” and really understand Machine Learni
 
 _Automatic transcript, not revised._
 
-[0:00] Hello, today we will dive deep to discover one of the most fascinating fields of technology, machine learning or machine learning. Let's understand once and for all how machines really learn to think. For starters, let's think about something from our day to day. Do you know when a streaming service seems to guess exactly the movie we're in the mood for or the perfect music for that moment? Yeah, the answer to that magic is mostly in machine learning. Right? So let's dig a little deeper so we can understand how they get into these precise recombinations. First we need to define exactly what machine and learning is and more important how it is different from the programming we have known so far. Basically machine learning is a way to teach computers how to learn. Instead of giving a set of super rigid instructions, we feed the machine with a lot of data and from there she discovers the patterns herself. It's a branch of artificial intelligence, you know? A very important step to create systems that
+[0:00] Hello, today we will dive deep to discover one of the most fascinating fields of technology, machine learning or machine learning. Let's understand once and for all how machines really learn to think. For starters, let's think about something from our day to day. Do you know when a streaming service seems to guess exactly the movie we're in the mood for or the perfect music for that moment? Yeah, the answer to that magic is mostly in machine learning. Right? So let's dig a little deeper so we can understand how they get into these precise recombinations. First, we need to define exactly what machine and learning is, and more importantly, how it is different from the programming we have known so far. Basically machine learning is a way to teach computers how to learn. Instead of giving a set of super rigid instructions, we feed the machine with a lot of data and from there she discovers the patterns herself. It's a branch of artificial intelligence, you know? A very important step to create systems that
 
 [1:01] are indeed intelligent. And look, this slide right here shows this key flip in a brilliant way. In traditional programming, the developer writes the code type: "If X happens, do Y." It's all explicit. As a machine learning, the game turns. The computer receives thousands of examples of X and Y and it itself learns what the relationship between them is. It's a difference between getting an instruction manual and learning from experience, okay? But how do you teach a machine in practice? There are several approaches, but most of them fit into two major categories. Let's take a look now at how this works with supervised and unsupervised learning. The crucial difference here is in the data. In supervised learning, every piece of information the machine receives already comes with the right answer, with a label. It's like a teacher giving examples with the feedback. In the supervised, the machine receives a lot of cross data, without any label. And her job is to find a structure there alone, like group
 
@@ -126,7 +126,7 @@ _Automatic transcript, not revised._
 
 [3:04] High. Okay, the theory is making sense, but how does it work in practice, in the day-to-day life of those who work with it? Creating a machine learning model is a well-structured process. It's like having a full toolbox at your disposal. The workflow usually follows these steps here. It all starts with the data that, look, almost always need a good cleaning. Then comes the right algorithm for the problem and there are dozens. Here comes the fine-tuning part to optimize the model and finally the evaluation to make sure that the model will work properly in the real world. And just to get a visual idea of this kind of process, take a look at this flowchart. It shows a genetic algorithm that is inspired by natural evolution. It creates a population of solutions and evolves them, crossing, making mutations and selecting the best each generation. This shows how the creation of a model is a process that is repeated and sometimes very complex. During this step of adjustment, one of the biggest challenges is to find
 
-[4:05] the perfect balance. If the model is too simple, it may end up ignoring important information. That's what we call underfeing. Now, if it's too complex, it can decorate training data, including noise, and not work well with new data. That's overfeiting. Gold is finding the middle ground and the key to finding this balance is in hyperparameters. This quote describes their role in a perfect way. They are not learned from the data, they are defined before training. Think of them as the buttons of a radio that we adjust to find the cleanest signal, that is, the best performance of the model. Okay? With all this base, let's broaden our eyes a little. Machine learning is not just an academic concept, no. He's already renovating entire industries and raising very important questions about the future of technology. And seriously, the ML is everywhere, from the system that approves or denies a purchase on the credit card in seconds to the ads that appear on the phone. Each of these applications uses the principles we talked about.
+[4:05] the perfect balance. If the model is too simple, it may end up ignoring important information. That's what we call underfeing. Now, if it's too complex, it can decorate the training data, including noise, and not work well with new data. That's overfeiting. Gold is finding the middle ground and the key to finding this balance is in hyperparameters. This quote describes their role in a perfect way. They are not learned from the data, they are defined before training. Think of them as the buttons of a radio that we adjust to find the cleanest signal, that is, the best performance of the model. Okay? With all this base, let's broaden our eyes a little. Machine learning is not just an academic concept, no. He's already renovating entire industries and raising very important questions about the future of technology. And seriously, the ML is everywhere, from the system that approves or denies a purchase on the credit card in seconds to the ads that appear on the phone. Each of these applications uses the principles we talked about
 
 [5:06] to make smart decisions all the time. And that brings us to an issue that is perhaps the most fundamental of all. As we delegate more and more decisions to these systems, trust becomes the key word. If a model denies a loan or helps in a medical diagnosis, we need to understand why that decision was made. And this is where we enter the great debate between black box models and interpretable models. A black box, like a super complex neural network, may be incredibly accurate, but her decision-making process is so complicated that it's almost impossible for a human to understand. On the other hand, the interpretable model is thought from the beginning to be transparent, even if that theoretically means giving up a little complexity. For a long time, the general idea in the field was exactly that, that there is an exchange. If we wanted maximum precision, we'd have to accept the complexity of a black box. Now, if the goal was to understand the model,
 

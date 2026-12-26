@@ -6,7 +6,7 @@ The video reads the Blue Lock anime as a five-point career method: breaking with
 Video by Maurício Yokoyama Issei, published on July 17, 2026 (7 min 39 s).
 Watch: https://www.youtube.com/watch?v=r8hLOS-KoLA
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## From field to office
 
@@ -26,9 +26,9 @@ According to the video, this philosophy attracts criticism, because some compare
 
 ## Positive Selfishness
 
-The series redefines the ego. Instead of arrogance, ego is a psychological tool: a game style of life itself, a state of radical authenticity [02:46]. It is to stop hiding behind false modesty and maintain firm confidence in one's own potential, even under pressure [03:07].
+The series redefines the ego. Instead of arrogance, ego is a psychological tool: a play style of life itself, a state of radical authenticity [02:46]. It is to stop hiding behind false modesty and maintain firm confidence in one's own potential, even under pressure [03:07].
 
-The video quotes coach Jürgen Klopp, who would say attackers need to be selfish to get to the top [03:07]. In the corporate world, according to the video, the search for its own goals and a structured individualism usually move high performance executives [03:28].
+The video quotes coach Jürgen Klopp, who would say attackers need to be selfish to reach the top [03:07]. In the corporate world, according to the video, the search for its own goals and a structured individualism usually move high performance executives [03:28].
 
 ## Continuous evolution
 
@@ -67,19 +67,19 @@ The final reflection asks if the person enters the career game to win or just no
 
 ### What is positive selfishness at Blue Lock?
 
-It is to treat ego as a tool, not as arrogance: to trust one's own potential and to assume one's own vision, even under pressure [02:46].
+It is to treat ego as a tool, not as arrogance: to trust one's own potential, with authenticity [03:01].
 
 ### What's the gold formula?
 
 It is to turn an occasional hit into a replicable process: discover your unique ability, dismantle faults without guilt and use this ability to enter the flow [05:34].
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Management and strategy](https://mauricio.issei.com.br/temas/gestao-e-estrategia), [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 
 ## About the video
 
-You think Blue Lock is just a football anime? Think again. Muneyuki Kaneshiro's work is in fact a manifesto on self-affirmation and a psychological treatise on individual excellence
+You think Blue Lock is just a football anime? Think again. Muneyuki Kaneshiro's work is actually a manifesto about self-affirmation and a psychological treatise on individual excellence
 .
 In this video, we dived into the "Ditatorship of the Ego" to understand how the radical teachings of Jinpachi Ego can be applied in any professional area to make you the protagonist of your own trajectory
 .
@@ -104,7 +104,7 @@ _Automatic transcript, not revised._
 
 Hey, guys. Welcome to another analysis today. We're gonna dive headfirst into a connection that's at least unusual. Imagine, on the one hand we have that super intense universe, full of pressure and stress from sports animes, more specifically the absolute success that is the Blue Lock series. And on the other side, our reality. The corporate labor market, which we know well, is relentless and hypercompetitive. But how do these two realities connect? That's exactly what we're going to find out now. The big question that guides our investigation is this: what does a story about radical training and even half-crazy young football attackers have to teach us about building a solid bulletproof career in any area of activity? The answer, incredible as it may seem, is in a very specific methodology that the anime proposes, a way of taking a talent that is average and turning it into an indisputable elite specialty.
 
-[1:02] To decode this methodology in a clear way, we will go through five quick points. One, the rebellion against collectivism. Two, the philosophy of positive selfishness. Three, the science of continuous evolution. Four, your gold formula. And five, protagonism and chemical reactions. We can begin. Point one, the rebellion against collectivism. First, we need to understand the cultural scenario against which this whole story is struggling. You know that old idea of avoiding friction at all costs? Yeah. The traditional Japanese culture, as well as various corporate cultures throughout the world, values too much the a, which is basically social harmony. There is even a very famous proverb that says that the nail that stands out should be hammered, that is, keep in yours. Only ironically, while today's corporate world tries to motivate the crowd with ping-pong table and pizza day, the project architect in the series, J Patio, kicks the door and demands a total break. He charges a hyper individualism,
+[1:02] To decode this methodology in a clear way, we will go through five quick points. One, the rebellion against collectivism. Two, the philosophy of positive selfishness. Three, the science of continuous evolution. Four, your gold formula. And five, protagonism and chemical reactions. We can begin. Point one, the rebellion against collectivism. First, we need to understand the cultural scenario against which this whole story is struggling. You know that old idea of avoiding friction at all costs? Yeah. The traditional Japanese culture, as well as various corporate cultures throughout the world, values too much the a, which is basically social harmony. There is even a very famous proverb that says that the nail that stands out should be hammered, that is, keep in yours. Only ironically, while today's corporate world tries to motivate the crowd with ping-pong table and pizza day, the project architect in the series, J Patio, kicks the door and demands a total break. He charges hyperindividualism,
 
 [2:02] no peaceful adjustment. The focus here is absolute domination. It is literally being the nail that stands out and spills the hammer. And of course this generates debate, reporting impartially what the media usually point to. This most extreme philosophy attracts criticism, yes, because many people parallel with ideologies more to the right and that rhetoric of survival of the fittest. But what the sources show is that within the universe of the work, this competition of everything or Nothing serves as a direct remedy against herd thinking. It's a blow to the cast bureaucrat and that paralyzing fear of failing that makes the professional just pass the ball so they don't have to take the heat. Which brings us to point two, the philosophy of positive selfishness. This is where we understand the exact mentality to survive in the environment where error is simply not an option. Pay close attention to this, because the series completely redefines the word ego. Forget the idea of ego as a toxic and destructive arrogance. He's seen here as a superfunctional psychological tool. Positive selfishness is
 

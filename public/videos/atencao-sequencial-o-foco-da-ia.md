@@ -15,7 +15,7 @@ Num oceano de informação, como saber o que é relevante [00:20]? O problema te
 
 ## O dilema do palheiro
 
-Testar cada combinação possível de dados é um problema NP-difícil, segundo a ciência da computação [00:43]. O post do Google Research confirma: a seleção de características é NP-difícil. Conforme os dados crescem, o tempo para resolver por força bruta explode e fica impossível [01:04]. O vídeo compara a abrir um cofre infinito testando uma chave de cada vez [01:04].
+Escolher o melhor subconjunto de dados é um problema NP-difícil, segundo a ciência da computação [00:43]. O post do Google Research confirma isso para a seleção de características. Conforme os dados crescem, o tempo para resolver por força bruta explode e fica impossível [01:04]. O vídeo compara a abrir um cofre infinito testando uma chave de cada vez [01:04].
 
 ## A abordagem gulosa
 
@@ -39,7 +39,7 @@ O processo é um ciclo [03:35]:
 
 ## Onde isso se aplica
 
-Esse tipo de algoritmo já ajuda em problemas complexos [03:55]: analisar DNA para achar o gene ligado a uma doença, desenvolver remédios e otimizar os grandes modelos de linguagem [04:15]. O post do Google Research cita seleção de características, poda de LLMs, sistemas de recomendação, descoberta de remédios e genômica.
+Segundo o vídeo, esse tipo de algoritmo já é usado em problemas complexos [04:10]: analisar DNA para achar o gene ligado a uma doença, desenvolver remédios e otimizar os grandes modelos de linguagem [04:15]. O post do Google Research é mais contido: trata a poda de LLMs, a descoberta de remédios e a genômica como direções futuras da técnica.
 
 O objetivo é uma IA mais eficiente: a mesma capacidade de resolver problemas com um custo computacional muito menor [04:37]. A pergunta final: se a IA já consegue focar num único gene, que outros sinais escondidos ainda vai encontrar [04:37]?
 
@@ -51,13 +51,13 @@ O objetivo é uma IA mais eficiente: a mesma capacidade de resolver problemas co
 
 ### Por que a Sequential Attention é mais rápida que a abordagem gulosa?
 
-Porque faz a seleção num único treinamento, usando os pesos de atenção do próprio modelo, em vez de treinar o modelo de novo para cada característica candidata [02:10].
+Porque faz a seleção num único treinamento [02:10], usando os pesos de atenção do próprio modelo [02:48]. Segundo o post do Google Research, a abordagem gulosa precisa treinar ou reavaliar o modelo para cada característica candidata.
 
 ## Fontes
 
-- [Sequential Attention: Making AI models leaner and faster without sacrificing accuracy](https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/): Post do Google Research (4/2/2026), de Thomas Fu e Kyriakos Axiotis. Sustenta que a seleção de características é NP-difícil, que a seleção gulosa padrão exige retreinar ou reavaliar o modelo para cada característica candidata a cada passo, que a Sequential Attention faz a seleção dentro de um único treinamento, adicionando de forma permanente a característica com maior peso de atenção, os resultados competitivos ou de ponta em benchmarks, a equivalência com o Orthogonal Matching Pursuit na regressão linear e as aplicações em seleção de características, poda de LLMs, sistemas de recomendação, descoberta de remédios e genômica.
+- [Sequential Attention: Making AI models leaner and faster without sacrificing accuracy](https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/): Post do Google Research (4/2/2026), de Thomas Fu e Kyriakos Axiotis. Sustenta que a seleção de características é NP-difícil, que a seleção gulosa padrão exige retreinar ou reavaliar o modelo para cada característica candidata a cada passo, que a Sequential Attention faz a seleção dentro de um único treinamento, adicionando de forma permanente a característica com maior peso de atenção, os resultados competitivos ou de ponta em benchmarks, a equivalência com o Orthogonal Matching Pursuit na regressão linear, o uso em sistemas de recomendação e, como direções futuras, a poda de LLMs, a descoberta de remédios e a genômica.
 
-Revisado por Maurício Yokoyama Issei em 25 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)
 

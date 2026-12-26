@@ -1,0 +1,33 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "O cérebro não espera instruções: tenta prever a próxima curva para economizar energia. Ele é, em essência, uma máquina de previsões [01:44].",
+        "problema": "Artigo sem fontes. O cérebro preditivo é uma teoria influente da neurociência, em debate, e aqui aparece como fato, sem \"segundo o vídeo\".",
+        "evidencia": "Sem fonte no artigo; o trecho não tem atribuição ao vídeo."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "Essa diferença não é fracasso: é o principal sinal de aprendizado",
+        "problema": "\"Principal\" é uma hierarquia discutível, afirmada como fato no corpo. A seção Perguntas frequentes já atribui a mesma ideia ao vídeo; o corpo não.",
+        "evidencia": "Perguntas frequentes: \"O vídeo trata essa diferença como o principal sinal de aprendizado\""
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "A batalha interna para dar o primeiro passo esgota qualquer pessoa [01:24].",
+        "problema": "Generalização discutível (o esgotamento da força de vontade é contestado na psicologia), sem atribuição ao vídeo. A resposta em Perguntas frequentes (\"essa batalha esgota\") repete o problema.",
+        "evidencia": "Sem fonte no artigo; o trecho não tem atribuição ao vídeo."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "ab2c4d5faa4d937592a6ccc0e2ac2c23d97b4a55e8b27c7c8d825b4552469962"
+}
