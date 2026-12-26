@@ -11,11 +11,11 @@ fontes:
     sustenta: Repositório oficial da NVIDIA (licença Apache-2.0). Sustenta a pergunta que a ferramenta responde (a skill é segura para instalar?), os números da pesquisa (no subconjunto de 31.132 skills analisadas, 26,1% têm vulnerabilidades e 5,2% mostram provável intenção maliciosa), a análise em dois estágios (estática rápida e semântica opcional por LLM), a consulta ao OSV.dev para dependências, os 71 padrões em 17 categorias, entre elas injeção de prompt, exfiltração de dados, escalada de privilégio e envenenamento de ferramentas MCP, a nota de 0 a 100, as saídas em terminal, JSON, Markdown e SARIF, a linha de base para aceitar achados conhecidos e o papel no pipeline NVIDIA Verified Skills.
     verificada: true
   - url: https://docs.nvidia.com/skills/scanning-agent-skills
-    titulo: Scanning Agent Skills — NVIDIA Skills documentation
-    sustenta: Documentação da NVIDIA. Sustenta que a análise semântica compara o que a skill diz fazer com o que o código parece fazer, que as verificações estáticas pegam strings suspeitas, riscos de dependência, APIs perigosas e permissões declaradas que não batem, e que a análise semântica pode enviar o conteúdo dos arquivos ao provedor de LLM configurado.
+    titulo: "Scan Agent Skills and Plugins Before Installation | NVIDIA Skill Documentation"
+    sustenta: "Documentação da NVIDIA. Sustenta que a análise semântica compara o que a skill diz fazer com o que o código parece fazer, que as verificações estáticas pegam strings suspeitas, riscos de dependência, APIs perigosas e permissões declaradas que não batem, e que a análise semântica pode enviar o conteúdo dos arquivos ao provedor de LLM configurado."
     verificada: true
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!"
   publicado_em: 2026-10-07
@@ -85,7 +85,7 @@ Essas skills rodam em ferramentas como Claude Code, Codex CLI e Gemini CLI com u
 
 A pergunta de toda equipe é: esta skill é segura para instalar? A resposta não pode depender só da popularidade do repositório [02:02].
 
-O SkillSpector é um scanner de segurança feito para skills de agentes de IA. Ele detecta vulnerabilidades, padrões maliciosos e riscos antes da instalação [02:23]. Ele faz parte do pipeline NVIDIA Verified Skills, que analisa, avalia e assina as skills antes da publicação [02:45].
+O SkillSpector é um scanner de segurança feito para skills de agentes de IA. Ele detecta vulnerabilidades, padrões maliciosos e riscos antes da instalação [02:23]. Ele faz parte do pipeline NVIDIA Verified Skills [02:45], que, segundo o repositório, analisa, avalia e assina as skills antes da publicação.
 
 ## Dois estágios de análise
 
@@ -94,7 +94,7 @@ A arquitetura combina duas técnicas [02:45]:
 - Análise estática rápida: expressões regulares para problemas conhecidos, árvores de sintaxe abstrata para achar chamadas perigosas em Python e consulta de vulnerabilidades (CVE) nas dependências [03:07].
 - Análise semântica opcional por LLM: dá o contexto que as ferramentas estáticas deixam passar [03:07].
 
-A análise semântica compara o que a skill diz fazer na documentação com o que o código tenta executar [03:29]. O exemplo do vídeo: uma ferramenta que promete formatar texto, mas cujo código tenta ler senhas do sistema [03:29]. Segundo o vídeo, isso leva a precisão a cerca de 87% e reduz os falsos positivos [03:50].
+A análise semântica compara o que a skill diz fazer na documentação com o que o código tenta executar [03:29]. O exemplo do vídeo: uma ferramenta que promete formatar texto, mas cujo código tenta ler senhas do sistema [03:29]. Segundo o vídeo, isso leva a precisão a cerca de 87% e reduz os falsos positivos [03:50]. O repositório não garante uma taxa de precisão e avisa que os achados não confirmados pela análise por LLM continuam no relatório.
 
 ## O que o scanner procura
 
@@ -112,7 +112,7 @@ Os achados viram uma nota de 0 a 100, que transforma dados de segurança em deci
 - De 21 a 50: risco médio, cuidado [05:15].
 - A partir de 51: risco alto ou crítico, com a recomendação de não instalar [05:15].
 
-Segundo o vídeo, a pesquisa mostrou que skills com scripts executáveis têm 2,12 vezes mais chance de serem vulneráveis. Por isso, o SkillSpector aplica um multiplicador de risco de 1,3 a essas skills [05:36].
+Segundo o vídeo, a pesquisa mostrou que skills com scripts executáveis têm 2,12 vezes mais chance de serem vulneráveis. Por isso, o SkillSpector aplica um multiplicador de risco de 1,3 a essas skills [05:36]. No repositório, o multiplicador vale para cada achado cujo arquivo é executável.
 
 ## Como implementar
 
@@ -129,7 +129,7 @@ A reflexão final pergunta que riscos ocultos estão hoje nos fluxos de desenvol
 
 ### Por que as skills de agentes são um risco?
 
-Porque rodam com acesso a arquivos, terminais e credenciais, quase sem revisão. Na amostra da NVIDIA, 26,1% das skills tinham alguma vulnerabilidade e 5,2% mostravam provável intenção maliciosa [01:22].
+Porque rodam com acesso a arquivos, terminais e credenciais, quase sem revisão. Na pesquisa citada pelo repositório, de Liu e colegas (2026), 26,1% das skills tinham alguma vulnerabilidade e 5,2% mostravam provável intenção maliciosa [01:22].
 
 ### Para que serve a análise semântica por LLM?
 

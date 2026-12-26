@@ -58,13 +58,13 @@ A pergunta final do vídeo: a computação quântica vai trazer primeiro a cura 
 
 ### Por que a computação quântica ameaça a criptografia?
 
-Porque a criptografia atual depende de problemas matemáticos que os computadores clássicos não resolvem em tempo útil. O algoritmo de Shor, num computador quântico grande o bastante, resolveria esses problemas [00:42].
+Segundo o vídeo, porque a criptografia atual depende de problemas matemáticos que os computadores clássicos não resolvem em tempo útil. O algoritmo de Shor, num computador quântico grande o bastante, resolveria esses problemas [00:42].
 
 ### O que é a era NISQ?
 
-É a fase atual: computadores quânticos com centenas de qubits, poderosos para pesquisa, mas ruidosos e sujeitos a erro para aplicações comerciais em grande escala [05:19].
+Segundo o vídeo, é a fase atual: computadores quânticos com centenas de qubits, poderosos para pesquisa, mas ruidosos e sujeitos a erro demais para muitas aplicações comerciais em grande escala [05:19].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura)
 

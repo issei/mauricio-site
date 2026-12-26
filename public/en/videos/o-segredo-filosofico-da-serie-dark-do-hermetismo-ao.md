@@ -6,7 +6,7 @@ The video reads the German Dark series as a philosophical puzzle: the alchemical
 Video by Maurício Yokoyama Issei, published on January 7, 2026 (6 min 3 s).
 Watch: https://www.youtube.com/watch?v=QgZk35h2_k0
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## A series that's a door
 
@@ -20,24 +20,24 @@ The series itself leaves clues, such as Ariadne's thread of Greek mythology, sym
 
 ## Fans as detectives
 
-The video highlights the role of those who watched, who became a kind of detective [01:23]. It was the fans who identified references to alchemy, such as nigredo, the phase of darkness and dissolution [01:43]. They noticed the repetition of number 33 and connected the secret society of the series and the time machine to the concepts of hermetism [01:43].
+The video highlights the role of the watcher, who became a kind of detective [01:37]. According to the video, it was fans who identified references to alchemy, such as the nigredo, the phase of darkness and dissolution [01:43]. They noticed the repetition of number 33 and connected the secret society of the series and the time machine to the concepts of hermetism [01:43].
 
 Then came the central hypothesis: time travel would be a distraction, and the key to understanding the series would be in philosophy, not physics [02:04].
 
 ## "What's above is like what's below"
 
-The secret society motto, Sic Mundus Creatus Est ("so the world was created"), was not invented by the series. According to the video, it comes from an ancient text called Emerald Table [02:04]. From the same text comes the hermetic saying "what is above is like what is below" [02:26].
+The secret society motto, Sic Mundus Creatus Est ("so the world was created"), was not invented by the series. According to the video, it comes from an ancient text called Emerald Table [02:26]. From the same text comes the hermetic saying "what is above is like what is below" [02:26].
 
 For the video, this principle is the skeleton of the series [02:26]:
 
-- **Above, the macrocosm:** the story of Winden, with the cycle of time that works as a prison [02:26].
+- **Above, the macrocosm:** the story of Winden, with the cycle of time that functions as a prison [02:26].
 - **Below, the microcosm:** the journey of each character and the internal struggle to integrate the shadow, the parts of self that each represses [02:47].
 
 ## The man who learned the lesson
 
 This internal journey fits into a larger tradition of science fiction [03:09]. The video quotes Robert A. Heinlein, who, according to the video, divided most of the stories into some main types [03:09].
 
-One of these types is "the man who learned the lesson": a character has the worldview destroyed and rebuilds it throughout a journey of discovery [03:30]. For the video, Dark's protagonist, Jonas, is a current example of this type [03:30].
+One of these types is "the man who learned the lesson": a character has the worldview destroyed and rebuilds it along a journey of discovery [03:30]. For the video, Dark's protagonist, Jonas, is a current example of this type [03:30].
 
 ## From myth to transhumanism
 
@@ -59,13 +59,13 @@ The final question: as technology reaches what fiction imagined, do stories ceas
 
 ### Where does the motto "Sic Mundus Creatus Est" used in Dark come from?
 
-According to the video, an ancient hermetic text called Emerald Table. It is from the same text that comes the saying "what is above is like what is below" [02:04].
+According to the video, an ancient hermetic text called Emerald Table. It is from the same text that comes the saying "what is above is like what is below" [02:34].
 
 ### What does transhumanism have to do with the show?
 
 Transhumanism wants to use technology to overcome aging, disease, and perhaps death. The video sees in this the same desire to escape from a destiny that moves the characters of Dark [04:12].
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 
@@ -81,14 +81,14 @@ Discover how the motto "Sic Mundus Creatus Est" connects ancient myths to the fu
 
 _Automatic transcript, not revised._
 
-Do you know when a TV show is much more than just a show? Yeah. The German production Dark left everyone with hair standing, with those very complicated timelines, right? But what if all that is actually a door? A door to a much, much older human history? Is this the connection we're gonna break? So here's the question: What if the most complex show we've ever seen on TV isn't really about time travel? Just think, what if all that super complex science fiction plot is just a front, a mask, to hide something much deeper, like a real puzzle box, but philosophical. And look how interesting, as the fans were digging, unraveling Cell's layers, they didn't just find the story to be turned around, no. They found ancient philosophy. And one of the threads of the meada they pulled was just hermetimism, which is such a philosophical and spiritual tradition, millennial. And to be able to walk in this maze
+Do you know when a TV show is so much more than just a show? Yeah. The German production Dark left everyone with hair standing, with those very complicated timelines, right? But what if all that is actually a door? A door to a much, much older human history? Is this the connection we're gonna break? So here's the question: What if the most complex show we've ever seen on TV isn't really about time travel? Just think, what if all that super complex science fiction plot is just a front, a mask, to hide something much deeper, like a real puzzle box, but philosophical. And look how interesting, as the fans were digging, unraveling Cell's layers, they didn't just find the story to be turned around, no. They found ancient philosophy. And one of the threads of the meada they pulled was just hermetimism, which is such a philosophical and spiritual tradition, millennial. And to be able to walk in this maze
 
-[ 1:00] that's dark, the show itself leaves some clues, you know? Like the thread of Areadne from Greek mythology. It's a perfect symbol for the idea of finding an exit in a place that seems to have no way out. That shows how genius the world of the series works. We see straight symbols very strong, like oroboros, that snake that bites its own tail. And it's not for nothing, is it? It is the perfect representation of the infinite cycles of time that are repeated and consumed again and again. Okay? So for us to begin to understand this whole story, the first thing is to put together the pieces of the puzzle, which is the city of Wind. And the coolest thing is to see how the people you were watching became some kind of detective. They were the ones who began to identify alchemy references, like the process of enigredo, which is basically a phase of darkness, of dissolution. They noticed patterns such as repetition and the importance of number 33. And it was they who connected the points between secret society, Siquimundos, and the time machine with the concepts of
+[ 1:00] that's dark, the show itself leaves some clues, you know? Like the thread of Areadne from Greek mythology. It's a perfect symbol for the idea of finding a way out in a place that seems to have no way out. That shows how genius the world of the series works. We see straight symbols very strong, like oroboros, that snake that bites its own tail. And it's not for nothing, is it? It is the perfect representation of the infinite cycles of time that are repeated and consumed again and again. Okay? So for us to begin to understand this whole story, the first thing is to put together the pieces of the puzzle, which is Wind City. And the coolest thing is to see how the people you were watching became some kind of detective. They're the ones who started to identify alchemy references, like the process of enigredo, which is basically a phase of darkness, of dissolution. They noticed patterns such as repetition and the importance of number 33. And it was they who connected the points between secret society, Siquimundos, and the time machine with the concepts of
 
 [2:01] Hermetism. That's the thing. The main point that came up in these fan discussions was exactly that. And if time travel is just a distraction, the real key to unraveling the series would not be physics, but philosophy. And this idea that the key is philosophy leads us straight to the hermetic principle that basically structures the whole series. That phrase Smundus Triatus Zest, which is the motto of the secret society of the series. So she wasn't made up. It comes straight from a super ancient and mysterious text called Emerald Table. And that's where that famous hermetic saying comes from. What's up is like what's under. And that principle is basically the skeleton of the series. Think like this: what's on top is a macrocosm. It's the big story, Winden's, with that cycle of time that's almost a prison. What's underneath is the microcosm. It's the journey of every character, their inner battle. It's the struggle to integrate the so-called shadow me. You know those parts of ourselves that we do
 
-[3:02] represses in a great process of self-knowledge. But look, this inner journey of characters is not something that only Dark does, no. In fact, it fits perfectly into a much larger tradition, a kind of classic science fiction story. There's a classic science fiction author, Robert A. Heinand, who mapped out some major types of history. Basically, he said that most narratives fit into one of these categories. And one of those categories is just the man who learned the lesson. It's that story about a character who has his worldview completely destroyed, you know? And then, through a journey of discovery, he rebuilds everything. Your family, right? Yeah. The protagonist of Dark or Jonas is a perfect example of this type of character these days. Now, this idea of a character who learns to cross his own limits to escape a fate that seems inevitable, that doesn't just exist in fiction, no. That's a mirror of a philosophical quest that
+[3:02] represses in a great process of self-knowledge. But look, this inner journey of characters is not something that only Dark does, no. In fact, it fits perfectly into a much larger tradition, a kind of classic science fiction story. There's a classic science fiction author, Robert A. Heinand, who mapped out some major types of history. Basically, he said that most narratives fit into one of these categories. And one of those categories is just the man who learned the lesson. It's that story about a character who has his worldview completely destroyed, you know? And then, through a journey of discovery, he rebuilds everything. Your family, right? Yeah. The protagonist of Dark or Jonas is a perfect example of this type of character these days. Now, this idea of a character who learns to cross his own boundaries to escape a fate that seems inevitable, that doesn't just exist in fiction, no. That's a mirror of a philosophical quest that
 
 [4:02] is happening now in the real world. This will to overcome human boundaries is super old. It starts there in myths, like with judgment, trying to find eternal youth. It goes through classical science fiction with these characters who learn the lesson to go beyond what they knew. And today this search has become the main goal of a modern philosophy, transhumanism. Okay? But what is transhumanism anyway? Well, it's a movement that believes we should use technology, like genetic engineering, artificial intelligence, nanomedicine, to overcome what they see as human failures, things like aging, diseases, and who knows even death itself. And the goals, look, are very ambitious. The idea is to end the process of aging, zeroing out the diseases, designing a paradise and eliminating the suffering of all living beings. If we stop to think, this is an echo, only technological and in the real world, of the same desires that move the characters of
 
-[5:04] Dark. So after all this, where do we get to? By connecting the dots between a TV series, an ancient philosophy and a futuristic movement, the line that separates fiction from reality begins to get a little blurry, right? Let's just review our journey through this maze. We started with the puzzle of a series. Then we used the key to hermetic philosophy to understand what was happening. Then we saw that the hero of history fit into a classic tradition of science fiction. And finally, we connected the themes of the series with the ambitions of transhumanism here in the real world. And that all leads us to one last question. As our technology advances and begins to achieve what we imagined in fiction, will our stories cease to be just a warning or just entertainment and begin to become a sort of general rehearsal for the future, a training for the day when humanity may truly decide to redesign itself completely?
+[5:04] Dark. So after all this, where do we get to? By connecting the dots between a TV series, an ancient philosophy and a futuristic movement, the line that separates fiction from reality begins to get a little blurry, right? Let's just review our journey through this maze. We started with the puzzle of a series. Then we used the key to hermetic philosophy to understand what was happening. Then we saw that the hero of history fit into a classic tradition of science fiction. And finally, we connected the themes of the series with the ambitions of transhumanism here in the real world. And that all leads us to one last question. As our technology advances and begins to achieve what we imagined in fiction, do our stories cease to be just a warning or just entertainment and begin to become a sort of general rehearsal for the future, a training for the day when humanity may truly decide to redesign itself completely?

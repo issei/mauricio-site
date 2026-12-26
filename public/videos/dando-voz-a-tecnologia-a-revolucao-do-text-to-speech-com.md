@@ -21,26 +21,26 @@ Grande parte do mundo digital é baseada em texto, e isso cria barreiras [01:04]
 
 A solução é a conversão de texto em fala (TTS). Um sistema de TTS é um motor de duas partes [01:26]:
 
-- O front end recebe o texto, organiza e interpreta a fonética [01:26].
+- O front end recebe o texto, organiza e interpreta a fonética [01:45].
 - O back end, o sintetizador, transforma a informação linguística no som da voz [01:48].
 
 ## Como a IA aprendeu a falar
 
 O realismo vem do deep learning e de modelos de IA recentes [01:48]. Segundo o vídeo, empresas como o Google DeepMind treinam modelos como o Gemini com grandes volumes de áudio e texto. Nesse treino, a IA aprende o contexto, a entonação e o ritmo da fala humana [02:08].
 
-Os sistemas modernos não só leem palavras: interpretam o contexto, a emoção e a intenção do texto. A fala fica mais natural, mais expressiva e mais fácil de entender [02:29].
+Segundo o vídeo, os sistemas modernos não só leem palavras: interpretam o contexto, a emoção e a intenção do texto. A fala fica mais natural, mais expressiva e mais fácil de entender [02:29].
 
 ## A arquitetura para quem desenvolve
 
 A pergunta prática é como desenhar a arquitetura para dar voz a um sistema, pensando em usabilidade e acessibilidade [02:50]. O vídeo descreve três passos [02:50]:
 
-1. Escolher uma plataforma de nuvem com o serviço, como Google Cloud ou Azure [02:50].
+1. Escolher uma plataforma de nuvem com o serviço, como Google Cloud ou Azure [03:07].
 2. Conectar o sistema ao serviço por uma API: o aplicativo manda o texto e recebe um arquivo de áudio pronto [03:11].
 3. Personalizar a voz [03:11].
 
 A ferramenta de personalização é o SSML, a linguagem de marcação de síntese de fala. O SSML está para a voz assim como o HTML está para a página: dá controle detalhado sobre como o texto é falado [03:35].
 
-Com as marcações SSML dá para sussurrar uma frase para criar suspense, falar mais alto para indicar urgência, pôr uma risada num chatbot ou usar um tom de sarcasmo [03:55]. Segundo o vídeo, isso não é detalhe estético: são decisões de arquitetura que moldam a experiência e a acessibilidade [03:55].
+Segundo o vídeo, com as marcações SSML dá para sussurrar uma frase para criar suspense, falar mais alto para indicar urgência, pôr uma risada num chatbot ou usar um tom de sarcasmo [03:55]. Para o vídeo, isso não é detalhe estético: são decisões de arquitetura que moldam a experiência e a acessibilidade [03:55].
 
 ## O impacto no dia a dia
 
@@ -56,13 +56,13 @@ Segundo o vídeo, a clonagem de voz já foi usada para enganar sistemas de segur
 
 ### O que é SSML?
 
-É uma linguagem de marcação para síntese de fala. Ela controla como o texto é falado: velocidade, volume, tom, pausas e efeitos como sussurro, do mesmo jeito que o HTML controla a página [03:35].
+É uma linguagem de marcação para síntese de fala. Ela dá controle detalhado sobre como o texto é falado, do mesmo jeito que o HTML controla a página [03:35]. Os exemplos do vídeo são sussurrar, falar mais alto, pôr uma risada e usar um tom de sarcasmo [03:55].
 
 ### Como o TTS ajuda na acessibilidade?
 
 Ele lê o conteúdo em voz alta para quem tem deficiência visual ou dificuldade de leitura. É o motor dos leitores de tela e também dá voz a quem não consegue falar [04:18].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Ferramentas de IA](https://mauricio.issei.com.br/temas/ferramentas-de-ia), [Acessibilidade e design](https://mauricio.issei.com.br/temas/acessibilidade-e-design)
 

@@ -6,8 +6,8 @@ temas:
   - gestao-e-estrategia
   - engenharia-agentica
 resumo: "O vídeo analisa por que a cobrança por hora e por usuário entra em crise com a IA agêntica: os modelos time and material, escopo fechado e SaaS por assento, o paradoxo de cobrar por humano numa ferramenta que tira o humano do processo, o risco moral entre cliente e fornecedor, os contratos por resultado e os números de unit economics que pressionam a mudança."
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Colapso do Preço na Era da IA
   publicado_em: 2026-05-21
@@ -27,7 +27,7 @@ O vídeo trata de um ponto de virada estrutural na economia digital. Segundo o v
 
 O vídeo cita o CEO de uma empresa do setor: o modelo de cobrança por hora acabou, mas ninguém quer ser o primeiro a dizer isso [00:42]. A cobrança por hora sustenta consultorias e fábricas de software há décadas.
 
-Daí vem o paradoxo. Projetos de IA e automação que levavam meses agora entram em produção em semanas, e agentes resolvem problemas em dias [01:02]. Os contratos que governam esse trabalho, porém, continuam presos ao modelo antigo [01:24].
+Daí vem o paradoxo. Segundo o vídeo, projetos de IA e automação que levavam meses agora entram em produção em semanas, e agentes resolvem problemas em dias [01:02]. Os contratos que governam esse trabalho, porém, continuam presos ao modelo antigo [01:24].
 
 O roteiro tem cinco partes: o fim da cobrança tradicional, o paradoxo da IA agêntica, o risco moral, a economia de resultados e o unit economics [01:46].
 
@@ -37,7 +37,7 @@ O mercado sempre oscilou entre dois extremos. O time and material (T&M) fatura t
 
 O escopo fechado (fixed price) promete segurança: o preço é definido antes de o trabalho começar. O problema é a rigidez. Se a tecnologia ou o mercado mudam no meio do projeto, adaptar o escopo vira uma série de renegociações [02:28].
 
-O vídeo compara quem fica com o risco em cada modelo [02:28]:
+O vídeo compara quem fica com o risco em cada modelo [02:43]:
 
 - No SaaS cobrado por usuário, o cliente paga por licenças que ninguém usa, o chamado shelfware [02:50].
 - No time and material, o cliente financia as ineficiências e a curva de aprendizado do fornecedor [02:50].
@@ -70,7 +70,7 @@ Como o cliente não consegue auditar o software enquanto ele é construído, ess
 
 ## A economia de resultados
 
-A proposta é trocar o foco do esforço para o impacto [05:40]. A precificação por resultado alinha os interesses de cliente e fornecedor [06:03].
+A proposta é trocar o foco do esforço para o impacto [05:57]. Para o vídeo, a precificação por resultado alinha os interesses de cliente e fornecedor [06:03].
 
 O vídeo cita uma empresa que usa "outcome pods": em vez de faturar horas, a cobrança usa tokens de resultado [06:03]. O risco passa a ser compartilhado. O cliente faz um investimento inicial menor, e o fornecedor ganha multiplicadores quando entrega os KPIs combinados [06:25].
 
@@ -82,19 +82,19 @@ A transição é gradual. Segundo o vídeo, até 85% dos provedores de SaaS adot
 
 ## Unit economics na era da IA
 
-O vídeo destaca três números, todos atribuídos a pesquisas que ele não identifica [07:07]:
+O vídeo destaca três números e não identifica a fonte de nenhum deles [07:22]:
 
-- **120%:** empresas com modelos híbridos e de consumo passam dessa marca de retenção líquida de receita (NRR). A fatura cresce com o uso, sem renegociar licenças a cada trimestre [07:07].
+- **120%:** empresas com modelos híbridos e de consumo atingem e frequentemente passam dessa marca de retenção líquida de receita (NRR), segundo pesquisas que o vídeo não nomeia. A fatura cresce com o uso, sem renegociar licenças a cada trimestre [07:30].
 - **3 para 1:** a relação ideal entre o valor do cliente ao longo do tempo (LTV) e o custo de aquisição (CAC). Cada dólar gasto para fechar um contrato deve voltar três vezes [07:51].
 - **Margens:** o SaaS tradicional tem margem bruta entre 75% e 85%; empresas focadas em IA ficam entre 50% e 60%, por causa do custo de computação e de GPUs [08:33].
 
-Com custo direto tão alto, cobrar por uso deixa de ser tendência e vira questão de sobrevivência [08:33].
+Com custo direto tão alto, cobrar por uso deixa de ser tendência e vira questão de sobrevivência, na avaliação do vídeo [08:52].
 
 Do lado de quem compra, FinOps vira obrigação. Com agentes cobrando frações de centavo a cada minuto, sem governança de custos e telemetria a empresa corre o risco de um "choque de fatura" [08:55].
 
 ## A pergunta que fica
 
-A forma de entregar software mudou, a produtividade cresceu e o modelo tradicional ruiu [09:35]. Para o vídeo, a pergunta não é se os contratos vão mudar, mas quando cada organização vai reescrever as regras para a era dos resultados [09:55].
+Segundo o vídeo, a forma de entregar software mudou, a produtividade cresceu e o modelo tradicional ruiu [09:35]. A pergunta não é se os contratos vão mudar, mas quando cada organização vai reescrever as regras para a era dos resultados [09:55].
 
 ## Perguntas frequentes
 
@@ -104,4 +104,4 @@ Porque a ferramenta existe para reduzir o trabalho humano. Se ela corta pela met
 
 ### O que é um contrato híbrido nesse contexto?
 
-É um contrato em três camadas: assinatura base para previsibilidade, créditos ou tokens pelo consumo de IA e taxas de sucesso ligadas a resultados. Segundo o vídeo, até 85% dos provedores de SaaS já usam esse formato [06:45].
+É um contrato em três camadas: assinatura base para previsibilidade, créditos ou tokens pelo consumo de IA e taxas de sucesso ligadas a resultados. Segundo o vídeo, até 85% dos provedores de SaaS estão adotando esse formato [06:45].

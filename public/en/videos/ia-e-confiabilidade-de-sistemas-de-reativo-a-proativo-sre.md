@@ -6,7 +6,7 @@ The video shows how AI and machine learning lead the reliability engineering (SR
 Video by Maurício Yokoyama Issei, published on December 5, 2025 (8 min 21 s).
 Watch: https://www.youtube.com/watch?v=fRBLEqiOJGs
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Act before failure
 
@@ -26,7 +26,7 @@ Reliability engineering exists to ensure this [01:47]. SRE teams use automation,
 
 ## The AI in the work of SRE
 
-The AI does not come to replace people, but to give them a powerful tool [02:08]. According to the video, it relies on five pillars [02:31]:
+According to the video, the AI does not come to replace people, but to give them a powerful tool [02:08]. It is based on five pillars [02:31]:
 
 - An infrastructure that supports growth [02:31].
 - A modular architecture, in which each part functions independently [02:31].
@@ -40,7 +40,7 @@ The change in mentality is to stop repairing after it breaks and begins to preve
 
 The example is a mining operation, a high risk environment in which the failure of a mill to produce and cause millionaire damage [03:37].
 
-The vibration data from the mill looks just noise. The AI, analyzing these data all the time, noticed a subtle trend of high vibration, the first sign of a serious failure [03:58]. According to the video, this single alert generated an economy of R $ 673,000 [04:19].
+Mill vibration data seems to be just noise. The AI, analyzing these data all the time, noticed a subtle trend of high vibration, the first sign of a serious failure [03:58]. According to the video, this only alert generated an economy of R $ 673,000 [04:19].
 
 The comparison shows the gain size [04:39]:
 
@@ -55,9 +55,9 @@ In SRE, bias has a technical meaning: a systematic tendency to errors and incons
 
 The question is whether different models see the same thing in different ways [05:23]. According to the video, a study compared two models of object detection, Detectron2 and YOLOV8, in the task of identifying people in photos [05:23].
 
-YOLOV8 was less confident in all categories [05:44]. In the case of black women, Detectron2 had 93.5% confidence, and YOLOV8 was below 87% for the same photos [06:05]. The average difference was almost 6%, which in system engineering is a lot: only the choice of the model changes the result and affects the reliability of the entire system [06:05].
+YOLOV8 was less confident in all categories [05:56]. In the case of black women, Detectron2 had 93.5% confidence, and YOLOV8 was below 87% for the same photos [06:05]. The average difference was almost 6%, which in system engineering is a lot: only the choice of the model can change the result and affect the reliability of the entire system [06:05].
 
-The probable cause is the training data, which did not represent all people equally [06:26]. If training data has bias, the result in the real world is unreliable [06:46].
+For the video, the probable cause is in the training data, which did not represent all people equally [06:38]. If training data has bias, the result in the real world is unreliable [06:46].
 
 ## Reliable AI
 
@@ -67,7 +67,7 @@ The answer is robust governance, in three steps [07:06]:
 2. Strict access controls to ensure security and integrity [07:06].
 3. Explanation (XAI): tools that open the black box and show why the model made a decision [07:27].
 
-Reliability isn't just keeping the system in the air, it's building trust. To be allied with SRE, the AI needs to be robust, transparent and fair [07:27]. The final question: if the AI is guarding the digital world, who is guarding the AI [07:48]?
+Reliability isn't just keeping the system in the air, it's building trust. To be allied with SRE, the AI needs to be robust, transparent and fair [07:53]. The final question: if the AI is guarding the digital world, who is guarding the AI [08:01]?
 
 ## Frequently Asked Questions
 
@@ -77,9 +77,9 @@ Reliability is a chance for the system not to fail. Maintenance is the speed to 
 
 ### Why can two AI models give different results?
 
-Because each one learned from different data. If training data do not represent all people equally, model confidence varies between groups and between models [06:26].
+The video points out as probable cause the training data, which did not represent all people equally [06:40].
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Cloud and reliability](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade), [Data and decision-making](https://mauricio.issei.com.br/temas/dados-e-decisao)
 
@@ -104,15 +104,15 @@ _Automatic transcript, not revised._
 
 [1:00] figure out how to build systems from which they're really reliable, right? Let's start at the beginning, shall we? The search for reliability. Because before we talk about the AI revolution, we need to be clear about what are the pillars that make the system good, unbreakable. Look, this diagram here, it summarizes a truth of engineering that we live every day. Think of a streaming service. Reliability is basically his chance not to jam right in the middle of the best scene. On the other hand, the manotensibility to how fast the team can solve the problem when it stops. and availability. Well, that's the sum of everything, sure we'll be able to watch what we want when we want it. In the digital world, logic is exactly that. And it is exactly to ensure that there is system reliability engineering or s. The big balcony here is to stop just paying for fire. SRE teams use automation, code, measurement, everything that comes from software engineering
 
-[200] to build and operate the infrastructure. The ultimate goal is to have systems that not only work, but that hold the lock, grow and remain stable no matter what. Now we enter the part that changes the real game, the AI as super power of the SRE. It is important to understand, the AI does not come to replace people, but to give them an absurdly powerful tool. It's a complete key turn in the search for total reliability. Okay, but how do you help her in practice? There's no magic, it's pure engineering. These here are the pillars. First, you need an infrastructure that can withstand growth, like the foundation of a building. Then a modular architecture, like pieces of Lego, where each part works independently. It makes it very easy when it comes to fixing or changing something. Third, the total automation, the MLOPS, which causes the A models to be tested and put into production quickly and safely. Fourth, data governance is essential to ensure that AI learns
+[200] to build and operate the infrastructure. The ultimate goal is to have systems that not only work, but that hold the lock, grow and remain stable, no matter what. Now we enter the part that changes the real game, the AI as super power of the SRE. It is important to understand, the AI does not come to replace people, but to give them an absurdly powerful tool. It's a complete key turn in the search for total reliability. Okay, but how do you help her in practice? There's no magic, it's pure engineering. These here are the pillars. First, you need an infrastructure that can withstand growth, like the foundation of a building. Then a modular architecture, like pieces of Lego, where each part works independently. It makes it very easy when it comes to fixing or changing something. Third, the total automation, the MLOPS, which causes the A models to be tested and put into production quickly and safely. Fourth, data governance is essential to ensure that AI learns
 
 [3:01] with quality information. And finally, the observability, which is like having a complete control panel, showing everything that happens inside the system in real time. It's this ecosystem that allows AI to protect real systems. And this is where the cat hops, you know? We stop running to fix things after they break and start stopping them from breaking. It is a total change of mentality of proactive reactive. Enough theory, let's get to practice. will dive into a real example of predicting failures, a case study of the mining industry. This is where concepts come to life and we see the real impact of it. Imagine the scenario, a gigantic mining operation, an environment of very high risk, where the failure of a critical equipment like this here, a calamine mill, not only for production, but it causes millionaire damage. If we look at this graph, it's just a bunch of scribble, right? Some noise. That's the data.
 
-[4:03] Mill vibration. But artificial intelligence, analyzing these data without stopping 24 hours a day, realized something that no human could see. This subtle upward trend in the vibration marked by the red line. This tiny pattern was the first sign that a very serious failure was about to happen. And the result of all this, this one smart alert, look at this number, an economy of 673,000. That's right. The AI avoided a disaster saved a fortune for the operation with a single warning. Let's analyze the numbers more closely to understand the size of the impact. On the one hand, the planned intervention thanks to the AI alert. R$ 77,000 in pieces and less than two days of production stopped. Now look at the other side, the disaster scenario, the corrective. The course of the pieces jumps to R $ 750,000 and the production is stopped for 20 days. The bill is simple. Preventing is not just
+[4:03] Mill vibration. But artificial intelligence, analyzing these data without stopping 24 hours a day, realized something that no human could see. This subtle upward trend in the vibration marked by the red line. This tiny pattern was the first sign that a very serious failure was about to happen. And the result of all this, this one smart alert, look at this number, an economy of 673,000. That's right. The AI avoided a disaster saved a fortune for the operation with a single warning. Let's look at the numbers more closely to understand the size of the impact. On the one hand, the planned intervention thanks to the AI alert. R$ 77,000 in pieces and less than two days of production stopped. Now look at the other side, the disaster scenario, the corrective. The course of the pieces jumps to R $ 750,000 and the production is stopped for 20 days. The bill is simple. Preventing is not just
 
 [5:03] Better, it is orders of quantity cheaper. Of course, not everything is flowers. And that brings us to a super important point, the challenge of bias in there. And here the word bias has a fundamental technical meaning for SRE. It's a systematic tendency to errors, to inconsistencies. It's the reminder that a model of a as good as the data that fed it. That brings us to a question that is crucial to engineering. Can different AI models look at the same thing and see in different ways? To investigate this, a study compared two well-known models of object detection, Detectron 2 and Yolo V8, in the task of identifying people in photos. And here are the results. Confidence is how a certain model has established identification. What is worrying from the point of view of reliability is inconsistency. Yolovate was systematically less confident in all categories. Look at black women. While Detectron 2
 
-[6:05] had 93.5% confidence, Yolovate dropped to less than 87%. For the same photo, the model is less sure of your answer. This creates dangerous stability in the system. The mean confidence difference between the two was almost 6%. It may not look like much, but in systems engineering, where you seek consistency, that's an abyss. It shows that the simple choice of the model can generate very different results and consequently affect the reliability of a whole system. And why does that happen? The source quote kills charade. The problem is probably the data used to train the models. who didn't represent everyone equally. In engineering, we have a saying: " Trash comes in, garbage comes out." If training data is biased, the result of the model in the real world will be, by definition, unreliable. So, how do we solve this pool? Let's go to our final part. Building reliable systems. Yeah.
+[6:05] had 93.5% confidence, Yolovate dropped to less than 87%. For the same photo, the model is less sure of your answer. This creates dangerous stability in the system. The mean confidence difference between the two was almost 6%. It may not look like much, but in systems engineering, where you seek consistency, that's an abyss. It shows that the simple choice of the model can generate very different results and consequently affect the reliability of a whole system. And why does that happen? The source quote kills charade. The problem is probably in the data used to train the models. who didn't represent everyone equally. In engineering, we have a saying: " Trash comes in, garbage comes out." If the training data are biased, the result of the model in the real world will be, by definition, unreliable. So, how do we solve this pool? Let's go to our final part. Building reliable systems. Yeah.
 
 [7:06] the journey to transform these powerful tools into partners that we can actually trust. The answer to this is what we call robust governance. And the path is clear. First, have data catalogs and templates to know exactly where each piece of the puzzle came from. Second, strict access controls to ensure security and integrity. And third, perhaps the most critical, investing in explanatoryness. This means using tools that allow us to open the AI black box and understand why the model made a specific decision. In the end, what we take from all this is a very important lesson. Reliability isn't just about keeping a system in the air, it's about building trust. To be a real SRE ally, she needs to be technically robust, transparent and fair. And that leaves us with a final question, one of those that echoes in the head. If the AI is becoming
 

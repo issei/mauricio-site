@@ -15,8 +15,8 @@ fontes:
     titulo: fecarrico/DA11Y.md
     sustenta: Repositório do projeto, de Felipe A. Carriço (licença MIT). Sustenta que o DA11Y.md é a edição de design do A11Y.md, com perfis, limites e modelo de severidade compilados de uma cópia fixa do A11Y.md; o nascimento num piloto com o agente do Figma em outubro de 2026; o nome lido como Dalí e o relógio derretido de "A Persistência da Memória" no logotipo; a carga dos guias de componente só quando a tarefa pede; e a frase de que o objetivo não é economia, é acessibilidade.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel"
   publicado_em: 2026-10-23
@@ -77,7 +77,7 @@ O roteiro tem seis pontos: acessibilidade antes do código, o protocolo DA11Y, c
 
 ## O custo de corrigir no fim
 
-Essa antecipação é o que o mercado chama de *shift left*: levar responsabilidades para o início do processo [01:45]. Quando o projeto visual ignora as diretrizes, a programação improvisa e conserta direto no código [01:45]. O produto final fica diferente do protótipo aprovado, e todos se frustram [02:06].
+Essa antecipação é o que o mercado chama de *shift left*: levar responsabilidades para o início do processo [01:45]. Quando o projeto visual ignora as diretrizes, a programação improvisa e conserta direto no código [02:02]. O produto final fica diferente do protótipo aprovado, e todos se frustram [02:06].
 
 ## O protocolo DA11Y.md
 
@@ -91,17 +91,17 @@ O primeiro é criar. A IA não inventa telas fora do padrão: consulta os compon
 
 O segundo é analisar. A IA não estima: calcula. Mede as taxas de contraste e o tamanho das áreas interativas, anota na tela o que precisa ser ajustado e cria um relatório com as falhas numeradas [03:30].
 
-O terceiro é o handoff, a entrega para a engenharia. A ferramenta simula as pausas de um leitor de tela e as desenha como cartões numerados na interface [03:52]. O processo exige validação: quem desenha dá o visto final, e o olhar humano não fica de fora [04:13]. No site do projeto, a pessoa confirma cada cartão com uma linha que leva ✓ e o seu nome.
+O terceiro é o handoff, a entrega para a engenharia. A ferramenta simula as pausas de um leitor de tela e as desenha como cartões numerados na interface [03:52]. O processo exige validação: segundo o vídeo, quem desenha dá o visto final, e o olhar humano não fica de fora [04:13]. O site do projeto descreve um processo diferente: a pessoa confirma a leitura em cada cartão com uma linha que leva ✓ e o seu nome, e a tela só é aprovada depois que alguém que não desenhou confere.
 
 ## Calcular sempre, estimar nunca
 
 O protocolo não olha uma cor e diz que está bom. Ele faz o cálculo com base nas diretrizes de acessibilidade e entrega um número, como um contraste de 15,18:1 [04:34].
 
-Para não virar uma planilha, o agente prende etiquetas visuais ao lado dos elementos com problema [04:56]. A etiqueta diz se o problema é deste arquivo e precisa de correção imediata, ou se vem do design system da empresa [04:56]. Os cálculos completos ficam no relatório; os reparos urgentes aparecem direto na tela [05:16].
+Para não virar uma planilha, o agente prende etiquetas visuais ao lado dos elementos com problema [04:56]. Segundo o vídeo, os avisos separam a sugestão de leitura, o defeito daquela tela e o problema que vem do design system [05:04]. No site do projeto, os erros do design system ficam numerados só na página de relatório, não na etiqueta ao lado do elemento. Os cálculos completos ficam no relatório; os reparos urgentes aparecem direto na tela [05:16].
 
 ## Do design ao código
 
-O DA11Y.md tem um projeto irmão [05:16]. Ele cuida da parte visual, e o A11Y.md cuida da engenharia, ensinando agentes de programação a seguir as regras da WCAG [05:37]. Como os dois usam as mesmas réguas numéricas e os mesmos níveis de severidade, nenhuma informação se perde entre design e código [05:58].
+O DA11Y.md tem um projeto irmão [05:29]. Ele cuida da parte visual, e o A11Y.md cuida da engenharia, ensinando agentes de programação a seguir as regras da WCAG [05:37]. Como os dois usam as mesmas réguas numéricas e os mesmos níveis de severidade, o vídeo diz que nenhuma informação se perde entre design e código [05:58].
 
 ## A persistência da memória
 
@@ -121,4 +121,4 @@ O DA11Y.md orienta o agente de design do Figma, antes de existir código. O A11Y
 
 ### O agente do Figma aprova a acessibilidade sozinho?
 
-Não. No handoff, a ordem de leitura sai como rascunho em cartões numerados, e quem desenha precisa dar a aprovação final [04:13].
+Não. No handoff, a ordem de leitura sai como rascunho em cartões numerados, e quem desenha precisa confirmar essa leitura [04:13]. Segundo o site do projeto, a tela só é aprovada depois que alguém que não a desenhou confere.

@@ -1,0 +1,21 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 2,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "O cérebro é fisgado num ciclo de dopamina [02:09]",
+        "problema": "Mecanismo neurológico discutível apresentado como fato, sem fonte e sem \"segundo o vídeo\".",
+        "evidencia": "A única fonte do artigo (Comissão Europeia, DSA) trata de regulação e, no que foi lido, não fala de dopamina; a frase não traz atribuição."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "927e43f396ba3d7d7179f834eb76c96c7c09a7de12202be2f9bfebeeb3803ebc"
+}

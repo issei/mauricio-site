@@ -6,8 +6,8 @@ temas:
   - cloud-e-confiabilidade
   - dados-e-decisao
 resumo: "O vídeo mostra como IA e machine learning levam a engenharia de confiabilidade (SRE) do reativo ao proativo: os pilares técnicos, um caso de mineração em que um alerta de vibração evitou uma falha cara, a inconsistência entre modelos de visão e a governança com explicabilidade para uma IA confiável."
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: "IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)"
   publicado_em: 2025-12-05
@@ -49,7 +49,7 @@ A engenharia de confiabilidade existe para garantir isso [01:47]. As equipes de 
 
 ## A IA no trabalho de SRE
 
-A IA não vem para substituir as pessoas, e sim para dar a elas uma ferramenta poderosa [02:08]. Segundo o vídeo, ela se apoia em cinco pilares [02:31]:
+Segundo o vídeo, a IA não vem para substituir as pessoas, e sim para dar a elas uma ferramenta poderosa [02:08]. Ela se apoia em cinco pilares [02:31]:
 
 - Uma infraestrutura que aguente o crescimento [02:31].
 - Uma arquitetura modular, em que cada parte funciona de forma independente [02:31].
@@ -78,9 +78,9 @@ Em SRE, viés tem um sentido técnico: uma tendência sistemática a erros e inc
 
 A pergunta é se modelos diferentes enxergam a mesma coisa de formas diferentes [05:23]. Segundo o vídeo, um estudo comparou dois modelos de detecção de objetos, o Detectron2 e o YOLOv8, na tarefa de identificar pessoas em fotos [05:23].
 
-O YOLOv8 foi menos confiante em todas as categorias [05:44]. No caso de mulheres negras, o Detectron2 teve 93,5% de confiança, e o YOLOv8 ficou abaixo de 87% para as mesmas fotos [06:05]. A diferença média foi de quase 6%, o que em engenharia de sistemas é muita coisa: só a escolha do modelo muda o resultado e afeta a confiabilidade do sistema inteiro [06:05].
+O YOLOv8 foi menos confiante em todas as categorias [05:56]. No caso de mulheres negras, o Detectron2 teve 93,5% de confiança, e o YOLOv8 ficou abaixo de 87% para as mesmas fotos [06:05]. A diferença média foi de quase 6%, o que em engenharia de sistemas é muita coisa: só a escolha do modelo pode mudar o resultado e afetar a confiabilidade do sistema inteiro [06:05].
 
-A causa provável está nos dados de treinamento, que não representavam todas as pessoas de forma igual [06:26]. Se os dados de treino têm viés, o resultado no mundo real é pouco confiável [06:46].
+Para o vídeo, a causa provável está nos dados de treinamento, que não representavam todas as pessoas de forma igual [06:38]. Se os dados de treino têm viés, o resultado no mundo real é pouco confiável [06:46].
 
 ## IA confiável
 
@@ -90,7 +90,7 @@ A resposta é uma governança robusta, em três passos [07:06]:
 2. Controles de acesso rigorosos, para garantir segurança e integridade [07:06].
 3. Explicabilidade (XAI): ferramentas que abrem a caixa preta e mostram por que o modelo tomou uma decisão [07:27].
 
-Confiabilidade não é só manter o sistema no ar, é construir confiança. Para ser aliada da SRE, a IA precisa ser robusta, transparente e justa [07:27]. A pergunta final: se a IA está guardando o mundo digital, quem está guardando a IA [07:48]?
+Confiabilidade não é só manter o sistema no ar, é construir confiança. Para ser aliada da SRE, a IA precisa ser robusta, transparente e justa [07:53]. A pergunta final: se a IA está guardando o mundo digital, quem está guardando a IA [08:01]?
 
 ## Perguntas frequentes
 
@@ -100,4 +100,4 @@ Confiabilidade é a chance de o sistema não falhar. Manutenibilidade é a rapid
 
 ### Por que dois modelos de IA podem dar resultados diferentes?
 
-Porque cada um aprendeu com dados diferentes. Se os dados de treino não representam todas as pessoas de forma igual, a confiança do modelo varia entre grupos e entre modelos [06:26].
+O vídeo aponta como causa provável os dados de treinamento, que não representavam todas as pessoas de forma igual [06:40].

@@ -14,7 +14,7 @@ fontes:
     titulo: "The role of environmental sensitivity in the development of rumination and depressive symptoms in childhood: a longitudinal study"
     sustenta: Estudo de Lionetti, Klein, Pastore, Aron, Aron e Pluess (2021). Sustenta o desenho longitudinal (sensibilidade e estilo parental medidos aos 3 anos, ruminação aos 9, sintomas depressivos aos 9 e aos 12), que crianças com alta sensibilidade tiveram mais ruminação quando a criação era mais permissiva, que a ruminação previu mais sintomas depressivos, e que cerca de 20% a 30% das pessoas têm pontuação alta nesse traço. Os autores descrevem os efeitos como modestos.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: As Duas Histórias da Ansiedade
@@ -76,9 +76,9 @@ Segundo o vídeo, uma frase de Oscar Wilde resume a ideia: o verdadeiro mistéri
 
 ## O verme no âmago
 
-A mais poderosa dessas questões é a consciência da própria morte [03:27]. A expressão "o verme no âmago" é do filósofo William James: uma verdade que fica no fundo da mente, mesmo quando passamos a vida fingindo que ela não existe [03:48].
+Talvez a mais poderosa dessas questões seja a consciência da própria morte [03:27]. A expressão "o verme no âmago" é do filósofo William James: uma verdade que fica no fundo da mente, mesmo quando passamos a vida fingindo que ela não existe [03:48].
 
-A teoria do gerenciamento do terror explica como lidamos com isso. Saber que vamos morrer poderia criar um terror paralisante, então a mente cria defesas para nos proteger [03:48]. São duas formas principais [04:08]:
+A teoria do gerenciamento do terror propõe uma explicação para como lidamos com isso. O artigo de Heidenreich e colegas diz que os resultados da teoria foram, na maior parte, consistentes, com alguns achados mistos nas tentativas de replicação. Saber que vamos morrer poderia criar um terror paralisante, então a mente cria defesas para nos proteger [04:08]. São duas formas principais [04:08]:
 
 - A imortalidade literal: a fé, a crença numa vida após a morte [04:08].
 - A imortalidade simbólica: o apego a algo maior que vai continuar depois de nós, como a família, a nação, uma causa ou o time do coração [04:29].
@@ -96,7 +96,7 @@ A sensibilidade ambiental é um traço de temperamento: pessoas com esse traço 
 Um estudo acompanhou as mesmas crianças por vários anos para ver o que acontece quando essa sensibilidade encontra diferentes estilos de criação [06:13]:
 
 - Aos 3 anos: os pesquisadores mediram a sensibilidade e perguntaram aos pais sobre o estilo de criação [06:13].
-- Aos 9 anos: mediram a tendência a ruminar, ou seja, ficar remoendo pensamentos negativos [06:34].
+- Aos 9 anos: mediram a tendência a ruminar, ou seja, ficar remoendo pensamentos negativos [06:34], e, segundo o estudo, também os sintomas de depressão.
 - Aos 12 anos: mediram de novo os sintomas de depressão [06:34].
 
 O resultado: crianças muito sensíveis criadas num ambiente permissivo, com poucas regras e limites, tinham aos 9 anos uma tendência maior a ruminar [06:54]. A ruminação, por sua vez, previu sintomas de depressão aos 9 e aos 12 anos [07:16]. Os autores do estudo descrevem os efeitos como modestos, e a previsão aos 12 anos foi mais fraca que aos 9.

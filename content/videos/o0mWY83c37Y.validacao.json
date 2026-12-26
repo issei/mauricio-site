@@ -1,0 +1,21 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "O exemplo do vídeo: uma ferramenta que promete formatar texto, mas cujo código tenta ler senhas do sistema [03:29].",
+        "problema": "A âncora está cerca de 15 s antes da fala do exemplo, um pouco fora da tolerância de 10 s. O assunto (análise semântica) é o mesmo, então não engana o leitor.",
+        "evidencia": "[03:44] \"Imaginemos uma ferramenta que promete formatar um texto, mas o código tenta ler senhas do sistema\""
+      }
+    ],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "hash": "f18d3db53b6d820487e22aeab1c09dfe0907218b0685bd7516f01baaa778b26d"
+}

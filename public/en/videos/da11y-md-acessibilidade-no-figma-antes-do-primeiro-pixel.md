@@ -6,7 +6,7 @@ The video features the DA11Y.md, by Felipe A. Carriço, protocol that teaches th
 Video by Maurício Yokoyama Issei, published on October 23, 2026 (8 min 19 s).
 Watch: https://www.youtube.com/watch?v=TN2zVIrAbaI
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Accessibility before code
 
@@ -26,7 +26,7 @@ The script has six points: accessibility before code, DA11Y protocol, create, an
 
 ## The cost of fixing at the end
 
-This anticipation is what the market calls *shift left*: take responsibilities to the beginning of the process [01:45]. When the visual project ignores the guidelines, the programming improvises and fixes directly in the code [01:45]. The final product is different from the approved prototype, and everyone is frustrated [02:06].
+This anticipation is what the market calls *shift left*: take responsibilities to the beginning of the process [01:45]. When the visual project ignores the guidelines, the programming improvises and fixes directly in the code [02:02]. The final product is different from the approved prototype, and everyone is frustrated [02:06].
 
 ## The DA11Y.md protocol
 
@@ -40,17 +40,17 @@ The first is to create. The AI does not invent out-of-default screens: consult t
 
 The second is to analyze. The AI does not estimate: calculates. It measures contrast rates and the size of interactive areas, notes on the screen what needs to be adjusted and creates a report with numbered failures [03:30].
 
-Third is handoff, delivery to engineering. The tool simulates the pauses of a screen reader and draws them as numbered cards in the interface [03:52]. The process requires validation: whoever draws gives the final visa, and the human look is not left out [04:13]. On the project's website, the person confirms each card with a line that leads to 
+Third is handoff, delivery to engineering. The tool simulates the pauses of a screen reader and draws them as numbered cards in the interface [03:52]. The process requires validation: according to the video, whoever draws gives the final visa, and the human look does not stand out [04:13]. The project site describes a different process: the person confirms the reading on each card with a line that leads to 
 
 ## Always calculate, never estimate
 
 Protocol doesn't look a color and says it's fine. It makes the calculation based on the accessibility guidelines and delivers a number, as a contrast of 15.18:1 [04:34].
 
-In order not to become a spreadsheet, the agent holds visual labels next to the elements with problem [04:56]. The label says if the problem is this file and needs immediate correction, or if it comes from the company's design system [04:56]. Complete calculations remain in the report; urgent repairs appear directly on the screen [05:16].
+In order not to become a spreadsheet, the agent holds visual labels next to the elements with problem [04:56]. According to the video, the warnings separate the reading suggestion, the defect from that screen and the problem that comes from the design system [05:04]. On the project website, the design system errors are numbered only on the report page, not on the label next to the element. Complete calculations remain in the report; urgent repairs appear directly on the screen [05:16].
 
 ## From design to code
 
-The DA11Y.md has a brother project [05:16]. He takes care of the visual part, and A11Y.md takes care of engineering, teaching programming agents to follow WCAG rules [05:37]. As the two use the same numerical rules and the same severity levels, no information is lost between design and code [05:58].
+The DA11Y.md has a brother project [05:29]. He takes care of the visual part, and A11Y.md takes care of engineering, teaching programming agents to follow WCAG rules [05:37]. As both use the same numerical rules and the same severity levels, the video says that no information is lost between design and code [05:58].
 
 ## Memory persistence
 
@@ -70,14 +70,14 @@ DA11Y.md guides Figma's design agent before code exists. The A11Y.md guides prog
 
 ### Does Figma's agent approve of accessibility alone?
 
-Nope. In the handoff, the order of reading comes out as draft on numbered cards, and whoever draws needs to give final approval [04:13].
+Nope. In the handoff, the order of reading comes out as a draft on numbered cards, and whoever draws needs to confirm this reading [04:13]. According to the project website, the screen is only approved after someone who didn't draw it checks out.
 
 ## Fonts
 
 - [DA11Y.md · Accessibility before first pixel](https://fecarrico.github.io/da11ymd/): Official project site (version 0.2.0 under test). Supports the three commands (create with the design system library and draw the screen reading on numbered cards; analyze contrast, touch areas, states and text with calculation and note only what to fix; prepare the handoff with the order of reading confirmed by a person with 
 - [fecarrico/DA11Y.md](https://github.com/fecarrico/DA11Y.md): Repository of the project, by Felipe A. Carriço (MIT license). It supports that DA11Y.md is the design edition of A11Y.md, with compiled profiles, limits and severity model of a fixed copy of A11Y.md; the birth on a pilot with the Figma agent in October 2026; the name read as Dalí and the melted watch of "The Memory Persistence" on the logo; the load of component guides only when the task asks; and the phrase that the goal is not economic, is accessibility.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Accessibility and design](https://mauricio.issei.com.br/temas/acessibilidade-e-design), [Agentic engineering](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

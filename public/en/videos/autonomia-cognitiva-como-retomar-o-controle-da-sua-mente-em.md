@@ -6,7 +6,7 @@ The video deals with cognitive autonomy in the digital environment: persuasive d
 Video by Maurício Yokoyama Issei, published on February 13, 2026 (6 min 17 s).
 Watch: https://www.youtube.com/watch?v=iwWsVwXDgcQ
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## Who's in control
 
@@ -27,7 +27,7 @@ On the one hand, techniques become useful, such as gamification, which transform
 
 ## What happens in the brain
 
-The brain is hooked into a dopamine cycle [02:09]:
+According to the video, the brain is hooked into a dopamine cycle [02:09]:
 
 1. The trigger: notification [02:09].
 2. The action: open the application [02:09].
@@ -47,7 +47,7 @@ The first tool is metacognition: thinking about your own thinking, taking a step
 2. Monitor: during use, check if it is still in the goal [03:37].
 3. Evaluate: then reflect whether the time was worth it [03:57].
 
-The second tool is to create friction on purpose [03:57]. Technology is made to be too easy, and a path without bumps leads where one did not want to go [04:17]. Examples: turn off automatic playback of videos and leave the mobile screen in black and white [04:17]. Each barrier is a spring breaker for the autopilot and gives time for the rational part of the brain to decide [04:38].
+The second tool is to create friction on purpose [03:57]. Technology is made to be too easy, and a path without bumps leads to where one did not want to go [04:17]. Examples: turn off automatic playback of videos and leave the mobile screen in black and white [04:17]. Each barrier is a spring breaker for the autopilot and gives time for the rational part of the brain to decide [04:38].
 
 ## The role of the system
 
@@ -75,15 +75,15 @@ It is putting small barriers in the use of technology, such as turning off autom
 
 ## Fonts
 
-- [Digital Services Act: keeping us safe online](https://commission.europa.eu/news-and-media/news/digital-services-act-keeping-us-safe-online-2025-09-22_en): News from the European Commission (22/9/2025). It maintains that the Digital Services Act (DSA) regulates social networks, marketplaces, app stores and travel services, which came into force in August 2023 for the very large platforms and searchers and has been valid since February 2024 for the other platforms of the European Union, except micro and small businesses, and that dark standards (deceptive practices that lead to choices that the person would not make) are explicitly prohibited.
+- [Digital Services Act: keeping us safe online](https://commission.europa.eu/news-and-media/news/digital-services-act-keeping-us-safe-online-2025-09-22_en): News from the European Commission (22/9/2025). It maintains that the Digital Services Act (DSA) regulates social networks, marketplaces, app stores and travel services, which entered into force in August 2023 for the very large platforms and searchers and has been valid since February 2024 for the other platforms of the European Union, except micro and small businesses, and that the dark patterns (deceptive practices that lead to choices that the person would not make) are explicitly prohibited.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Learning and mind](https://mauricio.issei.com.br/temas/aprendizagem-e-mente), [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura)
 
 ## About the video
 
-We live in a saturated environment of prompt stimuli, notifications and narratives. In this video, we explore the concept of cognitive autonomy — the ability to think clearly, decide with awareness and act with self-intention, even in the face of external pressures.
+We live in a saturated environment of prompt stimuli, notifications and narratives. In this video, we explore the concept of cognitive autonomy — the ability to think clearly, decide consciously and act with self-intention, even in the face of external pressures.
 
 You'll understand:
 
@@ -111,7 +111,7 @@ Hey, guys. Let's talk about how we can, you know, take control of our digital li
 
 [1:02] persuasive design, think so. It's technology using a lot of psychology to shape what we do. And the most impressive thing is that it happens in such a subtle way that most of the time we don't even realize it. And here it gets serious because there is a very thin line between persuasion and manipulation. Persuading is, I don't know, influencing a choice in a transparent way. The final decision is still ours. The manipulation, ah, manipulation plays dirty, she exploits our weaknesses to push us into a decision that is not always the best for us. And look how interesting that comparison is. On the one hand there are persuasive techniques that can be even cool, like gamification, that transforms learning something new into a game. But on the other side, on the other side are the dark patterns and that's just a trap. You know that cancel sign button that's almost impossible to find? Or that stopwatch that creates an emergency that doesn't exist. That's pure manipulation. OK, we get the
 
-[2:04] how, but why? Because it works so well with us, what's the impact of all this on our brain. Now we're going to dive a little into neuroscience to understand this story. Basically, our brains are hooked into a dopamine cycle. Start with the trigger, the notification. Then comes the action, open the app and here comes the reward, which is totally unpredictable. a like, a comment, nothing. It is these uncertainties that keep us rolling the screen in a mechanism much like that of a nickel gun. Another thing we do a lot is cognitive discharge. That's when we use technology as an external hard drive for our brain. And look, this could be great. Make room in the mind for more creative things. The challenge is to ensure that technology is a support and not a soft one that atrophies our ability to think. And here comes the most important point of all. This isn't just a bad habit, it's a physical thing. This constant interaction with technology is literally reconnecting.
+[2:04] how, but why? Because it works so well with us, what's the impact of all this on our brain. Now we're going to dive a little into neuroscience to understand this story. Basically, our brains are hooked into a dopamine cycle. Start with the trigger, the notification. Then comes the action, open the app and here comes the reward, which is totally unpredictable. a like, a comment, nothing. It is these uncertainties that keep us rolling the screen in a mechanism much like that of a nickel machine. Another thing we do a lot is cognitive discharge. That's when we use technology as an external hard drive for our brain. And look, this could be great. Clear your mind for more creative things. The challenge is to ensure that technology is a support and not a soft one that atrophies our ability to think. And here comes the most important point of all. This isn't just a bad habit, it's a physical thing. This constant interaction with technology is literally reconnecting.
 
 [3:06] the wires of our brain, changing the connections between neurons. The name of this is digital neuroplasticity. Okay, the scenario seems a little complicated, right? But easy, now comes the good part, the part of the solution. What can we do to turn this game around? Let's see a practical toolkit, some kind of digital mental hygiene for us to regain control. The first tool is internal and perhaps the most powerful of all, metacognition. What's that? It is in a simple way the ability to think about our own thinking. It's like taking a step back and watching it actually work, if it's the pilot of our thoughts. And you can train that with three steps. First, plan. Before you open an app, if you ask me what I came here to do. Second, monitor. During use, check it out. Whoa, I'm still at my goal. And finally, evaluate. After using, reflecting, that time was worth it. The second tool is a bit
 

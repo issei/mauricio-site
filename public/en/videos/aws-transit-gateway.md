@@ -6,7 +6,7 @@ The video explains the AWS Transit Gateway, the regional router that swaps the w
 Video by Maurício Yokoyama Issei, published on November 4, 2025 (5 min 54 s).
 Watch: https://www.youtube.com/watch?v=zVJ_XZq8gQ8
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## When the net becomes a mess
 
@@ -30,7 +30,7 @@ It's the model. *hub and speak*: Transit Gateway is the center, and VPCs and oth
 
 The Transit Gateway has two main components [02:06].
 
-The Annexes (*attachments*) are the entrance and exit doors of the hub. Every network that connects to Transit Gateway does so by an attachment [02:27]. The types are [02:49]:
+The Annexes (*attachments*) are the entrance and exit doors of the hub. Every network that connects to Transit Gateway does so by an attachment [02:27]. The video quotes these guys [02:49]:
 
 - VPCs [02:49].
 - VPN tunnels coming from office [02:49].
@@ -46,7 +46,7 @@ The difference is in the scope [03:09]:
 
 ## A Use Case
 
-The scenario is common [03:31]. Two application VPCs, A and B, do not have direct internet access. All web traffic goes through a third VPC, C, with firewalls and NAT gateway. It is a classic standard of security [03:52].
+The scenario is common [03:49]. Two application VPCs, A and B, do not have direct internet access. All web traffic goes through a third VPC, C, with firewalls and NAT gateway. It is a classic standard of security [03:52].
 
 The path of the package [04:13]:
 
@@ -62,7 +62,7 @@ The summary has three gains [04:55]:
 - The control is centralized, with a single point to monitor [04:55].
 - It is easy to share resources, which saves time and money [04:55].
 
-For the video, Transit Gateway is a change in the way the network thinks: treating regional connectivity as a central service, not as a lot of hand-managed connections [05:15]. The final question is where a central hub would put order on its own infrastructure [05:37].
+The video quotes a phrase that attributes to the official AWS guide: Transit Gateway is not just a tool, it is a change in the way the network thinks. The idea is to treat regional connectivity as a central service, not as a lot of hand-managed connections [05:15]. The final question is where a central hub would put order on its own infrastructure [05:37].
 
 ## Frequently Asked Questions
 
@@ -76,10 +76,10 @@ The VPC decides the traffic inside her and sends the rest to Transit Gateway. Th
 
 ## Fonts
 
-- [What is AWS Transit Gateway for Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html): AWS documentation. Supports the definition of Transit Gateway as a network transit hub that connects VPCs and local networks, and attachment types: VPC, VPN, Direct Connect gateway, Connect and peering with another Transit Gateway.
-- [How AWS Transit Gateway works](https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html): AWS documentation. It supports the Transit Gateway as a regional virtual router, the standard route table and the additional ones, each attachment associated with a single table, the propagation of VPC, VPN and Direct Connect routes, the static routes in the VPC pointing to the Transit Gateway, peering between regions, the collection per hour of attachment and processed traffic, and the examples of centralized internet output and inspection on a VPC with security appliance.
+- [What is AWS Transit Gateway for Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html): AWS documentation. It supports the definition of Transit Gateway as a network transit hub that connects VPCs and local networks, the attachment types, including VPC, VPN, Direct Connect gateway, Connect and peering with another Transit Gateway, and the collection per hour of attachment and processed traffic.
+- [How AWS Transit Gateway works](https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html): AWS documentation. It supports Transit Gateway as a regional virtual router, the default route table and the additional routes, each attachment associated with a single table, the propagation of VPC, VPN and Direct Connect routes, the static routes on the VPC pointing to the Transit Gateway, peering between regions and the examples of centralized internet output and inspection on a VPC with security appliance.
 
-Revised by Maurício Yokoyama Issei on December 24, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Cloud and reliability](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 

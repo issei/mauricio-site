@@ -7,12 +7,12 @@ temas:
 resumo: "O vídeo explica o Reef, infraestrutura de código aberto para agentes que melhoram com o uso: o agente como modelo mais harness, o ciclo servir, observar, crescer e consolidar, o treino dos pesos com GPU, a evolução do harness sem GPU local, as receitas prontas e a publicação de versões sem parar o serviço."
 fontes:
   - url: https://github.com/Human-Agent-Society/reef
-    titulo: Human-Agent-Society/reef
-    sustenta: Repositório do projeto (licença Apache-2.0). Sustenta que o Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente, o ciclo em quatro passos (servir e registrar as interações com um recibo; associar o feedback ao registro; produzir uma atualização; avaliar e publicar a versão aceita), os dois caminhos de aprendizado (treino de pesos com GPU e Slime; otimização do harness com um endpoint de modelo, tarefas e um avaliador, sem GPU local) e as receitas SAO, TTT-Discover e GEPA.
+    titulo: "Human-Agent-Society/reef"
+    sustenta: "Repositório do projeto (licença Apache-2.0). Sustenta que o Reef se apresenta como infraestrutura para agentes que se aperfeiçoam continuamente, um ciclo de quatro passos (no README atual: inferência, amostragem, treino e avaliação), os dois caminhos de aprendizado (treino de pesos com GPU própria, com Slime e SGLang, ou pelo serviço Tinker; otimização do harness com um endpoint de modelo, tarefas e um avaliador, sem GPU local) e as receitas SAO, TTT-Discover e GEPA."
     verificada: true
   - url: https://reefinfra.ai/docs/
-    titulo: Reef — documentação
-    sustenta: Documentação oficial. Sustenta o Reef como servidor entre o agente e o modelo, que registra as chamadas e o feedback, treina uma nova versão do modelo ou do harness e a serve no mesmo endpoint; a definição de harness como o código, os prompts, as regras, as skills e as ferramentas que executam a tarefa; o uso da versão atual pelas requisições seguintes sem reiniciar; e a guarda de toda versão como artefato, o que permite voltar a uma anterior.
+    titulo: "Reef — documentação"
+    sustenta: "Documentação oficial. Sustenta o Reef como servidor entre o agente e o modelo, que registra as chamadas e o feedback, treina uma nova versão do modelo ou do harness e a serve no mesmo endpoint; a definição de harness como o código, os prompts, as regras, as skills e as ferramentas que executam a tarefa. O guia Use Reef, da mesma documentação, sustenta a guarda de toda versão como artefato, o que permite voltar a uma anterior."
     verificada: true
   - url: https://arxiv.org/abs/2607.07508
     titulo: Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning
@@ -26,8 +26,8 @@ fontes:
     titulo: "OpenClaw-RL: Train Any Agent Simply by Talking"
     sustenta: Artigo de Wang et al. (março de 2026). Sustenta que o OpenClaw-RL faz o agente melhorar só por ser usado, a partir das respostas, correções e feedback dos usuários.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Como o Reef Treina Agentes de IA Autônomos em Tempo Real!
   publicado_em: 2026-09-11
@@ -93,7 +93,7 @@ O vídeo explica como o Reef treina agentes de IA que não são estáticos: evol
 
 ## O que é o Reef
 
-O Reef se apresenta como a primeira infraestrutura de código aberto para agentes que se aperfeiçoam continuamente [00:42]. Ele une num fluxo contínuo a inferência do agente, o recebimento de feedback, o aprendizado e a entrega da nova versão [00:42].
+Segundo o vídeo, o Reef é a primeira infraestrutura de código aberto focada em unificar esse ciclo [00:45]. O repositório do projeto hoje se descreve sem a palavra "primeira". O Reef une num fluxo contínuo a inferência do agente, o recebimento de feedback, o aprendizado e a entrega da nova versão [00:42].
 
 No Reef, o agente não é só o modelo de linguagem: é o sistema completo [01:03]. Ele tem duas partes [01:03]:
 
@@ -104,14 +104,14 @@ Essa divisão explica como o aprendizado acontece [01:25].
 
 ## O ciclo principal
 
-Tudo gira em torno de quatro passos: servir, observar, crescer e consolidar (*commit*) [01:45]. O vídeo usa a analogia de uma escola [01:45]:
+Tudo gira em torno de quatro passos: servir, observar, crescer e consolidar (*commit*) [01:45]. O README atual do projeto dá outros nomes aos passos. O vídeo usa a analogia de uma escola [02:03]:
 
 1. Servir é o aluno fazendo a prova: o agente atende a requisição, e o sistema grava a interação como se emitisse um recibo [02:08].
 2. Observar é o professor corrigindo: o sistema recebe o feedback, de uma pessoa ou de uma validação automática, e o associa ao recibo [02:08].
 3. Crescer é o aluno estudando onde errou: o Reef usa os dados com nota para gerar uma atualização do sistema [02:29].
 4. Consolidar é o teste final: o sistema avalia a atualização e, se ela for aprovada, publica a nova versão [02:29].
 
-O aprendizado segue dois caminhos, um para cada parte do agente [02:50]. O treino dos pesos do modelo exige GPU [02:50]. A evolução do harness não precisa de GPU local: usa modelos hospedados para atualizar as habilidades e os prompts [03:11].
+O aprendizado segue dois caminhos, um para cada parte do agente [02:50]. Segundo o vídeo, o treino dos pesos do modelo exige GPU [02:50]. A documentação atual oferece uma alternativa para máquinas sem GPU: o serviço Tinker, usado com uma chave de API. A evolução do harness não precisa de GPU local: usa modelos hospedados para atualizar as habilidades e os prompts [03:11].
 
 ## Treinar os pesos
 
@@ -125,9 +125,9 @@ Há receitas prontas [03:55]:
 
 ## Evoluir o harness
 
-Se faltar GPU, ou se a intenção for mudar o ambiente e não o modelo, o caminho é o harness [04:15]. Segundo o vídeo, um propositor olha o histórico de erros e sugere mudanças nas regras ou nas habilidades do agente [04:15]. Depois, um avaliador roda episódios simulados em ambientes isolados e descartáveis, para ver se a mudança melhora a pontuação antes de aprová-la [04:36].
+Se faltar GPU, ou se a intenção for mudar o ambiente e não o modelo, o caminho é o harness [04:15]. Segundo o vídeo, um propositor olha o histórico de erros e sugere mudanças nas regras ou nas habilidades do agente [04:32]. Depois, um avaliador roda episódios simulados em ambientes isolados e descartáveis, para ver se a mudança melhora a pontuação antes de aprová-la [04:36].
 
-O harness também tem receitas [04:57]. Segundo o vídeo, o SkillClaw usa os erros operacionais para melhorar as ferramentas do agente [04:57]. O GEPA examina pontuações e transcrições para otimizar as instruções e os prompts [04:57]. Tudo isso usa APIs de modelos comuns, sem cluster de GPU local [05:18].
+O harness também tem receitas [04:57]. Segundo o vídeo, o SkillClaw usa os erros operacionais para melhorar as ferramentas do agente [04:57]; essa receita não aparece mais no menu atual da documentação. O GEPA examina pontuações e transcrições para otimizar as instruções e os prompts [04:57]. Tudo isso usa APIs de modelos comuns, sem cluster de GPU local [05:18].
 
 ## Lançamento e melhoria contínua
 
@@ -147,4 +147,4 @@ A pergunta final: com essa infraestrutura aberta, quão rápido os agentes vão 
 
 ### Dá para usar o Reef sem GPU?
 
-Sim, no caminho de evolução do harness. Ele usa modelos hospedados por API para mudar prompts, regras e habilidades, sem cluster de GPU local [03:11].
+Sim, no caminho de evolução do harness. Ele usa modelos hospedados por API para mudar prompts, regras e habilidades, sem cluster de GPU local [03:11]. Para o treino dos pesos, a documentação atual oferece o serviço Tinker como alternativa à GPU própria.

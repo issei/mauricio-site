@@ -10,7 +10,7 @@ fontes:
     titulo: Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead
     sustenta: Artigo de Cynthia Rudin (arXiv, versão 3 de 22/9/2019). Sustenta que tentar explicar modelos caixa-preta, em vez de criar modelos interpretáveis desde o início, tende a perpetuar más práticas em decisões de alto risco, e que o caminho é projetar modelos que já nasçam interpretáveis. O resumo do artigo não trata da troca entre precisão e interpretabilidade.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: "Desvendando Machine Learning: conceitos, aplicações e impactos reais"
@@ -50,7 +50,7 @@ youtube:
 
 ## Como as máquinas aprendem
 
-O vídeo propõe entender o machine learning, ou aprendizado de máquina, e como as máquinas aprendem [00:00]. O ponto de partida é cotidiano: o serviço de streaming que parece adivinhar o filme ou a música que a pessoa quer naquele momento [00:00]. Boa parte dessa recomendação vem do machine learning [00:21].
+O vídeo propõe entender o machine learning, ou aprendizado de máquina, e como as máquinas aprendem [00:00]. O ponto de partida é cotidiano: o serviço de streaming que parece adivinhar o filme ou a música que a pessoa quer naquele momento [00:15]. Boa parte dessa recomendação vem do machine learning [00:21].
 
 ## O que muda em relação à programação tradicional
 
@@ -60,7 +60,7 @@ Na programação tradicional, o desenvolvedor escreve a regra: "se acontecer X, 
 
 ## Supervisionado e não supervisionado
 
-A maioria das abordagens se encaixa em duas categorias, e a diferença está nos dados [01:24]:
+A maioria das abordagens se encaixa em duas categorias, e a diferença está nos dados [01:37]:
 
 - Aprendizado supervisionado: cada dado já vem com a resposta certa, um rótulo, como um professor que dá exemplos com o gabarito [01:46].
 - Aprendizado não supervisionado: a máquina recebe dados brutos, sem rótulo, e precisa encontrar uma estrutura sozinha, como agrupar coisas parecidas [01:46].
@@ -69,14 +69,14 @@ Um exemplo clássico de aprendizado supervisionado é a regressão linear. Com d
 
 Do lado não supervisionado está o k-means. Ele não tenta prever um valor: organiza os dados e encontra grupos naturais sem que ninguém diga quais grupos procurar [02:28].
 
-É isso que os serviços de streaming fazem: usam algoritmos de agrupamento (*clustering*), como o k-means, para juntar pessoas com gostos parecidos. Se muita gente de um grupo gostou de um filme, outras pessoas do mesmo grupo têm grande chance de gostar também [02:49].
+Segundo o vídeo, é isso que os serviços de streaming fazem: usam algoritmos de agrupamento (*clustering*), como o k-means, para juntar pessoas com gostos parecidos. Se muita gente de um grupo gostou de um filme, outras pessoas do mesmo grupo têm grande chance de gostar também [02:49].
 
 ## O fluxo de trabalho de um modelo
 
 Criar um modelo é um processo estruturado [03:11]. O fluxo costuma ter quatro passos [03:11]:
 
 1. Preparar os dados, que quase sempre precisam de limpeza [03:11].
-2. Escolher o algoritmo certo para o problema, entre dezenas de opções [03:11].
+2. Escolher o algoritmo certo para o problema, entre dezenas de opções [03:25].
 3. Fazer o ajuste fino para otimizar o modelo [03:32].
 4. Avaliar, para ter certeza de que o modelo funciona no mundo real [03:32].
 
@@ -86,7 +86,7 @@ Como exemplo de processo iterativo, o vídeo mostra um algoritmo genético, insp
 
 Um dos maiores desafios do ajuste é o equilíbrio [03:53]:
 
-- Underfitting: o modelo é simples demais e ignora informações importantes [03:53].
+- Underfitting: o modelo é simples demais e ignora informações importantes [04:05].
 - Overfitting: o modelo é complexo demais, decora os dados de treino, inclusive o ruído, e não funciona bem com dados novos [04:15].
 
 A chave para o equilíbrio está nos hiperparâmetros. Eles não são aprendidos com os dados; são definidos antes do treino [04:15]. O vídeo os compara aos botões de um rádio, ajustados até encontrar o sinal mais limpo, ou seja, o melhor desempenho [04:37].
@@ -106,7 +106,7 @@ Daí o debate entre dois tipos de modelo [05:18]:
 
 Por muito tempo, a ideia geral foi que existe uma troca: o máximo de precisão exigiria a complexidade de uma caixa-preta, e entender o modelo exigiria aceitar menos precisão [06:00].
 
-Segundo o vídeo, pesquisas mais recentes argumentam que essa troca pode ser um mito, e a nova fronteira é buscar modelos precisos e transparentes ao mesmo tempo [06:00]. O artigo de Cynthia Rudin vai nessa direção: defende que, em decisões de alto risco, explicar modelos caixa-preta tende a perpetuar más práticas, e que o caminho é projetar modelos interpretáveis desde o início.
+Segundo o vídeo, pesquisas mais recentes argumentam que essa troca pode ser um mito, e a nova fronteira é buscar modelos precisos e transparentes ao mesmo tempo [06:00]. O artigo de Cynthia Rudin vai nessa direção: o texto completo chama de mito a troca obrigatória entre precisão e interpretabilidade e defende que, em decisões de alto risco, explicar modelos caixa-preta tende a perpetuar más práticas, e que o caminho é projetar modelos interpretáveis desde o início.
 
 A pergunta que fica: como construir sistemas em que se confia não só no resultado, mas também no processo [06:21]?
 

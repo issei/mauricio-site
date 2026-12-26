@@ -47,12 +47,12 @@ Segundo o vídeo, a resposta é uma especificação rigorosa: uma taxonomia que 
 
 O último conceito é a correção por construção (CbC). O vídeo compara com o cálculo estrutural de uma ponte: em vez de testar o sistema pronto, a abordagem prova, com verificação formal, que o projeto atende aos requisitos antes de escrever o código [05:23].
 
-A linguagem das provas é a lógica temporal linear proposicional (PLTL). Ela descreve o comportamento do sistema ao longo do tempo, com afirmações como "o sistema sempre vai responder a uma solicitação" [05:45].
+No método que o vídeo mostra, a linguagem das provas é a lógica temporal linear proposicional (PLTL). Ela descreve o comportamento do sistema ao longo do tempo, com afirmações como "o sistema sempre vai responder a uma solicitação" [06:06].
 
 Segundo o vídeo, o fluxo tem quatro etapas [06:06]:
 
 1. Modelar o comportamento do sistema, em geral com diagramas [06:06].
-2. Traduzir o modelo para PLTL de forma automática [06:06].
+2. Traduzir o modelo para PLTL de forma automática [06:23].
 3. Usar provadores de teoremas para achar falhas ou contradições lógicas [06:28].
 4. Gerar, a partir do modelo verificado, um esqueleto de código [06:28].
 
@@ -76,7 +76,7 @@ Porque o modelo recebe em produção dados transformados de outro jeito. O desem
 
 - [From MLOps to ML Systems with Feature/Training/Inference Pipelines](https://hopsworks.ai/post/mlops-to-ml-systems-with-fti-pipelines): Post de Jim Dowling (Hopsworks, 13/9/2023). Sustenta a definição da arquitetura FTI como três pipelines desenvolvidos e operados de forma independente (atributos, treinamento e inferência), a camada compartilhada formada pelo feature store e pelo registro de modelos, e o risco de perder a consistência dos atributos entre treino e produção quando o sistema deixa de ser um programa único. A taxonomia MIT, MDT e ODT não está nesta página.
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Cloud e confiabilidade](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade), [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)
 

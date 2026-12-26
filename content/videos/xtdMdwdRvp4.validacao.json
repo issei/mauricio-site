@@ -1,0 +1,27 @@
+{
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "rodadas": 3,
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "\"É a fase atual: computadores quânticos com centenas de qubits\" (FAQ, \"O que é a era NISQ?\") [05:19]",
+        "problema": "Apresenta como fato atual um número que o corpo atribui ao vídeo (\"Segundo o vídeo, as máquinas de hoje têm centenas de qubits\"). O número é datado: já há processadores anunciados com mais de mil qubits. Devia estar como \"segundo o vídeo\".",
+        "evidencia": "Artigo sem fontes; nenhuma página foi consultada. Observação de conhecimento geral, não verificada em página."
+      },
+      {
+        "gravidade": "ajuste",
+        "trecho": "\"a criptografia atual depende de problemas matemáticos que os computadores clássicos não resolvem em tempo útil. O algoritmo de Shor [...] resolveria esses problemas\" (FAQ) [00:42]",
+        "problema": "Generaliza como certo. O algoritmo de Shor atinge a criptografia de chave pública (RSA, curvas elípticas), não toda a criptografia atual: a simétrica, como o AES, não é quebrada por ele. Devia restringir à chave pública ou atribuir ao vídeo.",
+        "evidencia": "Artigo sem fontes; nenhuma página foi consultada. Observação de conhecimento geral, não verificada em página."
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "067f791b48431f340e2977d9df8534a572836a4d80b04e5bc0e66029b176486c"
+}

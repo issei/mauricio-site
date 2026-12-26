@@ -5,8 +5,8 @@ status: publicado
 temas:
   - tecnologia-e-cultura
 resumo: "O vídeo apresenta a computação quântica como espada de dois gumes: a ameaça do algoritmo de Shor à criptografia atual, as promessas em medicamentos, finanças e logística, a diferença entre bit e qubit, superposição e emaranhamento, o algoritmo de Grover, a corrida global, o acesso por Qiskit e Amazon Braket e os desafios da decoerência e da era NISQ."
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Computação Quântica  A Espada de Dois Gumes
   publicado_em: 2025-10-28
@@ -123,8 +123,8 @@ A pergunta final do vídeo: a computação quântica vai trazer primeiro a cura 
 
 ### Por que a computação quântica ameaça a criptografia?
 
-Porque a criptografia atual depende de problemas matemáticos que os computadores clássicos não resolvem em tempo útil. O algoritmo de Shor, num computador quântico grande o bastante, resolveria esses problemas [00:42].
+Segundo o vídeo, porque a criptografia atual depende de problemas matemáticos que os computadores clássicos não resolvem em tempo útil. O algoritmo de Shor, num computador quântico grande o bastante, resolveria esses problemas [00:42].
 
 ### O que é a era NISQ?
 
-É a fase atual: computadores quânticos com centenas de qubits, poderosos para pesquisa, mas ruidosos e sujeitos a erro para aplicações comerciais em grande escala [05:19].
+Segundo o vídeo, é a fase atual: computadores quânticos com centenas de qubits, poderosos para pesquisa, mas ruidosos e sujeitos a erro demais para muitas aplicações comerciais em grande escala [05:19].

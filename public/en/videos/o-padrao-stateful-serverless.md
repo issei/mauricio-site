@@ -6,7 +6,7 @@ The video features the Stateful Serverless standard, which puts the orchestratio
 Video by Maurício Yokoyama Issei, published on January 16, 2026 (7 min 2 s).
 Watch: https://www.youtube.com/watch?v=cSl4PiE5tJ8
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The challenge of long workflows
 
@@ -45,7 +45,7 @@ The example is a stream of approval of expenses: validate the report, wait for t
 
 ## Cost and testing
 
-According to the video, in a scenario of 50,000 executions per month, orchestration would cost about $25 with Step Functions and about $4.50 with durable functions, a reduction of 82% [04:35]. The main reason is not to pay computing during long waits [04:57].
+According to the video, in a scenario of 50,000 executions per month, orchestration would cost about $25 with Step Functions and about $4.50 with durable functions, a reduction of 82% [04:35]. For the video, the main reason is not to pay computing during long waits [04:57].
 
 For the video, the biggest change is in the tests [04:57]. If workflow is just code, you can test it locally with the usual tools. It is possible to simulate the workflow of a whole week and run the test in milliseconds, without climbing anything into the cloud [05:18].
 
@@ -62,19 +62,19 @@ For video, the pattern is a new way of thinking architecture: simplifies develop
 
 ## Frequently Asked Questions
 
-### How does a serverless function pause for days without cost?
+### How does a serverless function pause for days without computing cost?
 
 By replay model: on pause, the service records a checkpoint and shuts down the function. In the resumption, the function rotates again and skips what has already been done [02:49].
 
 ### When is Step Functions the best choice?
 
-When it is necessary to orchestrate several AWS services, when the visual flow helps in auditing or when the branching is too complex to read only in code [06:00].
+When it is necessary to orchestrate various AWS services, when the visual flow helps in auditing or when branching is so complex that a diagram helps a lot [06:16].
 
 ## Fonts
 
 - [Lambda durable functions - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html): AWS Lambda Developer's Guide. Sustains that durable functions create multi-step applications and workflows that run for up to a year, use checkpoints to track progress and recover from replay failures, re-executing from the beginning and skipping work already done, that waits suspend execution without compute charge, supported languages and comparison with Step Functions: durable functions for workflows coupled to business logic within Lambda; Step Functions to orchestrate various AWS services with DSL in graph or visual designer.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Cloud and reliability](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 

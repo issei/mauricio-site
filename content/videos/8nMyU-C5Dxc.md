@@ -15,8 +15,8 @@ fontes:
     titulo: New MIT Sloan research suggests that AI is more likely to complement, not replace, human workers
     sustenta: Comunicado do MIT Sloan (17/3/2025) sobre o artigo de Roberto Rigobon e Isabella Loaiza, The EPOCH of AI. Sustenta as cinco capacidades humanas do framework EPOCH (empatia e inteligência emocional; presença e conexão; opinião, julgamento e ética; criatividade e imaginação; esperança, visão e liderança) e a conclusão de que a IA tende mais a complementar do que a substituir o trabalho humano.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: 01 - A Crise Cognitiva
   publicado_em: 2026-05-18
@@ -37,7 +37,7 @@ O vídeo abre a série Arquitetura da Cognição com um diagnóstico: não estam
 
 ## O paradoxo da IA
 
-A promessa era adotar a IA, reduzir a carga de trabalho e acabar com o estresse [00:41]. Na superfície, a IA remove o atrito de começar e executar uma tarefa. Mas o que se vê nas empresas é um esgotamento mental sem precedentes [00:41]. O trabalho não encolheu: ficou mais denso [01:03].
+A promessa era adotar a IA, reduzir a carga de trabalho e acabar com o estresse [00:41]. Na superfície, a IA remove o atrito de começar e executar uma tarefa. Mas, segundo o vídeo, o que se vê nas empresas é um esgotamento mental sem precedentes [00:41]. O trabalho não encolheu: ficou mais denso [01:03].
 
 A identidade de quem trabalha com conhecimento mudou. O valor estava na implementação manual: digitar o código linha por linha, escrever o relatório palavra por palavra [01:03]. Segundo o vídeo, dados do GitHub e da engenharia de software mostram a passagem rápida para o papel de orquestrador: definir a intenção, resolver ambiguidades, delegar e, sobretudo, validar o que a máquina gerou [01:25].
 
@@ -47,7 +47,7 @@ A velocidade não tem precedente. A Revolução Industrial substituiu a força f
 
 A promessa de sobrar tempo livre foi uma miragem [02:29]. O espaço aberto pela IA foi preenchido por demandas mentais de alta complexidade [02:29].
 
-Pesquisadores do Boston Consulting Group (BCG), em artigo na Harvard Business Review, chamaram o fenômeno de *AI brain fry*, a fritura cerebral pela IA [02:29]. O estudo, com 1.488 trabalhadores dos Estados Unidos, liga a fadiga mental ao uso excessivo ou à supervisão constante de ferramentas de IA [02:49]. A IA gera código ou texto com muita confiança, e a pessoa vira auditora em tempo integral, caçando erros sutis [02:49].
+Pesquisadores do Boston Consulting Group (BCG), em artigo na Harvard Business Review, chamaram o fenômeno de *AI brain fry*, a fritura cerebral pela IA [02:29]. A notícia do BCG informa que o estudo ouviu 1.488 trabalhadores dos Estados Unidos e liga a fadiga mental ao uso excessivo ou à supervisão constante de ferramentas de IA. A IA gera código ou texto com muita confiança, e a pessoa vira auditora em tempo integral, caçando erros sutis [02:49].
 
 Segundo o vídeo, quem passa o dia supervisionando sistemas de IA relata 33% mais fadiga de decisão no fim do dia, além de confusão mental e dor de cabeça [03:10]. A fonte do BCG fala em mais erros, sobrecarga de decisões e intenção de pedir demissão, sem esse percentual. O custo de produzir caiu, mas o peso passou para quem coordena e revisa [03:32].
 

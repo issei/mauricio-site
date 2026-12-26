@@ -11,8 +11,8 @@ fontes:
     titulo: From MLOps to ML Systems with Feature/Training/Inference Pipelines
     sustenta: Post de Jim Dowling (Hopsworks, 13/9/2023). Sustenta a definição da arquitetura FTI como três pipelines desenvolvidos e operados de forma independente (atributos, treinamento e inferência), a camada compartilhada formada pelo feature store e pelo registro de modelos, e o risco de perder a consistência dos atributos entre treino e produção. A sigla MDT citada no vídeo não está nesta página.
     verificada: true
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: Por Que Sua IA Falha? (O Custo Oculto do "Crash Silencioso")
   publicado_em: 2026-04-11
@@ -65,7 +65,7 @@ O vídeo cita três armadilhas comuns [02:29]:
 
 ## Segunda camada: a organização
 
-A estrutura da organização é a fundação onde a IA é construída [03:12]. A maioria das empresas funciona como linha de montagem, com foco em controle e repetição. A IA precisa de um sistema vivo, com foco em feedback e adaptação [03:12]. Um modelo de fábrica rígido produz uma IA frágil, que não lida com um mundo que muda o tempo todo [03:34].
+A estrutura da organização é a fundação onde a IA é construída [03:12]. Segundo o vídeo, a maioria das empresas funciona como linha de montagem, com foco em controle e repetição. A IA precisa de um sistema vivo, com foco em feedback e adaptação [03:12]. Um modelo de fábrica rígido produz uma IA frágil, que não lida com um mundo que muda o tempo todo [03:34].
 
 A frase do vídeo: a estrutura da empresa determina a resiliência dos sistemas de IA. Uma organização que não aprende não constrói uma IA que aprende [03:54].
 
@@ -77,7 +77,7 @@ Daí a regra de ouro: quando algo dá errado, o instinto é correr para o códig
 
 A última camada é o encanamento invisível da casa: a arquitetura de dados [04:57]. Segundo o vídeo, um único erro de dados que não podia ser rastreado num modelo de previsão custou 4 milhões de dólares [04:57].
 
-Uma solução é a arquitetura FTI, que separa o sistema em três pipelines: atributos (*features*), treinamento e inferência [05:19]. O vídeo destaca as transformações que dependem do modelo (MDT). A comparação é com a receita de um bolo: usar uma receita para treinar e outra, um pouco diferente, em produção causa os crashes silenciosos mais caros [05:19].
+Uma solução é a arquitetura FTI. O vídeo diz que ela divide o preparo dos dados em três tipos e destaca o do meio, que chama só pela sigla MDT [05:26]. No post da Hopsworks, a FTI separa o sistema em três pipelines: atributos (*features*), treinamento e inferência. A comparação do vídeo é com a receita de um bolo: usar uma receita para treinar e outra, um pouco diferente, em produção causa os crashes silenciosos mais caros [05:32].
 
 Tudo se resume a isto: rastreabilidade é a base da confiança. Se não dá para seguir o caminho de um dado da origem até a decisão, não dá para confiar no sistema [05:40].
 
@@ -105,4 +105,4 @@ A IA é um amplificador: escala a clareza ou a confusão que já existe na organ
 
 ### Por que voltar para a especificação quando a IA falha?
 
-Porque corrigir a intenção resolve o problema atual e evita que ele se repita: a falha vira aprendizado da organização, e não só um remendo no código [04:16].
+Porque corrigir a intenção resolve o problema atual e vai além: a falha vira aprendizado da organização, e não só um remendo no código [04:41].

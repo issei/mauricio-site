@@ -9,11 +9,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
+- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article · published on 25/12/2026 · estimated reading: 5 min
+- [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 25/12/2026 · estimated reading: 5 min
+- [September 25, 2026](https://mauricio.issei.com.br/en/videos/25-de-setembro-de-2026) — Video with article · published on 25/12/2026 · estimated reading: 3 min
 - [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [Analysis Lambda Web Adapter](https://mauricio.issei.com.br/en/videos/analise-lambda-web-adapter) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [The Two Stories of Anxiety](https://mauricio.issei.com.br/en/videos/as-duas-historias-da-ansiedade) — Video with article · published on 25/12/2026 · estimated reading: 5 min
-- [Sequential Attention "IA Focus"](https://mauricio.issei.com.br/en/videos/atencao-sequencial-o-foco-da-ia) — Video with article · published on 25/12/2026 · estimated reading: 3 min
-- [Cognitive Autonomy: How to Retake Control of Your Mind in a World of Distractions](https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 
 ## Tracks
 
@@ -41,7 +41,7 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 1. [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada)
 2. [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao)
-3. [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia)
+3. [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia)
 
 ## Agentic engineering
 
@@ -52,7 +52,7 @@ How to design, orchestrate and take to production AI agents: protocols, memory, 
 - [Trust Engineering](https://mauricio.issei.com.br/en/engenharia-confianca) — *Study.* From Intention to Agentic execution: four modules that connect Reverse Engineering, Agent Engineering and Vibe Coding — from the chaos of AI-as-magic to the governance of AI-as-engineering.
 - [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia) — *Study.* The ten principles that make AI systems reliable: little AI on the critical path, contracts, FinOps and Agent-Driven governance.
 - [Deterministic Grounding](https://mauricio.issei.com.br/en/develop-engineering) — *Study.* How to anchor context, restrict actions and validate agent changes in software without confusing a green result with global correction.
-- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, findable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
+- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, discoverable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
 - [Case Agents](https://mauricio.issei.com.br/en/case-agents) — *Experience.* Queries routing and secure selection of tools in a banking agent: 4-layer pre-execution barrier and Silent Crash control.
 - [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation) — *Proposal.* The knowledge system that gives AI traceability and security: faster decisions without losing control.
 - [Agentic Digital Workplace](https://mauricio.issei.com.br/en/digital-workplace-agentico) — *Study.* As a corporate portal evolves from a list of links to a platform that solves intentions: five stages of maturity, layered architecture, AG-UI, delegated identity, governed knowledge and roadmap.
@@ -103,7 +103,7 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/salesforc
 Practical analysis of AI tools and assistants for daily work.
 
 
-They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
+They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
@@ -114,7 +114,7 @@ Metacognition, learning, focus and functioning of the mind, applied to study and
 - [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and governance of the AI in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
 - [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognizing is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
 - [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From the summary to the new question: what science proves about recovery, spacing and self-explanation, with a 45–60 minute protocol and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
-- [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
+- [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/aprendizagem-e-mente
 

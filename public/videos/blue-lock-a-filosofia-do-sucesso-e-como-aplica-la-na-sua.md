@@ -66,13 +66,13 @@ A reflexão final pergunta se a pessoa entra no jogo da carreira para vencer ou 
 
 ### O que é o egoísmo positivo em Blue Lock?
 
-É tratar o ego como ferramenta, não como arrogância: confiar no próprio potencial e assumir a própria visão, mesmo sob pressão [02:46].
+É tratar o ego como ferramenta, não como arrogância: confiar no próprio potencial, com autenticidade [03:01].
 
 ### O que é a fórmula de ouro?
 
 É transformar um acerto ocasional num processo replicável: descobrir a sua habilidade singular, desmontar as falhas sem culpa e usar essa habilidade para entrar no flow [05:34].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Gestão e estratégia](https://mauricio.issei.com.br/temas/gestao-e-estrategia), [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 

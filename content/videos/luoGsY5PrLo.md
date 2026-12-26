@@ -6,8 +6,8 @@ temas:
   - aprendizagem-e-mente
   - gestao-e-estrategia
 resumo: "Quarto episódio da série Arquitetura da Cognição. O vídeo argumenta que processar não é pensar: a IA opera por estatística, sem ancoragem de símbolos nem senso de contexto, enquanto a mente humana é corporificada, contextual e guarda conhecimento tácito. A proposta é usar a máquina como amortecedor cognitivo, sem terceirizar o julgamento, e valorizar a liderança humana."
-revisado_por: Maurício Yokoyama Issei
-revisado_em: 2026-12-24
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-25
 youtube:
   titulo: 04 - A Ilusão do Pensamento
   publicado_em: 2026-05-18
@@ -32,7 +32,7 @@ O argumento é que a liderança humana, ancorada no contexto, não só é imposs
 
 A IA é o maior acumulador de informação da história, mas atua por estatística: prevê a próxima unidade de informação a partir de correlações [01:23]. Um algoritmo pode identificar um cachorro numa foto melhor que nossos olhos, sem entender a necessidade de afeto do animal [01:23].
 
-O pensamento humano tem consciência e intenção. Mantemos um modelo interno do mundo, atualizado pelas experiências vividas, não por um banco de dados estático [01:44].
+O pensamento humano tem consciência e intenção. Mantemos um modelo interno do mundo, atualizado pelas experiências vividas, e não só por um banco de dados estático [01:44].
 
 Há também uma diferença física. No sistema digital, o software é independente do hardware e pode ser copiado para milhões de servidores. No cérebro, aprender exige mudar fisicamente as conexões sinápticas: o aprendizado e a pessoa são inseparáveis [02:05].
 
@@ -43,7 +43,7 @@ A cognição humana está ancorada no corpo e na sobrevivência. Ela evoluiu par
 Sem corpo nem instinto de sobrevivência, a máquina bate em limites que o vídeo chama de epistemológicos [02:48].
 
 - **Ancoragem de símbolos.** O problema, formulado por Stevan Harnad, é como aprender um idioma alienígena com um dicionário escrito nesse mesmo idioma: as palavras nunca tocam a realidade [03:08]. Para um modelo de linguagem, "amor" é uma coordenada entre vetores, sem coração acelerado nem dor da perda. Fica na sintaxe e não chega à semântica [03:08].
-- **Problema da moldura (frame problem).** Se levo um copo de água para outra mesa, a cor das paredes não muda. O bom senso humano filtra o que importa; a IA precisa de regras explícitas para isso [03:29]. Sem esse senso de contexto, ela tenta preencher lacunas e inventa coisas: as alucinações [03:51].
+- **Problema da moldura (frame problem).** Se levo um copo de água para outra mesa, a cor das paredes não muda. O bom senso humano filtra o que importa; a IA precisa de regras explícitas para isso [03:29]. Para o vídeo, sem esse senso de contexto ela muitas vezes tenta preencher lacunas e inventa coisas: as alucinações [04:06].
 - **Energia.** A IA processa sinais quase na velocidade da luz e exige infraestrutura enorme e megawatts de energia. O cérebro humano funciona com cerca de 20 watts [04:11]. A vantagem humana não está na velocidade, mas na memória associativa, ligada às emoções, que junta informações em narrativas com propósito [04:31].
 
 ## A inteligência contextual humana
@@ -56,13 +56,13 @@ O psicólogo Robert Sternberg resume isso na teoria triárquica da inteligência
 
 ## A máquina como amplificador
 
-Sabendo quem domina o quê, a conversa deixa de ser competição e passa a ser cointeligência [06:18]. O cérebro também tem limites. A memória de curto prazo é estreita, e sob estresse ou excesso de informação o cortisol sobe e a amígdala assume, desligando a análise profunda. O resultado é fadiga de decisão e erros caros [06:18].
+Sabendo quem domina o quê, a conversa deixa de ser competição e passa a ser cointeligência [06:18]. O cérebro também tem limites. Segundo o vídeo, a memória de curto prazo é estreita, e sob estresse ou excesso de informação o cortisol sobe e a amígdala assume, desligando a análise profunda. O resultado é fadiga de decisão e erros caros [06:36].
 
 Para quem lidera, clareza mental não é calma constante. É manter espaço interno para que o córtex pré-frontal, a parte executiva e ética do cérebro, continue funcionando numa crise [06:58].
 
 A IA encontra seu melhor uso como amortecedor cognitivo: absorve volumes de dados brutos e libera espaço para o julgamento ético, a estratégia de longo prazo e as perguntas certas [07:19].
 
-O risco é o descarregamento cognitivo. Terceirizar decisões importantes sem questionar atrofia o pensamento crítico [07:41]. A IA generativa deve ser uma parceira que debate e desafia as ideias, não um oráculo que dita respostas prontas [07:41].
+Para o vídeo, o risco é o descarregamento cognitivo. Terceirizar decisões importantes sem questionar atrofia o pensamento crítico [07:41]. A IA generativa deve ser uma parceira que debate e desafia as ideias, não um oráculo que dita respostas prontas [07:41].
 
 ## O novo valor da liderança
 
@@ -84,4 +84,4 @@ O futuro, para o vídeo, é da cointeligência: usar a IA para ganhar escala e a
 
 ### Como usar a IA sem enfraquecer o próprio pensamento?
 
-Usando a IA como amortecedor cognitivo, que absorve dados brutos, e como parceira que debate as ideias, não como oráculo. Terceirizar decisões sem questionar atrofia o pensamento crítico [07:41].
+Segundo o vídeo, usando a IA como amortecedor cognitivo, que absorve dados brutos, e como parceira que debate as ideias, não como oráculo. Terceirizar decisões sem questionar atrofia o pensamento crítico [07:41].

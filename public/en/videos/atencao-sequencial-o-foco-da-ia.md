@@ -6,7 +6,7 @@ The video explains the Sequential Attention, Google Research technique for selec
 Video by Maurício Yokoyama Issei, published on February 13, 2026 (5 min 10 s).
 Watch: https://www.youtube.com/watch?v=e-6l2XB6fmQ
 
-_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the excerpt of the video._
+_The video and the transcript are in Portuguese. The minutes between brackets, such as [04:12], point to the stretch of the video._
 
 ## The needle in the digital haystack
 
@@ -16,7 +16,7 @@ In an ocean of information, how do you know what is relevant [00:20]? The proble
 
 ## The haystack's dilemma
 
-Testing every possible combination of data is a NP-hard problem, according to computer science [00:43]. The Google Research post confirms: the selection of characteristics is NP-hard. As the data grows, the time to solve by brute force explodes and becomes impossible [01:04]. The video compares to opening an infinite vault by testing one key at a time [01:04].
+Choosing the best subset of data is a NP-hard problem, according to computer science [00:43]. The Google Research post confirms this for the selection of features. As the data grows, the time to solve by brute force explodes and becomes impossible [01:04]. The video compares to opening an infinite vault by testing one key at a time [01:04].
 
 ## The greedy approach
 
@@ -28,7 +28,7 @@ She thinks it's a good way, but the cost is high. For today's big models, it get
 
 Sequential Attention makes selection within a single training, so it deals with much larger data volumes [02:10]. The researchers' question was whether to have the same result much faster [02:31].
 
-Instead of training the model often, the technique uses the attention weights as an internal compass: the model itself learns what is important [02:31]. These signals function as a metal detector to choose the next feature without starting from scratch [02:53].
+Instead of training the model often, the technique uses attention weights as an internal compass: the model itself learns what is important [02:31]. These signals function as a metal detector to choose the next feature without starting from scratch [02:53].
 
 According to the video, sequential attention choices are almost identical to those of the greedy method, with very high statistical correlation [03:14]. The Google Research post speaks of competitive or cutting-edge results in various benchmarks and shows that, in linear regression, the technique is equivalent to the Orthogonal Matching Pursuit algorithm [03:35].
 
@@ -40,9 +40,9 @@ The process is a cycle [03:35]:
 
 ## Where this applies
 
-This type of algorithm already helps in complex problems [03:55]: analyze DNA to find the gene linked to a disease, develop remedies and optimize the major language models [04:15]. The Google Research post cites selection of characteristics, LLM pruning, recommendation systems, drug discovery and genomics.
+According to the video, this type of algorithm is already used in complex problems [04:10]: analyze DNA to find the gene linked to a disease, develop remedies and optimize the major language models [04:15]. The Google Research post is more contained: it treats the pruning of LLMs, the discovery of remedies and genomics as future directions of the technique.
 
-The objective is a more efficient AI: the same ability to solve problems with a much lower computational cost [04:37]. The final question: If the AI can already focus on a single gene, what other hidden signals will it find [04:37]?
+The objective is a more efficient AI: the same ability to solve problems with a much lower computational cost [04:37]. The final question: if the AI can already focus on a single gene, what other hidden signals will it still find [04:37]?
 
 ## Frequently Asked Questions
 
@@ -52,13 +52,13 @@ It is choosing, among many input data, the small set that really matters to the 
 
 ### Why is Sequential Attention faster than the greedy approach?
 
-Because it makes selection in a single training, using the attention weights of the model itself, instead of training the model again for each candidate feature [02:10].
+Because it does the selection in a single training [02:10], using the attention weights of the model itself [02:48]. According to the Google Research post, the greedy approach needs to train or reassess the model for each candidate feature.
 
 ## Fonts
 
-- [Sequential Attention: Making AI models leader and faster without sacrifice accuracy](https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/): Google Research Post (4/2/2026) by Thomas Fu and Kyriakos Axiotis. It maintains that the selection of characteristics is NP-hard, that the standard greedy selection requires to retrain or re-evaluate the model for each candidate characteristic at each step, that the Sequential Attention makes the selection within a single training, permanently adding the characteristic with the highest attention weight, competitive or cutting edge results in benchmarks, the equivalence with the Orthogonal Matching Pursuit in linear regression and the applications in selection of characteristics, pruning of LLMs, recommendation systems, medicines discovery and genomics.
+- [Sequential Attention: Making AI models leader and faster without sacrifice accuracy](https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/): Google Research Post (4/2/2026) by Thomas Fu and Kyriakos Axiotis. It maintains that the selection of characteristics is NP-hard, that the standard greedy selection requires retraining or reassessing the model for each candidate characteristic at each step, that the Sequential Attention makes the selection within a single training, permanently adding the characteristic with the highest attention weight, the competitive or cutting edge results in benchmarks, the equivalence with the Orthogonal Matching Pursuit in linear regression, the use in recommendation systems and, as future directions, the pruning of LLMs, the discovery of medicines and genomics.
 
-Revised by Maurício Yokoyama Issei on December 25, 2026.
+Reviewed by automated process with AI, under the responsibility of Maurício Yokoyama Issei on December 25, 2026.
 
 Subjects: [Technology and culture](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Data and decision-making](https://mauricio.issei.com.br/temas/dados-e-decisao)
 
@@ -99,14 +99,14 @@ DeepLearning
 
 _Automatic transcript, not revised._
 
-[0:00] Hello, have you ever stopped to think how artificial intelligence can find a grail in a giant digital haystack? Well, today we're going deep into it. Let's understand how machines learn to focus on what really matters and ignore everything else. So let's start with the fundamental challenge that all powerful there faces. In a true ocean of information, how can she know what is actually relevant? Yes, in practice this problem has even name, selection of characteristics. It's the art of thinking that little information that's critical in the middle of a lot of data. Because that's the truth. Most of it is just noise. And look, we're not talking about any problem. It's a challenge of immense mathematical complexity. That's what we can call the haystack dilemma. Try to test every possible combination of data. puts us before a kind of problem that in computer science is called difficult NP.
+[0:00] Hello, have you ever stopped to think how artificial intelligence can find a grail in a giant digital haystack? Well, today we're going deep into it. Let's understand how machines learn to focus on what really matters and ignore everything else. So let's start with the fundamental challenge that all powerful there faces. In a true ocean of information, how can she know what is actually relevant? Yes, in practice this problem has even name, selection of characteristics. It's the art of thinking that little information that's critical in the middle of a lot of data. Because that's the truth. Most of what an AVI is just noise. And look, we're not talking about any problem. It's a challenge of immense mathematical complexity. That's what we can call the haystack dilemma. Try to test every possible combination of data. puts us before a kind of problem that in computer science is called difficult NP.
 
 [1:02] Basically it is a category of challenge that as data increases, the time to solve in brute force explodes in a way that becomes impossible on our time scale. To make it easier to understand, it's like trying to open an infinite vault by testing every possible key, one at a time, and taking, I don't know, billions of years. Clearly we need a much smarter strategy than this. Okay? So, what was the first big balcony to get around this big problem? The solution came from a strategy that works more or less like a very cautious climber. This approach, known as greedy, works like this. It chooses at each step the only feature that offers the greatest and immediate improvement in model accuracy. It is like the climber who always chooses the next support that takes him up, without worrying about the full map of the mountain. Only that's where the cat jumps and the problem. The greedy approach even works. She thinks it's a good way. The point is the cost. For these gigantic models we have
 
-[2:04] Today, she becomes too slow and too expensive. In short, it is effective, but it is terribly inefficient. The complexity difference here is glaring. The classical method requires an absurd number of complete trainings, one for each new feature. On the other hand, the modern approach, sequential attention, does everything in a single training. Do you know what that means? that she can handle massive data volumes, while the other just can't. The question the researchers asked was: do we have the same result, only in a much faster way? And that's what brings us to the solution that really changed the game, the sequential attention. Let's see how this brilliant compass works. Instead of training the model millions of times, sequential attention gives the model a kind of internal compass, the attention weights. The model itself learns to identify what is important. The model uses these bright signals that function as a metal detector to choose the next best
+[2:04] Today, she becomes too slow and too expensive. In short, it's effective, but it's terribly inefficient. The complexity difference here is glaring. The classical method requires an absurd number of complete trainings, one for each new feature. The modern approach, the sequential attention does everything in a single training. Do you know what that means? that she can handle massive data volumes, while the other just can't. The question the researchers asked was: do we have the same result, only in a much faster way? And that's what brings us to the solution that really changed the game, the sequential attention. Let's see how this brilliant compass works. Instead of training the model millions of times, sequential attention gives the model a kind of internal compass, the attention weights. The model itself learns to identify what is important. The model uses these bright signals that function as a metal detector to choose the next best
 
 [3:04] feature without having to start everything from scratch every time. It's a genius shortcut that saves a gigantic computational power. Now, the most impressive thing is when you see the proof. Look at this. The tension compass points in exactly the same direction as the old method, that slow and expensive. The results are visually almost identical and the numbers confirm what the eyes see. The statistical correlation between the two methods is very high, which proves, without a doubt, that this intelligent cut actually works. The model is finding the same signals, only in a much more efficient way. The whole process is a very elegant cycle. First he focuses, then he selects the best option and locks it. And then he repeats, refocusing on the remaining data to see what became important. Now it's an intelligent process that adapts, right? But in the end, why does all this matter? Let's take a look at the incredible impact that an AI
 
-[4:06] able to really focus can have in the real world. And this isn't just theory, no. This type of algorithm is already being used to solve some of the most complex problems today, from analyzing DNA to finding the only gene that causes a disease to help develop new remedies and optimize the great language models that we use every day. The ultimate goal, as the researchers themselves who created this said, is to create a more efficient AI, is to have the best of both worlds, lots of intelligence and lots of speed. And the end result of that is fantastic. We achieve the same intelligence power, the same ability to solve problems, but with a much, much lower computational cost. It is an AI that is not only smarter, but also more economical and more sustainable. That leaves us with such a question for the future, right? If the AI can already focus on a single gene to help fight a disease, what other hidden signs will it still find? We're just in the beginning of the artificial intelligence era that really knows how to deliver.
+[4:06] able to really focus can have in the real world. And this isn't just theory, no. This type of algorithm is already being used to solve some of the most complex problems today, from analyzing DNA to finding the only gene that causes a disease to help develop new remedies and optimize the great language models that we use every day. The ultimate goal, as the researchers themselves who created this said, is to create a more efficient AI, is to have the best of both worlds, lots of intelligence and a lot of speed. And the end result of that is fantastic. We achieve the same intelligence power, the same ability to solve problems, but with a much, much lower computational cost. It is an AI that is not only smarter, but also more economical and more sustainable. That leaves us with such a question for the future, right? If the AI can already focus on a single gene to help fight a disease, what other hidden signs will it still find? We're just in the beginning of the artificial intelligence era that really knows how to deliver.
 
 [5:06] Attention.

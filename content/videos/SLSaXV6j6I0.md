@@ -5,7 +5,7 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento."
-revisado_por: Maurício Yokoyama Issei
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
 revisado_em: 2026-12-25
 youtube:
   titulo: "Quem está no comando da sua mente: você ou as suas reações automáticas?"
@@ -38,7 +38,7 @@ youtube:
 
 ## Clareza no meio do ruído
 
-Estamos afogados em informação e famintos por clareza estratégica. Reagir ao ruído não basta [00:00]. A proposta do vídeo é transformar a mente numa arquitetura viva, que une o distanciamento do estoicismo e o fluxo natural do taoísmo [00:00]. Assim se deixa de lutar contra os sintomas e se trabalha a causa raiz [00:00].
+Estamos afogados em informação e famintos por clareza estratégica. Reagir ao ruído não basta [00:00]. A proposta do vídeo é transformar a mente numa arquitetura viva, que une o distanciamento do estoicismo e o fluxo natural do taoísmo [00:00]. Assim se deixa de lutar contra os sintomas e se trabalha a causa raiz [00:13].
 
 ## A ponte com as pessoas
 
@@ -46,9 +46,9 @@ A lógica pura desmorona sem as pessoas. Para o vídeo, o pensamento estratégic
 
 ## A metacognição no topo
 
-O topo da obra é a metacognição: a capacidade de pensar sobre o próprio pensamento [00:21]. É o arquiteto interior que observa o sistema de cima, evita vieses e ajusta a rota em tempo real [00:43]. A descrição do vídeo resume o método em três passos: planejar (definir o problema verdadeiro), monitorar (ler o contexto sem o ruído interno) e avaliar (olhar a intenção e o esforço, não só o resultado) [00:43].
+O topo da obra é a metacognição: a capacidade de pensar sobre o próprio pensamento [00:38]. É o arquiteto interior que observa o sistema de cima, evita vieses e ajusta a rota em tempo real [00:43]. A descrição do vídeo resume o método em três passos: planejar (definir o problema verdadeiro), monitorar (ler o contexto sem o ruído interno) e avaliar (olhar a intenção e o esforço, não só o resultado).
 
-Enquanto a inteligência artificial domina os dados, a vantagem fica com quem domina a si mesmo [00:43]. A pergunta final: qual desses pilares falta na sua arquitetura interior [00:43]?
+Para o vídeo, enquanto a inteligência artificial domina os dados, a vantagem fica com quem domina a si mesmo [00:43]. A pergunta final: qual desses pilares falta na sua arquitetura interior [00:56]?
 
 ## Perguntas frequentes
 
@@ -58,4 +58,4 @@ Enquanto a inteligência artificial domina os dados, a vantagem fica com quem do
 
 ### Por que a lógica sozinha não basta?
 
-Porque decisões acontecem entre pessoas. Para o vídeo, o pensamento estratégico liga a empatia à ação [00:21].
+Porque, para o vídeo, a lógica pura desmorona sem as pessoas. O pensamento estratégico liga a empatia à ação [00:21].

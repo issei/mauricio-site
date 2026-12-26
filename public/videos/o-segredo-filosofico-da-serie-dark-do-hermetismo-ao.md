@@ -19,13 +19,13 @@ A própria série deixa pistas, como o fio de Ariadne da mitologia grega, símbo
 
 ## Os fãs como detetives
 
-O vídeo destaca o papel de quem assistia, que virou uma espécie de detetive [01:23]. Foram os fãs que identificaram referências à alquimia, como o nigredo, a fase de escuridão e dissolução [01:43]. Eles notaram a repetição do número 33 e ligaram a sociedade secreta da série e a máquina do tempo aos conceitos do hermetismo [01:43].
+O vídeo destaca o papel de quem assistia, que virou uma espécie de detetive [01:37]. Segundo o vídeo, foram os fãs que identificaram referências à alquimia, como o nigredo, a fase de escuridão e dissolução [01:43]. Eles notaram a repetição do número 33 e ligaram a sociedade secreta da série e a máquina do tempo aos conceitos do hermetismo [01:43].
 
 Daí surgiu a hipótese central: a viagem no tempo seria uma distração, e a chave para entender a série estaria na filosofia, não na física [02:04].
 
 ## "O que está em cima é como o que está embaixo"
 
-O lema da sociedade secreta, Sic Mundus Creatus Est ("assim o mundo foi criado"), não foi inventado pela série. Segundo o vídeo, ele vem de um texto antigo chamado Tábua de Esmeralda [02:04]. Do mesmo texto vem o ditado hermético "o que está em cima é como o que está embaixo" [02:26].
+O lema da sociedade secreta, Sic Mundus Creatus Est ("assim o mundo foi criado"), não foi inventado pela série. Segundo o vídeo, ele vem de um texto antigo chamado Tábua de Esmeralda [02:26]. Do mesmo texto vem o ditado hermético "o que está em cima é como o que está embaixo" [02:26].
 
 Para o vídeo, esse princípio é o esqueleto da série [02:26]:
 
@@ -58,13 +58,13 @@ A pergunta final: à medida que a tecnologia alcança o que a ficção imaginava
 
 ### De onde vem o lema "Sic Mundus Creatus Est" usado em Dark?
 
-Segundo o vídeo, de um texto hermético antigo chamado Tábua de Esmeralda. É do mesmo texto que vem o ditado "o que está em cima é como o que está embaixo" [02:04].
+Segundo o vídeo, de um texto hermético antigo chamado Tábua de Esmeralda. É do mesmo texto que vem o ditado "o que está em cima é como o que está embaixo" [02:34].
 
 ### O que o transumanismo tem a ver com a série?
 
 O transumanismo quer usar tecnologia para superar envelhecimento, doenças e talvez a morte. O vídeo vê nisso o mesmo desejo de escapar de um destino que move os personagens de Dark [04:12].
 
-Revisado por Maurício Yokoyama Issei em 24 de dezembro de 2026.
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 25 de dezembro de 2026.
 
 Assuntos: [Tecnologia e cultura](https://mauricio.issei.com.br/temas/tecnologia-e-cultura), [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 
