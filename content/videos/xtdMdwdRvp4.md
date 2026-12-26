@@ -5,7 +5,7 @@ status: publicado
 temas:
   - tecnologia-e-cultura
 resumo: "O vídeo apresenta a computação quântica como espada de dois gumes: a ameaça do algoritmo de Shor à criptografia atual, as promessas em medicamentos, finanças e logística, a diferença entre bit e qubit, superposição e emaranhamento, o algoritmo de Grover, a corrida global, o acesso por Qiskit e Amazon Braket e os desafios da decoerência e da era NISQ."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Computação Quântica  A Espada de Dois Gumes

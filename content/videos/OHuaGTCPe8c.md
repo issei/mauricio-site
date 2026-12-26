@@ -11,7 +11,7 @@ fontes:
     titulo: Why Go is an Ideal Language for AI-Assisted Software Engineering
     sustenta: Post do Google Developers Blog (11/8/2026), de Cameron Balahan e Richard Seroter. Sustenta a mudança de escrever para revisar, a origem do Go com Rob Pike, Robert Griesemer e Ken Thompson, a diferença entre engenharia de software e programação, o formatador, os testes e o gerenciador de dependências nativos, o govulncheck, o sistema de tipos estático como rede de segurança com ciclo de autocorreção, a promessa de compatibilidade (não haverá Go 2.0), o go fix com modernizadores, a cultura que prefere simplicidade a esperteza e a citação de um repositório comunitário de skills.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Por que Go é a linguagem ideal para a era da IA? (Visão do Google)

@@ -6,7 +6,7 @@ temas:
   - aprendizagem-e-mente
   - gestao-e-estrategia
 resumo: "Quarto episódio da série Arquitetura da Cognição. O vídeo argumenta que processar não é pensar: a IA opera por estatística, sem ancoragem de símbolos nem senso de contexto, enquanto a mente humana é corporificada, contextual e guarda conhecimento tácito. A proposta é usar a máquina como amortecedor cognitivo, sem terceirizar o julgamento, e valorizar a liderança humana."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: 04 - A Ilusão do Pensamento

@@ -15,7 +15,7 @@ fontes:
     titulo: New MIT Sloan research suggests that AI is more likely to complement, not replace, human workers
     sustenta: Comunicado do MIT Sloan (17/3/2025) sobre o artigo de Roberto Rigobon e Isabella Loaiza, The EPOCH of AI. Sustenta as cinco capacidades humanas do framework EPOCH (empatia e inteligência emocional; presença e conexão; opinião, julgamento e ética; criatividade e imaginação; esperança, visão e liderança) e a conclusão de que a IA tende mais a complementar do que a substituir o trabalho humano.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: 01 - A Crise Cognitiva

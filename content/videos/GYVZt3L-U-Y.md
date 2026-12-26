@@ -7,10 +7,10 @@ temas:
 resumo: "O vídeo apresenta o vibe coding no Google AI Studio: descrever um app em linguagem natural e deixar o trabalho pesado com a IA. Mostra um app de restaurantes criado a partir de uma frase, o modo de anotação para ajustar a interface apontando o que mudar, os ajustes por voz e a galeria de apps."
 fontes:
   - url: https://blog.google/technology/developers/introducing-vibe-coding-in-google-ai-studio/
-    titulo: "Introducing vibe coding in Google AI Studio"
-    sustenta: "Post do Google (Ammaar Reshi e Kat Kampf, 26/10/2025). Sustenta que no AI Studio a pessoa descreve o app e a ferramenta conecta os modelos e APIs certos, o botão \"Estou com sorte\" para gerar ideias, o modo de anotação, em que se destaca uma parte do app e se diz ao Gemini o que mudar, e a galeria de apps renovada. O post não cita comandos de voz nem o exemplo de restaurantes com Google Maps."
+    titulo: Introducing vibe coding in Google AI Studio
+    sustenta: Post do Google (Ammaar Reshi e Kat Kampf, 26/10/2025). Sustenta que no AI Studio a pessoa descreve o app e a ferramenta conecta os modelos e APIs certos, o botão "Estou com sorte" para gerar ideias, o modo de anotação, em que se destaca uma parte do app e se diz ao Gemini o que mudar, e a galeria de apps renovada. O post não cita comandos de voz nem o exemplo de restaurantes com Google Maps.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Da Ideia ao App em Minutos
@@ -44,6 +44,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Da ideia ao app
 
 Ter uma ideia para um aplicativo e, em vez de passar meses programando, criá-lo em minutos [00:00]. O que costuma impedir é a barreira técnica: um muro de código e complicação que faz muitos projetos nem começarem [00:20].

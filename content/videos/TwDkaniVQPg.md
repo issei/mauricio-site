@@ -14,7 +14,7 @@ fontes:
     titulo: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
     sustenta: Página do CHIBE (Universidade da Pensilvânia, 25/6/2025). Sustenta a publicação do estudo na revista PNAS em 2025 e a autoria de Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı e Rei Mariman.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "IA na Educação: Por que dar acesso aos alunos pode ser um erro? (Capacidade antes do Acesso)"

@@ -6,7 +6,7 @@ temas:
   - ferramentas-de-ia
   - acessibilidade-e-design
 resumo: "O vídeo explica como a conversão de texto em fala (TTS) com deep learning trocou as vozes robóticas por vozes naturais: o motor em duas partes, a arquitetura com serviços de nuvem e API, a personalização com SSML, o uso em acessibilidade e os riscos dos deepfakes de áudio."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "DANDO VOZ À TECNOLOGIA: A Revolução do Text-to-Speech com Inteligência Artificial"

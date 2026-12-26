@@ -11,7 +11,7 @@ fontes:
     titulo: From MLOps to ML Systems with Feature/Training/Inference Pipelines
     sustenta: Post de Jim Dowling (Hopsworks, 13/9/2023). Sustenta a definição da arquitetura FTI como três pipelines desenvolvidos e operados de forma independente (atributos, treinamento e inferência), a camada compartilhada formada pelo feature store e pelo registro de modelos, e o risco de perder a consistência dos atributos entre treino e produção quando o sistema deixa de ser um programa único. A taxonomia MIT, MDT e ODT não está nesta página.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O Blueprint para IA Confiável

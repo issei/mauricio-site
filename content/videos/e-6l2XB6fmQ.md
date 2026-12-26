@@ -9,9 +9,9 @@ resumo: "O vídeo explica a Sequential Attention, técnica do Google Research pa
 fontes:
   - url: https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/
     titulo: "Sequential Attention: Making AI models leaner and faster without sacrificing accuracy"
-    sustenta: "Post do Google Research (4/2/2026), de Thomas Fu e Kyriakos Axiotis. Sustenta que a seleção de características é NP-difícil, que a seleção gulosa padrão exige retreinar ou reavaliar o modelo para cada característica candidata a cada passo, que a Sequential Attention faz a seleção dentro de um único treinamento, adicionando de forma permanente a característica com maior peso de atenção, os resultados competitivos ou de ponta em benchmarks, a equivalência com o Orthogonal Matching Pursuit na regressão linear, o uso em sistemas de recomendação e, como direções futuras, a poda de LLMs, a descoberta de remédios e a genômica."
+    sustenta: Post do Google Research (4/2/2026), de Thomas Fu e Kyriakos Axiotis. Sustenta que a seleção de características é NP-difícil, que a seleção gulosa padrão exige retreinar ou reavaliar o modelo para cada característica candidata a cada passo, que a Sequential Attention faz a seleção dentro de um único treinamento, adicionando de forma permanente a característica com maior peso de atenção, os resultados competitivos ou de ponta em benchmarks, a equivalência com o Orthogonal Matching Pursuit na regressão linear, o uso em sistemas de recomendação e, como direções futuras, a poda de LLMs, a descoberta de remédios e a genômica.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Atenção Sequencial  "O Foco da IA"

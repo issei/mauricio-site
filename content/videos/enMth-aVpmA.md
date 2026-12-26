@@ -5,7 +5,7 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "O vídeo troca a explicação da força de vontade por um sistema: o cérebro como máquina de previsões que aprende com o erro, a quase criticidade entre rigidez e caos, as emoções como painel de dados, a corregulação pelo ambiente social e um ritmo de quatro passos para a consistência."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O Algoritmo da Consistência

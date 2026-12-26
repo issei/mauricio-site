@@ -9,13 +9,13 @@ resumo: "O vídeo analisa a passagem da sintaxe para a intenção na programaç�
 fontes:
   - url: https://www.media.mit.edu/publications/your-brain-on-chatgpt/
     titulo: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task"
-    sustenta: "Publicação do MIT Media Lab (10/6/2025), de Nataliya Kosmyna e colegas. Sustenta o estudo com 54 participantes divididos em três grupos (com um assistente de IA, com um buscador e sem ferramentas) que escreveram redações, a ideia de dívida cognitiva e a constatação de que quem usou o modelo teve dificuldade para citar com precisão o próprio texto. O percentual de 83% citado no vídeo não está nesta página."
+    sustenta: Publicação do MIT Media Lab (10/6/2025), de Nataliya Kosmyna e colegas. Sustenta o estudo com 54 participantes divididos em três grupos (com um assistente de IA, com um buscador e sem ferramentas) que escreveram redações, a ideia de dívida cognitiva e a constatação de que quem usou o modelo teve dificuldade para citar com precisão o próprio texto. O percentual de 83% citado no vídeo não está nesta página.
     verificada: true
   - url: https://www.anthropic.com/research/AI-assistance-coding-skills
-    titulo: "How AI assistance impacts the formation of coding skills"
+    titulo: How AI assistance impacts the formation of coding skills
     sustenta: "Pesquisa da Anthropic (29/1/2026), de Judy Hanwen Shen e Alex Tamkin. Sustenta o experimento com 52 engenheiros de software, a maioria júnior, aprendendo a biblioteca Python Trio: o grupo com IA teve nota 17 pontos percentuais menor no teste de compreensão (50% contra 67%) e terminou só cerca de dois minutos antes, diferença sem significância estatística."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding"

@@ -15,7 +15,7 @@ fontes:
     titulo: fecarrico/DA11Y.md
     sustenta: Repositório do projeto, de Felipe A. Carriço (licença MIT). Sustenta que o DA11Y.md é a edição de design do A11Y.md, com perfis, limites e modelo de severidade compilados de uma cópia fixa do A11Y.md; o nascimento num piloto com o agente do Figma em outubro de 2026; o nome lido como Dalí e o relógio derretido de "A Persistência da Memória" no logotipo; a carga dos guias de componente só quando a tarefa pede; e a frase de que o objetivo não é economia, é acessibilidade.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "DA11Y.md: Acessibilidade no Figma Antes do Primeiro Pixel"

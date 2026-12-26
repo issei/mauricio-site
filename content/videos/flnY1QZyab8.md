@@ -10,7 +10,7 @@ fontes:
     titulo: AWS Lambda Web Adapter User Guide
     sustenta: Guia do projeto (repositório aws/aws-lambda-web-adapter). Sustenta que a ferramenta roda aplicações web feitas com frameworks conhecidos no Lambda sem mudar o código, que roda como extensão do Lambda, que converte os eventos do Lambda em requisições HTTP enviadas à aplicação, os frameworks citados (Express.js, Next.js, Flask, Spring Boot, ASP.NET, Laravel e qualquer aplicação que fale HTTP 1.1/1.0), que a mesma imagem Docker roda no Lambda, no EC2, no Fargate e na máquina local, e os recursos de streaming de resposta, gatilhos que não são HTTP (SQS, SNS, S3, DynamoDB, Kinesis, Kafka, EventBridge), desligamento organizado e várias requisições simultâneas com Lambda Managed Instances. Os limites de 6 MB e 2 MB/s citados no vídeo não estão nesta página.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Análise  Lambda Web Adapter

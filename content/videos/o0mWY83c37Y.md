@@ -11,10 +11,10 @@ fontes:
     sustenta: Repositório oficial da NVIDIA (licença Apache-2.0). Sustenta a pergunta que a ferramenta responde (a skill é segura para instalar?), os números da pesquisa (no subconjunto de 31.132 skills analisadas, 26,1% têm vulnerabilidades e 5,2% mostram provável intenção maliciosa), a análise em dois estágios (estática rápida e semântica opcional por LLM), a consulta ao OSV.dev para dependências, os 71 padrões em 17 categorias, entre elas injeção de prompt, exfiltração de dados, escalada de privilégio e envenenamento de ferramentas MCP, a nota de 0 a 100, as saídas em terminal, JSON, Markdown e SARIF, a linha de base para aceitar achados conhecidos e o papel no pipeline NVIDIA Verified Skills.
     verificada: true
   - url: https://docs.nvidia.com/skills/scanning-agent-skills
-    titulo: "Scan Agent Skills and Plugins Before Installation | NVIDIA Skill Documentation"
-    sustenta: "Documentação da NVIDIA. Sustenta que a análise semântica compara o que a skill diz fazer com o que o código parece fazer, que as verificações estáticas pegam strings suspeitas, riscos de dependência, APIs perigosas e permissões declaradas que não batem, e que a análise semântica pode enviar o conteúdo dos arquivos ao provedor de LLM configurado."
+    titulo: Scan Agent Skills and Plugins Before Installation | NVIDIA Skill Documentation
+    sustenta: Documentação da NVIDIA. Sustenta que a análise semântica compara o que a skill diz fazer com o que o código parece fazer, que as verificações estáticas pegam strings suspeitas, riscos de dependência, APIs perigosas e permissões declaradas que não batem, e que a análise semântica pode enviar o conteúdo dos arquivos ao provedor de LLM configurado.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!"

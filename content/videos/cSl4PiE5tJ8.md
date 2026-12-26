@@ -10,7 +10,7 @@ fontes:
     titulo: Lambda durable functions - AWS Lambda
     sustenta: "Guia do desenvolvedor do AWS Lambda. Sustenta que as durable functions criam aplicações e workflows de vários passos que rodam por até um ano, usam checkpoints para acompanhar o progresso e se recuperam de falhas por replay, reexecutando do começo e pulando o trabalho já feito, que as esperas suspendem a execução sem cobrança de computação, as linguagens suportadas e a comparação com o Step Functions: durable functions para workflows acoplados à lógica de negócio dentro do Lambda; Step Functions para orquestrar vários serviços da AWS com DSL em grafo ou designer visual."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O Padrão Stateful Serverless

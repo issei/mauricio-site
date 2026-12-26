@@ -11,10 +11,10 @@ fontes:
     sustenta: Página do produto de gestão de logs do Datadog. Sustenta a coleta e a análise de grandes volumes de logs, a análise sem linguagem de consulta complexa e a correlação de logs com métricas, traces e sinais de segurança numa só visão.
     verificada: true
   - url: https://www.datadoghq.com/product/incident-response/
-    titulo: "Datadog Incident Management | Datadog"
-    sustenta: "Página do produto de gestão de incidentes do Datadog. Sustenta a correlação de alertas de mais de mil integrações, o monitor e a telemetria que explicam por que o alerta disparou e o acompanhamento de MTTD e MTTR."
+    titulo: Datadog Incident Management | Datadog
+    sustenta: Página do produto de gestão de incidentes do Datadog. Sustenta a correlação de alertas de mais de mil integrações, o monitor e a telemetria que explicam por que o alerta disparou e o acompanhamento de MTTD e MTTR.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Datadog  Do Caos à Clareza

@@ -5,7 +5,7 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Quem está no comando da sua mente: você ou as suas reações automáticas?"

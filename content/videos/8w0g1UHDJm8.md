@@ -5,7 +5,7 @@ status: publicado
 temas:
   - dados-e-decisao
 resumo: "O vídeo explica o que é otimização: encontrar a melhor solução respeitando limites, traduzir um problema real em função objetivo e restrições, como o algoritmo Simplex caminha de canto em canto até o ótimo, como lidar com problemas não lineares e onde a otimização trabalha nos bastidores, da logística às finanças."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O que é Otimização? Do Algoritmo Simplex ao Mundo Real

@@ -11,7 +11,7 @@ fontes:
     titulo: Attention Is All You Need
     sustenta: Artigo de Vaswani et al. (NeurIPS 2017). Sustenta que a arquitetura Transformer foi apresentada em 2017.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Primeiro ano do canal no Youtube @MauricioIssei

@@ -11,7 +11,7 @@ fontes:
     titulo: "RT-2: New model translates vision and language into action"
     sustenta: Post do Google DeepMind (Yevgen Chebotar e Tianhe Yu, 28/7/2023). Sustenta que o Robotic Transformer 2 (RT-2) é um modelo de visão, linguagem e ação (VLA) que aprende com dados da web e de robótica, e que o trabalho parte do Robotic Transformer 1 (RT-1).
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: A IA Ganha um Corpo

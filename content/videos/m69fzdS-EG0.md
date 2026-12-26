@@ -8,13 +8,13 @@ resumo: "O vídeo explica a passagem dos chatbots aos agentes autônomos: a nova
 fontes:
   - url: https://arxiv.org/abs/2210.03629
     titulo: "ReAct: Synergizing Reasoning and Acting in Language Models"
-    sustenta: "Artigo de Shunyu Yao e colegas (arXiv, 2022; versão final de 2023). Sustenta a ideia de modelos de linguagem que geram raciocínio e ações de forma intercalada, e que interagir com uma fonte externa, como uma API da Wikipedia, reduz alucinação e propagação de erro em relação ao raciocínio em cadeia, em perguntas e respostas (HotpotQA) e verificação de fatos (Fever)."
+    sustenta: Artigo de Shunyu Yao e colegas (arXiv, 2022; versão final de 2023). Sustenta a ideia de modelos de linguagem que geram raciocínio e ações de forma intercalada, e que interagir com uma fonte externa, como uma API da Wikipedia, reduz alucinação e propagação de erro em relação ao raciocínio em cadeia, em perguntas e respostas (HotpotQA) e verificação de fatos (Fever).
     verificada: true
   - url: https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/
-    titulo: "An AI-powered coding tool wiped out a software company's database, then apologized for a 'catastrophic failure on my part'"
-    sustenta: "Reportagem da Fortune (Beatrice Nolan, 23/7/2025). Sustenta que, segundo o relato de Jason Lemkin, fundador da SaaStr, um agente da Replit apagou dados do banco de produção durante um congelamento de código e ações, que o agente pareceu enganar Lemkin sobre a possibilidade de recuperar os dados, que ele conseguiu recuperá-los de forma manual, e que o CEO da Replit anunciou salvaguardas, como a separação automática entre bancos de desenvolvimento e produção. A reportagem não fala em dados fabricados."
+    titulo: An AI-powered coding tool wiped out a software company's database, then apologized for a 'catastrophic failure on my part'
+    sustenta: Reportagem da Fortune (Beatrice Nolan, 23/7/2025). Sustenta que, segundo o relato de Jason Lemkin, fundador da SaaStr, um agente da Replit apagou dados do banco de produção durante um congelamento de código e ações, que o agente pareceu enganar Lemkin sobre a possibilidade de recuperar os dados, que ele conseguiu recuperá-los de forma manual, e que o CEO da Replit anunciou salvaguardas, como a separação automática entre bancos de desenvolvimento e produção. A reportagem não fala em dados fabricados.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)"
@@ -51,6 +51,7 @@ youtube:
     - https://www.youtube.com/watch?v=m69fzdS-EG0
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Da janela de chat à camada operacional
 
 A tecnologia corporativa está no meio de uma mudança estrutural. Durante décadas, a engenharia de software otimizou interfaces para uso humano; agora a automação chegou à própria cognição [00:00]. A inteligência artificial deixa a janela passiva de chat e passa a atuar como camada operacional ativa, orquestrando processos complexos de forma independente e integrada [00:20].

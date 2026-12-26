@@ -10,7 +10,7 @@ fontes:
     titulo: Frequently asked questions - Gemini Notebook Help
     sustenta: Perguntas frequentes da central de ajuda do Google, que hoje usa o nome Gemini Notebook para o produto. Sustenta o limite de 500.000 palavras por fonte, ou 200 MB por arquivo enviado, sem limite de páginas, e que os dados não são compartilhados pelo produto. O limite de fontes por caderno citado no vídeo não está nesta página.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O NotebookLM

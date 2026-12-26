@@ -8,18 +8,18 @@ temas:
 resumo: "O vídeo explica o Agent Host Protocol (AHP), especificação da Microsoft para vários clientes verem a mesma sessão de agente de IA: árvore de estado imutável por canal, reconciliação otimista, JSON-RPC 2.0, canais por URI, autenticação fora do estado, reconexão e negociação de versão."
 fontes:
   - url: https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp.html
-    titulo: "What is the Agent Host Protocol?"
-    sustenta: "Guia da especificação (Microsoft, licença MIT). Sustenta a definição do AHP como protocolo entre um servidor de sessões portátil e seus clientes, com visão sincronizada das sessões de agentes, e o estado imutável no estilo Redux, alterado só por ações em redutores puros, com uma árvore por canal, a reconciliação otimista das ações do próprio cliente, os canais por URI e a versão do protocolo ligada a um objeto de capacidades que o cliente consulta antes de usar um recurso."
+    titulo: What is the Agent Host Protocol?
+    sustenta: Guia da especificação (Microsoft, licença MIT). Sustenta a definição do AHP como protocolo entre um servidor de sessões portátil e seus clientes, com visão sincronizada das sessões de agentes, e o estado imutável no estilo Redux, alterado só por ações em redutores puros, com uma árvore por canal, a reconciliação otimista das ações do próprio cliente, os canais por URI e a versão do protocolo ligada a um objeto de capacidades que o cliente consulta antes de usar um recurso.
     verificada: true
   - url: https://microsoft.github.io/agent-host-protocol/specification/overview
-    titulo: "Specification Overview — Agent Host Protocol"
-    sustenta: "Visão geral da especificação. Sustenta a base em JSON-RPC 2.0, independente do transporte, a diferença entre requisição (com id e resposta) e notificação (sem resposta), os canais por URI, o campo channel no topo dos parâmetros de cada comando e notificação para rotear por método e canal sem desserialização específica de cada método e a autenticação segundo as RFCs 9728 e 6750."
+    titulo: Specification Overview — Agent Host Protocol
+    sustenta: Visão geral da especificação. Sustenta a base em JSON-RPC 2.0, independente do transporte, a diferença entre requisição (com id e resposta) e notificação (sem resposta), os canais por URI, o campo channel no topo dos parâmetros de cada comando e notificação para rotear por método e canal sem desserialização específica de cada método e a autenticação segundo as RFCs 9728 e 6750.
     verificada: true
   - url: https://microsoft.github.io/agent-host-protocol/specification/lifecycle
-    titulo: "Connection Lifecycle"
+    titulo: Connection Lifecycle
     sustenta: "Ciclo de vida da conexão. Sustenta a obtenção e o envio do token Bearer pelo cliente, com recursos protegidos declarados por agente, a negociação de versão (o cliente envia a lista em ordem de preferência, o servidor escolhe a maior compatível e ela vale até o fim da conexão) e a reconexão: o servidor reenvia as ações perdidas do buffer ou manda um instantâneo se a falta passar do buffer; as notificações do protocolo não são reenviadas."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Desvendando o AHP: O Novo Protocolo para Agentes de IA"

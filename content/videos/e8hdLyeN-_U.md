@@ -14,7 +14,7 @@ fontes:
     titulo: "The role of environmental sensitivity in the development of rumination and depressive symptoms in childhood: a longitudinal study"
     sustenta: Estudo de Lionetti, Klein, Pastore, Aron, Aron e Pluess (2021). Sustenta o desenho longitudinal (sensibilidade e estilo parental medidos aos 3 anos, ruminação aos 9, sintomas depressivos aos 9 e aos 12), que crianças com alta sensibilidade tiveram mais ruminação quando a criação era mais permissiva, que a ruminação previu mais sintomas depressivos, e que cerca de 20% a 30% das pessoas têm pontuação alta nesse traço. Os autores descrevem os efeitos como modestos.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: As Duas Histórias da Ansiedade

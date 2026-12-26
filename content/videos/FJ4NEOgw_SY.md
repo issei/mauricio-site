@@ -6,7 +6,7 @@ temas:
   - gestao-e-estrategia
   - aprendizagem-e-mente
 resumo: "O vídeo explica o paradoxo do artífice: especialistas técnicos excelentes perdem visibilidade nas empresas porque a lógica do ofício e a lógica corporativa medem coisas diferentes. Trata do refinamento invisível e do conhecimento tácito, do desalinhamento de expectativas e de caminhos de valorização, como a carreira em Y real e a validação vinda do próprio ofício."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)"

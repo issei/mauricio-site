@@ -12,10 +12,10 @@ fontes:
     sustenta: Repositório da DAIR.AI no GitHub (licença MIT), com guias, artigos, aulas e notebooks sobre engenharia de prompts, engenharia de contexto, RAG e agentes de IA. Sustenta o guia com zero-shot, few-shot, cadeia de pensamento e geração aumentada por recuperação e mostra 80 mil estrelas na cópia lida (11/2026); o vídeo, mais antigo, cita mais de 65 mil.
     verificada: true
   - url: https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-optimizer
-    titulo: "Optimize prompts | Gemini platform | Google Cloud Documentation"
-    sustenta: "Documentação do Google Cloud. Sustenta que o otimizador de prompts melhora de forma automática o desempenho dos prompts ao reescrever as instruções de sistema, com um otimizador zero-shot, para um prompt em tempo real, um few-shot, que refina as instruções a partir de exemplos de respostas que não atenderam ao esperado, e um orientado a dados, que roda o modelo em exemplos rotulados e pontua as respostas com métricas definidas pela pessoa."
+    titulo: Optimize prompts | Gemini platform | Google Cloud Documentation
+    sustenta: Documentação do Google Cloud. Sustenta que o otimizador de prompts melhora de forma automática o desempenho dos prompts ao reescrever as instruções de sistema, com um otimizador zero-shot, para um prompt em tempo real, um few-shot, que refina as instruções a partir de exemplos de respostas que não atenderam ao esperado, e um orientado a dados, que roda o modelo em exemplos rotulados e pontua as respostas com métricas definidas pela pessoa.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Engenharia de Prompts

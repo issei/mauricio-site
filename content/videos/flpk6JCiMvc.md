@@ -10,7 +10,7 @@ fontes:
     titulo: Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead
     sustenta: Artigo de Cynthia Rudin (arXiv, versão 3 de 22/9/2019). Sustenta que tentar explicar modelos caixa-preta, em vez de criar modelos interpretáveis desde o início, tende a perpetuar más práticas em decisões de alto risco, e que o caminho é projetar modelos que já nasçam interpretáveis. O resumo do artigo não trata da troca entre precisão e interpretabilidade.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Desvendando Machine Learning: conceitos, aplicações e impactos reais"

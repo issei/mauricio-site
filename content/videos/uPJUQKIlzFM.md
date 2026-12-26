@@ -11,7 +11,7 @@ fontes:
     titulo: CQRS
     sustenta: Texto de Martin Fowler (bliki, 14/7/2011). Sustenta que o CQRS divide o modelo conceitual em modelos separados para atualizar e para exibir, que a abordagem dominante trata os dados como CRUD e que muitos sistemas cabem nesse modelo, que o CQRS é um salto mental significativo, que para a maioria dos sistemas ele traz complexidade arriscada, que deve ser usado só em partes do sistema (um bounded context) e que combina com Event Sourcing.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços"

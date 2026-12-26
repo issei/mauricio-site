@@ -11,7 +11,7 @@ fontes:
     titulo: "Digital Services Act: keeping us safe online"
     sustenta: Notícia da Comissão Europeia (22/9/2025). Sustenta que a Lei de Serviços Digitais (DSA) regula redes sociais, marketplaces, lojas de aplicativos e serviços de viagem, que entrou em vigor em agosto de 2023 para as plataformas e buscadores muito grandes e vale desde fevereiro de 2024 para as demais plataformas da União Europeia, exceto micro e pequenas empresas, e que os padrões sombrios (práticas enganosas que levam a escolhas que a pessoa não faria) são proibidos de forma explícita.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações"

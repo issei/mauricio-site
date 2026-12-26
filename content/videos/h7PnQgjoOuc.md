@@ -15,7 +15,7 @@ fontes:
     titulo: Architecture overview — Model Context Protocol
     sustenta: Documentação oficial do MCP. Sustenta os três papéis (o host é a aplicação de IA, que cria um cliente para cada servidor; o servidor é o programa que fornece contexto), o exemplo do VS Code como host, o transporte stdio entre processos locais na mesma máquina e o HTTP para servidores remotos, com recomendação de OAuth para os tokens.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Desbloqueando a IA com MCP
