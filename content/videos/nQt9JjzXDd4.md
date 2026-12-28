@@ -4,8 +4,8 @@ slug: a-jornada
 status: publicado
 temas:
   - aprendizagem-e-mente
-resumo: "O vídeo conta uma vida como uma construção por níveis, da infância com heróis japoneses e TV de tubo à maturidade, em que o papel muda de quem cresce para quem ajuda os outros a crescer."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+resumo: O vídeo conta uma vida como uma construção por níveis, da infância com heróis japoneses e TV de tubo à maturidade, em que o papel muda de quem cresce para quem ajuda os outros a crescer.
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: A Jornada
@@ -37,6 +37,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma vida em níveis
 
 O vídeo parte de uma pergunta: uma vida é uma série de acasos ou tem um plano por trás [00:04]? A resposta vem em fases. Cada uma teve o seu papel, numa construção degrau por degrau [01:45].

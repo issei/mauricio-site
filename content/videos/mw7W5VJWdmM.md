@@ -7,18 +7,18 @@ temas:
 resumo: "O vídeo mostra por que audiodescrição não é uma lista do que aparece na imagem: a ordem das informações, o contexto e o objetivo da comunicação mudam o que a pessoa entende. Trata dos limites da descrição feita por IA, de erros comuns, da acessibilidade na divulgação digital e de como descrever a própria aparência em reuniões."
 fontes:
   - url: https://mwpt.com.br/audiodescricao-se-liga-na-pratica/
-    titulo: "Audiodescrição vai muito além de dizer o que aparece em uma imagem"
-    sustenta: "Matéria do Movimento Web para Todos. Sustenta o caso de Luciane Molina na Basílica de Aparecida, que ela nasceu com baixa visão e é cega, a comparação entre a descrição da IA e o contexto real da foto e o caso da professora de dança."
+    titulo: Audiodescrição vai muito além de dizer o que aparece em uma imagem
+    sustenta: Matéria do Movimento Web para Todos. Sustenta o caso de Luciane Molina na Basílica de Aparecida, que ela nasceu com baixa visão e é cega, a comparação entre a descrição da IA e o contexto real da foto e o caso da professora de dança.
     verificada: true
   - url: https://mwpt.com.br/como-a-audiodescricao-amplia-o-acesso-a-informacao-e-a-cultura-tambem-no-meio-digital/
-    titulo: "Como a audiodescrição amplia o acesso à informação e à cultura também no meio digital"
-    sustenta: "Matéria do Movimento Web para Todos. Sustenta o relato sobre a ópera Carmen no Teatro Municipal de São Paulo, os públicos que se beneficiam, a orientação de não congelar a imagem e a de informar o número de fotos de um carrossel."
+    titulo: Como a audiodescrição amplia o acesso à informação e à cultura também no meio digital
+    sustenta: Matéria do Movimento Web para Todos. Sustenta o relato sobre a ópera Carmen no Teatro Municipal de São Paulo, os públicos que se beneficiam, a orientação de não congelar a imagem e a de informar o número de fotos de um carrossel.
     verificada: true
   - url: https://mwpt.com.br/como-se-descrever-em-reunioes-e-eventos/
-    titulo: "Como se descrever em reuniões e eventos?"
-    sustenta: "Matéria do Movimento Web para Todos. Sustenta a preferência de especialistas por evitar o termo autodescrição, que não é considerado errado, a orientação de até 10 segundos e a de descrever só o que aparece."
+    titulo: Como se descrever em reuniões e eventos?
+    sustenta: Matéria do Movimento Web para Todos. Sustenta a preferência de especialistas por evitar o termo autodescrição, que não é considerado errado, a orientação de até 10 segundos e a de descrever só o que aparece.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Audiodescrição Não É Só Dizer o Que Vê! (Como Fazer de Forma Prática e Acessível)
@@ -75,6 +75,7 @@ youtube:
     - https://mwpt.com.br/como-se-descrever-em-reunioes-e-eventos/
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Além da lista do que aparece
 
 A audiodescrição transforma imagens em palavras para garantir acesso à informação. Para o vídeo, ela vai muito além de listar o que aparece na tela [00:00].

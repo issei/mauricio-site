@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo compara os três tipos de API do Amazon API Gateway: REST, com mais recursos de gerenciamento; HTTP, mais leve e barata; e WebSocket, para comunicação em tempo real nos dois sentidos. A escolha depende do que a aplicação precisa."
 fontes:
   - url: https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html
-    titulo: "Choose between REST APIs and HTTP APIs"
-    sustenta: "Documentação da AWS. Sustenta que as APIs HTTP têm menos recursos e preço menor, que chaves de API, validação de requisições e rastreamento com X-Ray existem só nas APIs REST e que a autorização com JWT está marcada como disponível nos dois tipos."
+    titulo: Choose between REST APIs and HTTP APIs
+    sustenta: Documentação da AWS. Sustenta que as APIs HTTP têm menos recursos e preço menor, que chaves de API, validação de requisições e rastreamento com X-Ray existem só nas APIs REST e que a autorização com JWT está marcada como disponível nos dois tipos.
     verificada: true
   - url: https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
-    titulo: "Overview of WebSocket APIs in API Gateway"
-    sustenta: "Documentação da AWS. Sustenta que a API WebSocket permite comunicação nos dois sentidos e que o backend pode enviar mensagens aos clientes conectados."
+    titulo: Overview of WebSocket APIs in API Gateway
+    sustenta: Documentação da AWS. Sustenta que a API WebSocket permite comunicação nos dois sentidos e que o backend pode enviar mensagens aos clientes conectados.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)"
@@ -39,6 +39,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A porta da frente
 
 O API Gateway é a porta de entrada dos serviços na nuvem. Ele recebe as chamadas e cuida de tráfego, autorização e monitoramento [00:49].

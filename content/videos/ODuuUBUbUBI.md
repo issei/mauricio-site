@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo explica o modo Express do AWS CloudFormation: o que é a estabilização dos recursos, por que o modo padrão espera por ela, o que muda quando a operação termina assim que a configuração é aplicada, o ganho para quem itera com frequência e para agentes de IA, como ativar e quais cuidados tomar com rollback e stacks aninhadas."
 fontes:
   - url: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cloudformation-express-mode.html
-    titulo: "Deploy AWS CloudFormation stacks faster with express mode"
-    sustenta: "Documentação da AWS. Sustenta que o modo padrão espera a instância EC2 entrar no estado running, a recomendação do modo padrão quando a produção precisa confirmar que os recursos estão estabilizados, a sintaxe do parâmetro na AWS CLI, a opção --express no CDK e no SAM e o parâmetro que reativa o rollback."
+    titulo: Deploy AWS CloudFormation stacks faster with express mode
+    sustenta: Documentação da AWS. Sustenta que o modo padrão espera a instância EC2 entrar no estado running, a recomendação do modo padrão quando a produção precisa confirmar que os recursos estão estabilizados, a sintaxe do parâmetro na AWS CLI, a opção --express no CDK e no SAM e o parâmetro que reativa o rollback.
     verificada: true
   - url: https://aws.amazon.com/pt/blogs/devops/how-cloudformation-express-mode-accelerates-your-development-cycle/
-    titulo: "How CloudFormation express mode accelerates your development cycle"
-    sustenta: "Post do blog de DevOps da AWS. Sustenta o exemplo de uma implantação do CloudFront de 5 a 10 minutos que passa a ter confirmação em menos de um minuto e a ressalva de que o recurso leva o mesmo tempo para ficar pronto nos dois modos."
+    titulo: How CloudFormation express mode accelerates your development cycle
+    sustenta: Post do blog de DevOps da AWS. Sustenta o exemplo de uma implantação do CloudFront de 5 a 10 minutos que passa a ter confirmação em menos de um minuto e a ressalva de que o recurso leva o mesmo tempo para ficar pronto nos dois modos.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!"
@@ -40,6 +40,7 @@ youtube:
     - https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cloudformation-express-mode.html
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O que é estabilização
 
 Quem implanta infraestrutura na nuvem conhece a espera no terminal enquanto uma instância EC2 ou uma distribuição do CloudFront é criada [00:17]. O vídeo mostra como o modo Express do AWS CloudFormation reduz essa espera [00:30].

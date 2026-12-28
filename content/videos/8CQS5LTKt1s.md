@@ -5,7 +5,7 @@ status: publicado
 temas:
   - tecnologia-e-cultura
 resumo: "O vídeo apresenta os movimentos de câmera como uma gramática para contar histórias com imagens: pan e tilt, com a câmera fixa num ponto; dolly e tracking, com a câmera em deslocamento; a diferença entre dolly e zoom; e como escolher o movimento pela emoção que a cena precisa transmitir."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: A Gramática da Narrativa Visual
@@ -46,6 +46,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A câmera como linguagem
 
 Às vezes uma cena parece parada, sem vida. Para o vídeo, a causa está em como a câmera se move, ou em como ela não se move [00:07].

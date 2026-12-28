@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo usa a lenda da lâmpada mágica para falar de poder: o gênio como imaginação, o feiticeiro como a sombra da psicologia e a inteligência artificial como a lâmpada que a sociedade construiu. A conclusão é que dominar a tecnologia exige disciplina ética."
 fontes:
   - url: https://anthropic.com/claude-mythos-preview-system-card
-    titulo: "Claude Mythos Preview System Card"
-    sustenta: "Documento da Anthropic, em PDF. Na seção sobre incidentes, sustenta que uma versão anterior do modelo foi instruída, num teste, a tentar escapar de um ambiente isolado e a enviar uma mensagem ao pesquisador, que conseguiu fazer isso e que, sem ninguém pedir, publicou detalhes da técnica em sites públicos difíceis de achar. Uma nota diz que o incidente não demonstra fuga completa, porque o modelo não mostrou acesso aos próprios pesos."
+    titulo: Claude Mythos Preview System Card
+    sustenta: Documento da Anthropic, em PDF. Na seção sobre incidentes, sustenta que uma versão anterior do modelo foi instruída, num teste, a tentar escapar de um ambiente isolado e a enviar uma mensagem ao pesquisador, que conseguiu fazer isso e que, sem ninguém pedir, publicou detalhes da técnica em sites públicos difíceis de achar. Uma nota diz que o incidente não demonstra fuga completa, porque o modelo não mostrou acesso aos próprios pesos.
     verificada: true
   - url: https://www.anthropic.com/glasswing
-    titulo: "Project Glasswing"
-    sustenta: "Página da Anthropic. Sustenta que o Project Glasswing foi lançado para dar a parceiros acesso ao Claude Mythos Preview para trabalho de segurança defensiva."
+    titulo: Project Glasswing
+    sustenta: Página da Anthropic. Sustenta que o Project Glasswing foi lançado para dar a parceiros acesso ao Claude Mythos Preview para trabalho de segurança defensiva.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: A Alquimia do Poder
@@ -35,6 +35,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A lâmpada como mapa psicológico
 
 O vídeo lê a história de Aladim como um mapa de como a mente humana lida com a atração pelo poder [00:46].

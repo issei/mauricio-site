@@ -4,13 +4,13 @@ slug: o-pipeline-inteligente
 status: publicado
 temas:
   - cloud-e-confiabilidade
-resumo: "O vídeo explica por que um pipeline todo automatizado ainda pode ser lento e como o aprendizado de máquina ajuda em builds, testes e deploys. Traz números de pesquisas, os desafios de adoção e um caminho gradual para começar."
+resumo: O vídeo explica por que um pipeline todo automatizado ainda pode ser lento e como o aprendizado de máquina ajuda em builds, testes e deploys. Traz números de pesquisas, os desafios de adoção e um caminho gradual para começar.
 fontes:
   - url: https://www.astrj.com/pdf-197406-120644?filename=Optimizing%20continuous.pdf
     titulo: "Optimizing continuous integration and continuous deployment pipelines with machine learning: Enhancing performance and predicting failures"
-    sustenta: "Artigo de 2025 da Advances in Science and Technology Research Journal. Sustenta a queda do tempo de build de 45 para 30 minutos, da taxa de falha de 25% para 10% e do uso de CPU de 85% para 70%, em experimento com dados de build do conjunto público Travis Torrent."
+    sustenta: Artigo de 2025 da Advances in Science and Technology Research Journal. Sustenta a queda do tempo de build de 45 para 30 minutos, da taxa de falha de 25% para 10% e do uso de CPU de 85% para 70%, em experimento com dados de build do conjunto público Travis Torrent.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: O Pipeline Inteligente

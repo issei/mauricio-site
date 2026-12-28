@@ -7,26 +7,26 @@ temas:
 resumo: "O vídeo analisa o Gemma 4, do Google, com o olhar de quem projeta sistemas: por que é difícil rodar IA no celular, o que muda com a chamada de funções e quais ferramentas ajudam a testar em aparelhos reais."
 fontes:
   - url: https://ai.google.dev/gemma/docs/core/model_card_4
-    titulo: "Gemma 4 model card"
+    titulo: Gemma 4 model card
     sustenta: "Ficha técnica do Google. Sustenta os resultados no AIME 2026 (31B: 89,2%; 26B: 88,3%; E4B: 42,5%; E2B: 37,5%; Gemma 3 27B, sem modo de raciocínio: 20,8%), os 3,8 bilhões de parâmetros ativos do modelo 26B e a indicação de E2B e E4B para celulares."
     verificada: true
   - url: https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/
     titulo: "FunctionGemma: Bringing bespoke function calling to the edge"
-    sustenta: "Anúncio do Google. Sustenta que o FunctionGemma é uma versão do Gemma 3 270M ajustada para chamada de funções e que um ajuste adicional elevou a precisão do FunctionGemma na avaliação Mobile Actions de 58% para 85%."
+    sustenta: Anúncio do Google. Sustenta que o FunctionGemma é uma versão do Gemma 3 270M ajustada para chamada de funções e que um ajuste adicional elevou a precisão do FunctionGemma na avaliação Mobile Actions de 58% para 85%.
     verificada: true
   - url: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
     titulo: "Gemma 4: Byte for byte, the most capable open models"
-    sustenta: "Anúncio do Google. Sustenta que os modelos E2B e E4B rodam sem conexão em aparelhos como celulares."
+    sustenta: Anúncio do Google. Sustenta que os modelos E2B e E4B rodam sem conexão em aparelhos como celulares.
     verificada: true
   - url: https://developers.googleblog.com/en/bring-state-of-the-art-agentic-skills-to-the-edge-with-gemma-4/
-    titulo: "Bring state-of-the-art agentic skills to the edge with Gemma 4"
-    sustenta: "Blog do Google para desenvolvedores. Sustenta que o LiteRT-LM oferece decodificação restrita e roda o Gemma 4 E2B com menos de 1,5 GB de memória em alguns aparelhos."
+    titulo: Bring state-of-the-art agentic skills to the edge with Gemma 4
+    sustenta: Blog do Google para desenvolvedores. Sustenta que o LiteRT-LM oferece decodificação restrita e roda o Gemma 4 E2B com menos de 1,5 GB de memória em alguns aparelhos.
     verificada: true
   - url: https://docs.cloud.google.com/developer-device-platform/overview
-    titulo: "Developer Device Platform Overview"
-    sustenta: "Documentação do Google Cloud, para onde leva o antigo endereço do AI Edge Portal, consultado em dezembro de 2026. Sustenta que a plataforma está em prévia e executa testes em aparelhos remotos."
+    titulo: Developer Device Platform Overview
+    sustenta: Documentação do Google Cloud, para onde leva o antigo endereço do AI Edge Portal, consultado em dezembro de 2026. Sustenta que a plataforma está em prévia e executa testes em aparelhos remotos.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Gemma 4  Futuro da IA On Device

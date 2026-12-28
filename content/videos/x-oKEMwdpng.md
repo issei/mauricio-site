@@ -7,22 +7,22 @@ temas:
 resumo: "O vídeo apresenta o Stax, ferramenta experimental do Google para avaliar modelos de linguagem com dados, e não por intuição: projetos de avaliação, conjuntos de teste bem escolhidos, um modelo no papel de juiz e a calibração com notas humanas."
 fontes:
   - url: https://developers.googleblog.com/en/streamline-llm-evaluation-with-stax/
-    titulo: "Stop “vibe testing” your LLMs. It's time for real evals."
-    sustenta: "Blog de desenvolvedores do Google. Sustenta que o Stax é uma ferramenta experimental, que traz avaliadores automáticos prontos e que permite criar avaliadores próprios, por exemplo para a voz de uma marca."
+    titulo: Stop “vibe testing” your LLMs. It's time for real evals.
+    sustenta: Blog de desenvolvedores do Google. Sustenta que o Stax é uma ferramenta experimental, que traz avaliadores automáticos prontos e que permite criar avaliadores próprios, por exemplo para a voz de uma marca.
     verificada: true
   - url: https://developers.google.com/stax/best-practices
-    titulo: "Evaluation best practices"
-    sustenta: "Documentação do Google. Sustenta que o conjunto de testes deve incluir o caminho feliz, casos extremos e exemplos adversariais, e que a revisão humana pela equipe continua importante."
+    titulo: Evaluation best practices
+    sustenta: Documentação do Google. Sustenta que o conjunto de testes deve incluir o caminho feliz, casos extremos e exemplos adversariais, e que a revisão humana pela equipe continua importante.
     verificada: true
   - url: https://developers.google.com/stax/data-export
-    titulo: "Export or Delete your data"
-    sustenta: "Documentação do Google. Sustenta que há instruções para exportar os dados do Stax e que o serviço seria desligado."
+    titulo: Export or Delete your data
+    sustenta: Documentação do Google. Sustenta que há instruções para exportar os dados do Stax e que o serviço seria desligado.
     verificada: true
   - url: https://www.itechguides.com/products/stax/
-    titulo: "Stax Review (2026)"
-    sustenta: "Página de análise de produtos, que não é do Google. Sustenta que, segundo o Google, os serviços hospedados do Stax seriam desligados em 15 de dezembro de 2026, com a passagem do projeto para código aberto."
+    titulo: Stax Review (2026)
+    sustenta: Página de análise de produtos, que não é do Google. Sustenta que, segundo o Google, os serviços hospedados do Stax seriam desligados em 15 de dezembro de 2026, com a passagem do projeto para código aberto.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "Dominando a Avaliação de IA: como analisar, validar e evoluir soluções inteligentes"
@@ -49,6 +49,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Do palpite ao dado
 
 Quem desenvolve com IA conhece a rotina: testa um prompt, acha a resposta boa e segue. O vídeo chama isso de *vibe check*, uma verificação por intuição [00:23].

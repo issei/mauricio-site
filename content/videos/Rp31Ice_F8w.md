@@ -4,25 +4,25 @@ slug: o-tempo-da-oportunidade-por-que-o-momento-e-tudo
 status: publicado
 temas:
   - gestao-e-estrategia
-resumo: "O vídeo propõe que uma oportunidade existe no tempo, e não só no espaço. Usa a imagem da fruta, a diferença entre cronos e kairós, ideias japonesas e estoicas e o viés de retrospectiva para rever a culpa por chances perdidas."
+resumo: O vídeo propõe que uma oportunidade existe no tempo, e não só no espaço. Usa a imagem da fruta, a diferença entre cronos e kairós, ideias japonesas e estoicas e o viés de retrospectiva para rever a culpa por chances perdidas.
 fontes:
   - url: https://en.wikipedia.org/wiki/Kairos
-    titulo: "Kairos"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que kairós é o momento certo ou oportuno e que chronos é o tempo cronológico."
+    titulo: Kairos
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que kairós é o momento certo ou oportuno e que chronos é o tempo cronológico.
     verificada: true
   - url: https://plato.stanford.edu/entries/japanese-aesthetics/
-    titulo: "Japanese Aesthetics"
-    sustenta: "Verbete da Stanford Encyclopedia of Philosophy. Sustenta a relação entre mujō, mono no aware e as flores de cerejeira, mais valorizadas por durarem pouco."
+    titulo: Japanese Aesthetics
+    sustenta: Verbete da Stanford Encyclopedia of Philosophy. Sustenta a relação entre mujō, mono no aware e as flores de cerejeira, mais valorizadas por durarem pouco.
     verificada: true
   - url: http://classics.mit.edu/Epictetus/epicench.html
-    titulo: "The Enchiridion"
-    sustenta: "Tradução do manual de Epicteto. Sustenta a divisão entre o que está e o que não está sob o nosso controle."
+    titulo: The Enchiridion
+    sustenta: Tradução do manual de Epicteto. Sustenta a divisão entre o que está e o que não está sob o nosso controle.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Hindsight_bias
-    titulo: "Hindsight bias"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta a definição do viés de retrospectiva como a tendência de ver fatos passados como mais previsíveis do que eram."
+    titulo: Hindsight bias
+    sustenta: Verbete da Wikipédia em inglês. Sustenta a definição do viés de retrospectiva como a tendência de ver fatos passados como mais previsíveis do que eram.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "O Tempo da Oportunidade: Por que o Momento é Tudo"

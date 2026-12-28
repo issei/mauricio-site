@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo explica RevOps, ou operações de receita: como falhas entre marketing, vendas e sucesso do cliente fazem a empresa perder receita, o que muda quando as três equipes usam os mesmos dados e objetivos, o papel da plataforma de dados do cliente (CDP), dos modelos preditivos e da modelagem de uplift."
 fontes:
   - url: https://www.forrester.com/blogs/new-frontiers-b2b-alignment/
-    titulo: "The New Frontiers of B2B Alignment"
-    sustenta: "Post de Meta Karagianni no blog da Forrester, de 2018. Sustenta que os números de 19% de crescimento mais rápido e 15% mais lucratividade se referem a empresas com vendas, marketing e produto fortemente alinhados; o post não fala em RevOps."
+    titulo: The New Frontiers of B2B Alignment
+    sustenta: Post de Meta Karagianni no blog da Forrester, de 2018. Sustenta que os números de 19% de crescimento mais rápido e 15% mais lucratividade se referem a empresas com vendas, marketing e produto fortemente alinhados; o post não fala em RevOps.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente"
@@ -36,6 +36,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Como a receita se perde
 
 O vídeo começa com uma pergunta: e se a empresa estiver perdendo dinheiro sem ninguém perceber, por causa de pequenas falhas do dia a dia [00:13]?
