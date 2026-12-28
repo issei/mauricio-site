@@ -1,7 +1,84 @@
 # Ganhando a Guerra pela Atenção
 
+O vídeo explica a economia da atenção: por que a atenção ficou escassa num mundo com excesso de informação, como o ambiente digital explora atalhos mentais com nudges, dark nudges e sludge, e três práticas para retomar o controle sobre onde investir a atenção.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 29 de outubro de 2025 (6 min 47 s).
 Assistir: https://www.youtube.com/watch?v=tnsh3uqqIKY
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## Atenção como recurso escasso
+
+Para o vídeo, o recurso mais valioso de hoje não é dinheiro nem petróleo: é a nossa atenção [00:00]. Há um oceano de informações à disposição, mas a sensação é de só conseguir dar um gole de foco [00:23].
+
+O vídeo parte de uma ideia de Herbert Simon: o gargalo não é a falta de informação, e sim a nossa capacidade limitada de lidar com ela [00:39]. A informação consome atenção. Quando algo é abundante, o que é escasso ganha valor [00:49].
+
+Simon já fazia esse diagnóstico em 1971 [01:04]. O vídeo atribui a ele a ideia de que o problema não é o excesso de dados, e sim a falha em criar filtros bons o suficiente [01:14]. O verbete da Wikipédia mostra uma posição um pouco diferente: Simon via na própria abundância a causa da falta de atenção, e nos filtros uma resposta.
+
+## Tudo vira espetáculo
+
+O primeiro impacto que o vídeo aponta é a transformação da vida pública em show [01:27].
+
+Ele cita o alerta de Neil Postman: a TV nos treinou para valorizar mais o entretenimento do que a substância [01:37]. Com as redes sociais, isso teria chegado a um nível extremo, em que importa menos se algo é verdade e mais se engaja [01:45].
+
+O vídeo contrasta duas eras. A mídia impressa ensinava concentração e paciência; a digital recompensa a velocidade, a leitura superficial e a reação instantânea [01:57].
+
+Com uma metáfora de Nicholas Carr, o vídeo diz que o cérebro deixa de cultivar um jardim de conhecimento e vira um caçador de pedaços rápidos de informação [02:13]. Ficamos bons em achar coisas, mas estamos perdendo a capacidade de refletir sobre elas [02:32].
+
+## Os dois sistemas da mente
+
+O vídeo recorre à descrição do psicólogo Daniel Kahneman, que divide o funcionamento da mente em dois sistemas [02:43]:
+
+- **Sistema 1:** é o piloto automático, rápido, intuitivo e emocional. Está no comando na maior parte do tempo [02:48].
+- **Sistema 2:** é o piloto consciente, lento e analítico. Exige esforço [02:55].
+
+Para o vídeo, a economia da atenção se beneficia quando ficamos no sistema 1, em que somos mais suscetíveis a influências [03:00].
+
+O sistema 1 usa atalhos chamados heurísticas. Eles funcionam bem na maioria das vezes, mas são previsíveis e às vezes falham. Por isso podem ser explorados [03:07].
+
+## Nudges, dark nudges e sludge
+
+Um *nudge*, ou empurrãozinho, é uma forma sutil de influenciar decisões. Não é uma ordem: é um desenho que guia a pessoa numa direção [03:36]. O termo ficou conhecido com um livro de Richard Thaler e Cass Sunstein, de 2008.
+
+O vídeo dá três exemplos: a opção que já vem marcada, a posição de um item na prateleira e um simples desenho [03:52]. Nesses casos, a técnica pode ser usada para o bem [04:05].
+
+A mesma técnica também pode ser usada contra a pessoa [04:14]:
+
+- **Dark nudge:** é projetado para beneficiar a empresa, e não a pessoa [04:25].
+- **Sludge:** é uma dificuldade criada de propósito, como um cancelamento de assinatura que parece impossível [04:30].
+
+O vídeo cita três casos. A Uber usaria elementos de jogo para manter motoristas na rua, as redes sociais manipulariam o feed para alterar emoções e o e-commerce criaria uma sensação falsa de urgência [04:46]. Ele não apresenta a fonte desses casos.
+
+## Como se defender
+
+A resposta do vídeo não é abandonar a tecnologia, e sim fortalecer a mente [05:04]. O antídoto é acionar o sistema 2 de propósito: desacelerar, questionar as reações automáticas e pensar com calma nas decisões que importam [05:12].
+
+São três práticas [05:31]:
+
+- **Engajar o sistema 2:** pausar, resistir ao primeiro impulso e questionar o próprio julgamento [05:33].
+- **Usar uma visão externa:** procurar dados sobre o que aconteceu com outras pessoas em situações parecidas [05:41].
+- **Exigir rigor da fonte:** priorizar fontes transparentes e cobrar que a tecnologia seja explicável [05:51].
+
+O vídeo chama de sedentarismo cognitivo o hábito de depender só do sistema 1. Assim como o corpo, a mente precisa de exercício [06:04].
+
+Saber que a nossa atenção é disputada de propósito é, para o vídeo, o primeiro passo para escolher onde investi-la [06:27].
+
+## Perguntas frequentes
+
+### O que é economia da atenção?
+
+É a ideia de que, com informação em excesso, a atenção se torna o recurso escasso e, por isso, valioso [00:49].
+
+### Qual é a diferença entre dark nudge e sludge?
+
+O dark nudge empurra a pessoa para uma escolha que beneficia a empresa [04:25]. O sludge cria uma dificuldade de propósito [04:30].
+
+## Fontes
+
+- [Economia da atenção](https://pt.wikipedia.org/wiki/Economia_da_aten%C3%A7%C3%A3o): Verbete da Wikipédia. Sustenta que Herbert A. Simon formulou em 1971 a ideia de que a abundância de informações torna a atenção escassa e que ele via nos filtros uma resposta melhor do que oferecer mais dados.
+- [Nudge theory](https://en.wikipedia.org/wiki/Nudge_theory): Verbete da Wikipédia em inglês. Sustenta que o conceito de nudge ficou conhecido com o livro de Richard Thaler e Cass Sunstein, de 2008, e a descrição dos sistemas 1 e 2 de Daniel Kahneman.
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 28 de dezembro de 2026.
 
 Assuntos: [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 
