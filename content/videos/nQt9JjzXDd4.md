@@ -1,9 +1,12 @@
 ---
 id: nQt9JjzXDd4
 slug: a-jornada
-status: ficha
+status: publicado
 temas:
   - aprendizagem-e-mente
+resumo: "O vídeo conta uma vida como uma construção por níveis, da infância com heróis japoneses e TV de tubo à maturidade, em que o papel muda de quem cresce para quem ajuda os outros a crescer."
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-28
 youtube:
   titulo: A Jornada
   publicado_em: 2026-03-18
@@ -34,3 +37,23 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+## Uma vida em níveis
+
+O vídeo parte de uma pergunta: uma vida é uma série de acasos ou tem um plano por trás [00:04]? A resposta vem em fases. Cada uma teve o seu papel, numa construção degrau por degrau [01:45].
+
+## As fases
+
+- **Infância:** começa com heróis japoneses e uma TV de tubo. A cultura era mais que diversão: os princípios foram absorvidos e viraram um modelo mental [00:10].
+- **Adolescência:** heróis e tecnologia ficam mais interativos. A lição é que crescer é um processo, e sempre há um próximo nível [00:30].
+- **Computador:** a chegada dele marca a passagem de passivo para ativo [00:41].
+- **Início da vida adulta:** vem a descoberta de que ninguém constrói nada sozinho. As habilidades nascem de repetição e persistência [00:49].
+- **Vida a dois e família:** o grande marco dessa fase foi humano, e não a tecnologia. A vida passou a ser sobre construir a dois [00:59]. Com a família, a responsabilidade virou combustível para o crescimento profissional e pessoal [01:10].
+- **Maturidade:** o foco deixa de ser velocidade e passa a ser precisão. Em vez de só fazer, a pessoa passa a arquitetar o todo [01:27].
+
+## De herói a mentor
+
+Para o vídeo, o maior crescimento da maturidade é invisível: um refinamento da mente e da consciência [01:38].
+
+O próximo nível é ajudar os outros a crescer também [01:52]. O herói não para porque ficou forte: ele assume um novo papel, o de mentor [01:57].
+
+O vídeo termina com uma pergunta para quem assiste: qual é o seu próximo nível [02:05]?

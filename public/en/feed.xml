@@ -5,9 +5,177 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>08 - Work in the Age of AI  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video argues that artificial intelligence does not eliminate human labor, but changes where it creates value. You mean the cognitive economy, the organizations...</description>
+    </item>
+    <item>
+      <title>The Alchemy of Power Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video uses the legend of the magic lamp to talk about power: genius as imagination, wizard as the shadow of psychology and artificial intelligence...</description>
+    </item>
+    <item>
+      <title>The search for a better ruler: why do our metrics fail?  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video criticizes story points because they mix size, effort, risk and experience in one measure. The proposal is to separate the size of the effort with a...</description>
+    </item>
+    <item>
+      <title>System Reliability  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains what reliability is in hardware and software, how to measure it with MTBF, MTTD and MTTR, how to design systems that tolerate failures such as...</description>
+    </item>
+    <item>
+      <title>The Journey Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-jornada</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-jornada</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video tells a life as a construction by levels, from childhood with Japanese heroes and tube TV to maturity, where the role changes from those who grow up...</description>
+    </item>
+    <item>
+      <title>The Trust Machine: Case Study in Agentic development Bank Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Simulated case study on the routing of a service agent of a fictional bank. Instead of sending everything to the language model, layers...</description>
+    </item>
+    <item>
+      <title>The Strategic Mind Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-mente-estrategica</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-mente-estrategica</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video presents the strategic mind as an architecture that is built: metacognition as a base, three disciplines of perception, three of connection and...</description>
+    </item>
+    <item>
+      <title>Agent Resource Discovery (ARD): How AI Agents Discover Web Tools  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features the Agent Resource Discovery (ARD) specification, which leads to the choice of tools for a search layer: the JSON catalog, the...</description>
+    </item>
+    <item>
+      <title>.Maurício Yokoyama Issei Integration Architecture</title>
+      <link>https://mauricio.issei.com.br/en/videos/arquitetura-de-integracoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/arquitetura-de-integracoes</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video organizes the integration architecture in three pillars: scalability, with small and stateless units; governance, to control costs; and...</description>
+    </item>
+    <item>
+      <title>AWS API GATEWAY: What API Type to Choose? (REST, HTTP and WebSocket) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Video compares the three API types of Amazon API Gateway: REST, with more management features; HTTP, lighter and cheaper; and WebSocket, for...</description>
+    </item>
+    <item>
+      <title>How Error Builds Consistency Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video argues that constancy depends not only on willpower. With the example of a new chord on the guitar, he explains the prediction error: a...</description>
+    </item>
+    <item>
+      <title>Date Mesh Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/data-mesh</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/data-mesh</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the data mesh: instead of a central team owner of all data, each business area takes care of its as a product, with...</description>
+    </item>
+    <item>
+      <title>DESMISTING THE NOTION API: The Essential Guide to Automation and Integration  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/desmistificando-a-api-do-notion-o-guia-essencial-para</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desmistificando-a-api-do-notion-o-guia-essencial-para</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the Notion API for those who do not program: what blocks, pages, and data sources are, how the API connects the Notion to other services and how...</description>
+    </item>
+    <item>
+      <title>Devin: From Pairs to Parallel The Software Engineering Revolution with AI  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features Devin, Cognition&apos;s software engineering agent, and the transition from peer programming to parallel programming: a person...</description>
+    </item>
+    <item>
+      <title>Mastering the AI Assessment: how to analyze, validate and evolve smart solutions Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features Stax, Google&apos;s experimental tool to evaluate language models with data, not intuition: evaluation projects,...</description>
+    </item>
+    <item>
+      <title>Winning War for Attention Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/ganhando-a-guerra-pela-atencao</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ganhando-a-guerra-pela-atencao</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the economy of attention: why attention became scarce in a world with excess information, how the digital environment explores shortcuts...</description>
+    </item>
+    <item>
+      <title>Gemma 4 Future of the AI On Device Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/gemma-4-futuro-da-ia-on-device</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/gemma-4-futuro-da-ia-on-device</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video analyzes Google&apos;s Gemma 4, with the look of those who design systems: why it&apos;s hard to run AI on the phone, which changes with the function call and...</description>
+    </item>
+    <item>
+      <title>The Future of E-commerce: The New Trade Architecture with AI Agents  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-futuro-do-e-commerce-a-nova-arquitetura-do-comercio-com</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-futuro-do-e-commerce-a-nova-arquitetura-do-comercio-com</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features six protocols for AI agents to purchase on behalf of people: MCP, A2A, UCP, AP2, A2UI and AG-UI. It shows the problem that each...</description>
+    </item>
+    <item>
+      <title>The Smart Pipeline Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-pipeline-inteligente</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-pipeline-inteligente</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains why an all automated pipeline can still be slow and how machine learning helps in builds, testing and deploys. Bring...</description>
+    </item>
+    <item>
+      <title>The Theatre of Virtue Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-teatro-da-virtude</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-teatro-da-virtude</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>With the help of Blaise Pascal, the video asks if we do good by genuine impulse or by applause. It goes through self-respect, through the imaginary life that...</description>
+    </item>
+    <item>
+      <title>Opportunity Time: Why the Moment Is All  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/o-tempo-da-oportunidade-por-que-o-momento-e-tudo</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-tempo-da-oportunidade-por-que-o-momento-e-tudo</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video proposes that an opportunity exists in time, and not only in space. It uses the image of the fruit, the difference between chronos and kairós, Japanese ideas and...</description>
+    </item>
+    <item>
+      <title>Why copy the &quot;Formula of Success&quot; will destroy your company?  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains why copying the best practices of another company usually fails: copying the form, not the function. In place of the copy, you propose...</description>
+    </item>
+    <item>
+      <title>Prompts and Notebooks Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/prompts-e-notebooks</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/prompts-e-notebooks</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video shows how to get out of loose conversations with AI and mount a reusable stream in Microsoft Copilot: the structure of a good prompt, the use of Copilot...</description>
+    </item>
+    <item>
+      <title>TERRAFORM: From Code to Platform (Scale, Security and Policy as Code) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video shows what changes when Terraform starts to serve many teams: the choice between mono-repo and multi-repo, state file protection,...</description>
+    </item>
     <item>
       <title>01 - The Cognitive Crisis Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva</link>
@@ -30,6 +198,13 @@
       <description>The video celebrates the 9 years of the Web Movement for All: the Voluntary League, the purpose of an accessible web, the pillars of mobilization, education and...</description>
     </item>
     <item>
+      <title>Visual Narrative Grammar  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-gramatica-da-narrativa-visual</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-gramatica-da-narrativa-visual</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video presents camera movements as a grammar to tell stories with pictures: pan and tilt, with the camera fixed at a point; dolly and...</description>
+    </item>
+    <item>
       <title>AI Wins a Body  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo</guid>
@@ -42,6 +217,13 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video tells the origin of Transformer architecture: the neck of sequential networks, the self-attention of 2017, the laws of scale, the LLaMA-13B that surpasses the...</description>
+    </item>
+    <item>
+      <title>Accelerating Deploys on AWS: How to use CloudFormation Express Mode!  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Video explains AWS Express mode CloudFormation: What is resource stabilization, why the default mode waits for it, what changes when the...</description>
     </item>
     <item>
       <title>Analysis Lambda Web Adapter  Maurício Yokoyama Issei</title>
@@ -72,11 +254,25 @@
       <description>The video explains the Sequential Attention, Google Research technique for selecting features: why choosing the right subset of data is a...</description>
     </item>
     <item>
+      <title>Audiodescription It&apos;s Not Just Saying What You See! (How to Do It Practically and Accessible) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/audiodescricao-nao-e-so-dizer-o-que-ve-como-fazer-de-forma</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/audiodescricao-nao-e-so-dizer-o-que-ve-como-fazer-de-forma</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video shows why audio description is not a list of what appears in the image: the order of information, the context and the purpose of communication change the...</description>
+    </item>
+    <item>
       <title>Cognitive Autonomy: How to Retake Control of Yours Mind in a World of Distractions Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video deals with cognitive autonomy in the digital environment: persuasive design and the line between persuasion and manipulation, dark patterns, the cycle of...</description>
+    </item>
+    <item>
+      <title>AWS Glue &amp; Salesforce Data Guide Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/aws-glue-salesforce-guia-de-dados</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aws-glue-salesforce-guia-de-dados</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video compares three ways to integrate Salesforce data with AWS using AWS Glue: the native connector, Bulk API and zero-copy integration. Show...</description>
     </item>
     <item>
       <title>AWS Transit Gateway Maurício Yokoyama Issei</title>
@@ -93,11 +289,11 @@
       <description>The video reads the Blue Lock anime as a five-point career method: breaking with harmony at any cost, positive selfishness, continuous evolution...</description>
     </item>
     <item>
-      <title>Price Collapse in the Age of AI Maurício Yokoyama Issei</title>
+      <title>Price Collapse in the Age of AI  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes why billing per hour and per user comes into crisis with agentic AI: the time and material models, closed scope and SaaS for...</description>
+      <description>The video analyzes why the charge per hour and per user goes into crisis with the agentic AI: the time and material models, closed scope and SaaS for...</description>
     </item>
     <item>
       <title>Like Reef Trains AI agents Real-time autonomists!  Maurício Yokoyama Issei</title>
@@ -160,203 +356,7 @@
       <link>https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression...</description>
-    </item>
-    <item>
-      <title>Uncovering the AHP: The New Protocol for AI Agents Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desvendando-o-ahp-o-novo-protocolo-para-agentes-de-ia</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains Agent Host Protocol (AHP), Microsoft specification for multiple customers to see the same AI agent session: state tree...</description>
-    </item>
-    <item>
-      <title>Prompt Engineering  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/engenharia-de-prompts</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/engenharia-de-prompts</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features prompt engineering: the difference between vague request and specific instruction, the ingredients of a good prompt (task, context,...</description>
-    </item>
-    <item>
-      <title>IA AND SYSTEM CONFIABILITY: From Reactive to Proactive (SRE, Machine Learning and XAI)  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ia-e-confiabilidade-de-sistemas-de-reativo-a-proativo-sre</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Video shows how AI and machine learning lead reliability engineering (SRE) from reactive to proactive: the technical pillars, a mining case in...</description>
-    </item>
-    <item>
-      <title>IA in Education: Why can giving students access be a mistake? (Capacity before Access) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video defends the ability before access in the use of generative AI in early childhood education and years: the result depends on the pedagogical design,...</description>
-    </item>
-    <item>
-      <title>Software Time Machine: Mastering CQRS and Event Sourcing in Microservices Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/maquina-do-tempo-de-software-dominando-cqrs-e-event</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains CQRS and Event Sourcing as a software time machine: separate query commands, save each change as unchanging event,...</description>
-    </item>
-    <item>
-      <title>Notebooks In addition to the Cell: Power, Dangers and the Future of Development  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video shows that the Jupiter notebook is more than code cells: it comes from Donald Knuth&apos;s literary programming, where the narrative explains why....</description>
-    </item>
-    <item>
-      <title>NVIDIA SkillSpector: How to Protect Your AI Agents from Hidden Threats!  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features NVIDIA SkillSpector, a scanner that responds if an AI agent skill is safe to install: quick static analysis, evaluation...</description>
-    </item>
-    <item>
-      <title>The Algorithm of Consistency Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-algoritmo-da-consistencia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-algoritmo-da-consistencia</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video changes the explanation of willpower for a system: the brain as a prediction machine that learns from error, the near criticality between...</description>
-    </item>
-    <item>
-      <title>The Blueprint for Trustable AI Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-blueprint-para-ia-confiavel</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-blueprint-para-ia-confiavel</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video proposes three pillars for a reliable AI: the FTI architecture, which separates the pipelines from attributes, training and inference; a taxonomy of...</description>
-    </item>
-    <item>
-      <title>The NotebookLM  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-notebooklm</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-notebooklm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features Google&apos;s NotebookLM as an AI that only reads the person&apos;s documents: a comparison with generalist assistants like ChatGPT, a...</description>
-    </item>
-    <item>
-      <title>The New AI Paradigm: From Chatbots to Autonomous Agents (How does it work?)  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the passage of chatbots to autonomous agents: the new operational layer with memory and credentials, the invocation of tools and the loop...</description>
-    </item>
-    <item>
-      <title>The Sovereign Orchestrator: End of Code and Hazards of Vibe Coding  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes the passage from syntax to intent in programming: the rise of vibe coding, the illusion of productivity and technical debt, the cost...</description>
-    </item>
-    <item>
-      <title>The Stateful Serverless Pattern Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features the Stateful Serverless standard, which puts the orchestration of long workflows within the application code itself: the replay model with...</description>
-    </item>
-    <item>
-      <title>The role of Artificial Intelligence in the UX/UI Design Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video separates the promise from the reality of AI in UX and UI design: the flow announced by tools like Google stitch, the report of a team that...</description>
-    </item>
-    <item>
-      <title>The Artifact Paradox: Why does the technical mastery sometimes become invisible? (And how to solve it) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the paradox of the craftsman: excellent technical experts lose visibility in companies because the logic of craftsmanship and logic...</description>
-    </item>
-    <item>
-      <title>What is Optimization? From Simplex Algorithm to the Real World Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what optimization is: find the best solution respecting limits, translate a real problem into objective function and restrictions such as...</description>
-    </item>
-    <item>
-      <title>The Philosophical Secret of the Dark series: From Hermetism to Transhumanism  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video reads the German Dark series as a philosophical puzzle: the alchemical symbols and hermetism behind the motto Sic Mundus Creatus Est, o...</description>
-    </item>
-    <item>
-      <title>Is Your Site Ready for AI?  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-seu-site-esta-pronto-para-ia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-seu-site-esta-pronto-para-ia</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video presents the readiness of agents, the ability of a site to be found, read and operated by AI agents, in four dimensions: discovery,...</description>
-    </item>
-    <item>
-      <title>Why is Go the ideal language for the AI era? Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video summarizes Google&apos;s analysis of why Go combines with AI-assisted software engineering: the bottleneck goes from writing to reviewing, and...</description>
-    </item>
-    <item>
-      <title>Why Does Your AI Fail? (The Hidden Cost of &quot;Crash Silent&quot;) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the silent crash, the AI failure that passes the tests and corrupts the result in production, and shows that the root cause comes before the code: the...</description>
-    </item>
-    <item>
-      <title>First year of the YouTube channel @MauricioIssei  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Retrospective of the first year of the channel @MauricioIssei: from Transformer to autonomous agents, the fatigue of decision that the AI brought, the difference between...</description>
-    </item>
-    <item>
-      <title>Production Out of Air Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video is a guide to when production falls: the phases of the life cycle of an incident, the fatigue of alerts and the alert for user pain, the matrix of...</description>
-    </item>
-    <item>
-      <title>Who is in charge of your mind: you or your automatic reactions?  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Short video about the interior architect: given the excess of information, the way out is to treat the mind as a living architecture, with the distancing of the...</description>
-    </item>
-    <item>
-      <title>Rattle: what formal verification proves and what it does not prove</title>
-      <link>https://mauricio.issei.com.br/en/rattle-verificacao-formal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/rattle-verificacao-formal</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Rattle and AnTT carry contracts up to the bytes of an executable x86-64. What the chain of verification proves, what it takes over and where the limits are.</description>
-    </item>
-    <item>
-      <title>Archify: Interactive Diagrams, Code Diagnosis and Living Documentation with AI  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features Archify, an open source skill for AI agents that transforms a request into natural language, or reading a repository,...</description>
-    </item>
-    <item>
-      <title>The BMad V7 method: Agile Development Guided by AI without Losing Control Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features BMad Method V7, an agile AI-guided development approach that exchanges loose prompt with coordinated expert agents...</description>
-    </item>
-    <item>
-      <title>DORA metrics: What they are, what they are and how to measure engineering performance and DevOps Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains DORA metrics, created from the research of Nicole Forsgren, Jez Humble and Gene Kim to measure the delivery of software with data....</description>
-    </item>
-    <item>
-      <title>Discover LikeC4 and the power of Architecture as Code (Architecture-as-Code)  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features LikeC4 and architecture as code: the architecture described in text, in a unique model versioned in Git, with views generated by...</description>
+      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression.</description>
     </item>
   </channel>
 </rss>

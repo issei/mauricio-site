@@ -1,7 +1,97 @@
 # A Confiabilidade do Sistema
 
+O vídeo explica o que é confiabilidade em hardware e em software, como medi-la com MTBF, MTTD e MTTR, como projetar sistemas que toleram falhas, como responder a um incidente grave e como transformar cada falha em melhoria, com postmortem sem culpa e DMAIC.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 31 de outubro de 2025 (7 min 28 s).
 Assistir: https://www.youtube.com/watch?v=E4yTCqkyeh4
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## O que é confiabilidade
+
+A vida hoje depende de sistemas que simplesmente funcionam, das máquinas de uma fábrica aos aplicativos do celular [00:00]. O vídeo pergunta o que faz um sistema ser confiável [00:09].
+
+A definição clássica vem da engenharia industrial. Confiabilidade é uma probabilidade: a ideia é prever como um componente físico se comporta com o tempo, até se desgastar e quebrar [00:58].
+
+Software é diferente. Uma linha de código não enferruja nem se desgasta. Segundo o vídeo, as falhas vêm de bugs e de erros de lógica que estavam ali desde o começo [01:18].
+
+O vídeo contrasta dois tipos de falha [01:29]:
+
+- **Bohrbug:** é a falha mais previsível, que o vídeo associa ao hardware [01:31]. No verbete da Wikipédia, o termo designa um bug de software de comportamento constante e mais fácil de detectar.
+- **Heisenbug:** é a falha que só aparece em condições muito específicas e some quando alguém tenta investigá-la. O vídeo a associa ao software [01:35].
+
+Quando um software importante para, o prejuízo é financeiro e de reputação [01:59].
+
+## Como medir
+
+O ponto de partida é definir objetivos claros e acompanhá-los com KPIs, os indicadores-chave de desempenho [02:25]. O vídeo destaca três métricas [02:47]:
+
+- **MTBF, tempo médio entre falhas:** mostra com que frequência o sistema quebra [02:50].
+- **MTTD:** é o tempo que se leva para perceber a falha [02:57].
+- **MTTR:** é o tempo para consertar [03:03].
+
+Para o vídeo, a força de um sistema muitas vezes está na rapidez com que ele se recupera. Por isso, vale reduzir ao máximo os dois últimos tempos [03:06].
+
+O vídeo traz o caso de uma empresa de software que mediu a capacidade do time de suporte. Mês após mês, chegavam mais chamados do que o time conseguia resolver [03:19]. Sem a medição, o problema só cresceria [03:33].
+
+## Projetar para a falha
+
+Medir o problema é metade do caminho. A outra metade é projetar sistemas que já esperam falhas e são construídos para sobreviver a elas [03:41]. O princípio é a tolerância a falhas: as partes vão falhar em algum momento, mas o sistema como um todo precisa continuar de pé [03:54].
+
+A estratégia mais comum é a redundância. Como o estepe do carro, uma peça reserva entra em ação quando o componente principal falha [04:08].
+
+O vídeo cita outras três estratégias de arquitetura [04:28]:
+
+- **Isolamento de falhas:** evita que um erro pequeno derrube o sistema inteiro [04:30].
+- **Estabilidade estática:** mantém o sistema rodando, mesmo que de forma limitada, se uma parte falhar [04:37].
+- **Rollback:** volta rapidamente para uma versão anterior que funcionava bem [04:47].
+
+## Quando o incidente acontece
+
+Mesmo com bom planejamento, incidentes graves acontecem [04:56]. Uma resposta organizada segue quatro estágios, segundo o vídeo [05:08]:
+
+- identificação rápida do problema [05:15];
+- contenção, para diminuir o estrago [05:17];
+- resolução definitiva [05:19];
+- monitoramento, para ter certeza de que o problema não volta [05:22].
+
+Durante a crise, a comunicação clara e constante é tão importante quanto a solução técnica. É preciso avisar os times certos, a gestão, os departamentos afetados e quem usa o sistema [05:26].
+
+## Aprender com a falha
+
+As organizações mais confiáveis tratam cada falha como uma chance de aprender. O vídeo chama isso de cultura de postmortem sem culpa [05:49]. No livro de SRE do Google, o postmortem sem culpa procura as causas do incidente sem acusar pessoas ou times.
+
+O primeiro passo é investigar a causa raiz [05:59]. O vídeo cita duas técnicas [06:04]:
+
+- **Diagrama de Ishikawa:** parece uma espinha de peixe e ajuda a ir além do sintoma óbvio [06:04].
+- **Cinco porquês:** consiste em perguntar "por quê" cinco vezes, ou quantas forem necessárias, até chegar à origem do problema. O foco é o processo, não achar culpados [06:10].
+
+Para que a análise não acabe numa gaveta, o vídeo sugere uma metodologia estruturada, o DMAIC [06:27]. O ciclo tem cinco etapas [06:40]:
+
+- definir o problema [06:43];
+- medir os dados [06:45];
+- analisar para achar a causa raiz [06:45];
+- implementar uma melhoria [06:48];
+- controlar o processo, para garantir que a mudança pegou [06:53].
+
+Para o vídeo, confiabilidade não é a ausência total de falhas, que é impossível. É construir sistemas que aguentam as pancadas e uma cultura que aprende com cada erro [07:00].
+
+## Perguntas frequentes
+
+### Qual é a diferença entre MTTD e MTTR?
+
+O MTTD é o tempo para perceber a falha, e o MTTR é o tempo para consertá-la [02:57].
+
+### O que é um postmortem sem culpa?
+
+É uma análise feita depois do incidente para aprender com ele. O foco é o processo, não achar culpados [05:52] [06:18].
+
+## Fontes
+
+- [Postmortem Culture: Learning from Failure](https://sre.google/sre-book/postmortem-culture/): Capítulo 15 do livro de SRE do Google. Sustenta que o postmortem sem culpa busca as causas do incidente sem acusar pessoas ou times e que ele registra o impacto, as ações tomadas, as causas e as ações para evitar a repetição.
+- [Heisenbug](https://en.wikipedia.org/wiki/Heisenbug): Verbete da Wikipédia em inglês. Sustenta que bohrbug também designa um bug de software, de comportamento constante e relativamente fácil de detectar.
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 28 de dezembro de 2026.
 
 Assuntos: [Cloud e confiabilidade](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 

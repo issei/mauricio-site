@@ -8,11 +8,11 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 
 ## Recentes
 
-- [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
-- [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
-- [25 de setembro de 2026](https://mauricio.issei.com.br/videos/25-de-setembro-de-2026) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 3 min
-- [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
-- [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
+- [08 - Trabalho na Era da IA](https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
+- [A Alquimia do Poder](https://mauricio.issei.com.br/videos/a-alquimia-do-poder) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
+- [A busca por uma régua melhor: por que nossas métricas falham?](https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
+- [A Confiabilidade do Sistema](https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 4 min
+- [A Jornada](https://mauricio.issei.com.br/videos/a-jornada) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 1 min
 
 ## Trilhas
 

@@ -1,7 +1,71 @@
 # A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário
 
+Estudo de caso simulado sobre o roteamento de um agente de atendimento de um banco fictício. Em vez de mandar tudo ao modelo de linguagem, camadas determinísticas filtram a pergunta, reduzem o catálogo a duas ferramentas e bloqueiam a operação quando há dúvida.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 10 de setembro de 2026 (6 min 13 s).
 Assistir: https://www.youtube.com/watch?v=JSYL3Ax7A7o
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## O problema
+
+O caso é o roteamento de um agente de atendimento de um banco digital fictício. É uma demonstração simulada, uma validação de conceito [00:02].
+
+Num banco, uma alucinação de IA não é só um texto errado: é um incidente de segurança e de conformidade [00:43].
+
+Mandar um catálogo de 285 ferramentas direto no prompt faz o modelo perder o contexto no meio do caminho. O vídeo fala em latência de 4.000 milissegundos e custo inviável [01:25]. Esse valor não é o do benchmark, que aparece adiante.
+
+## Camadas em volta do modelo
+
+A solução é um *harness* determinístico em camadas. O modelo de linguagem fica dentro de uma estrutura de regras e só entra no fim, depois que as camadas anteriores identificaram a intenção [01:51].
+
+## Primeira camada: rota rápida
+
+Um modelo local e leve responde ao que é simples, como um bom-dia ou uma dúvida frequente. A pergunta não chega ao modelo de linguagem e se resolve em menos de 5 milissegundos [02:21].
+
+Para decidir, a camada usa regressão logística com calibração de Platt. Isso transforma a pontuação bruta numa probabilidade calibrada e reduz o risco de mandar para a rota rápida o que não devia ir [02:57].
+
+## Segunda camada: seleção de ferramentas
+
+Quando a consulta é mais complexa, o sistema filtra o catálogo e deixa só as duas ferramentas principais [03:20].
+
+Se há oito opções para obter a fatura, o colapso semântico agrupa as duplicatas numa única capacidade. O modelo recebe menos ruído [03:28].
+
+## Terceira camada: guardas
+
+A guarda de direção separa leitura de escrita. Se o cliente pergunta "qual é o meu e-mail?", a ferramenta de atualizar cadastro é bloqueada antes de qualquer execução [03:52].
+
+Há também dois limites [04:18]: confiança acima de 0,75 no roteador e margem de 0,25 entre as ferramentas candidatas.
+
+Se a situação for ambígua, o sistema bloqueia. É melhor se abster do que executar errado com confiança cega [04:34].
+
+## Os resultados e o que eles medem
+
+O vídeo relata queda de 92,6% na latência, de quase 3 segundos para cerca de 200 milissegundos, e economia de 77,8% no custo [04:57]. O código do repositório pede uma leitura mais cautelosa: as chamadas ao modelo são simuladas, com custo e latência ilustrativos. O vídeo e o README tratam os quase 3 segundos como tempo de resposta, mas o código e o relatório mostram que eles são a soma das 30 consultas. A latência também varia a cada execução: o relatório guardado registra queda de 89,6%.
+
+Não houve nenhuma execução incorreta nesse teste [05:20]. O vídeo fala em segurança absoluta, mas o próprio repositório limita a aprovação ao benchmark do MVP. O resultado apoia o desenho da arquitetura e não prova o comportamento em produção.
+
+## A tese
+
+Um sistema de IA confiável tem pouca IA no caminho crítico. O modelo entra com o raciocínio na ponta, e a engenharia de software garante a proteção [05:40].
+
+## Perguntas frequentes
+
+### Por que não mandar todas as ferramentas para o modelo?
+
+Porque, com um catálogo grande no prompt, o modelo perde contexto, e a latência e o custo sobem [01:25].
+
+### O que acontece quando o sistema fica em dúvida?
+
+Ele bloqueia a operação, em vez de executar uma ação que pode estar errada [04:34].
+
+## Fontes
+
+- [issei/case-agents](https://github.com/issei/case-agents): Repositório do estudo de caso, do mesmo autor do vídeo. Sustenta o catálogo de 285 ferramentas, as 30 consultas do benchmark, os limites de 0,75 e 0,25, as reduções de 92,6% na latência e 77,8% no custo e o rótulo de aprovação restrita ao benchmark do MVP.
+- [reports/candidate_report.json](https://github.com/issei/case-agents/blob/main/reports/candidate_report.json): Relatório de uma execução do benchmark. Sustenta que os cerca de 2,7 segundos são o total das 30 consultas e que, nessa execução, a redução de latência foi de 89,6%.
+- [common/mock_llm.py](https://github.com/issei/case-agents/blob/main/common/mock_llm.py): Código do mesmo repositório. Sustenta que as chamadas ao modelo de linguagem são simuladas e que os valores de custo e latência são ilustrativos.
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 28 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
 

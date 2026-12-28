@@ -2,7 +2,7 @@
 
 Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a dia.
 
-4 páginas · 28 vídeos, 27 com artigo.
+4 páginas · 28 vídeos, todos com artigo.
 
 ## Comece por aqui
 
@@ -31,6 +31,7 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [Como Mapear Qualquer Base de Código Legada em Segundos! (Understand Anything)](https://mauricio.issei.com.br/videos/como-mapear-qualquer-base-de-codigo-legada-em-segundos) — 26 de agosto de 2026
 - [turbovec e a Evolução Vetorial: Busca Local Mais Rápida que o FAISS](https://mauricio.issei.com.br/videos/turbovec-e-a-evolucao-vetorial-busca-local-mais-rapida-que) — 8 de junho de 2026
 - [Conheça o Amazon Quick: O Assistente de IA que Revoluciona o seu Desktop](https://mauricio.issei.com.br/videos/conheca-o-amazon-quick-o-assistente-de-ia-que-revoluciona-o) — 7 de maio de 2026
+- [Gemma 4  Futuro da IA On Device](https://mauricio.issei.com.br/videos/gemma-4-futuro-da-ia-on-device) — 6 de abril de 2026
 - [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — 18 de março de 2026
 - [PaperBanana: IA para Análise e Revisão de Artigos Científicos](https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos) — 3 de fevereiro de 2026
 - [MCP DO NOTION: Briefing de Arquitetura para Automação e Agentes de IA](https://mauricio.issei.com.br/videos/mcp-do-notion-briefing-de-arquitetura-para-automacao-e) — 15 de dezembro de 2025
@@ -44,10 +45,6 @@ Análises práticas de ferramentas e assistentes de IA para o trabalho do dia a 
 - [Desbloqueando a IA com MCP](https://mauricio.issei.com.br/videos/desbloqueando-a-ia-com-mcp) — 27 de outubro de 2025
 - [Galaxy AI  Assistente de Chamada](https://mauricio.issei.com.br/videos/galaxy-ai-assistente-de-chamada) — 27 de outubro de 2025
 - [Engenharia de Prompts](https://mauricio.issei.com.br/videos/engenharia-de-prompts) — 23 de outubro de 2025
-
-## Vídeos sem artigo
-
-- [Gemma 4  Futuro da IA On Device](https://mauricio.issei.com.br/videos/gemma-4-futuro-da-ia-on-device) — 6 de abril de 2026
 
 ## Temas próximos
 

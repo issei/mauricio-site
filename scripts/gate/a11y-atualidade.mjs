@@ -13,7 +13,7 @@ const ultimo = (git, ...caminhos) => {
 
 /**
  * Publicar um artigo também muda, nestas páginas, trechos gerados que mostram dados e não interface:
- * - no bloco CATALOGO, as contagens por tema ("65 vídeos, 51 com artigo");
+ * - no bloco CATALOGO, as contagens por tema ("65 vídeos, 51 com artigo" ou "6 vídeos, todos com artigo");
  * - nas listas "Recentes" do catálogo e da página inicial, quais itens aparecem.
  * Commit que só muda isso não é mudança de interface. Marcação, classe, número de itens,
  * outro texto ou qualquer coisa fora desses trechos continua sendo.
@@ -22,7 +22,7 @@ const soEstrutura = (lista) => lista.replace(/ (href|datetime)="[^"]*"/g, '').re
 const NEUTROS = {
   'src/catalogo.html': (html) => html.replace(/<!-- CATALOGO:START -->[\s\S]*?<!-- CATALOGO:END -->/, (bloco) => bloco
     .replace(/(<section id="recentes"[\s\S]*?)(<ul[\s\S]*?<\/ul>)/, (_, antes, lista) => antes + soEstrutura(lista))
-    .replace(/\d+/g, '#')),
+    .replace(/\d+|todos(?= com artigo)/g, '#')),
   'src/index.html': (html) => html.replace(/<!-- HM:START[\s\S]*?<!-- HM:END -->/, (bloco) => bloco
     .replace(/<ul class="recentes"[\s\S]*?<\/ul>/, soEstrutura)),
 };

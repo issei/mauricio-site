@@ -8,7 +8,7 @@
 
 ## Professional Summary
 
-Performance in solutions architecture, software engineering and technical leadership, with **over 20 years** of experience in software development, system analysis, integration of platforms and solving complex problems. Since 2024, it has applied this base to AI and agent engineering.
+Performance in solutions architecture, software engineering and technical leadership, with **over 20 years** of experience in software development, system analysis, platform integration and problem solving. Since 2024, it has applied this base to AI and agent engineering.
 
 **Main Expertise:** Salesforce, AWS, REST/SOAP APIs, Observability (Datadog, Splunk), SRE, and Java development, Node.js, Python, Go and .NET.
 
@@ -71,7 +71,7 @@ Technical Leader responsible for solutions on the platform **Salesforce**with in
 - Achievement of incident reduction targets and service time (2020)
 - Stable and scalable PJ Account Opening Solution (2022)
 - Optimization of logistics operation with deliveries in D0 (2022)
-- Modernization of the Commercial Grouping Process (2024)
+- Modernization of the Commercial Grouping process (2024)
 - **Increase of more than 15%** in achieving the goals with the Automatic Pipe (2025)
 
 ---
@@ -112,7 +112,7 @@ Application development web and console in **Java (J2EE and J2SE)**, using ASPER
 
 ## Academic Training
 
-### Postgraduate in Data Science – Data Analytics / Big Data
+### Post-graduation in Data Science – Data Analytics / Big Data
 **Mackenzie Presbyterian University** February 2019 – July 2021
 
 **Digital Diploma:** EED4D2846DDD86592422CC674AB449  
@@ -181,7 +181,7 @@ Emphasis on Logistics and Supply Chain
 **Digital Products **  
 *September 2024 – Worked with Maurício on the same team*
 
-> "I had the pleasure of working alongside the Issei throughout this year, and I couldn't help but highlight its exceptional qualities. His technical capacity is impressive, always accompanied by an untiring willingness to collaborate and share his knowledge. It is extremely dedicated, ensuring the delivery of high quality solutions and a lasting legacy. In addition, Issei stands out for his excellent interpersonal relationship, always inspiring people around him. Together, we can create a positive working environment, open to learning, where communication and collaboration flow naturally."
+> "I had the pleasure of working alongside the Issei throughout this year, and I couldn't help but highlight its exceptional qualities. His technical capacity is impressive, always accompanied by an untiring willingness to collaborate and share his knowledge. It is extremely dedicated, ensuring the delivery of high quality solutions and a lasting legacy. In addition, Issei stands out for his excellent interpersonal relationship, always inspiring people around him. Together, we managed to create a positive work environment, open to learning, where communication and collaboration flow naturally."
 
 ---
 
@@ -189,7 +189,7 @@ Emphasis on Logistics and Supply Chain
 **Developer .NET**  
 *July 2023 – Reply to Maurício*
 
-> "It is with great pleasure that I write this recommendation for the Maurício Issei. I had the opportunity to work with Maurício on some great and challenging projects and was deeply impressed by their ability to inspire and lead the team. Maurício is an exceptional professional, whose commitment and dedication are evident in all the tasks he performs. His passion for work is contagious, and he is able to motivate his colleagues to achieve their best performance. One of the most striking features of Maurício is its leadership and teamwork. It has a clear and strategic vision, capable of guiding the group towards the established objectives."
+> "It is with great pleasure that I write this recommendation for the Maurício Issei. I had the opportunity to work with Maurício on some big, challenging projects and was deeply impressed by their ability to inspire and lead the team. Maurício is an exceptional professional whose commitment and dedication are evident in all the tasks he performs. His passion for work is contagious, and he is able to motivate his colleagues to achieve their best performance. One of the most striking features of Maurício is its leadership and teamwork. It has a clear and strategic vision, capable of guiding the group towards the established objectives."
 
 ---
 
@@ -235,7 +235,7 @@ Practical examples of projects and technical challenges solved throughout the ca
 
 ### Commercial Automatic Pipe
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 The executive's work list did not have an intelligent prioritization to optimize the planning time of the day and the goal to be met by the executive.
 
@@ -259,9 +259,9 @@ The executive's work list did not have an intelligent prioritization to optimize
 
 ### Commercial Grouping Project
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
-- Legacy automations had a process with **SLA up to 10 days** to effect the contract fee for the client
+- Legacy automations had a process with **SLA up to 10 days** to effect the contract fee for the customer
 - Failure process with many manual dependencies
 - No validation of the arrangement of the group participants
 
@@ -283,16 +283,16 @@ The executive's work list did not have an intelligent prioritization to optimize
 
 ### Machine Time Delivery Project by the Executive
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
-It was only delivered the machine after opening process of Order of Service which was attended only by technicians.
+It was only delivered the machine after opening process of Service Order which was attended only by technicians.
 
 **Tasks:**
 - Enable solution to validate the commercial service model where a new machine auto boot technology was used in the act of the proposal
 
 **⚡ Minha Atuação (Ação)**
 
-- Implementing in the first half of 2024 a **MVP** for validation of the model
+- Implemented in the first half of 2024 a **MVP** for validation of the model
 - Implemented in the second semester definitive architecture to choose the type of technology and quantity that can be delivered on time by commercial
 
 **Impact (Result)**
@@ -305,7 +305,7 @@ It was only delivered the machine after opening process of Order of Service whic
 
 ### Implementation of Likert on the Days
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 No business day evaluation data.
 
@@ -329,10 +329,10 @@ No business day evaluation data.
 
 ### WF Callback Accreditation Status Update
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 - After sending proposals by the executive, the executive needed to consult the status to know if the proposal was effective or had any problems
-- For cases that had some problem there were no details that would guide the executive on what to do, requiring the opening of an incident by the executive for analysis and orientation or treatment of the proposal
+- For cases that had some problem there were no details that would guide the executive on what to do, requiring the opening of incident by the executive for analysis and orientation or treatment of the proposal
 - High volume of incidents and problems of proposals stopped, pending processing (status C)
 
 **Tasks:**
@@ -343,7 +343,7 @@ No business day evaluation data.
 **⚡ Minha Atuação (Ação)**
 
 - Implemented service **WF callback** for TV2
-- Open stories and prioritized root cause corrections of proposals problems
+- Open stories and prioritized root cause corrections of the proposals problems
 
 **Impact (Result)**
 
@@ -358,9 +358,9 @@ No business day evaluation data.
 
 ### PJ Current Account Opening by Cockpit Rede
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
-Project with experimentation bias of the commercial model of Rede to give autonomy to the Executive to start the opening of Current Account Itaú PJ in Cockpit Rede.
+Project with experimentation bias of the commercial model of Rede to give autonomy to the Executive to start the opening of Current Account Itaú PJ in Cockpit Rede itself.
 
 **Tasks:**
 - Participation of technical refinements
@@ -386,7 +386,7 @@ Project with experimentation bias of the commercial model of Rede to give autono
 
 ### Accreditation Evolution Projects in the Standard Plan
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 The accreditation in the standard plane was treated in a different flow of screens with specific information, integrations and filling. The main needs of the commercial area were opened in **Three great epics:**
 - Sending more than one machine in the Standard Plan Accreditation
@@ -410,7 +410,7 @@ The accreditation in the standard plane was treated in a different flow of scree
 - Optimization of the Executive operational that does not need to open new machine requests after the proposal
 - Executive informs the customer correctly in hiring time if it has the anticipation in D2
 - Agility in the delivery of demands, with the **3 great epics solved in two strategic deliveries**
-- Standardization of the trading day without the need for two squads to take care of Cockpit Accreditation
+- Standardization of the trading day without further need of two squads to take care of Cockpit Accreditation
 
 **🛠️ Stack:** Salesforce 
 
@@ -418,7 +418,7 @@ The accreditation in the standard plane was treated in a different flow of scree
 
 ### Accreditation Physical Person
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 - Commercial executives only had the option of accreditation of Physical Person with standard plan by e-mailing the PCAE form to the service center that sent the proposal
 - Only after the implementation of the PV and updating the data in Salesforce (D+2) could the executive renegotiate the fees for the PF client in Ipricing 2.0
@@ -431,7 +431,7 @@ The accreditation in the standard plane was treated in a different flow of scree
 **⚡ Minha Atuação (Ação)**
 
 - Seeked to develop a flow of composite screens with 'functional' features in Salesforce (low-code) and with more specialized micro screen components
-- Support in parallel of another epic involved to simplify and reduce registration data of the accreditation proposal
+- Support in parallel of another epic involved for simplification and reduction of registration data of the accreditation proposal
 
 **Impact (Result)**
 
@@ -443,7 +443,7 @@ The accreditation in the standard plane was treated in a different flow of scree
 
 ### Validation of the Banking House in the Canal
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Need to validate in time to fill out a proposal if the banking household data of Itaú, are valid with an account able to receive payments.
 
@@ -454,7 +454,7 @@ Need to validate in time to fill out a proposal if the banking household data of
 
 **⚡ Minha Atuação (Ação)**
 
-- Integration between TV2 and GE1 has been implemented in the AWS layer, and only TV2 is responsible for the integration with Salesforce that triggers the consultation.
+- Integration between TV2 and GE1 has been implemented in the AWS layer, and only TV2 is responsible for integration with Salesforce that triggers the consultation.
 
 **Impact (Result)**
 
@@ -468,7 +468,7 @@ Need to validate in time to fill out a proposal if the banking household data of
 
 ### WhatsApp Accreditation Formalization Upload
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Sending the link to the client to formalize the PJ accreditation proposal is only performed by email.
 
@@ -483,12 +483,12 @@ Sending the link to the client to formalize the PJ accreditation proposal is onl
 
 - Designed and aligned an internal integration architecture between AWS Rede and internal bank Gateway
 - Registered consumer applications in the STS and Bank Gateway
-- Due to the lack of technical team and prioritization by the quad of the acronym IQ1, all development of the acronym part of the form of **innersource**
+- Due to the lack of technical team and prioritization by the quad of the acronym IQ1, all the development of the acronym part of the form of **innersource**
 - Integration developed with parameterized configurations to enable reuse by other channels
 
 **Impact (Result)**
 
-- Pilot in production worked well, but was pivoted due to the correlation of this project with the improvements of formalization that were not well accepted by executives and with a lack of automated processes that depended on an operational performance of the IT team to carry out proposals that did not have customer interaction and also on formalization of cluster proposals that was not coherent to send values and conditions that would not be effective to the customer after the processes of grouping and equating fees
+- Pilot in production worked well, but was pivoted due to the correlation of this project with the improvements of formalization that were not well accepted by executives and with a lack of automated processes that depended on an operational performance of the IT team to effect proposals that did not have customer interaction and also on formalization of cluster proposals that was not coherent to send values and conditions that would not be effective to the customer after the processes of grouping and equating fees
 
 **🛠️ Stack:** AWS 
 
@@ -498,7 +498,7 @@ Sending the link to the client to formalize the PJ accreditation proposal is onl
 
 ### Discovery for Sybase ASE Corp IP Change
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 To segregate non-PCI PCI networks, a project was opened to evaluate the IP change of the Sybase ASE Server Corporate (GE1, WF1, WM1, etc.) and it was necessary to map and estimate all applications and services that needed to be adjusted.
 
@@ -509,7 +509,7 @@ To segregate non-PCI PCI networks, a project was opened to evaluate the IP chang
 
 - Search for versioned fonts
 - Analysis of the settings of each application/service
-- Survey of how to test each application and service
+- Survey how to test each application and service
 - Apply and test under approval the change
 
 **Impact (Result)**
@@ -524,7 +524,7 @@ To segregate non-PCI PCI networks, a project was opened to evaluate the IP chang
 
 ### New Integrated Community Model Onboarding and Build&Run
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Integration of project teams with support teams, being necessary to include in the routine of the project team processes of call, shift, monitoring and governance of the productive environment.
 
@@ -549,9 +549,9 @@ Integration of project teams with support teams, being necessary to include in t
 
 ### Budget Review and CINVEST of the New Salesforce Contract
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
-With the maturity of Salesforce's first contract and significant expansion of tool users, team did not know how the types of licenses were priced and did not have a historical basis for individual acquisitions that had already been made and needed to close a very conservative budget.
+With the maturity of Salesforce's first contract and significant expansion of tool users, team did not know how the types of licenses were priced and did not have a historical basis of single acquisitions that had already been made and needed to close a very conservative budget.
 
 **Tasks:**
 - Meetings with Salesforce to detail each type of license
@@ -571,13 +571,13 @@ With the maturity of Salesforce's first contract and significant expansion of to
 - New contract negotiated in partnership with CoE Salesforce of Itaú and purchasing team
 - Clearness of areas on the cost of each type of license
 
-**🛠️ Stack:** Salesforce 
+**🛠️ Stack:** Salesforce – Contract Management
 
 ---
 
 ### Supplier Budget Review (MGI Tech & Maplink)
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Lack of clarity and knowledge about the pricing of what was already in use in the production and the estimates of expansion of the areas to prepare the IT budget.
 
@@ -604,7 +604,7 @@ Lack of clarity and knowledge about the pricing of what was already in use in th
 
 ### Support Core Rede (GE1, WF1, WM1, etc.)
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 With much quieter Sales Force support, the support with the systems was unified Core Rede of WF1, GE1, etc., with the need and goals to reduce the number of calls, abends, time of incident attendance and direction of root cause corrections for project teams.
 
@@ -613,12 +613,12 @@ With much quieter Sales Force support, the support with the systems was unified 
 - Specification of Root Cause Improvements
 - Development of improvements and corrections
 - Validation and monitoring of project deployments
-- Follow-up of project refinements with support bias, prioritizing with teams non-functional monitoring, safety and quality requirements
+- Monitoring of project refinements with support bias, prioritizing with the teams non-functional monitoring, safety and quality requirements
 
 **⚡ Minha Atuação (Ação)**
 
 - Attention to calls for various problems (Cadastrais, Accreditation, Banking, Product Qualification, Structural Projects, etc.)
-- Log improvements
+- Enhancements in logs
 - Included integrations to capture logs in Splunk
 - Support team training with knowledge of Salesforce
 
@@ -636,7 +636,7 @@ With much quieter Sales Force support, the support with the systems was unified 
 
 ### AFVC Support - Field Force
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Continuity of support work with increased support team needing training and organization to meet a large volume of calls and problems with recurrent high criticality in Logistics.
 
@@ -648,20 +648,20 @@ Continuity of support work with increased support team needing training and orga
 **Tasks:**
 - Discovery of Field Force Features
 - Team training for Support
-- Root Cause Correction Backlog Priorization
+- Prioritization of root cause corrections backlog
 - Development of root cause corrections
 
 **⚡ Minha Atuação (Ação)**
 
 - Participation in refinements with project teams, opinioning on best practices and development quality
 - Validation of every new delivery, sharing knowledge with support team of what was being evolved
-- Specifying and Validating Software Factory Development in Root Cause Treatatives
+- Specifying and Validating Software Factory Development in Root Cause Treatises
 
 **Impact (Result)**
 
 - Reduction of critical impact problems for the Logistics operation
 - Less time to attend to incidents
-- Improved incident and problem management
+- Better incident and problem management
 - Project team with more deliveries and higher quality
 
 **🛠️ Stack:** Salesforce 
@@ -670,7 +670,7 @@ Continuity of support work with increased support team needing training and orga
 
 ### AFVC Support - Sales Force
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Continuity of support work with division of the support team to focus on the processes of Commercial, which was expanding and with high volume of calls and problems.
 
@@ -682,20 +682,20 @@ Continuity of support work with division of the support team to focus on the pro
 **Tasks:**
 - Discovery of Cockpit Features
 - Team training for Support
-- Root Cause Correction Backlog Priorization
+- Prioritization of root cause corrections backlog
 - Development of root cause corrections
 
 **⚡ Minha Atuação (Ação)**
 
 - Participation of refinements with project team, opining on best practices and development quality
 - Validation of every new delivery, sharing knowledge with support team of what was being evolved
-- Specifying and Validating Software Factory Development in Root Cause Treatatives
+- Specifying and Validating Software Factory Development in Root Cause Treatises
 
 **Impact (Result)**
 
 - Reduction of critical business impact problems
 - Less time to attend to incidents
-- Improved incident and problem management
+- Better incident and problem management
 - Project team with more deliveries and higher quality
 
 **🛠️ Stack:** Salesforce 
@@ -704,7 +704,7 @@ Continuity of support work with division of the support team to focus on the pro
 
 ### Support Accreditation Rede (Force Sales + WF1)
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Prioritization and corporate goals for Commercial perform more Accreditations, where was developed in Salesforce itself (outside the Android app) Cockpit accreditation that was born with more online integrations with WF1 and GE. Already with the support team away from the Logistics team.
 
@@ -733,7 +733,7 @@ Prioritization and corporate goals for Commercial perform more Accreditations, w
 
 ### Transition of the Support Team
 
-**Challenge (Situation/Task)**
+**🎯 Desafio (Situação/Tarefa)**
 
 Cockpit and Field Force projects, recently deployed in production, without a well-defined process of support and change, with a high volume of errors and complaints.
 
@@ -746,10 +746,10 @@ Cockpit and Field Force projects, recently deployed in production, without a wel
 **⚡ Minha Atuação (Ação)**
 
 - Aligned and created a stream of support calls for commercial executives and logistics technicians and managers
-- Aligned with the area of change and information security, the support team's responsibility is to validate and implement the deployments of the teams in Salesforce centrally
+- Aligned with the area of change and information security, the support team's responsibility is to validate and execute the deployments of the teams in Salesforce centrally
 - Aligned with best practice teams for versioning and using development Sandboxes
 - Specified and prioritized along with Salesforce development plant root cause corrections for productive problems
-- Lined up with CMR team monitoring and alarms
+- Line up with CMR team monitoring and alarms
 
 **Impact (Result)**
 
@@ -771,11 +771,11 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 ## Recent
 
-- [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article · published on 25/12/2026 · estimated reading: 5 min
-- [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 25/12/2026 · estimated reading: 5 min
-- [September 25, 2026](https://mauricio.issei.com.br/en/videos/25-de-setembro-de-2026) — Video with article · published on 25/12/2026 · estimated reading: 3 min
-- [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 25/12/2026 · estimated reading: 4 min
+- [08 - Work in the Age of AI](https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia) — Video with article · published on 28/12/2026 · estimated reading: 3 min
+- [The Alchemy of Power](https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder) — Video with article · published on 28/12/2026 · estimated reading: 3 min
+- [The search for a better ruler: why do our metrics fail?](https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — Video with article · published on 28/12/2026 · estimated reading: 3 min
+- [System Reliability](https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema) — Video with article · published on 28/12/2026 · estimated reading: 4 min
+- [The Journey](https://mauricio.issei.com.br/en/videos/a-jornada) — Video with article · published on 28/12/2026 · estimated reading: 1 min
 
 ## Tracks
 
@@ -803,7 +803,7 @@ By theme, the theme with more content for the less. Each content appears once, i
 
 1. [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada)
 2. [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao)
-3. [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia)
+3. [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia)
 
 ## Agentic engineering
 
@@ -814,7 +814,7 @@ How to design, orchestrate and take to production AI agents: protocols, memory, 
 - [Trust Engineering](https://mauricio.issei.com.br/en/engenharia-confianca) — *Study.* From Intention to Agentic execution: four modules that connect Reverse Engineering, Agent Engineering and Vibe Coding — from the chaos of AI-as-magic to the governance of AI-as-engineering.
 - [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia) — *Study.* The ten principles that make AI systems reliable: little AI on the critical path, contracts, FinOps and Agent-Driven governance.
 - [Deterministic Grounding](https://mauricio.issei.com.br/en/develop-engineering) — *Study.* How to anchor context, restrict actions and validate agent changes in software without confusing a green result with global correction.
-- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, discoverable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
+- [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — *Experience.* How to make a website readable, findable and usable by AI agents: Link headers, Markdown negotiated, Content Signals, API Catalog, MCP and Agent Skills — with the real code of this domain.
 - [Case Agents](https://mauricio.issei.com.br/en/case-agents) — *Experience.* Queries routing and secure selection of tools in a banking agent: 4-layer pre-execution barrier and Silent Crash control.
 - [Knowledge OS Enterprise](https://mauricio.issei.com.br/en/knowledge-os-presentation) — *Proposal.* The knowledge system that gives AI traceability and security: faster decisions without losing control.
 - [Agentic Digital Workplace](https://mauricio.issei.com.br/en/digital-workplace-agentico) — *Study.* As a corporate portal evolves from a list of links to a platform that solves intentions: five stages of maturity, layered architecture, AG-UI, delegated identity, governed knowledge and roadmap.
@@ -865,7 +865,7 @@ Articles and videos of this theme: https://mauricio.issei.com.br/temas/salesforc
 Practical analysis of AI tools and assistants for daily work.
 
 
-They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
+They also address this theme: [Vibe Coding with Devin](https://mauricio.issei.com.br/en/devin), [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia), [Rattle and formal verification](https://mauricio.issei.com.br/en/rattle-verificacao-formal), [Quick Start: Salesforce + Devin + Flosum](https://mauricio.issei.com.br/en/salesforce-agentic-quickstart).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/ferramentas-de-ia
 
@@ -875,8 +875,8 @@ Metacognition, learning, focus and functioning of the mind, applied to study and
 
 - [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso) — *Study.* Teacher competence, pedagogical mediation and governance of the AI in early childhood education and initial fundamental — necessity, sufficiency and conditionality tested.
 - [Curiosity and Research](https://mauricio.issei.com.br/en/curiosidade-e-investigacao) — *Study.* Information is not knowledge, access is not understanding, recognizing is not mastering: how to transform curiosity into research using AI as a bench, not as an oracle.
-- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From the summary to the new question: what science proves about recovery, spacing and self-explanation, with a 45–60 minute protocol and study form. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
-- [Frustration in front of the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
+- [The Self-regulated Learning Cycle](https://mauricio.issei.com.br/en/aprendizagem-autorregulada) — *Study.* From abstract to new question: what science proves about recovery, spacing and self-explanation, with a protocol of 45–60 minutes and a study record. Full version: [From summary to new question](https://mauricio.issei.com.br/en/aprendizagem-autorregulada-artigo).
+- [Frustration before the AI](https://mauricio.issei.com.br/en/frustracao-diante-da-ia) — *Study.* Expectations, communication and self-regulation in the conversation with AI: because frustration is not only technical failure or proof of disability, with audio, video and 27 references.
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/aprendizagem-e-mente
 
@@ -896,7 +896,7 @@ Science, AI history, quantum computing, and the ideas behind technology.
 
 - [The Invisible Artificer](https://mauricio.issei.com.br/en/artifice) — *Study.* The paradox of technical mastery: why sophistication becomes invisible burden — and how to regain the sovereignty of its office.
 
-They also deal with this theme: [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso), [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life).
+They also address this theme: [Capacity Before Access](https://mauricio.issei.com.br/en/capacidade-antes-do-acesso), [The Journey in Pixel Art](https://mauricio.issei.com.br/en/life).
 
 Articles and videos of this theme: https://mauricio.issei.com.br/temas/tecnologia-e-cultura
 
