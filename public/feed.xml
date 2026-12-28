@@ -35,6 +35,14 @@
       <category>Acessibilidade e design</category>
     </item>
     <item>
+      <title>A Gramática da Narrativa Visual</title>
+      <link>https://mauricio.issei.com.br/videos/a-gramatica-da-narrativa-visual</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-gramatica-da-narrativa-visual</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta os movimentos de câmera como uma gramática para contar histórias com imagens: pan e tilt, com a câmera fixa num ponto; dolly e tracking, com a câmera em deslocamento; a diferença entre dolly e zoom; e como escolher o movimento pela emoção que a cena precisa transmitir. Vídeo publicado no YouTube em 29 de janeiro de 2026.</description>
+      <category>Tecnologia e cultura</category>
+    </item>
+    <item>
       <title>A IA Ganha um Corpo</title>
       <link>https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo</guid>
@@ -51,6 +59,14 @@
       <description>O vídeo conta a origem da arquitetura Transformer: o gargalo das redes sequenciais, a autoatenção de 2017, as leis de escala, o LLaMA-13B que supera o GPT-3, os limites da força bruta em matemática, a cadeia de pensamento e o estudo que remove até metade das camadas de um modelo com pouca perda. Vídeo publicado no YouTube em 18 de março de 2026.</description>
       <category>Tecnologia e cultura</category>
       <category>Ferramentas de IA</category>
+    </item>
+    <item>
+      <title>Acelerando Deploys na AWS: Como usar o CloudFormation Express Mode!</title>
+      <link>https://mauricio.issei.com.br/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/acelerando-deploys-na-aws-como-usar-o-cloudformation</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o modo Express do AWS CloudFormation: o que é a estabilização dos recursos, por que o modo padrão espera por ela, o que muda quando a operação termina assim que a configuração é aplicada, o ganho para quem itera com frequência e para agentes de IA, como ativar e quais cuidados tomar com rollback e stacks aninhadas. Vídeo publicado no YouTube em 3 de julho de 2026.</description>
+      <category>Cloud e confiabilidade</category>
     </item>
     <item>
       <title>Análise  Lambda Web Adapter</title>
@@ -86,6 +102,14 @@
       <category>Dados e decisão</category>
     </item>
     <item>
+      <title>Audiodescrição Não É Só Dizer o Que Vê! (Como Fazer de Forma Prática e Acessível)</title>
+      <link>https://mauricio.issei.com.br/videos/audiodescricao-nao-e-so-dizer-o-que-ve-como-fazer-de-forma</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/audiodescricao-nao-e-so-dizer-o-que-ve-como-fazer-de-forma</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra por que audiodescrição não é uma lista do que aparece na imagem: a ordem das informações, o contexto e o objetivo da comunicação mudam o que a pessoa entende. Trata dos limites da descrição feita por IA, de erros comuns, da acessibilidade na divulgação digital e de como descrever a própria aparência em reuniões. Vídeo publicado no YouTube em 7 de outubro de 2026.</description>
+      <category>Acessibilidade e design</category>
+    </item>
+    <item>
       <title>Autonomia Cognitiva: Como Retomar o Controle da Sua Mente em um Mundo de Distrações</title>
       <link>https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/autonomia-cognitiva-como-retomar-o-controle-da-sua-mente-em</guid>
@@ -93,6 +117,15 @@
       <description>O vídeo trata da autonomia cognitiva no ambiente digital: o design persuasivo e a linha entre persuasão e manipulação, os padrões sombrios, o ciclo de dopamina, o descarregamento cognitivo e a neuroplasticidade digital. Propõe higiene mental com metacognição e atrito proposital, e no plano coletivo rótulos de nutrição digital e regulação como a Lei de Serviços Digitais da União Europeia. Vídeo publicado no YouTube em 13 de fevereiro de 2026.</description>
       <category>Aprendizagem e mente</category>
       <category>Tecnologia e cultura</category>
+    </item>
+    <item>
+      <title>AWS Glue &amp; Salesforce  Guia de Dados</title>
+      <link>https://mauricio.issei.com.br/videos/aws-glue-salesforce-guia-de-dados</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-glue-salesforce-guia-de-dados</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo compara três formas de integrar dados do Salesforce com a AWS usando o AWS Glue: o conector nativo, a Bulk API e a integração zero-copy. Mostra quando cada uma se encaixa, como a escolha se liga a uma arquitetura de data mesh e que cuidados tomar com segurança e custo. Vídeo publicado no YouTube em 12 de novembro de 2025.</description>
+      <category>Salesforce e vendas</category>
+      <category>Cloud e confiabilidade</category>
     </item>
     <item>
       <title>AWS Transit Gateway</title>
@@ -394,50 +427,13 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
-      <title>Rattle: da especificação formal aos bytes de um executável</title>
-      <link>https://mauricio.issei.com.br/rattle-verificacao-formal</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/rattle-verificacao-formal</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>A linguagem Rattle e o assistente de provas AnTT levam contratos até os bytes de um executável x86-64: o que a cadeia prova, o que assume e onde estão os limites, com áudio, vídeo e 7 fontes oficiais.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
-      <category>Estudo</category>
-    </item>
-    <item>
-      <title>Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA</title>
-      <link>https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o Archify, uma skill de código aberto para agentes de IA que transforma um pedido em linguagem natural, ou a leitura de um repositório, em diagramas HTML interativos e validados. Mostra o processo de geração e entrega atômica, os 10 tipos de diagrama, o diagnóstico de arquitetura por análise estática e o efeito disso na documentação. Vídeo publicado no YouTube em 17 de dezembro de 2026.</description>
-      <category>Ferramentas de IA</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle</title>
-      <link>https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o BMad Method V7, uma abordagem de desenvolvimento ágil guiado por IA que troca o prompt solto por agentes especialistas coordenados pelo agente bmad. Explica a degradação do contexto, a divulgação progressiva, as trilhas rápida e completa, o ciclo do bmad-build e os módulos além do software. Vídeo publicado no YouTube em 17 de dezembro de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Especificação e desenvolvimento</category>
-    </item>
-    <item>
-      <title>Métricas DORA: O que são, quais são e como medir a performance de engenharia e DevOps</title>
-      <link>https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/metricas-dora-o-que-sao-quais-sao-e-como-medir-a</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica as métricas DORA, criadas a partir da pesquisa de Nicole Forsgren, Jez Humble e Gene Kim para medir a entrega de software com dados. Mostra as métricas de velocidade e de estabilidade, o efeito da IA no relatório de 2024, o uso em dados e segurança, e as armadilhas da medição, como a lei de Goodhart e o ranking de pessoas. Vídeo publicado no YouTube em 12 de dezembro de 2026.</description>
-      <category>Cloud e confiabilidade</category>
+      <title>REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente</title>
+      <link>https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica RevOps, ou operações de receita: como falhas entre marketing, vendas e sucesso do cliente fazem a empresa perder receita, o que muda quando as três equipes usam os mesmos dados e objetivos, o papel da plataforma de dados do cliente (CDP), dos modelos preditivos e da modelagem de uplift. Vídeo publicado no YouTube em 23 de novembro de 2025.</description>
+      <category>Salesforce e vendas</category>
       <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Conheça o LikeC4 e o poder da Arquitetura como Código (Architecture-as-Code)</title>
-      <link>https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/conheca-o-likec4-e-o-poder-da-arquitetura-como-codigo</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o LikeC4 e a arquitetura como código: a arquitetura descrita em texto, num modelo único versionado no Git, com visões geradas por predicados. Mostra a DSL em três blocos (specification, model e views), as vantagens para o time (revisão em pull request, diagramas interativos, validação na CI e servidor MCP para agentes de IA) e os comandos para começar. Vídeo publicado no YouTube em 3 de dezembro de 2026.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Ferramentas de IA</category>
     </item>
   </channel>
 </rss>

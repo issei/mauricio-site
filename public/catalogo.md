@@ -11,8 +11,8 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 - [01 - A Crise Cognitiva](https://mauricio.issei.com.br/videos/01-a-crise-cognitiva) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
 - [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 5 min
 - [25 de setembro de 2026](https://mauricio.issei.com.br/videos/25-de-setembro-de-2026) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 3 min
+- [A Gramática da Narrativa Visual](https://mauricio.issei.com.br/videos/a-gramatica-da-narrativa-visual) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 3 min
 - [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
-- [A Origem do Transformer: A Revolução que Criou a IA Moderna](https://mauricio.issei.com.br/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Vídeo com artigo · publicado em 25/12/2026 · leitura estimada: 4 min
 
 ## Trilhas
 

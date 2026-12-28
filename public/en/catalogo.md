@@ -12,8 +12,8 @@ By theme, the theme with more content for the less. Each content appears once, i
 - [01 - The Cognitive Crisis](https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva) — Video with article · published on 25/12/2026 · estimated reading: 5 min
 - [04 - Illusion of Thought](https://mauricio.issei.com.br/en/videos/04-a-ilusao-do-pensamento) — Video with article · published on 25/12/2026 · estimated reading: 5 min
 - [September 25, 2026](https://mauricio.issei.com.br/en/videos/25-de-setembro-de-2026) — Video with article · published on 25/12/2026 · estimated reading: 3 min
+- [Visual Narrative Grammar](https://mauricio.issei.com.br/en/videos/a-gramatica-da-narrativa-visual) — Video with article · published on 25/12/2026 · estimated reading: 3 min
 - [AI Wins a Body](https://mauricio.issei.com.br/en/videos/a-ia-ganha-um-corpo) — Video with article · published on 25/12/2026 · estimated reading: 4 min
-- [Transformer Origin: The Revolution That Created Modern AI](https://mauricio.issei.com.br/en/videos/a-origem-do-transformer-a-revolucao-que-criou-a-ia-moderna) — Video with article · published on 25/12/2026 · estimated reading: 4 min
 
 ## Tracks
 
