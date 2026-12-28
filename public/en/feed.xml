@@ -5,9 +5,44 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>The search for a better ruler: why do our metrics fail?  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video criticizes story points because they mix size, effort, risk and experience in one measure. The proposal is to separate the size of the effort with a...</description>
+    </item>
+    <item>
+      <title>System Reliability  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains what reliability is in hardware and software, how to measure it with MTBF, MTTD and MTTR, how to design systems that tolerate failures such as...</description>
+    </item>
+    <item>
+      <title>How Error Builds Consistency Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video argues that constancy depends not only on willpower. With the example of a new chord on the guitar, he explains the prediction error: a...</description>
+    </item>
+    <item>
+      <title>Winning War for Attention Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/ganhando-a-guerra-pela-atencao</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ganhando-a-guerra-pela-atencao</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the economy of attention: why attention became scarce in a world with excess information, how the digital environment explores shortcuts...</description>
+    </item>
+    <item>
+      <title>TERRAFORM: From Code to Platform (Scale, Security and Policy as Code) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video shows what changes when Terraform starts to serve many teams: the choice between mono-repo and multi-repo, state file protection,...</description>
+    </item>
     <item>
       <title>01 - The Cognitive Crisis Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/01-a-crise-cognitiva</link>
@@ -188,7 +223,7 @@
       <link>https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression...</description>
+      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression.</description>
     </item>
     <item>
       <title>Uncovering the AHP: The New Protocol for AI Agents Maurício Yokoyama Issei</title>
@@ -212,11 +247,11 @@
       <description>Video shows how AI and machine learning lead reliability engineering (SRE) from reactive to proactive: the technical pillars, a mining case in...</description>
     </item>
     <item>
-      <title>IA in Education: Why can giving students access be a mistake? (Capacity before Access) Maurício Yokoyama Issei</title>
+      <title>AI in Education: Why can giving students access be a mistake? (Capacity before Access) Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/ia-na-educacao-por-que-dar-acesso-aos-alunos-pode-ser-um</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video defends the ability before access in the use of generative AI in early childhood education and years: the result depends on the pedagogical design,...</description>
+      <description>The video defends the ability before access in the use of AI in early childhood education and in the early years: the result depends on the pedagogical design,...</description>
     </item>
     <item>
       <title>Software Time Machine: Mastering CQRS and Event Sourcing in Microservices Maurício Yokoyama Issei</title>
@@ -244,7 +279,7 @@
       <link>https://mauricio.issei.com.br/en/videos/o-algoritmo-da-consistencia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-algoritmo-da-consistencia</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video changes the explanation of willpower for a system: the brain as a prediction machine that learns from error, the near criticality between...</description>
+      <description>The video changes the explanation of willpower into a system: the brain as a prediction machine that learns from error, the near criticality between...</description>
     </item>
     <item>
       <title>The Blueprint for Trustable AI Maurício Yokoyama Issei</title>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video summarizes Google&apos;s analysis of why Go combines with AI-assisted software engineering: the bottleneck goes from writing to reviewing, and...</description>
-    </item>
-    <item>
-      <title>Why Does Your AI Fail? (The Hidden Cost of &quot;Crash Silent&quot;) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the silent crash, the AI failure that passes the tests and corrupts the result in production, and shows that the root cause comes before the code: the...</description>
-    </item>
-    <item>
-      <title>First year of the YouTube channel @MauricioIssei  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Retrospective of the first year of the channel @MauricioIssei: from Transformer to autonomous agents, the fatigue of decision that the AI brought, the difference between...</description>
-    </item>
-    <item>
-      <title>Production Out of Air Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/producao-fora-do-ar</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video is a guide to when production falls: the phases of the life cycle of an incident, the fatigue of alerts and the alert for user pain, the matrix of...</description>
-    </item>
-    <item>
-      <title>Who is in charge of your mind: you or your automatic reactions?  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Short video about the interior architect: given the excess of information, the way out is to treat the mind as a living architecture, with the distancing of the...</description>
-    </item>
-    <item>
-      <title>REVOPS: The Growth Engine that Unifies Sales, Marketing and Customer Success  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains RevOps, or revenue operations: how failures between marketing, sales and customer success make the company lose revenue, which changes...</description>
     </item>
   </channel>
 </rss>
