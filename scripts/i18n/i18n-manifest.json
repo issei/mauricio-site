@@ -1616,10 +1616,10 @@
       "at": "2026-12-26T01:24:33.293Z"
     },
     "src/catalogo.html": {
-      "sha": "6e3b056208d99b37c840fc3709209b24b7bec5d13d265881e3eeb831f6d78f1c",
+      "sha": "9eeb2f3c018e9dab5c9fc23808360a605206cddde8a0f0afc16ac05c6e8f7b84",
       "target": "src/en/catalogo.html",
       "engine": "argos",
-      "at": "2026-12-28T12:08:22.268Z"
+      "at": "2026-12-28T12:33:53.907Z"
     },
     "public/catalogo.md": {
       "sha": "f4464832c6bca081499fcb5a4329580386519614b4c9800ae8674d90336b4c9d",
@@ -2220,6 +2220,66 @@
       "target": "public/en/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir.md",
       "engine": "argos",
       "at": "2026-12-28T12:08:22.267Z"
+    },
+    "src/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento.html": {
+      "sha": "4429c656257be2aa16ac2b542f399de95412ce51f5d6593ff37d0aee05160d1e",
+      "target": "src/en/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento.html",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.905Z"
+    },
+    "public/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento.md": {
+      "sha": "4de6567ecf51e4391fcada137f5508d7365333b76846b42f09f52175db38e311",
+      "target": "public/en/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento.md",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.906Z"
+    },
+    "src/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de.html": {
+      "sha": "a12711c89228e78febb8311872034a221e46c32acd09de2915f275a5ffb95892",
+      "target": "src/en/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de.html",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.906Z"
+    },
+    "public/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de.md": {
+      "sha": "29c9804e84ff1c42eb2ddec89651cf0e758138778c2c8e2b4b5d241b6932fda7",
+      "target": "public/en/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de.md",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.906Z"
+    },
+    "src/videos/o-teatro-da-virtude.html": {
+      "sha": "912c7dea5320621f26a4c94ca6b3859502f2c37f0e3c1e81e78834c33feb0204",
+      "target": "src/en/videos/o-teatro-da-virtude.html",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.906Z"
+    },
+    "public/videos/o-teatro-da-virtude.md": {
+      "sha": "a32b95283ee4a81a77de92115b0305d7ef444ada0ca75a9858be2f7c4ed1a8cc",
+      "target": "public/en/videos/o-teatro-da-virtude.md",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.906Z"
+    },
+    "src/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa.html": {
+      "sha": "083d68e96533fcdd779fcb3ec3063ae7137972b5f15b24e14a1f182aef15c5a3",
+      "target": "src/en/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa.html",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.907Z"
+    },
+    "public/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa.md": {
+      "sha": "fe8325bed05193948e59bdc464c513e8bf0f0d6c3b102a66cfce4e253361e56e",
+      "target": "public/en/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa.md",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.907Z"
+    },
+    "src/videos/prompts-e-notebooks.html": {
+      "sha": "1c7e054e14d3134db25f3c5dc6da5f765e1de16b45157ca9f21443c6c2ef06f2",
+      "target": "src/en/videos/prompts-e-notebooks.html",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.907Z"
+    },
+    "public/videos/prompts-e-notebooks.md": {
+      "sha": "c8ca05454d600f5b2b48c415cbaf898d7ae4c20d8c842bf11b7b78f789176843",
+      "target": "public/en/videos/prompts-e-notebooks.md",
+      "engine": "argos",
+      "at": "2026-12-28T12:33:53.907Z"
     }
   }
 }

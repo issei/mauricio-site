@@ -1,0 +1,21 @@
+{
+  "rodadas": 3,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "O produto também mudou de nome: agora se chama Copilot Workspaces, e as telas podem ser diferentes.",
+        "problema": "A troca de nome está certa, mas a página avisa que a atualização ainda está sendo liberada aos poucos e continua a usar \"Notebooks\" nas instruções. O leitor pode ainda ver o nome antigo; o artigo não diz isso.",
+        "evidencia": "\"Updates will roll out over the next few days.\" (página atualizada em dezembro de 2026)"
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "015391ff55840341a88b2d11a1cb431d55c3e66224f104093e325c19696dd2e8"
+}
