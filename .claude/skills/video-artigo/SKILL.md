@@ -92,7 +92,23 @@ Regras e condições de parada: SDD-fase-2 §11. Um lote por vez, até o fim.
 
 ## Erros já vistos
 
-Nenhum registrado ainda.
+Achados que revisores novos repetiram (lote de 2026-12-28, 4 de 5 artigos reprovados em 2 rodadas):
+
+- **Âncora no começo de um bloco.** Ancorar no início de um trecho de 20 s, e não na *cue* em que
+  a frase começa, leva a âncora até 20 s antes da fala, às vezes no assunto anterior. O gerador
+  aceita; o revisor reprova. Use o tempo da *cue* exata.
+- **Artigo sem fontes sem atribuição.** Toda afirmação do corpo e das perguntas diz que vem do
+  vídeo ("segundo o vídeo", "o vídeo diz", "para o vídeo"), inclusive definições técnicas e números
+  de casos. A atribuição de um parágrafo não cobre o seguinte.
+- **Ressalva do vídeo apagada.** "Muitas vezes", "meio", "pode", "só", "precisa ser" ficam no
+  artigo. Tirar a ressalva dá certeza maior que a do vídeo.
+- **Âncora do vídeo em frase da fonte.** Frase que usa fonte externa não leva âncora do vídeo:
+  fica no mesmo parágrafo de uma frase do vídeo que tem a âncora. Não escreva que a fonte
+  "confirma" ou "diz o mesmo"; diga o que ela diz, com o qualificador da página.
+- **"Descrição do vídeo" no lugar da fala.** A descrição é o texto do YouTube (`youtube.descricao`).
+  O que o vídeo fala é "o vídeo diz".
+- **Termo técnico ambíguo.** Se o vídeo usa um termo de forma ambígua ou diferente do uso comum
+  (exemplo: Bohrbug), deixe o termo de fora em vez de defini-lo sem fonte.
 
 ## Não faça
 
