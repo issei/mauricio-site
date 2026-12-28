@@ -8,11 +8,11 @@ Por tema, do tema com mais conteúdos para o com menos. Cada conteúdo aparece u
 
 ## Recentes
 
+- [A Alquimia do Poder](https://mauricio.issei.com.br/videos/a-alquimia-do-poder) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
 - [A busca por uma régua melhor: por que nossas métricas falham?](https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
 - [A Confiabilidade do Sistema](https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 4 min
-- [Como o Erro Constrói a Consistência](https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 1 min
-- [Ganhando a Guerra pela Atenção](https://mauricio.issei.com.br/videos/ganhando-a-guerra-pela-atencao) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 4 min
-- [TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)](https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 4 min
+- [A Jornada](https://mauricio.issei.com.br/videos/a-jornada) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 1 min
+- [Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web](https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem) — Vídeo com artigo · publicado em 28/12/2026 · leitura estimada: 3 min
 
 ## Trilhas
 

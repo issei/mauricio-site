@@ -1,0 +1,21 @@
+{
+  "rodadas": 3,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "o grande marco dessa fase foi humano, e não a tecnologia",
+        "problema": "Quebra de paralelismo (adjetivo contra substantivo). Além disso, o vídeo situa o marco na mesma década do início da vida adulta, que o artigo separa em outro item da lista.",
+        "evidencia": "[00:59] \"Só que o grande marco dessa década não foi a tecnologia. Foi algo humano.\", logo depois de [00:49] \"no começo da vida adulta\""
+      }
+    ],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "hash": "30d6309b76b45cb238d937491f9528332b25a9cd733f2bcfac74d8cc9f8782fc"
+}

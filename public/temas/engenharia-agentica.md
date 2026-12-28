@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 66 vídeos, 56 com artigo.
+16 páginas · 66 vídeos, 57 com artigo.
 
 ## Comece por aqui
 
@@ -51,6 +51,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [Jev — O Fuzzy If para Decisões Tipadas e Rápidas em Software e Agentes de IA](https://mauricio.issei.com.br/videos/jev-o-fuzzy-if-para-decisoes-tipadas-e-rapidas-em-software) — 27 de setembro de 2026
 - [Amazon Bedrock AgentCore: Do Protótipo à Produção em Escala com IA Agêntica!](https://mauricio.issei.com.br/videos/amazon-bedrock-agentcore-do-prototipo-a-producao-em-escala) — 27 de setembro de 2026
 - [Google AX: O Como Escalar Milhões de Agentes de IA](https://mauricio.issei.com.br/videos/google-ax-o-como-escalar-milhoes-de-agentes-de-ia) — 24 de setembro de 2026
+- [Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web](https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem) — 23 de setembro de 2026
 - [Engenharia por Trás da Boutique Empresarial: Arquitetura Estática, SDD e Desenvolvimento Agêntico](https://mauricio.issei.com.br/videos/engenharia-por-tras-da-boutique-empresarial-arquitetura) — 21 de setembro de 2026
 - [Repowise: Motor de Inteligência de Código Local e Contexto para Agentes de IA](https://mauricio.issei.com.br/videos/repowise-motor-de-inteligencia-de-codigo-local-e-contexto) — 20 de setembro de 2026
 - [O Ciclo ReAct em Agentes de IA: Como os Agentes Pensam, Agem e Observam](https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem) — 11 de setembro de 2026
@@ -88,7 +89,6 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 
 ## Vídeos sem artigo
 
-- [Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web](https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem) — 23 de setembro de 2026
 - [A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário](https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento) — 10 de setembro de 2026
 - [8 de setembro de 2026](https://mauricio.issei.com.br/videos/8-de-setembro-de-2026) — 8 de setembro de 2026
 - [05 - Orchestration Paradigm](https://mauricio.issei.com.br/videos/05-orchestration-paradigm) — 18 de maio de 2026

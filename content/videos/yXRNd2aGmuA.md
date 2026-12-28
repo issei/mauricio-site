@@ -1,9 +1,21 @@
 ---
 id: yXRNd2aGmuA
 slug: data-mesh
-status: ficha
+status: publicado
 temas:
   - dados-e-decisao
+resumo: "O vídeo explica o data mesh: em vez de uma equipe central dona de todos os dados, cada área de negócio cuida dos seus como um produto, com plataforma de autoatendimento e governança federada. A mudança é mais organizacional do que técnica."
+fontes:
+  - url: https://martinfowler.com/articles/data-monolith-to-mesh.html
+    titulo: "How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh"
+    sustenta: "Artigo de Zhamak Dehghani, de 20 de maio de 2019. Sustenta que a proposta do data mesh foi apresentada nesse ano."
+    verificada: true
+  - url: https://martinfowler.com/articles/data-mesh-principles.html
+    titulo: "Data Mesh Principles and Logical Architecture"
+    sustenta: "Artigo de Zhamak Dehghani, de 3 de dezembro de 2020. Sustenta os quatro princípios: posse orientada a domínio, dados como produto, plataforma de autoatendimento e governança federada."
+    verificada: true
+revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_em: 2026-12-28
 youtube:
   titulo: Data Mesh
   publicado_em: 2025-11-08
@@ -68,3 +80,64 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+## O gargalo da plataforma central
+
+Muitas empresas percebem que a plataforma de dados que parecia ser a solução virou um gargalo que sufoca a inovação [00:14].
+
+O vídeo aponta outro risco: o *vendor lock-in*, a dependência de um único fornecedor [00:37]. Ele cita um estudo em que 77% dos profissionais de tecnologia usam só os três maiores provedores de nuvem [00:28], mas não diz qual é o estudo.
+
+As consequências que ele lista são taxas altas para mover os próprios dados, risco de parada crítica e perda de autonomia [00:46].
+
+## A ideia central
+
+A saída é abandonar o modelo centralizado e tratar os dados como um produto [01:04]. A proposta foi apresentada por Zhamak Dehghani num artigo de 2019.
+
+Em vez de uma equipe central, há várias equipes pequenas e autônomas. Cada uma constrói os próprios produtos de dados e é dona deles [01:22].
+
+No modelo centralizado, uma única equipe tem a posse dos dados. No data mesh, a posse fica com os especialistas de cada área de negócio, que entendem aqueles dados [01:36].
+
+## Os quatro princípios
+
+O vídeo apresenta os quatro princípios [01:52], os mesmos do artigo de 2020 em que Dehghani detalha a arquitetura:
+
+- **Dados como produto** [01:57].
+- **Posse orientada a domínio** [02:00].
+- **Plataforma de autoatendimento**, para dar autonomia às equipes [02:03].
+- **Governança federada**, para manter tudo organizado e seguro [02:07].
+
+## Primeiro a organização
+
+Antes de ser técnica, a mudança é organizacional [02:12]. O vídeo destaca dois papéis:
+
+- **Dono do produto de dados (*data product owner*):** funciona como um gerente de produto e garante que os dados atendam quem vai consumi-los [02:25].
+- **Guardião de dados do domínio (*domain data steward*):** zela para que os dados estejam corretos, seguros e em conformidade [02:36].
+
+## Como as equipes se conectam
+
+O fluxo tem três passos [03:18]:
+
+1. A equipe de um domínio produz um produto de dados e o registra na plataforma [03:22].
+2. Uma camada de governança central torna esse produto localizável [03:27].
+3. Outra equipe solicita o acesso e começa a usar [03:31].
+
+Isso depende de uma plataforma de autoatendimento, com ferramentas de integração, catalogação e análise de dados. Ela é o terreno comum em que os domínios trabalham com autonomia [03:37].
+
+## Os números citados
+
+Segundo o vídeo, a Gartner diz que organizações que adotam data mesh lançam produtos de dados 40% mais rápido e reduzem em 35% os custos de governança [04:04]. O vídeo não indica o relatório, e não localizamos uma publicação aberta da Gartner com esses números.
+
+O vídeo também cita um CEO, para quem os ciclos de geração de insights caem de dias para minutos quando os especialistas do domínio são donos dos dados [02:51].
+
+## A pergunta que fica
+
+Para o vídeo, o data mesh é menos sobre tecnologia e mais sobre mentalidade [04:36]. A questão é se a organização está preparada para tratar os dados como produto [04:44].
+
+## Perguntas frequentes
+
+### O que é data mesh?
+
+É uma abordagem em que equipes pequenas, ligadas às áreas de negócio, são donas dos seus dados e os tratam como produto [01:19].
+
+### Data mesh elimina a governança central?
+
+Não por completo. A governança é federada [02:07], e uma camada central torna os produtos de dados localizáveis [03:27].
