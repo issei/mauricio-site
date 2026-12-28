@@ -35,9 +35,9 @@ The tools have changed; the questions have not.
 
 Today I study AI agents asking the same thing as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
+- [The Alchemy of Power](https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder) — Video with article
 - [The search for a better ruler: why do our metrics fail?](https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — Video with article
 - [System Reliability](https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema) — Video with article
-- [How Error Builds Consistency](https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 

@@ -9,6 +9,13 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>The Alchemy of Power Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video uses the legend of the magic lamp to talk about power: genius as imagination, wizard as the shadow of psychology and artificial intelligence...</description>
+    </item>
+    <item>
       <title>The search for a better ruler: why do our metrics fail?  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</guid>
@@ -23,11 +30,32 @@
       <description>The video explains what reliability is in hardware and software, how to measure it with MTBF, MTTD and MTTR, how to design systems that tolerate failures such as...</description>
     </item>
     <item>
+      <title>The Journey Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-jornada</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-jornada</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video tells a life as a construction by levels, from childhood with Japanese heroes and tube TV to maturity, where the role changes from those who grow up...</description>
+    </item>
+    <item>
+      <title>Agent Resource Discovery (ARD): How AI Agents Discover Web Tools  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features the Agent Resource Discovery (ARD) specification, which leads to the choice of tools for a search layer: the JSON catalog, the...</description>
+    </item>
+    <item>
       <title>How Error Builds Consistency Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/como-o-erro-constroi-a-consistencia</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video argues that constancy depends not only on willpower. With the example of a new chord on the guitar, he explains the prediction error: a...</description>
+    </item>
+    <item>
+      <title>Date Mesh Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/data-mesh</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/data-mesh</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video explains the data mesh: instead of a central team owner of all data, each business area takes care of its as a product, with...</description>
     </item>
     <item>
       <title>Winning War for Attention Maurício Yokoyama Issei</title>
@@ -156,11 +184,11 @@
       <description>The video reads the Blue Lock anime as a five-point career method: breaking with harmony at any cost, positive selfishness, continuous evolution...</description>
     </item>
     <item>
-      <title>Price Collapse in the Age of AI Maurício Yokoyama Issei</title>
+      <title>Price Collapse in the Age of AI  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/colapso-do-preco-na-era-da-ia</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes why billing per hour and per user comes into crisis with agentic AI: the time and material models, closed scope and SaaS for...</description>
+      <description>The video analyzes why the charge per hour and per user goes into crisis with the agentic AI: the time and material models, closed scope and SaaS for...</description>
     </item>
     <item>
       <title>Like Reef Trains AI agents Real-time autonomists!  Maurício Yokoyama Issei</title>
@@ -328,35 +356,7 @@
       <link>https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the paradox of the craftsman: excellent technical experts lose visibility in companies because the logic of craftsmanship and logic...</description>
-    </item>
-    <item>
-      <title>What is Optimization? From Simplex Algorithm to the Real World Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what optimization is: find the best solution respecting limits, translate a real problem into objective function and restrictions such as...</description>
-    </item>
-    <item>
-      <title>The Philosophical Secret of the Dark series: From Hermetism to Transhumanism  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-segredo-filosofico-da-serie-dark-do-hermetismo-ao</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video reads the German Dark series as a philosophical puzzle: the alchemical symbols and hermetism behind the motto Sic Mundus Creatus Est, o...</description>
-    </item>
-    <item>
-      <title>Is Your Site Ready for AI?  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-seu-site-esta-pronto-para-ia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-seu-site-esta-pronto-para-ia</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video presents the readiness of agents, the ability of a site to be found, read and operated by AI agents, in four dimensions: discovery,...</description>
-    </item>
-    <item>
-      <title>Why is Go the ideal language for the AI era? Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/por-que-go-e-a-linguagem-ideal-para-a-era-da-ia-visao-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video summarizes Google&apos;s analysis of why Go combines with AI-assisted software engineering: the bottleneck goes from writing to reviewing, and...</description>
+      <description>The video explains the paradox of the craftsman: excellent technical experts lose visibility in companies because the logic of craft and logic...</description>
     </item>
   </channel>
 </rss>
