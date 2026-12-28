@@ -2,7 +2,7 @@
 
 Como projetar, orquestrar e levar para produção agentes de IA: protocolos, memória, ferramentas e o trabalho do engenheiro ao lado deles.
 
-16 páginas · 66 vídeos, 57 com artigo.
+16 páginas · 66 vídeos, 59 com artigo.
 
 ## Comece por aqui
 
@@ -57,6 +57,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [O Ciclo ReAct em Agentes de IA: Como os Agentes Pensam, Agem e Observam](https://mauricio.issei.com.br/videos/o-ciclo-react-em-agentes-de-ia-como-os-agentes-pensam-agem) — 11 de setembro de 2026
 - [Como o Reef Treina Agentes de IA Autônomos em Tempo Real!](https://mauricio.issei.com.br/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real) — 11 de setembro de 2026
 - [Google OKF na Prática: Memória Persistente e Padrões de Conhecimento para Agentes de IA](https://mauricio.issei.com.br/videos/google-okf-na-pratica-memoria-persistente-e-padroes-de) — 11 de setembro de 2026
+- [A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário](https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento) — 10 de setembro de 2026
 - [CodeGraph: Inteligência Semântica Local para Agentes de IA de Código](https://mauricio.issei.com.br/videos/codegraph-inteligencia-semantica-local-para-agentes-de-ia) — 26 de agosto de 2026
 - [O Guia do Agentic RAG: O que é, Como Funciona e a Evolução do RAG Tradicional](https://mauricio.issei.com.br/videos/o-guia-do-agentic-rag-o-que-e-como-funciona-e-a-evolucao-do) — 26 de agosto de 2026
 - [Desmistificando o HyperFrames: O Framework que Transforma HTML em Vídeo para Agentes de IA!](https://mauricio.issei.com.br/videos/desmistificando-o-hyperframes-o-framework-que-transforma) — 22 de agosto de 2026
@@ -76,6 +77,7 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 - [O Seu Site Está Pronto para IA?](https://mauricio.issei.com.br/videos/o-seu-site-esta-pronto-para-ia) — 26 de abril de 2026
 - [Descubra a anatomia de uma IA Moderna baseada em Skills e Playbooks.](https://mauricio.issei.com.br/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e) — 19 de março de 2026
 - [DevOps Salesforce: Integrando Devin AI, Flosum e GitHub para Rastreabilidade Total](https://mauricio.issei.com.br/videos/devops-salesforce-integrando-devin-ai-flosum-e-github-para) — 6 de março de 2026
+- [Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA](https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de) — 26 de fevereiro de 2026
 - [PaperBanana: IA para Análise e Revisão de Artigos Científicos](https://mauricio.issei.com.br/videos/paperbanana-ia-para-analise-e-revisao-de-artigos-cientificos) — 3 de fevereiro de 2026
 - [A IA Ganha um Corpo](https://mauricio.issei.com.br/videos/a-ia-ganha-um-corpo) — 1 de fevereiro de 2026
 - [O Fim do "Chat" na IA? Conheça o A2UI, a Revolução Visual do Google para 2026!](https://mauricio.issei.com.br/videos/o-fim-do-chat-na-ia-conheca-o-a2ui-a-revolucao-visual-do) — 23 de dezembro de 2025
@@ -89,11 +91,9 @@ Como projetar, orquestrar e levar para produção agentes de IA: protocolos, mem
 
 ## Vídeos sem artigo
 
-- [A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário](https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento) — 10 de setembro de 2026
 - [8 de setembro de 2026](https://mauricio.issei.com.br/videos/8-de-setembro-de-2026) — 8 de setembro de 2026
 - [05 - Orchestration Paradigm](https://mauricio.issei.com.br/videos/05-orchestration-paradigm) — 18 de maio de 2026
 - [O Futuro do E-commerce: A Nova Arquitetura do Comércio com Agentes de IA](https://mauricio.issei.com.br/videos/o-futuro-do-e-commerce-a-nova-arquitetura-do-comercio-com) — 13 de abril de 2026
-- [Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA](https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de) — 26 de fevereiro de 2026
 - [Construindo seu Agente de IA](https://mauricio.issei.com.br/videos/construindo-seu-agente-de-ia) — 8 de novembro de 2025
 - [IA  de Copiloto a Visão Futura](https://mauricio.issei.com.br/videos/ia-de-copiloto-a-visao-futura) — 8 de novembro de 2025
 - [A Equipe de IA  Sonho e Ruína](https://mauricio.issei.com.br/videos/a-equipe-de-ia-sonho-e-ruina) — 27 de outubro de 2025

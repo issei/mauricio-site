@@ -49,6 +49,14 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
+      <title>A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário</title>
+      <link>https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Estudo de caso simulado sobre o roteamento de um agente de atendimento de um banco fictício. Em vez de mandar tudo ao modelo de linguagem, camadas determinísticas filtram a pergunta, reduzem o catálogo a duas ferramentas e bloqueiam a operação quando há dúvida. Vídeo publicado no YouTube em 10 de setembro de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
       <title>A Mente Estratégica</title>
       <link>https://mauricio.issei.com.br/videos/a-mente-estrategica</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-mente-estrategica</guid>
@@ -97,6 +105,14 @@
       <category>Dados e decisão</category>
     </item>
     <item>
+      <title>Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA</title>
+      <link>https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/devin-de-pares-a-paralelo-a-revolucao-da-engenharia-de</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Devin, agente de engenharia de software da Cognition, e a passagem da programação em pares para a programação em paralelo: uma pessoa delega tarefas a vários agentes. Mostra também como escrever um bom pedido. Vídeo publicado no YouTube em 26 de fevereiro de 2026.</description>
+      <category>Engenharia agêntica</category>
+    </item>
+    <item>
       <title>Dominando a Avaliação de IA: como analisar, validar e evoluir soluções inteligentes</title>
       <link>https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</guid>
@@ -111,6 +127,30 @@
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo explica a economia da atenção: por que a atenção ficou escassa num mundo com excesso de informação, como o ambiente digital explora atalhos mentais com nudges, dark nudges e sludge, e três práticas para retomar o controle sobre onde investir a atenção. Vídeo publicado no YouTube em 29 de outubro de 2025.</description>
       <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>O Teatro da Virtude</title>
+      <link>https://mauricio.issei.com.br/videos/o-teatro-da-virtude</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-teatro-da-virtude</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Com a ajuda de Blaise Pascal, o vídeo pergunta se fazemos o bem por impulso genuíno ou pelo aplauso. Passa pelo amor-próprio, pela vida imaginária que mantemos na mente dos outros, pela distração como fuga e pelas boas ações que ficam ocultas. Vídeo publicado no YouTube em 29 de janeiro de 2026.</description>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
+      <title>Por que copiar a &quot;Fórmula do Sucesso&quot; vai destruir sua empresa?</title>
+      <link>https://mauricio.issei.com.br/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica por que copiar as melhores práticas de outra empresa costuma falhar: copia-se a forma, e não a função. No lugar da cópia, propõe experimentos pequenos, comunidades de prática e design evolutivo. Vídeo publicado no YouTube em 12 de janeiro de 2026.</description>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
+      <title>Prompts e Notebooks</title>
+      <link>https://mauricio.issei.com.br/videos/prompts-e-notebooks</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/prompts-e-notebooks</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra como sair de conversas soltas com a IA e montar um fluxo reutilizável no Microsoft Copilot: a estrutura de um bom prompt, o uso do Copilot Notebook, o refinamento em etapas, os prompts salvos e os relatórios para executivos. Vídeo publicado no YouTube em 4 de maio de 2026.</description>
+      <category>Especificação e desenvolvimento</category>
     </item>
     <item>
       <title>TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)</title>
@@ -383,48 +423,6 @@
       <description>O vídeo explica CQRS e Event Sourcing como uma máquina do tempo do software: separar comandos de consultas, guardar cada mudança como evento imutável, reconstruir estados passados, aplicar isso a auditoria e rastreabilidade, montar a arquitetura serverless na AWS e respeitar o alerta de Martin Fowler sobre complexidade. Vídeo publicado no YouTube em 21 de maio de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento</title>
-      <link>https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/notebooks-alem-da-celula-o-poder-os-perigos-e-o-futuro-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo mostra que o notebook Jupyter é mais que células de código: vem da programação literária de Donald Knuth, em que a narrativa explica o porquê. Discute os perigos do fluxo não linear e do JSON no Git, a ponte para produção com engenharia de software e MLOps, e o paralelo com o código gerado por IA sem contexto. Vídeo publicado no YouTube em 17 de dezembro de 2025.</description>
-      <category>Especificação e desenvolvimento</category>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>NVIDIA SkillSpector: Como Proteger seus Agentes de IA Contra Ameaças Ocultas!</title>
-      <link>https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/nvidia-skillspector-como-proteger-seus-agentes-de-ia-contra</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o NVIDIA SkillSpector, scanner que responde se uma skill de agente de IA é segura para instalar: análise estática rápida, avaliação semântica opcional por LLM, 71 padrões de vulnerabilidade em 17 categorias, nota de risco de 0 a 100 e uso pela linha de comando ou como servidor MCP. Vídeo publicado no YouTube em 7 de outubro de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Algoritmo da Consistência</title>
-      <link>https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-algoritmo-da-consistencia</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo troca a explicação da força de vontade por um sistema: o cérebro como máquina de previsões que aprende com o erro, a quase criticidade entre rigidez e caos, as emoções como painel de dados, a corregulação pelo ambiente social e um ritmo de quatro passos para a consistência. Vídeo publicado no YouTube em 19 de dezembro de 2025.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>O Blueprint para IA Confiável</title>
-      <link>https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo propõe três pilares para uma IA confiável: a arquitetura FTI, que separa os pipelines de atributos, treinamento e inferência; uma taxonomia de transformações de dados contra a diferença entre treino e produção; e a correção por construção, com verificação formal antes do código. Vídeo publicado no YouTube em 17 de janeiro de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Dados e decisão</category>
-    </item>
-    <item>
-      <title>O NotebookLM</title>
-      <link>https://mauricio.issei.com.br/videos/o-notebooklm</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-notebooklm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
-      <category>Ferramentas de IA</category>
     </item>
   </channel>
 </rss>

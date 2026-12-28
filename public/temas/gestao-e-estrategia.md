@@ -2,7 +2,7 @@
 
 Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.
 
-9 páginas · 26 vídeos, 16 com artigo.
+9 páginas · 26 vídeos, 18 com artigo.
 
 ## Comece por aqui
 
@@ -37,6 +37,8 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [04 - A Ilusão do Pensamento](https://mauricio.issei.com.br/videos/04-a-ilusao-do-pensamento) — 18 de maio de 2026
 - [08 - Trabalho na Era da IA](https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia) — 18 de maio de 2026
 - [Por Que Sua IA Falha? (O Custo Oculto do "Crash Silencioso")](https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso) — 11 de abril de 2026
+- [O Teatro da Virtude](https://mauricio.issei.com.br/videos/o-teatro-da-virtude) — 29 de janeiro de 2026
+- [Por que copiar a "Fórmula do Sucesso" vai destruir sua empresa?](https://mauricio.issei.com.br/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa) — 12 de janeiro de 2026
 - [REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente](https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing) — 23 de novembro de 2025
 
 ## Vídeos sem artigo
@@ -46,11 +48,9 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [Arquitetura Hexagonal  ROI](https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi) — 4 de maio de 2026
 - [Mitos da Gestão: Por que as práticas tradicionais estão sabotando sua empresa?](https://mauricio.issei.com.br/videos/mitos-da-gestao-por-que-as-praticas-tradicionais-estao) — 13 de abril de 2026
 - [TI  De Suporte a Valor](https://mauricio.issei.com.br/videos/ti-de-suporte-a-valor) — 22 de março de 2026
-- [O Teatro da Virtude](https://mauricio.issei.com.br/videos/o-teatro-da-virtude) — 29 de janeiro de 2026
 - [Desmistificando Story Points: como estimar melhor em times ágeis](https://mauricio.issei.com.br/videos/desmistificando-story-points-como-estimar-melhor-em-times) — 23 de janeiro de 2026
 - [O Grande Rebalanceamento](https://mauricio.issei.com.br/videos/o-grande-rebalanceamento) — 17 de janeiro de 2026
 - [Sua Empresa é uma Fábrica ou uma Cozinha Viva?](https://mauricio.issei.com.br/videos/sua-empresa-e-uma-fabrica-ou-uma-cozinha-viva) — 13 de janeiro de 2026
-- [Por que copiar a "Fórmula do Sucesso" vai destruir sua empresa?](https://mauricio.issei.com.br/videos/por-que-copiar-a-formula-do-sucesso-vai-destruir-sua-empresa) — 12 de janeiro de 2026
 
 ## Temas próximos
 
