@@ -1,7 +1,72 @@
 # AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)
 
+O vídeo compara os três tipos de API do Amazon API Gateway: REST, com mais recursos de gerenciamento; HTTP, mais leve e barata; e WebSocket, para comunicação em tempo real nos dois sentidos. A escolha depende do que a aplicação precisa.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 23 de novembro de 2025 (6 min 10 s).
 Assistir: https://www.youtube.com/watch?v=j-dY_3-l5qc
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## A porta da frente
+
+O API Gateway é a porta de entrada dos serviços na nuvem. Ele recebe as chamadas e cuida de tráfego, autorização e monitoramento [00:49].
+
+Há mais de um tipo de porta. Escolher a errada pode aumentar o custo, reduzir a performance ou deixar de fora uma função essencial [01:09].
+
+## API REST: controle e recursos
+
+É a opção mais tradicional e robusta [01:30]. APIs REST não guardam estado: cada pedido leva toda a informação de que o servidor precisa. O vídeo compara o pedido a um cartão-postal, que conta a história completa sozinho [01:46].
+
+No API Gateway, o vídeo destaca três recursos das APIs REST [02:10]:
+
+- planos de uso por cliente, com chaves de API [02:15];
+- rastreamento de cada chamada com o AWS X-Ray [02:19];
+- validação dos dados que entram e saem [02:22].
+
+## API HTTP: mais leve e barata
+
+A AWS criou as APIs HTTP como uma versão otimizada das APIs REST. A troca é abrir mão de recursos avançados de gerenciamento em favor de performance e custo menor [02:42].
+
+X-Ray e chaves de API ficam de fora [03:03]. A documentação da AWS confirma as duas ausências e mostra que a validação de requisições, ou seja, dos dados que entram, também só existe nas APIs REST.
+
+O vídeo destaca nas APIs HTTP a autenticação nativa com JWT [03:10]. Na documentação atual, isso não separa os dois tipos: a autorização com JWT aparece como disponível também nas APIs REST.
+
+Segundo o vídeo, as APIs HTTP foram pensadas para funções Lambda e arquiteturas *serverless* [03:21].
+
+## API WebSocket: tempo real
+
+APIs REST e HTTP funcionam no ciclo de pergunta e resposta. A API WebSocket mantém uma conexão aberta, como uma chamada telefônica em que os dois lados podem falar a qualquer momento [03:40].
+
+O API Gateway mantém as conexões. Uma mensagem do cliente aciona o backend, por exemplo uma função Lambda, e o backend pode enviar dados ao cliente sem que ele peça [04:08].
+
+Os exemplos do vídeo são chat, placar esportivo, plataforma de ações, documento editado por várias pessoas e jogo multijogador [04:33].
+
+## Como escolher
+
+O vídeo resume a decisão assim [04:55]:
+
+- **REST:** quando é preciso controle total, planos de uso e monitoramento avançado [05:00].
+- **HTTP:** quando o foco é performance com baixo custo, principalmente em arquitetura *serverless* [05:06].
+- **WebSocket:** quando a aplicação precisa de comunicação em tempo real nos dois sentidos [05:13].
+
+Não existe a melhor API. O passo mais importante é analisar o que a aplicação precisa em recursos, performance e custo [05:25].
+
+## Perguntas frequentes
+
+### Quando a API HTTP não basta?
+
+Quando a aplicação precisa de recursos que só a REST tem, como chaves de API e rastreamento com X-Ray [03:03].
+
+### Para que serve uma API WebSocket?
+
+Para manter uma conexão aberta em que cliente e servidor enviam dados a qualquer momento, como num chat [03:46].
+
+## Fontes
+
+- [Choose between REST APIs and HTTP APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html): Documentação da AWS. Sustenta que as APIs HTTP têm menos recursos e preço menor, que chaves de API, validação de requisições e rastreamento com X-Ray existem só nas APIs REST e que a autorização com JWT está marcada como disponível nos dois tipos.
+- [Overview of WebSocket APIs in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html): Documentação da AWS. Sustenta que a API WebSocket permite comunicação nos dois sentidos e que o backend pode enviar mensagens aos clientes conectados.
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 28 de dezembro de 2026.
 
 Assuntos: [Cloud e confiabilidade](https://mauricio.issei.com.br/temas/cloud-e-confiabilidade)
 

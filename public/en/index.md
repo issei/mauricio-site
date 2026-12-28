@@ -13,16 +13,16 @@ For more than twenty years I take what was designed until production and I see t
 
 - **Listen · Research · Study.** Almost everything starts with a question. Before I answer, I disassemble the question and study each part. Example: "How to remove manual labor from the team?" - Who will operate? (Runbook · Plant); What can fail? (Incidents · Logs); How do you know it works? (Accept · Metrics).
 - **Synthesize · Learn.** Then I close the sources and explain from scratch. That's when I separate what I understood from what I just read. Summary: "I just automate what someone can operate, watch fail and measure."
-- **Design · Build · Validate.** Drawing so someone else can operate. I build it on small steps, and the test says it's right. The gate of this site: build, mirrors /en/ in day, artifacts generated in day, global coherence of the site, performance budget.
-- **Support · Orchestrar · Evolve.** In the crisis, time counts. With the team, first I stabilize, then I investigate the root cause. The cause becomes the next question. States of an incident: Open incident → Stabilized service → Found root cause.
-- **Integrate · Teaching · Share.** What I can explain, public. Teaching consolidates what I've learned. Example: [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia), with ten principles: The LLM is a component, not the pilot; Determinism is invariant testable; Separate the Vitrine Brain; Deterministic-first; strict contracts across the border; Isolate epistemic layers; Embrace the Open World; governs the budget with ledgers; Failure-closed governance; Explain, don't expose the number.
+- **Design · Build · Validate.** Drawing so someone else can operate. I build it in small steps, and the test says it's right. The gate of this site: build, mirrors /en/ in day, artifacts generated in day, global coherence of the site, performance budget.
+- **Sustain · Orchestrar · Evolve.** In the crisis, time counts. With the team, first I stabilize, then I investigate the root cause. The cause becomes the next question. States of an incident: Open incident → Stabilized service → Found root cause.
+- **Integrate · Teach · Share.** What I can explain, public. Teaching consolidates what I've learned. Example: [AI Agent Engineering](https://mauricio.issei.com.br/en/engenharia-agentes-ia), with ten principles: The LLM is a component, not the pilot; Determinism is invariant testable; Separate the Vitrine Brain; Deterministic-first; strict contracts across the border; Isolate the epistemic layers; Embrace Open World; governs the budget with ledgers; Failure-closed governance; Explain, don't expose the number.
 
 ## My story
 
-I started writing code. In time, I began to answer also for teams, contracts and systems in production.
+I started writing code. Over time, I began to answer also for teams, contracts and systems in production.
 
 - **1997:** Technical course in data processing
-- **2003–2012:** 9 years as a Development Analyst at Sysgen
+- **2003–2012:** 9 years as Development Analyst at Sysgen
 - **2012–2017:** 6 years in Support and Innovation in Indra
 - **2018–today:** 8 years in Support and as Tech Lead on Rede
 - **2024–today:** Architecture, applied AI, agent engineering and teaching
@@ -33,17 +33,17 @@ Full career: https://mauricio.issei.com.br/en/curriculo
 
 The tools have changed; the questions have not.
 
-Today I study AI agents asking the same thing as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
+Today I study AI agents asking the same question as always: who will operate, what may fail, how to know if it works. I write and record what I'm still trying to understand.
 
+- [08 - Work in the Age of AI](https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia) — Video with article
 - [The Alchemy of Power](https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder) — Video with article
 - [The search for a better ruler: why do our metrics fail?](https://mauricio.issei.com.br/en/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — Video with article
-- [System Reliability](https://mauricio.issei.com.br/en/videos/a-confiabilidade-do-sistema) — Video with article
 
 All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https://mauricio.issei.com.br/videos
 
 ## My projects
 
-From conception to operation. Projects that came out of the paper and that someone uses. In each one, I count the problem and the decisions I made.
+From conception to operation. Projects that came out of the paper and that someone uses. In each one, I count the problem and the decisions I have made.
 
 - [Agent Ready](https://mauricio.issei.com.br/en/agent-ready) — Discovery, formats and published contracts so that agents can use this domain. *(build · teach)*
 - [Case Agents](https://mauricio.issei.com.br/en/case-agents) — A four-layer barrier before execution, because the wrong tool is not an acceptable approach. *(investigate · design)*
@@ -53,8 +53,8 @@ From conception to operation. Projects that came out of the paper and that someo
 ## For AI agents
 
 - [cv-for-ai.md](/en/cv-for-ai.md) — Detailed curriculum and technical stack
-- [career-highlights-star.md](/en/career-highlights-star.md) — STAR format projects
-- [cv.json](/en/cv.json) — Structured data of the curriculum
+- [career-highlights-star.md](/en/career-highlights-star.md) — Projects in STAR format
+- [cv.json](/en/cv.json) — Structured curriculum data
 - [catalogo.md](/en/catalogo.md) — All content by theme
 - [llms.txt](/en/llms.txt) — Documentation Index for AI
 - [llms-full.txt](/en/llms-full.txt) — Full documentation concatened

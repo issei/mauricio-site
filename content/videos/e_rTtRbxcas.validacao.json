@@ -1,0 +1,21 @@
+{
+  "rodadas": 2,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "qual dos pilares será testado primeiro por agentes de IA cada vez mais autônomos [07:11]",
+        "problema": "O verbo não aparece na legenda, que está truncada, e o vídeo diz \"diante de\" agentes, não que os agentes farão o teste. A formulação do artigo é uma reconstrução.",
+        "evidencia": "07:18-07:24: \"Mas diante de agentes de A cada vez mais autônomos, qual dos nossos pilares vai ser de primeiro?\""
+      }
+    ],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "hash": "f5f64462423e10859164ad4fafa5820cb41e0132ad5995afb5a9ca8d84197189"
+}

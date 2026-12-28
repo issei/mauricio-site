@@ -9,6 +9,13 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>08 - Work in the Age of AI  Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video argues that artificial intelligence does not eliminate human labor, but changes where it creates value. You mean the cognitive economy, the organizations...</description>
+    </item>
+    <item>
       <title>The Alchemy of Power Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-alquimia-do-poder</guid>
@@ -37,11 +44,32 @@
       <description>The video tells a life as a construction by levels, from childhood with Japanese heroes and tube TV to maturity, where the role changes from those who grow up...</description>
     </item>
     <item>
+      <title>The Strategic Mind Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/a-mente-estrategica</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/a-mente-estrategica</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video presents the strategic mind as an architecture that is built: metacognition as a base, three disciplines of perception, three of connection and...</description>
+    </item>
+    <item>
       <title>Agent Resource Discovery (ARD): How AI Agents Discover Web Tools  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video features the Agent Resource Discovery (ARD) specification, which leads to the choice of tools for a search layer: the JSON catalog, the...</description>
+    </item>
+    <item>
+      <title>.Maurício Yokoyama Issei Integration Architecture</title>
+      <link>https://mauricio.issei.com.br/en/videos/arquitetura-de-integracoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/arquitetura-de-integracoes</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video organizes the integration architecture in three pillars: scalability, with small and stateless units; governance, to control costs; and...</description>
+    </item>
+    <item>
+      <title>AWS API GATEWAY: What API Type to Choose? (REST, HTTP and WebSocket) Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Video compares the three API types of Amazon API Gateway: REST, with more management features; HTTP, lighter and cheaper; and WebSocket, for...</description>
     </item>
     <item>
       <title>How Error Builds Consistency Maurício Yokoyama Issei</title>
@@ -56,6 +84,13 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/data-mesh</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video explains the data mesh: instead of a central team owner of all data, each business area takes care of its as a product, with...</description>
+    </item>
+    <item>
+      <title>Mastering the AI Assessment: how to analyze, validate and evolve smart solutions Maurício Yokoyama Issei</title>
+      <link>https://mauricio.issei.com.br/en/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>The video features Stax, Google&apos;s experimental tool to evaluate language models with data, not intuition: evaluation projects,...</description>
     </item>
     <item>
       <title>Winning War for Attention Maurício Yokoyama Issei</title>
@@ -322,41 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-notebooklm</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video features Google&apos;s NotebookLM as an AI that only reads the person&apos;s documents: a comparison with generalist assistants like ChatGPT, a...</description>
-    </item>
-    <item>
-      <title>The New AI Paradigm: From Chatbots to Autonomous Agents (How does it work?)  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the passage of chatbots to autonomous agents: the new operational layer with memory and credentials, the invocation of tools and the loop...</description>
-    </item>
-    <item>
-      <title>The Sovereign Orchestrator: End of Code and Hazards of Vibe Coding  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video analyzes the passage from syntax to intent in programming: the rise of vibe coding, the illusion of productivity and technical debt, the cost...</description>
-    </item>
-    <item>
-      <title>The Stateful Serverless Pattern Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-padrao-stateful-serverless</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video features the Stateful Serverless standard, which puts the orchestration of long workflows within the application code itself: the replay model with...</description>
-    </item>
-    <item>
-      <title>The role of Artificial Intelligence in the UX/UI Design Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video separates the promise from the reality of AI in UX and UI design: the flow announced by tools like Google stitch, the report of a team that...</description>
-    </item>
-    <item>
-      <title>The Artifact Paradox: Why does the technical mastery sometimes become invisible? (And how to solve it) Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains the paradox of the craftsman: excellent technical experts lose visibility in companies because the logic of craft and logic...</description>
     </item>
   </channel>
 </rss>
