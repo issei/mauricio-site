@@ -5,9 +5,49 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>A busca por uma régua melhor: por que nossas métricas falham?</title>
+      <link>https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo critica os story points porque misturam tamanho, esforço, risco e experiência numa medida só. A proposta é separar o tamanho do esforço, com uma unidade chamada ponto de complexidade, e o vídeo relata um projeto em que as horas gastas por ponto caíram de 10,34 para 3,59. Vídeo publicado no YouTube em 23 de janeiro de 2026.</description>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>A Confiabilidade do Sistema</title>
+      <link>https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica o que é confiabilidade em hardware e em software, como medi-la com MTBF, MTTD e MTTR, como projetar sistemas que toleram falhas, como responder a um incidente grave e como transformar cada falha em melhoria, com postmortem sem culpa e DMAIC. Vídeo publicado no YouTube em 31 de outubro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
+    <item>
+      <title>Como o Erro Constrói a Consistência</title>
+      <link>https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/como-o-erro-constroi-a-consistencia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo defende que a constância não depende só de força de vontade. Com o exemplo de um acorde novo no violão, ele explica o erro de predição: a diferença entre o som que o cérebro esperava e o som que saiu, usada para ajustar as conexões até o movimento ficar automático. Vídeo publicado no YouTube em 3 de setembro de 2026.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>Ganhando a Guerra pela Atenção</title>
+      <link>https://mauricio.issei.com.br/videos/ganhando-a-guerra-pela-atencao</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/ganhando-a-guerra-pela-atencao</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo explica a economia da atenção: por que a atenção ficou escassa num mundo com excesso de informação, como o ambiente digital explora atalhos mentais com nudges, dark nudges e sludge, e três práticas para retomar o controle sobre onde investir a atenção. Vídeo publicado no YouTube em 29 de outubro de 2025.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
+      <title>TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)</title>
+      <link>https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/terraform-de-codigo-a-plataforma-escala-seguranca-e-policy</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo mostra o que muda quando o Terraform passa a atender muitas equipes: a escolha entre monorepo e multi-repo, a proteção do arquivo de estado, os testes em camadas, as políticas como código e o workspace gerenciado como unidade de governança. Vídeo publicado no YouTube em 25 de novembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
+    </item>
     <item>
       <title>01 - A Crise Cognitiva</title>
       <link>https://mauricio.issei.com.br/videos/01-a-crise-cognitiva</link>
@@ -391,49 +431,6 @@
       <description>O vídeo resume a análise do Google sobre por que Go combina com a engenharia de software assistida por IA: o gargalo passa de escrever para revisar, e a linguagem ajuda com ferramentas nativas, legibilidade forçada, tipos estáticos com compilação rápida, e compatibilidade de longo prazo. Também indica skills para o agente não complicar o código. Vídeo publicado no YouTube em 18 de agosto de 2026.</description>
       <category>Especificação e desenvolvimento</category>
       <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Por Que Sua IA Falha? (O Custo Oculto do &quot;Crash Silencioso&quot;)</title>
-      <link>https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/por-que-sua-ia-falha-o-custo-oculto-do-crash-silencioso</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o crash silencioso, a falha de IA que passa nos testes e corrói o resultado em produção, e mostra que a causa raiz vem antes do código: o modelo mental do líder, a estrutura da organização, a especificação vaga e a arquitetura de dados. Propõe metacognição, especificação testável e a arquitetura FTI, com três ações práticas. Vídeo publicado no YouTube em 11 de abril de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-      <category>Gestão e estratégia</category>
-    </item>
-    <item>
-      <title>Primeiro ano do canal no Youtube @MauricioIssei</title>
-      <link>https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/primeiro-ano-do-canal-no-youtube-mauricioissei</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Retrospectiva do primeiro ano do canal @MauricioIssei: do Transformer aos agentes autônomos, a fadiga de decisão que a IA trouxe, a diferença entre processar dados e pensar, a orquestração em quatro camadas e as habilidades humanas que continuam no comando. Vídeo publicado no YouTube em 23 de outubro de 2026.</description>
-      <category>Tecnologia e cultura</category>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Produção Fora do Ar</title>
-      <link>https://mauricio.issei.com.br/videos/producao-fora-do-ar</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/producao-fora-do-ar</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo é um guia para quando a produção cai: as fases do ciclo de vida de um incidente, a fadiga de alertas e o alerta pela dor do usuário, a matriz de severidade, o relato do usuário como sinal, o raio de explosão, a correlação com mudanças, os papéis de comando, a comunicação, a remediação sem atalhos e o postmortem sem culpa. Vídeo publicado no YouTube em 4 de fevereiro de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>Quem está no comando da sua mente: você ou as suas reações automáticas?</title>
-      <link>https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/quem-esta-no-comando-da-sua-mente-voce-ou-as-suas-reacoes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Vídeo curto sobre o arquiteto interior: diante do excesso de informação, a saída é tratar a mente como uma arquitetura viva, com o distanciamento do estoicismo, o fluxo do taoísmo, a benevolência confucionista nas relações e, no topo, a metacognição, a capacidade de pensar sobre o próprio pensamento. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>REVOPS: O Motor do Crescimento que Unifica Vendas, Marketing e Sucesso do Cliente</title>
-      <link>https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/revops-o-motor-do-crescimento-que-unifica-vendas-marketing</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica RevOps, ou operações de receita: como falhas entre marketing, vendas e sucesso do cliente fazem a empresa perder receita, o que muda quando as três equipes usam os mesmos dados e objetivos, o papel da plataforma de dados do cliente (CDP), dos modelos preditivos e da modelagem de uplift. Vídeo publicado no YouTube em 23 de novembro de 2025.</description>
-      <category>Salesforce e vendas</category>
-      <category>Gestão e estratégia</category>
     </item>
   </channel>
 </rss>

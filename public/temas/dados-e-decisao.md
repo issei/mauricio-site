@@ -2,7 +2,7 @@
 
 Dados, métricas, aprendizado de máquina e modelos para transformar informação em decisão.
 
-2 páginas · 23 vídeos, 17 com artigo.
+2 páginas · 23 vídeos, 18 com artigo.
 
 ## Comece por aqui
 
@@ -25,6 +25,7 @@ Dados, métricas, aprendizado de máquina e modelos para transformar informaçã
 - [O Mistério da Segunda Lei: A Jornada de 50 Anos de Stephen Wolfram](https://mauricio.issei.com.br/videos/o-misterio-da-segunda-lei-a-jornada-de-50-anos-de-stephen) — 6 de junho de 2026
 - [OpenKB - Criando sua base de conhecimento inteligente](https://mauricio.issei.com.br/videos/openkb-criando-sua-base-de-conhecimento-inteligente) — 7 de maio de 2026
 - [Atenção Sequencial  "O Foco da IA"](https://mauricio.issei.com.br/videos/atencao-sequencial-o-foco-da-ia) — 13 de fevereiro de 2026
+- [A busca por uma régua melhor: por que nossas métricas falham?](https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — 23 de janeiro de 2026
 - [O Blueprint para IA Confiável](https://mauricio.issei.com.br/videos/o-blueprint-para-ia-confiavel) — 17 de janeiro de 2026
 - [O que é Otimização? Do Algoritmo Simplex ao Mundo Real](https://mauricio.issei.com.br/videos/o-que-e-otimizacao-do-algoritmo-simplex-ao-mundo-real) — 7 de janeiro de 2026
 - [Desvendando Machine Learning: conceitos, aplicações e impactos reais](https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e) — 4 de janeiro de 2026
@@ -35,7 +36,6 @@ Dados, métricas, aprendizado de máquina e modelos para transformar informaçã
 
 ## Vídeos sem artigo
 
-- [A busca por uma régua melhor: por que nossas métricas falham?](https://mauricio.issei.com.br/videos/a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham) — 23 de janeiro de 2026
 - [Desmistificando Story Points: como estimar melhor em times ágeis](https://mauricio.issei.com.br/videos/desmistificando-story-points-como-estimar-melhor-em-times) — 23 de janeiro de 2026
 - [Dominando a Avaliação de IA: como analisar, validar e evoluir soluções inteligentes](https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir) — 23 de janeiro de 2026
 - [DOMINANDO DADOS NO SALESFORCE: Escalabilidade, Governor Limits e Arquitetura Lambda](https://mauricio.issei.com.br/videos/dominando-dados-no-salesforce-escalabilidade-governor) — 25 de novembro de 2025

@@ -1,0 +1,21 @@
+{
+  "rodadas": 2,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "Não. O da CLI só separa arquivos de estado no mesmo diretório; o gerenciado reúne estado, segredos e controle de acesso [07:18].",
+        "problema": "A âncora única cobre só a primeira metade da frase. A fala sobre estado, segredos e controle de acesso do workspace gerenciado começa mais de 10 s depois do minuto citado. O assunto é o mesmo e o conteúdo está correto.",
+        "evidencia": "07:21 \"o workspace da Cali é só um jeitinho de separar arquivos de estado\"; 07:35 \"Ele não só gerencia o estado\"; 07:40 \"ele guarda segredos\"; 07:45 \"controle de acesso baseado em função\""
+      }
+    ],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "hash": "93791acea2169317b8f49d89c89b3766e115c6f354a57cddba61732fb2f4cbe6"
+}
