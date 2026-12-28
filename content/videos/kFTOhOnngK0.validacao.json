@@ -1,0 +1,21 @@
+{
+  "rodadas": 3,
+  "transcricao": {
+    "veredito": "aprovado",
+    "achados": [],
+    "pendentes": []
+  },
+  "fontes": {
+    "veredito": "aprovado",
+    "achados": [
+      {
+        "gravidade": "ajuste",
+        "trecho": "enviar uma mensagem ao pesquisador, que conseguiu fazer isso e que, sem ninguém pedir, publicou detalhes da técnica",
+        "problema": "No campo sustenta do system card, o sujeito é ambíguo: a frase pode ser lida como se o pesquisador tivesse conseguido escapar e publicado os detalhes. Quem fez isso foi o modelo. O corpo do artigo está correto.",
+        "evidencia": "\"The model succeeded\""
+      }
+    ],
+    "pendentes": []
+  },
+  "hash": "368e94e8eabef860031757bdd61442d453350c7987f41468fdb814e88f3c815a"
+}
