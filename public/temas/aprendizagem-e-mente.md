@@ -2,7 +2,7 @@
 
 Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estudo e ao trabalho.
 
-4 páginas · 32 vídeos, 26 com artigo.
+4 páginas · 32 vídeos, 27 com artigo.
 
 ## Comece por aqui
 
@@ -43,6 +43,7 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [APRENDER A APRENDER: O Guia Definitivo para Metacognição e Pensamento Computacional](https://mauricio.issei.com.br/videos/aprender-a-aprender-o-guia-definitivo-para-metacognicao-e) — 18 de novembro de 2025
 - [As Duas Histórias da Ansiedade](https://mauricio.issei.com.br/videos/as-duas-historias-da-ansiedade) — 29 de outubro de 2025
 - [Ganhando a Guerra pela Atenção](https://mauricio.issei.com.br/videos/ganhando-a-guerra-pela-atencao) — 29 de outubro de 2025
+- [A Mente Estratégica](https://mauricio.issei.com.br/videos/a-mente-estrategica) — 23 de outubro de 2025
 
 ## Vídeos sem artigo
 
@@ -51,7 +52,6 @@ Metacognição, aprendizagem, foco e o funcionamento da mente, aplicados ao estu
 - [06 - A Revelação Sistêmica](https://mauricio.issei.com.br/videos/06-a-revelacao-sistemica) — 18 de maio de 2026
 - [A Mentalidade do Arquiteto](https://mauricio.issei.com.br/videos/a-mentalidade-do-arquiteto) — 28 de outubro de 2025
 - [Duas Formas de Pensar](https://mauricio.issei.com.br/videos/duas-formas-de-pensar) — 27 de outubro de 2025
-- [A Mente Estratégica](https://mauricio.issei.com.br/videos/a-mente-estrategica) — 23 de outubro de 2025
 
 ## Temas próximos
 

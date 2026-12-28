@@ -2,7 +2,7 @@
 
 Desenvolvimento guiado por especificação, padrões de arquitetura de software e documentação que pessoas e IA conseguem usar.
 
-7 páginas · 32 vídeos, 20 com artigo.
+7 páginas · 32 vídeos, 21 com artigo.
 
 ## Comece por aqui
 
@@ -40,6 +40,7 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 - [CODE WIKI: O Fim da Documentação Desatualizada? A IA que Escreve seus Docs](https://mauricio.issei.com.br/videos/code-wiki-o-fim-da-documentacao-desatualizada-a-ia-que) — 4 de dezembro de 2025
 - [SPECS & IA: O Novo Ciclo de Desenvolvimento de Software (Especificação como Diálogo)](https://mauricio.issei.com.br/videos/specs-ia-o-novo-ciclo-de-desenvolvimento-de-software) — 3 de dezembro de 2025
 - [O Fim do Vibe Coding! Apresentando o Specification-Driven Development (SDD)](https://mauricio.issei.com.br/videos/o-fim-do-vibe-coding-apresentando-o-specification-driven) — 3 de dezembro de 2025
+- [Arquitetura de Integrações](https://mauricio.issei.com.br/videos/arquitetura-de-integracoes) — 8 de novembro de 2025
 
 ## Vídeos sem artigo
 
@@ -52,7 +53,6 @@ Desenvolvimento guiado por especificação, padrões de arquitetura de software 
 - [A linguagem Java está completando 30 anos!](https://mauricio.issei.com.br/videos/a-linguagem-java-esta-completando-30-anos) — 5 de dezembro de 2025
 - [Arquitetura Corporativa](https://mauricio.issei.com.br/videos/arquitetura-corporativa) — 12 de novembro de 2025
 - [Build an AI Tool with Spring AI](https://mauricio.issei.com.br/videos/build-an-ai-tool-with-spring-ai) — 12 de novembro de 2025
-- [Arquitetura de Integrações](https://mauricio.issei.com.br/videos/arquitetura-de-integracoes) — 8 de novembro de 2025
 - [A Filosofia do Código Limpo](https://mauricio.issei.com.br/videos/a-filosofia-do-codigo-limpo) — 6 de novembro de 2025
 - [Nossa Doc está pronta para IA](https://mauricio.issei.com.br/videos/nossa-doc-esta-pronta-para-ia) — 23 de outubro de 2025
 

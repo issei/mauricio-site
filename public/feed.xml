@@ -9,6 +9,14 @@
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>08 - Trabalho na Era da IA</title>
+      <link>https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo defende que a inteligência artificial não elimina o trabalho humano, e sim muda onde ele cria valor. Fala da economia cognitiva, das organizações AI-native, do gap de agência e da inteligência híbrida, em que pessoas e máquinas dividem as decisões. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
+      <category>Gestão e estratégia</category>
+    </item>
+    <item>
       <title>A Alquimia do Poder</title>
       <link>https://mauricio.issei.com.br/videos/a-alquimia-do-poder</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-alquimia-do-poder</guid>
@@ -41,12 +49,36 @@
       <category>Aprendizagem e mente</category>
     </item>
     <item>
+      <title>A Mente Estratégica</title>
+      <link>https://mauricio.issei.com.br/videos/a-mente-estrategica</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/a-mente-estrategica</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta a mente estratégica como uma arquitetura que se constrói: a metacognição como base, três disciplinas de percepção, três de conexão e três de coerência, com apoio do estoicismo e do taoismo. Vídeo publicado no YouTube em 23 de outubro de 2025.</description>
+      <category>Aprendizagem e mente</category>
+    </item>
+    <item>
       <title>Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web</title>
       <link>https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</link>
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/agentic-resource-discovery-ard-como-agentes-de-ia-descobrem</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta a especificação Agentic Resource Discovery (ARD), que leva a escolha de ferramentas para uma camada de busca: o catálogo em JSON, os identificadores ligados a domínio, os endpoints de busca, o manifesto de confiança e a federação entre registros. Vídeo publicado no YouTube em 23 de setembro de 2026.</description>
       <category>Engenharia agêntica</category>
+    </item>
+    <item>
+      <title>Arquitetura de Integrações</title>
+      <link>https://mauricio.issei.com.br/videos/arquitetura-de-integracoes</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/arquitetura-de-integracoes</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo organiza a arquitetura de integrações em três pilares: escalabilidade, com unidades pequenas e sem estado; governança, para controlar custos; e segurança em camadas. O que os une é tratar tudo como código, com automação e uma cultura de colaboração. Vídeo publicado no YouTube em 8 de novembro de 2025.</description>
+      <category>Especificação e desenvolvimento</category>
+    </item>
+    <item>
+      <title>AWS API GATEWAY: Qual Tipo de API Escolher? (REST, HTTP e WebSocket)</title>
+      <link>https://mauricio.issei.com.br/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/aws-api-gateway-qual-tipo-de-api-escolher-rest-http-e</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo compara os três tipos de API do Amazon API Gateway: REST, com mais recursos de gerenciamento; HTTP, mais leve e barata; e WebSocket, para comunicação em tempo real nos dois sentidos. A escolha depende do que a aplicação precisa. Vídeo publicado no YouTube em 23 de novembro de 2025.</description>
+      <category>Cloud e confiabilidade</category>
     </item>
     <item>
       <title>Como o Erro Constrói a Consistência</title>
@@ -62,6 +94,14 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/videos/data-mesh</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo explica o data mesh: em vez de uma equipe central dona de todos os dados, cada área de negócio cuida dos seus como um produto, com plataforma de autoatendimento e governança federada. A mudança é mais organizacional do que técnica. Vídeo publicado no YouTube em 8 de novembro de 2025.</description>
+      <category>Dados e decisão</category>
+    </item>
+    <item>
+      <title>Dominando a Avaliação de IA: como analisar, validar e evoluir soluções inteligentes</title>
+      <link>https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/dominando-a-avaliacao-de-ia-como-analisar-validar-e-evoluir</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0300</pubDate>
+      <description>O vídeo apresenta o Stax, ferramenta experimental do Google para avaliar modelos de linguagem com dados, e não por intuição: projetos de avaliação, conjuntos de teste bem escolhidos, um modelo no papel de juiz e a calibração com notas humanas. Vídeo publicado no YouTube em 23 de janeiro de 2026.</description>
       <category>Dados e decisão</category>
     </item>
     <item>
@@ -385,49 +425,6 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo apresenta o NotebookLM, do Google, como uma IA que só lê os documentos da pessoa: a comparação com assistentes generalistas como o ChatGPT, a ancoragem (grounding) e a geração aumentada por recuperação com citação, casos de uso como um caderno por cliente, áudio e mapas mentais, os limites da versão gratuita e a ideia de uma equipe de IAs especialistas. Vídeo publicado no YouTube em 27 de outubro de 2025.</description>
       <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>O Novo Paradigma da IA: De Chatbots a Agentes Autônomos (Como funciona?)</title>
-      <link>https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-novo-paradigma-da-ia-de-chatbots-a-agentes-autonomos-como</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica a passagem dos chatbots aos agentes autônomos: a nova camada operacional com memória e credenciais, a invocação de ferramentas e o loop ReAct, a engenharia de contexto, agentes de engenharia de software em produção, os riscos de loops infinitos e de falta de governança, o caso Replit e o humano acima do loop. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
-      <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>O Orquestrador Soberano: O Fim do Código e os Perigos do Vibe Coding</title>
-      <link>https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-orquestrador-soberano-o-fim-do-codigo-e-os-perigos-do</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo analisa a passagem da sintaxe para a intenção na programação: a ascensão do vibe coding, a ilusão da produtividade e a dívida técnica, o custo cognitivo medido em estudos do MIT e da Anthropic, a entropia estrutural do código gerado e o desenvolvimento orientado por prompt estruturado, em que o desenvolvedor vira orquestrador e o prompt vira artefato de engenharia. Vídeo publicado no YouTube em 18 de maio de 2026.</description>
-      <category>Engenharia agêntica</category>
-      <category>Aprendizagem e mente</category>
-    </item>
-    <item>
-      <title>O Padrão Stateful Serverless</title>
-      <link>https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-padrao-stateful-serverless</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo apresenta o padrão Stateful Serverless, que põe a orquestração de workflows longos dentro do próprio código da aplicação: o modelo de replay com checkpoints, a regra do determinismo, um fluxo de aprovação de despesas comparado ao AWS Step Functions em linhas de código, custo e testes, e o critério para escolher entre as duas abordagens. Vídeo publicado no YouTube em 16 de janeiro de 2026.</description>
-      <category>Cloud e confiabilidade</category>
-    </item>
-    <item>
-      <title>O papel da Inteligência Artificial no UX/UI Design</title>
-      <link>https://mauricio.issei.com.br/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-papel-da-inteligencia-artificial-no-ux-ui-design</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo separa a promessa da realidade da IA no design de UX e UI: o fluxo anunciado por ferramentas como o Google Stitch, o relato de uma equipe que jogou fora o resultado, a IA tratada como assistente júnior em vez de caixa mágica, por que contexto de negócio e necessidades dos usuários continuam humanos e as novas habilidades do designer. Vídeo publicado no YouTube em 5 de dezembro de 2025.</description>
-      <category>Acessibilidade e design</category>
-      <category>Ferramentas de IA</category>
-    </item>
-    <item>
-      <title>O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)</title>
-      <link>https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o paradoxo do artífice: especialistas técnicos excelentes perdem visibilidade nas empresas porque a lógica do ofício e a lógica corporativa medem coisas diferentes. Trata do refinamento invisível e do conhecimento tácito, do desalinhamento de expectativas e de caminhos de valorização, como a carreira em Y real e a validação vinda do próprio ofício. Vídeo publicado no YouTube em 7 de agosto de 2026.</description>
-      <category>Gestão e estratégia</category>
-      <category>Aprendizagem e mente</category>
     </item>
   </channel>
 </rss>
