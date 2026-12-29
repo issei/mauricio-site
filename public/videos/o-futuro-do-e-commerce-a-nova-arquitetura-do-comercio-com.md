@@ -1,7 +1,75 @@
 # O Futuro do E-commerce: A Nova Arquitetura do Comércio com Agentes de IA
 
+O vídeo apresenta seis protocolos para que agentes de IA comprem em nome das pessoas: MCP, A2A, UCP, AP2, A2UI e AG-UI. Mostra o problema que cada um resolve e como eles se encaixam em camadas.
+
 Vídeo de Maurício Yokoyama Issei, publicado em 13 de abril de 2026 (7 min 17 s).
 Assistir: https://www.youtube.com/watch?v=lEF09tB4BXA
+
+_O vídeo e a transcrição estão em português. Os minutos entre colchetes, como [04:12], apontam para o trecho do vídeo._
+
+## O problema: confiança
+
+O vídeo parte de uma pergunta: se é uma IA que faz a compra, como garantir que ela tem autorização e quem responde se algo der errado [00:22]? Segundo o vídeo, a confiança nos pagamentos de hoje supõe que uma pessoa clicou de propósito num botão [00:40].
+
+A resposta apresentada é uma arquitetura em camadas, em que cada protocolo resolve um problema [06:50].
+
+## Camada 1: dados e diálogo
+
+Antes de comprar, o agente precisa acessar dados e conversar com outros sistemas [01:10]. O vídeo aponta dois protocolos [02:04]:
+
+- **MCP (Model Context Protocol):** criado pela Anthropic, liga o agente a ferramentas e fontes de dados, sem um código de integração para cada uma [01:19].
+- **A2A (Agent2Agent):** lançado pelo Google, permite que agentes de sistemas diferentes se encontrem, conversem e deleguem tarefas [01:48].
+
+## Camada 2: a linguagem do comércio
+
+Cada loja on-line pode ter um sistema de checkout diferente, o que cria um gargalo de integração [02:25]. O vídeo apresenta o UCP (Universal Commerce Protocol) como a solução: ele padroniza o fluxo, de encontrar o produto até o pagamento [02:35].
+
+Assim, cada plataforma deixa de precisar de uma integração exclusiva para cada loja, o chamado problema N por N [02:54]. O [blog do Google](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/) descreve o mesmo objetivo: um único ponto de integração.
+
+## Camada 3: a prova da autorização
+
+O vídeo lista três perguntas sem resposta nos sistemas atuais: como provar a autorização, como saber que não foi um erro da IA e quem paga se a transação der errado [03:31]. A resposta apresentada é o AP2 (Agent Payments Protocol) [03:45].
+
+Segundo o vídeo, cada passo é assinado de forma criptográfica, do comando inicial ao pagamento, e isso cria uma trilha de auditoria [04:09]. O vídeo compara as credenciais verificáveis a contratos digitais à prova de fraude [04:04]. É uma comparação do vídeo. O [site do protocolo](https://ap2-protocol.org/) fala em prova de intenção que não pode ser negada e em apoio à resolução de disputas.
+
+O vídeo separa os papéis: o UCP define o quê, de quem e por quanto; o AP2 registra quem autorizou, com quais limites e com qual prova [04:22].
+
+## Camada 4: a volta para a pessoa
+
+Para o vídeo, uma mensagem de "pedido confirmado" não basta: o agente precisa de uma forma mais rica de mostrar o resultado [04:49]. Dois protocolos de nomes parecidos cuidam disso [05:42]:
+
+- **A2UI:** define o que aparece na tela, com componentes já aprovados, como formulários e gráficos [05:01].
+- **AG-UI:** leva os eventos do agente até o aplicativo em tempo real [05:22].
+
+O vídeo resume com uma imagem: o A2UI é a planta baixa, e o AG-UI é a fiação [05:42]. A [documentação do AG-UI](https://docs.ag-ui.com/introduction) reconhece que os nomes confundem e faz a mesma separação.
+
+## O que ainda está em aberto
+
+O vídeo diz que a questão já não é se essa economia virá, mas quando e onde [06:56]. É uma previsão, e os protocolos ainda mudam. O AP2, por exemplo, está na versão 0.2 e foi doado à FIDO Alliance, segundo o site do protocolo consultado em dezembro de 2026.
+
+## Perguntas frequentes
+
+### Qual é a diferença entre MCP e A2A?
+
+Segundo o vídeo, o MCP liga o agente a ferramentas e dados, e o A2A liga um agente a outro [02:04].
+
+### O UCP faz o pagamento?
+
+No vídeo, o UCP define os detalhes da transação, e o AP2 cuida da confiança: quem autorizou, com quais limites e com qual prova [04:24].
+
+### Preciso dos seis protocolos?
+
+O vídeo não trata disso. Ele diz que cada protocolo resolve um problema específico e se apoia no anterior [06:50].
+
+## Fontes
+
+- [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol): Anúncio da Anthropic. Sustenta que o MCP foi criado na empresa e é um padrão aberto para ligar sistemas de IA a fontes de dados.
+- [Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/): Anúncio do Google. Sustenta que o A2A foi lançado pelo Google como protocolo aberto, com mais de 50 parceiros.
+- [Under the Hood: Universal Commerce Protocol (UCP)](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/): Blog do Google para desenvolvedores. Sustenta que o UCP padroniza a jornada de compra, da descoberta à gestão do pedido, e reduz as integrações N x N a um único ponto.
+- [Agent Payments Protocol (AP2)](https://ap2-protocol.org/): Site do protocolo. Sustenta as três questões (autorização, autenticidade e responsabilidade), a trilha de auditoria criptográfica e a versão 0.2, com doação à FIDO Alliance.
+- [AG-UI Overview](https://docs.ag-ui.com/introduction): Documentação do AG-UI. Sustenta que o A2UI é uma especificação de interface gerada por agentes e que o AG-UI conecta agentes a aplicações por eventos.
+
+Revisado por processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei em 28 de dezembro de 2026.
 
 Assuntos: [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica), [Salesforce e vendas](https://mauricio.issei.com.br/temas/salesforce-e-vendas)
 

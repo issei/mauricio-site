@@ -2,7 +2,7 @@
 
 Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.
 
-9 páginas · 26 vídeos, 18 com artigo.
+9 páginas · 26 vídeos, 19 com artigo.
 
 ## Comece por aqui
 
@@ -29,6 +29,7 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 - [Decifrando People Analytics: Como Transformar Dados em Decisões Estratégicas de RH](https://mauricio.issei.com.br/videos/decifrando-people-analytics-como-transformar-dados-em) — 23 de setembro de 2026
 - [A Arquitetura da Mente: Filosofia, Metacognição e Liderança Estratégica](https://mauricio.issei.com.br/videos/a-arquitetura-da-mente-filosofia-metacognicao-e-lideranca) — 23 de setembro de 2026
 - [A ILUSÃO DAS IDEIAS: O que a Ciência Realmente Diz Sobre Criatividade e Brainstorming](https://mauricio.issei.com.br/videos/a-ilusao-das-ideias-o-que-a-ciencia-realmente-diz-sobre) — 1 de setembro de 2026
+- [O Tempo da Oportunidade: Por que o Momento é Tudo](https://mauricio.issei.com.br/videos/o-tempo-da-oportunidade-por-que-o-momento-e-tudo) — 13 de agosto de 2026
 - [O Paradoxo do Artífice: Por que a Maestria Técnica às vezes fica Invisível? (E como resolver)](https://mauricio.issei.com.br/videos/o-paradoxo-do-artifice-por-que-a-maestria-tecnica-as-vezes) — 7 de agosto de 2026
 - [Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira](https://mauricio.issei.com.br/videos/blue-lock-a-filosofia-do-sucesso-e-como-aplica-la-na-sua) — 17 de julho de 2026
 - [A Alquimia do Poder](https://mauricio.issei.com.br/videos/a-alquimia-do-poder) — 10 de junho de 2026
@@ -44,7 +45,6 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 ## Vídeos sem artigo
 
 - [O IPO DA ANTHROPIC É O MAIOR TESTE DE ESTRESSE DO MERCADO DE CAPITAIS E DA INTELIGÊNCIA ARTIFICIAL!](https://mauricio.issei.com.br/videos/o-ipo-da-anthropic-e-o-maior-teste-de-estresse-do-mercado) — 5 de novembro de 2026
-- [O Tempo da Oportunidade: Por que o Momento é Tudo](https://mauricio.issei.com.br/videos/o-tempo-da-oportunidade-por-que-o-momento-e-tudo) — 13 de agosto de 2026
 - [Arquitetura Hexagonal  ROI](https://mauricio.issei.com.br/videos/arquitetura-hexagonal-roi) — 4 de maio de 2026
 - [Mitos da Gestão: Por que as práticas tradicionais estão sabotando sua empresa?](https://mauricio.issei.com.br/videos/mitos-da-gestao-por-que-as-praticas-tradicionais-estao) — 13 de abril de 2026
 - [TI  De Suporte a Valor](https://mauricio.issei.com.br/videos/ti-de-suporte-a-valor) — 22 de março de 2026

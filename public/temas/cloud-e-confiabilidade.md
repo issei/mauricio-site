@@ -2,7 +2,7 @@
 
 AWS, infraestrutura como código, serverless e a engenharia de confiabilidade que mantém sistemas de pé em produção.
 
-3 páginas · 30 vídeos, 24 com artigo.
+3 páginas · 30 vídeos, 25 com artigo.
 
 ## Comece por aqui
 
@@ -40,13 +40,13 @@ AWS, infraestrutura como código, serverless e a engenharia de confiabilidade qu
 - [AWS Transit Gateway](https://mauricio.issei.com.br/videos/aws-transit-gateway) — 4 de novembro de 2025
 - [Datadog  Do Caos à Clareza](https://mauricio.issei.com.br/videos/datadog-do-caos-a-clareza) — 31 de outubro de 2025
 - [A Confiabilidade do Sistema](https://mauricio.issei.com.br/videos/a-confiabilidade-do-sistema) — 31 de outubro de 2025
+- [O Pipeline Inteligente](https://mauricio.issei.com.br/videos/o-pipeline-inteligente) — 31 de outubro de 2025
 
 ## Vídeos sem artigo
 
 - [Arquitetura de DNS na AWS: Centralizado vs. Distribuído em Ambientes Multi-Account](https://mauricio.issei.com.br/videos/arquitetura-de-dns-na-aws-centralizado-vs-distribuido-em) — 23 de setembro de 2026
 - [Rompendo o Limite Serverless](https://mauricio.issei.com.br/videos/rompendo-o-limite-serverless) — 29 de janeiro de 2026
 - [AWS CloudFormation](https://mauricio.issei.com.br/videos/aws-cloudformation) — 21 de novembro de 2025
-- [O Pipeline Inteligente](https://mauricio.issei.com.br/videos/o-pipeline-inteligente) — 31 de outubro de 2025
 - [Construindo para a Falha](https://mauricio.issei.com.br/videos/construindo-para-a-falha) — 27 de outubro de 2025
 - [Padrões Kubernetes](https://mauricio.issei.com.br/videos/padroes-kubernetes) — 27 de outubro de 2025
 
