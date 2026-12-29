@@ -15,7 +15,7 @@ import { tmpdir } from 'node:os';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { build, escolheDestaque, prateleirasDoIndice, duracaoRelogio, artigosDoYaml, acervoDoTema, resumoDoAcervo, inicioDoTema, loadContent, parseVtt, paragrafos, slugify, duracaoPt, dataPt, validate, run, avisos, problemasDoArtigo, STATUS_PERMITIDOS_FASE_1 } from '../scripts/gen-videos.mjs';
+import { artigoHtml, renderVideo, build, escolheDestaque, prateleirasDoIndice, duracaoRelogio, artigosDoYaml, acervoDoTema, resumoDoAcervo, inicioDoTema, loadContent, parseVtt, paragrafos, slugify, duracaoPt, dataPt, validate, run, avisos, problemasDoArtigo, STATUS_PERMITIDOS_FASE_1 } from '../scripts/gen-videos.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FIXTURES = join(ROOT, 'tests/fixtures/videos');
@@ -360,4 +360,17 @@ test('pagina: sem ficha, fora do noindex, e o catálogo leva à página com selo
   assert.match(indice, /<span class="selo">Artigo<\/span>/);
   assert.doesNotMatch(indice, /\/videos\/um-video/);
   assert.match(out['src/temas/ia.html'], /href="\/pagina-do-artigo"/);
+});
+
+test('artigo: lista numerada vira <ol>, e negrito aceita itálico dentro', () => {
+  assert.equal(artigoHtml('1. **Sondar:** testar\n2. Sentir', 'X').html, '<ol><li><strong>Sondar:</strong> testar</li><li>Sentir</li></ol>');
+  assert.equal(artigoHtml('3. Três', 'X').html, '<ol start="3"><li>Três</li></ol>');
+  assert.equal(artigoHtml('2025 foi o ano. Depois', 'X').html, '<p>2025 foi o ano. Depois</p>');
+  assert.equal(artigoHtml('**Dono (*data owner*):** cuida. **Outro** e *só* itálico', 'X').html,
+    '<p><strong>Dono (<em>data owner</em>):</strong> cuida. <strong>Outro</strong> e <em>só</em> itálico</p>');
+});
+
+test('ficha sem descrição mostra "Sem descrição.", e não um parágrafo vazio', () => {
+  const v = video({ temas: ['t'], youtube: { titulo: 'Um vídeo', publicado_em: '2025-01-01', descricao: '' } });
+  assert.match(renderVideo(v, { t: { nome: 'T' } }).html, /Sobre o vídeo<\/h2>\n<p>Sem descrição\.<\/p>/);
 });
