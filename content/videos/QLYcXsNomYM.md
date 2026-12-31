@@ -2,7 +2,10 @@
 id: QLYcXsNomYM
 slug: os-4-riscos-de-produto-de-marty-cagan-e-como-valida-los-no
 status: ficha
-temas: []
+temas:
+  - gestao-e-estrategia
+  - dados-e-decisao
+pagina: /riscos-de-produto
 youtube:
   titulo: Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)
   publicado_em: 2026-12-31

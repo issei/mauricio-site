@@ -1,0 +1,203 @@
+/*
+ * Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery — estilos da página.
+ * Spec: docs/specs/pages/riscos-de-produto/SPEC.md
+ * Base: docs/specs/STYLE_GUIDE.md ("Dark Tech"). Prefixo: .rp-
+ * Todas as cores ficam no :root abaixo.
+ */
+
+:root {
+  --rp-bg: #0d1117;
+  --rp-surface: #161b22;
+  --rp-surface-2: #1c2230;
+  --rp-border: #30363d;
+  --rp-text: #c9d1d9;
+  --rp-heading: #ffffff;
+  --rp-muted: #9da7b3;
+  --rp-link: #58a6ff;
+  --rp-blue: #007bff;
+  --rp-purple: #8a2be2;
+  --rp-grad: linear-gradient(90deg, #007bff, #8a2be2);
+  --rp-brilho-azul: rgba(0, 123, 255, .3);
+  --rp-brilho-roxo: rgba(138, 43, 226, .25);
+  /* Uma cor de apoio por risco; o nome do risco está sempre em texto. */
+  --rp-valor: #3fb950;
+  --rp-uso: #58a6ff;
+  --rp-tec: #bc8cff;
+  --rp-neg: #e3b341;
+  --rp-etica: #ff7b72;
+}
+
+html { background: var(--rp-bg); }
+main#conteudo *, main#conteudo *::before, main#conteudo *::after { box-sizing: border-box; }
+body.rp-body {
+  margin: 0;
+  background: var(--rp-bg);
+  color: var(--rp-text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.rp-body a { color: var(--rp-link); }
+.rp-body a:focus-visible,
+.rp-body button:focus-visible,
+.rp-body input:focus-visible,
+.rp-body select:focus-visible,
+.rp-body textarea:focus-visible,
+.rp-body [tabindex="0"]:focus-visible { outline: 3px solid var(--rp-link); outline-offset: 3px; border-radius: 4px; }
+
+.rp-wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
+.rp-prose { max-width: 48rem; }
+.rp-section { padding: 4rem 0; border-top: 1px solid var(--rp-border); }
+.rp-eyebrow { margin: 0 0 .75rem; font-size: .8125rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--rp-muted); }
+.rp-h2 { margin: 0 0 1rem; color: var(--rp-heading); font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.2; font-weight: 800; }
+.rp-lead { margin: 0 0 2rem; font-size: 1.125rem; max-width: 46rem; }
+.rp-grad { background: var(--rp-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rp-vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Hero ---------- */
+.rp-hero { padding: 4.5rem 0 3.5rem; }
+.rp-hero__title { margin: 0 0 1.25rem; max-width: 56rem; color: var(--rp-heading); font-size: clamp(2rem, 5.5vw, 3.2rem); line-height: 1.12; font-weight: 800; overflow-wrap: break-word; }
+.rp-hero__sub { margin: 0 0 1rem; max-width: 46rem; font-size: 1.25rem; }
+.rp-hero__meta { margin: 0 0 2rem; font-size: .9375rem; color: var(--rp-muted); }
+.rp-ctas { display: flex; flex-wrap: wrap; gap: .75rem; }
+.rp-btn {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 44px;
+  padding: .75rem 1.25rem; border-radius: 10px; font: inherit; font-weight: 700; text-decoration: none;
+  cursor: pointer; transition: transform .15s ease, box-shadow .15s ease;
+}
+.rp-body .rp-btn--primary { background: var(--rp-grad); color: var(--rp-heading); border: 0; font-size: 1.1875rem; }
+.rp-body .rp-btn--ghost { border: 1px solid var(--rp-border); background: transparent; color: var(--rp-heading); }
+.rp-btn:hover { transform: translateY(-2px); box-shadow: 0 0 24px var(--rp-brilho-azul); }
+
+/* ---------- Formatos ---------- */
+.rp-formatos { display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .rp-formatos { grid-template-columns: 1.2fr 1fr; align-items: start; } }
+.rp-midia { padding: 1.5rem; background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 14px; }
+.rp-midia h3 { margin: 0 0 .25rem; color: var(--rp-heading); font-size: 1.2rem; line-height: 1.3; }
+.rp-midia__meta { color: var(--rp-muted); font-size: .9375rem; }
+.rp-midia p { margin: 0 0 .75rem; }
+.rp-yt { position: relative; aspect-ratio: 16 / 9; background: var(--rp-bg); border: 1px solid var(--rp-border); border-radius: 12px; overflow: hidden; }
+.rp-yt img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .75; }
+.rp-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.rp-yt__play {
+  position: absolute; inset: 0; margin: auto; width: max-content; height: max-content;
+  padding: 14px 24px; border: 0; border-radius: 999px; font: 600 1rem 'Inter', sans-serif;
+  color: var(--rp-heading); background: var(--rp-grad); cursor: pointer; box-shadow: 0 0 24px var(--rp-brilho-roxo);
+}
+.rp-midia__links { margin: .75rem 0 0; font-size: .9375rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+
+/* ---------- Síntese: os cinco riscos ---------- */
+.rp-fig { margin: 0; padding: 1.5rem; background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 16px; }
+.rp-fig__t { margin: 1.25rem 0 0; font-size: .9375rem; color: var(--rp-muted); }
+.rp-riscos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+@media (min-width: 640px) { .rp-riscos { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .rp-riscos { grid-template-columns: repeat(5, 1fr); } }
+.rp-risco { padding: 1.1rem; background: var(--rp-bg); border: 1px solid var(--rp-border); border-top: 4px solid var(--rp-cor); border-radius: 12px; }
+.rp-risco p { margin: 0; font-size: .9375rem; }
+.rp-risco p + p { margin-top: .6rem; }
+.rp-body .rp-risco__n { color: var(--rp-cor); font-weight: 800; font-size: 1rem; }
+.rp-body .rp-risco__q { color: var(--rp-heading); font-weight: 700; font-size: 1.05rem; line-height: 1.35; }
+.rp-body .rp-risco__d { color: var(--rp-muted); }
+.rp-risco--valor { --rp-cor: var(--rp-valor); }
+.rp-risco--uso { --rp-cor: var(--rp-uso); }
+.rp-risco--tec { --rp-cor: var(--rp-tec); }
+.rp-risco--neg { --rp-cor: var(--rp-neg); }
+.rp-risco--etica { --rp-cor: var(--rp-etica); }
+
+/* ---------- Artigo completo ---------- */
+.rp-artigo { padding: 4rem 0; border-top: 1px solid var(--rp-border); }
+.rp-artigo__cab { margin-bottom: 2rem; }
+.rp-artigo__cab p { margin: 0 0 .25rem; }
+.rp-artigo h2 { margin: 3rem 0 1rem; color: var(--rp-heading); font-size: 1.75rem; line-height: 1.25; }
+.rp-artigo h3 { margin: 2.25rem 0 .75rem; color: var(--rp-heading); font-size: 1.3rem; line-height: 1.3; }
+.rp-artigo p, .rp-artigo li { overflow-wrap: anywhere; }
+.rp-artigo strong { color: var(--rp-heading); }
+.rp-artigo blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--rp-blue); background: var(--rp-surface); border-radius: 0 10px 10px 0; }
+.rp-artigo blockquote p { margin: 0; }
+.rp-artigo li + li { margin-top: .5rem; }
+.rp-body .rp-cit { color: var(--rp-link); text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; white-space: nowrap; }
+.rp-tabela { margin: 1.5rem 0; overflow-x: auto; border: 1px solid var(--rp-border); border-radius: 10px; }
+.rp-tabela table { width: 100%; border-collapse: collapse; font-size: .9375rem; min-width: 30rem; }
+.rp-tabela th, .rp-tabela td { padding: .7rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rp-border); }
+.rp-tabela thead th { background: var(--rp-surface-2); color: var(--rp-heading); }
+.rp-tabela tbody th { color: var(--rp-heading); font-weight: 600; }
+.rp-sumario { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 14px; }
+.rp-artigo .rp-sumario .rp-sumario__t { margin: 0 0 .5rem; font-size: 1.1rem; }
+.rp-sumario ul { margin: 0; padding-left: 0; list-style: none; columns: 2 16rem; }
+.rp-sumario li + li { margin-top: .25rem; }
+.rp-refs { margin: 0; padding-left: 1.5rem; }
+.rp-refs li { margin: 0 0 1rem; font-size: .9375rem; }
+.rp-refs li:target { background: var(--rp-surface-2); outline: 1px solid var(--rp-link); border-radius: 6px; }
+
+/* Recibo de risco (seção 5.2): campos nativos, contador só com JavaScript. */
+.rp-recibo table { min-width: 52rem; }
+/* Os rótulos ocultos ficam presos à célula: sem isto, eles alargam a página no celular. */
+.rp-recibo td { position: relative; }
+.rp-recibo textarea, .rp-recibo select {
+  width: 100%; min-height: 44px; padding: .5rem .6rem; border: 1px solid var(--rp-border); border-radius: 8px;
+  background: var(--rp-bg); color: var(--rp-text); font: inherit; font-size: .9375rem;
+}
+.rp-recibo textarea { min-width: 14rem; resize: vertical; }
+.rp-recibo select { min-width: 11rem; }
+.rp-recibo__barra, .rp-check__barra { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; justify-content: space-between; margin: 0 0 2rem; }
+.rp-recibo__barra[hidden], .rp-check__barra[hidden] { display: none; }
+.rp-body .rp-recibo__conta, .rp-body .rp-check__conta { margin: 0; color: var(--rp-heading); font-weight: 700; }
+
+/* Checklist (seção 9) */
+.rp-check { margin: 1.5rem 0; padding: 1.5rem; background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 14px; }
+.rp-check__grupos { display: grid; gap: 1.25rem; }
+.rp-check__grupo { margin: 0; padding: 0; border: 0; }
+.rp-check__grupo legend { padding: 0; margin-bottom: .5rem; }
+.rp-check__grupo ul { list-style: none; margin: 0; padding: 0; }
+.rp-check__grupo li { display: grid; grid-template-columns: 1.5rem 1fr; gap: .75rem; align-items: start; }
+.rp-check__grupo li + li { margin-top: .25rem; }
+.rp-check__grupo input { width: 1.25rem; height: 1.25rem; margin: .35rem 0 0; accent-color: var(--rp-blue); }
+.rp-check__grupo label { cursor: pointer; padding: .1rem 0; min-height: 24px; }
+.rp-check .rp-check__barra { margin: 1.5rem 0 0; }
+
+/* ---------- Citar e compartilhar ---------- */
+.rp-citar { margin-top: 3rem; padding: 1.5rem; background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 14px; }
+.rp-artigo .rp-citar h2 { margin: 0 0 .75rem; font-size: 1.3rem; }
+.rp-citar p { margin: 0 0 1rem; overflow-wrap: anywhere; }
+.rp-acoes { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.rp-aviso-copia { font-size: .9375rem; color: var(--rp-muted); min-height: 1.5em; }
+
+.rp-footer { padding: 3rem 0; border-top: 1px solid var(--rp-border); font-size: .9375rem; color: var(--rp-muted); }
+
+/* Atalho de volta ao sumário durante a leitura do artigo (só com JavaScript). */
+.rp-ir-sumario {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 20; max-width: min(22rem, calc(100vw - 2rem));
+  padding: .55rem .9rem; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  font-size: .875rem; font-weight: 600; text-decoration: none;
+  background: var(--rp-surface); border: 1px solid var(--rp-border); border-radius: 999px;
+}
+.rp-body .rp-ir-sumario { color: var(--rp-text); }
+.rp-ir-sumario:hover { border-color: var(--rp-blue); box-shadow: 0 4px 18px var(--rp-brilho-azul); }
+.rp-ir-sumario__atual { font-weight: 400; color: var(--rp-muted); }
+.rp-ir-sumario[hidden] { display: none; }
+
+/* Link "Pular para o conteúdo" */
+.a11y-skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 2147483001; padding: .6rem 1rem;
+  border-radius: 8px; background: var(--rp-surface); color: var(--rp-heading);
+  font-weight: 600; text-decoration: none; border: 2px solid var(--rp-link);
+}
+.a11y-skip:focus { top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rp-btn { transition: none; }
+  .rp-btn:hover { transform: none; }
+}
+
+/* Recibo de risco: rótulo do campo oculto na tabela larga, visível nos cartões do celular. */
+.rp-recibo__rot { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 760px) {
+  .rp-recibo { overflow-x: visible; }
+  .rp-recibo table { min-width: 0; }
+  .rp-recibo thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .rp-recibo tbody, .rp-recibo tr, .rp-recibo tbody th, .rp-recibo td { display: block; }
+  .rp-recibo tr { padding: .75rem .25rem; border-bottom: 1px solid var(--rp-border); }
+  .rp-recibo tbody th, .rp-recibo td { border-bottom: 0; padding: .35rem .6rem; }
+  .rp-recibo__rot { position: static; width: auto; height: auto; margin: 0 0 .25rem; overflow: visible; clip: auto; white-space: normal; display: block; font-size: .875rem; color: var(--rp-muted); }
+  .rp-recibo textarea, .rp-recibo select { min-width: 0; }
+}

@@ -5,9 +5,19 @@
     <link>https://mauricio.issei.com.br/</link>
     <description>Artigos, vídeos e páginas do site de Maurício Yokoyama Issei — engenharia de software, agentes de IA e aprendizagem.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery</title>
+      <link>https://mauricio.issei.com.br/riscos-de-produto</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/riscos-de-produto</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Valor, usabilidade, viabilidade técnica, viabilidade de negócio e ética: que evidência conta para cada risco, com vídeo, recibo de risco e checklist.</description>
+      <category>Gestão e estratégia</category>
+      <category>Dados e decisão</category>
+      <category>Estudo</category>
+    </item>
     <item>
       <title>08 - Trabalho na Era da IA</title>
       <link>https://mauricio.issei.com.br/videos/08-trabalho-na-era-da-ia</link>
@@ -412,14 +422,6 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>O vídeo monta, peça por peça, a arquitetura de uma IA moderna: o erro do agente único, as skills como blocos de conhecimento com revelação progressiva, os playbooks como fluxos de trabalho, o agente como orquestrador, os padrões sequencial e concorrente e a filosofia poucos agentes, muitos playbooks e muitas skills. Vídeo publicado no YouTube em 19 de março de 2026.</description>
       <category>Engenharia agêntica</category>
-    </item>
-    <item>
-      <title>Desvendando Machine Learning: conceitos, aplicações e impactos reais</title>
-      <link>https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O vídeo explica o que é machine learning e como ele difere da programação tradicional, os aprendizados supervisionado e não supervisionado com regressão linear e k-means, o fluxo de trabalho de um modelo, o equilíbrio entre underfitting e overfitting, os hiperparâmetros e o debate entre modelos caixa-preta e modelos interpretáveis. Vídeo publicado no YouTube em 4 de janeiro de 2026.</description>
-      <category>Dados e decisão</category>
     </item>
   </channel>
 </rss>

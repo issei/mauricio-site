@@ -2,7 +2,7 @@
 
 Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a IA.
 
-9 páginas · 26 vídeos, 19 com artigo.
+10 páginas · 26 vídeos, 19 com artigo.
 
 ## Comece por aqui
 
@@ -10,6 +10,7 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 
 ## Páginas e artigos
 
+- [Riscos de produto](https://mauricio.issei.com.br/riscos-de-produto.html) — Estudo · Artigo. Valor, usabilidade, viabilidade técnica, viabilidade de negócio e ética: que evidência conta para cada risco, com vídeo, recibo de risco e checklist.
 - [Delegar à IA](https://mauricio.issei.com.br/a-quem-a-empresa-delega.html) — Estudo · Artigo. Autonomia, autoridade e responsabilidade na era dos agentes de IA: o caso PocketOS, as cinco perguntas antes de ligar um agente e por que a empresa não automatiza a responsabilidade.
 - [Operação Capital Cognitivo](https://mauricio.issei.com.br/operacao-capital-cognitivo.html) — Experimento · Simulador. Simulador executivo de FinOps de IA: investigue a fatura oculta e deduza o framework Useful Intelligence per Dollar (UI/$) defendendo decisões perante um Conselho dinâmico.
 - [Da execução à orquestração do trabalho](https://mauricio.issei.com.br/da-execucao-a-orquestracao.html) — Estudo · Áudio comentado. Um áudio sobre IA e trabalho, com revisão de 56 afirmações: o que a evidência sustenta, o que corrigir enquanto ouve e três cenários.
@@ -55,5 +56,5 @@ Gestão, estratégia e carreira: o que funciona nas empresas e o que muda com a 
 ## Temas próximos
 
 - [Engenharia agêntica](https://mauricio.issei.com.br/temas/engenharia-agentica)
-- [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)
 - [Dados e decisão](https://mauricio.issei.com.br/temas/dados-e-decisao)
+- [Aprendizagem e mente](https://mauricio.issei.com.br/temas/aprendizagem-e-mente)

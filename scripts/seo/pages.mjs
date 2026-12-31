@@ -1648,4 +1648,73 @@ export const PAGES = [
       chips: [{ k: '207', label: '1ª medição' }, { k: '0', label: 'falhas WCAG (axe) fora das exceções' }, { k: 'WCAG', label: '2.2 AA' }, { k: '0', label: 'Testes com leitor de tela' }],
     },
   },
+
+  {
+    slug: 'riscos-de-produto', type: 'Article', tier: 'A', hasMd: true,
+    mdFromMain: true,
+    title: 'Riscos de produto de Marty Cagan e Product Discovery',
+    breadcrumbName: 'Riscos de produto',
+    headline: 'Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery',
+    description: 'Os quatro riscos de produto de Marty Cagan, o quinto risco ético e como o Product Discovery transforma incerteza em evidência antes de construir.',
+    datePublished: '2026-12-31', dateModified: '2026-12-31',
+    section: 'Fundação · Gestão de produto',
+    tags: ['Product Discovery', 'Marty Cagan', 'Gestão de produto', 'Riscos de produto', 'Ética'],
+    keywords: ['Product Discovery', 'descoberta de produto', 'Marty Cagan', 'quatro riscos', 'risco de valor', 'risco de usabilidade', 'viabilidade técnica', 'viabilidade de negócio', 'risco ético', 'Risk Receipt', 'recibo de risco', 'trio de produto', 'Double Diamond', 'Dual Track Agile', 'Teresa Torres', 'Jira Product Discovery', 'gestão de produto'],
+    about: [
+      { name: 'Product Discovery' }, { name: 'Gestão de produto' },
+      { name: 'Riscos de produto' }, { name: 'Ética em produtos digitais' },
+    ],
+    audience: 'Product Managers, Product Designers, Líderes de engenharia, Times de produto digital',
+    citation: [
+      { name: 'CAGAN, Marty. The Four Big Risks. Silicon Valley Product Group, 2017.', url: 'https://www.svpg.com/four-big-risks/' },
+      { name: 'CAGAN, Marty. More PM Problem Areas. Silicon Valley Product Group, 2019.', url: 'https://www.svpg.com/more-pm-problem-areas/' },
+      { name: 'CAGAN, Marty. Coaching – Ethics. Silicon Valley Product Group, 2020.', url: 'https://www.svpg.com/coaching-ethics/' },
+      { name: 'SHALABY, Fathy. The Four Product Risks: What Counts as Evidence for Each. Specky, 2026.', url: 'https://www.specky.space/blog/what-counts-as-evidence-four-product-risks' },
+      { name: 'PRODUCTBOARD. A Step-By-Step Guide for Conducting Better Product Discovery. 2025.', url: 'https://www.productboard.com/blog/step-by-step-framework-for-better-product-discovery/' },
+      { name: 'ATLASSIAN. Compreensão da anatomia de uma ideia no Jira Product Discovery.', url: 'https://www.atlassian.com/br/software/jira/product-discovery/resources/handbook/ideas' },
+      { name: 'TORRES, Sergio. Product discovery passo a passo: como descobrir o que construir. Gestão de Produto, 2026.', url: 'https://gestaodeproduto.com.br/aprender/discovery/product-discovery-passo-a-passo' },
+      { name: 'DTI DIGITAL. Product Discovery: Mitigando os riscos de produto. 2021.', url: 'https://www.dtidigital.com.br/blog/product-discovery-mitigando-os-riscos-de-produto' },
+    ],
+    tldr: {
+      heading: 'Os riscos de produto em uma leitura',
+      lede: 'O Product Discovery é um processo de investigação, experimentação e aprendizado que busca reduzir incertezas antes e durante o investimento no desenvolvimento de uma solução. **Seu propósito não é simplesmente descobrir o que construir, mas produzir evidências suficientes para fundamentar essa decisão.**',
+      points: [
+        '**Quatro riscos e um quinto** — valor, usabilidade, viabilidade técnica e viabilidade de negócio (Cagan, 2017), mais o risco ético (Cagan, 2020).',
+        '**Cada risco pede a sua evidência** — a validação de uma dimensão não implica automaticamente a validação das demais.',
+        '**Protótipo não é prova de valor** — um protótipo impressionante pode gerar entusiasmo sem demonstrar que existe uma necessidade real.',
+        '**Decisão registrada** — seguir, ajustar ou abandonar, com as evidências e os riscos remanescentes documentados.',
+      ],
+      foot: 'O [vídeo sobre os riscos de produto](#assistir), o recibo de risco e o checklist estão nesta página.',
+    },
+    faq: [
+      { q: 'Quais são os quatro riscos de produto de Marty Cagan?', a: 'Risco de valor (os clientes comprarão ou utilizarão?), risco de usabilidade (os usuários conseguirão utilizar?), risco de viabilidade técnica (conseguimos construir?) e risco de viabilidade de negócio (funciona para a empresa?). Em 2020, Cagan defendeu a consideração explícita de uma quinta dimensão: o risco ético (deveríamos construir?).' },
+      { q: 'Quem é responsável por cada risco?', a: 'Segundo Cagan, o Product Manager responde pelos riscos de valor e de viabilidade de negócio, o Product Designer pelo risco de usabilidade e o Lead Engineer pelo risco de viabilidade técnica. A ética vale para todas as pessoas da empresa, e o Product Manager tem responsabilidade especial.' },
+      { q: 'O que é o Risk Receipt?', a: 'É um instrumento proposto pela Specky para registrar afirmações, evidências e avaliações sobre cada dimensão de risco. O registro usa quatro classificações: evidência válida, evidência fraca, não verificada e não examinada.' },
+      { q: 'Um protótipo feito com IA valida um produto?', a: 'Não sozinho. A inteligência artificial generativa reduziu o esforço necessário para produzir protótipos, mas acelerar a construção de uma solução não significa acelerar, na mesma proporção, a validação de seu valor. Uma demonstração técnica pode contribuir para a avaliação da exequibilidade, mas não substitui a investigação do comportamento dos clientes.' },
+    ],
+    extraGraph: [{
+      // VideoObject desta página: ela substitui a ficha do vídeo (campo `pagina:` em
+      // content/videos/QLYcXsNomYM.md), então é a página de exibição dele.
+      // Metadados da coleta do YouTube (Data API) gravada nesse arquivo.
+      '@type': 'VideoObject',
+      '@id': 'https://mauricio.issei.com.br/riscos-de-produto#video',
+      name: 'Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)',
+      description: 'Os quatro grandes riscos de produto de Marty Cagan (valor, usabilidade, viabilidade técnica e viabilidade de negócio), quem lidera cada um, como testá-los e o risco ético.',
+      thumbnailUrl: ['https://i.ytimg.com/vi/QLYcXsNomYM/maxresdefault.jpg', 'https://i.ytimg.com/vi/QLYcXsNomYM/hqdefault.jpg'],
+      uploadDate: '2026-12-31',
+      duration: 'PT9M31S',
+      embedUrl: 'https://www.youtube-nocookie.com/embed/QLYcXsNomYM',
+      url: 'https://www.youtube.com/watch?v=QLYcXsNomYM',
+      inLanguage: 'pt-BR',
+      author: { '@id': 'https://mauricio.issei.com.br/#author' },
+      isPartOf: { '@id': 'https://mauricio.issei.com.br/riscos-de-produto#webpage' },
+    }],
+    og: {
+      eyebrow: 'Gestão de produto · Artigo e vídeo',
+      title: 'Antes de construir, {descubra}',
+      subtitle: 'Os riscos de produto de Marty Cagan e o Product Discovery',
+      thesis: 'Cada risco pede a sua própria evidência.',
+      chips: [{ k: '01', label: 'Valor' }, { k: '02', label: 'Usabilidade' }, { k: '03', label: 'Viabilidade' }, { k: '04', label: 'Ética' }]
+    },
+  },
 ];

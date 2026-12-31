@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Riscos de produto de Marty Cagan e Product Discovery</title>
+  <meta name="description"
+    content="Os quatro riscos de produto de Marty Cagan, o quinto risco ético e como o Product Discovery transforma incerteza em evidência antes de construir." />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' rx='15' fill='%23192A56'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter, sans-serif' font-size='50' font-weight='bold' fill='white'%3EMI%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" data-async-css media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="./riscos-de-produto.css" />
+<!-- consent-default-inline: Consent Mode v2 com tudo negado ANTES do GTM, do gtag.js e do Clarity.
+     Repete o mapeamento de cookie-consent.js (CONSENT_VERSION 2.0) para reaplicar a escolha já gravada. -->
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+    window.__consentDefault = true;
+    try {
+        var cc = JSON.parse(localStorage.getItem('consent_v') || 'null');
+        if (cc && cc.v === '2.0' && cc.categories) {
+            var mk = cc.categories.marketing ? 'granted' : 'denied';
+            gtag('consent', 'update', { ad_storage: mk, ad_user_data: mk, ad_personalization: cc.categories.personalization ? 'granted' : 'denied', analytics_storage: cc.categories.analytics ? 'granted' : 'denied' });
+        }
+    } catch (e) { }
+</script>
+<!-- SITE-HEADER-CSS:START -->
+<style id="sh-css">:root{--sh-altura:3.5rem}html{scroll-padding-top:calc(var(--sh-altura) + 1rem)}.sh{position:sticky;top:0;z-index:2147482000;height:var(--sh-altura);background:rgba(13,17,23,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.2}.sh .sh-in{position:relative;box-sizing:border-box;max-width:72rem;height:100%;margin:0 auto;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.sh .sh-marca{display:inline-flex;align-items:center;min-height:2.75rem;color:#fff;font-weight:700;font-size:1rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}.sh .sh-marca:hover{color:#58a6ff;text-decoration:none}.sh .sh-lista{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.sh .sh-lista a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}.sh .sh-lista a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-lista a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #58a6ff}.sh a:focus-visible,.sh .sh-botao:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}.sh .sh-botao{display:none}.sh .sh-nav{order:2;margin-left:auto}.sh .sh-idioma{order:3;display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;border-radius:8px;color:#c9d1d9;font-size:.9rem;font-weight:600;text-decoration:none}.sh .sh-idioma:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}.sh .sh-busca{order:4;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}.sh .sh-busca:hover{border-color:#58a6ff;color:#fff;text-decoration:none}@media (max-width:639.98px){.sh .sh-marca{font-size:.9rem;white-space:normal;line-height:1.15;min-width:0}.sh .sh-in{gap:.5rem}.sh:not(.sh-js){height:auto;min-height:var(--sh-altura)}.sh:not(.sh-js) .sh-in{flex-wrap:wrap;gap:0 1rem;padding:.25rem 1rem}.sh .sh-busca{order:0;padding:0 .7rem;font-size:.85rem}.sh .sh-idioma{order:0;margin-left:auto}.sh .sh-marca+.sh-busca{margin-left:auto}.sh .sh-nav{order:0;margin-left:0}.sh.sh-js .sh-nav{margin-left:-1rem}.sh.sh-js .sh-botao{margin-left:0;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}.sh.sh-js .sh-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:.5rem 1rem 1rem;background:#0d1117;border-bottom:1px solid rgba(255,255,255,.12)}.sh.sh-js.sh-aberto .sh-lista{display:flex}}.sh-trilha{background:#0d1117;color:#9da7b3;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85rem;line-height:1.3;border-bottom:1px solid rgba(255,255,255,.08)}.sh-trilha ol{box-sizing:border-box;max-width:72rem;margin:0 auto;padding:0 1rem;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5rem}.sh-trilha li{display:flex;align-items:center;gap:.5rem;margin:0;padding:0;min-width:0}.sh-trilha li+li:not(.sh-tambem)::before{content:"›" / "";color:#9da7b3}.sh-trilha ol a{display:inline-flex;align-items:center;min-height:2.75rem;color:#c9d1d9;text-decoration:underline;text-underline-offset:3px}.sh-trilha ol a:hover{color:#fff}.sh-trilha ol a:focus-visible{outline:2px solid #58a6ff;outline-offset:-2px}.sh-trilha .sh-tambem{margin-left:auto;flex-wrap:wrap;gap:0 .5rem}@media (max-width:639.98px){.sh-trilha [aria-current]{display:none}.sh-trilha .sh-tambem{margin-left:0}}</style>
+<!-- SITE-HEADER-CSS:END -->
+  <!-- ============================================================ -->
+<!-- AEO:START — bloco gerado por scripts/seo/build-aeo.mjs (NÃO editar à mão) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GEKLHZYVYX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
+<meta name="author" content="Maurício Yokoyama Issei" />
+<meta name="theme-color" content="#0d1117" />
+<meta name="keywords" content="Product Discovery, descoberta de produto, Marty Cagan, quatro riscos, risco de valor, risco de usabilidade, viabilidade técnica, viabilidade de negócio, risco ético, Risk Receipt, recibo de risco, trio de produto, Double Diamond, Dual Track Agile, Teresa Torres, Jira Product Discovery, gestão de produto" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<link rel="canonical" href="https://mauricio.issei.com.br/riscos-de-produto" />
+<link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/riscos-de-produto.md" title="Riscos de produto de Marty Cagan e Product Discovery — Markdown para IA" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Maurício Yokoyama Issei" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Riscos de produto de Marty Cagan e Product Discovery" />
+<meta property="og:description" content="Os quatro riscos de produto de Marty Cagan, o quinto risco ético e como o Product Discovery transforma incerteza em evidência antes de construir." />
+<meta property="og:url" content="https://mauricio.issei.com.br/riscos-de-produto" />
+<meta property="og:image" content="https://mauricio.issei.com.br/og-riscos-de-produto.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Riscos de produto de Marty Cagan e Product Discovery" />
+<meta property="article:published_time" content="2026-12-31T08:00:00-03:00" />
+<meta property="article:modified_time" content="2026-12-31T10:00:00-03:00" />
+<meta property="article:author" content="Maurício Yokoyama Issei" />
+<meta property="article:section" content="Fundação · Gestão de produto" />
+<meta property="article:tag" content="Product Discovery" />
+<meta property="article:tag" content="Marty Cagan" />
+<meta property="article:tag" content="Gestão de produto" />
+<meta property="article:tag" content="Riscos de produto" />
+<meta property="article:tag" content="Ética" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Riscos de produto de Marty Cagan e Product Discovery" />
+<meta name="twitter:description" content="Os quatro riscos de produto de Marty Cagan, o quinto risco ético e como o Product Discovery transforma incerteza em evidência antes de construir." />
+<meta name="twitter:image" content="https://mauricio.issei.com.br/og-riscos-de-produto.png" />
+<meta name="twitter:creator" content="@mauricioissei" />
+<meta name="twitter:site" content="@mauricioissei" />
+<link rel="stylesheet" href="/aeo.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mauricio.issei.com.br/#website",
+      "url": "https://mauricio.issei.com.br/",
+      "name": "Maurício Yokoyama Issei",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://mauricio.issei.com.br/#author"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mauricio.issei.com.br/#author",
+      "name": "Maurício Yokoyama Issei",
+      "url": "https://mauricio.issei.com.br/",
+      "jobTitle": "Tech Lead | Arquitetura de Soluções, Engenharia de Software e IA",
+      "sameAs": [
+        "https://www.linkedin.com/in/mauricioissei/",
+        "https://github.com/issei",
+        "https://www.youtube.com/@MauricioIssei"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mauricio.issei.com.br/riscos-de-produto#webpage",
+      "url": "https://mauricio.issei.com.br/riscos-de-produto",
+      "name": "Riscos de produto de Marty Cagan e Product Discovery",
+      "isPartOf": {
+        "@id": "https://mauricio.issei.com.br/#website"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "primaryImageOfPage": "https://mauricio.issei.com.br/og-riscos-de-produto.png",
+      "breadcrumb": {
+        "@id": "https://mauricio.issei.com.br/riscos-de-produto#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".aeo-tldr"
+        ]
+      },
+      "mainEntity": {
+        "@id": "https://mauricio.issei.com.br/riscos-de-produto#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mauricio.issei.com.br/riscos-de-produto#article",
+      "isPartOf": {
+        "@id": "https://mauricio.issei.com.br/riscos-de-produto#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://mauricio.issei.com.br/riscos-de-produto#webpage"
+      },
+      "headline": "Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery",
+      "description": "Os quatro riscos de produto de Marty Cagan, o quinto risco ético e como o Product Discovery transforma incerteza em evidência antes de construir.",
+      "author": {
+        "@id": "https://mauricio.issei.com.br/#author"
+      },
+      "publisher": {
+        "@id": "https://mauricio.issei.com.br/#author"
+      },
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "inLanguage": "pt-BR",
+      "image": "https://mauricio.issei.com.br/og-riscos-de-produto.png",
+      "isAccessibleForFree": true,
+      "keywords": "Product Discovery, descoberta de produto, Marty Cagan, quatro riscos, risco de valor, risco de usabilidade, viabilidade técnica, viabilidade de negócio, risco ético, Risk Receipt, recibo de risco, trio de produto, Double Diamond, Dual Track Agile, Teresa Torres, Jira Product Discovery, gestão de produto",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Product Discovery"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gestão de produto"
+        },
+        {
+          "@type": "Thing",
+          "name": "Riscos de produto"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ética em produtos digitais"
+        }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Product Managers, Product Designers, Líderes de engenharia, Times de produto digital"
+      },
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "CAGAN, Marty. The Four Big Risks. Silicon Valley Product Group, 2017.",
+          "url": "https://www.svpg.com/four-big-risks/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "CAGAN, Marty. More PM Problem Areas. Silicon Valley Product Group, 2019.",
+          "url": "https://www.svpg.com/more-pm-problem-areas/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "CAGAN, Marty. Coaching – Ethics. Silicon Valley Product Group, 2020.",
+          "url": "https://www.svpg.com/coaching-ethics/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "SHALABY, Fathy. The Four Product Risks: What Counts as Evidence for Each. Specky, 2026.",
+          "url": "https://www.specky.space/blog/what-counts-as-evidence-four-product-risks"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "PRODUCTBOARD. A Step-By-Step Guide for Conducting Better Product Discovery. 2025.",
+          "url": "https://www.productboard.com/blog/step-by-step-framework-for-better-product-discovery/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "ATLASSIAN. Compreensão da anatomia de uma ideia no Jira Product Discovery.",
+          "url": "https://www.atlassian.com/br/software/jira/product-discovery/resources/handbook/ideas"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "TORRES, Sergio. Product discovery passo a passo: como descobrir o que construir. Gestão de Produto, 2026.",
+          "url": "https://gestaodeproduto.com.br/aprender/discovery/product-discovery-passo-a-passo"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "DTI DIGITAL. Product Discovery: Mitigando os riscos de produto. 2021.",
+          "url": "https://www.dtidigital.com.br/blog/product-discovery-mitigando-os-riscos-de-produto"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mauricio.issei.com.br/riscos-de-produto#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://mauricio.issei.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Conteúdos",
+          "item": "https://mauricio.issei.com.br/catalogo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gestão e estratégia",
+          "item": "https://mauricio.issei.com.br/temas/gestao-e-estrategia"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Riscos de produto"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mauricio.issei.com.br/riscos-de-produto#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais são os quatro riscos de produto de Marty Cagan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Risco de valor (os clientes comprarão ou utilizarão?), risco de usabilidade (os usuários conseguirão utilizar?), risco de viabilidade técnica (conseguimos construir?) e risco de viabilidade de negócio (funciona para a empresa?). Em 2020, Cagan defendeu a consideração explícita de uma quinta dimensão: o risco ético (deveríamos construir?)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem é responsável por cada risco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segundo Cagan, o Product Manager responde pelos riscos de valor e de viabilidade de negócio, o Product Designer pelo risco de usabilidade e o Lead Engineer pelo risco de viabilidade técnica. A ética vale para todas as pessoas da empresa, e o Product Manager tem responsabilidade especial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o Risk Receipt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É um instrumento proposto pela Specky para registrar afirmações, evidências e avaliações sobre cada dimensão de risco. O registro usa quatro classificações: evidência válida, evidência fraca, não verificada e não examinada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Um protótipo feito com IA valida um produto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não sozinho. A inteligência artificial generativa reduziu o esforço necessário para produzir protótipos, mas acelerar a construção de uma solução não significa acelerar, na mesma proporção, a validação de seu valor. Uma demonstração técnica pode contribuir para a avaliação da exequibilidade, mas não substitui a investigação do comportamento dos clientes."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://mauricio.issei.com.br/riscos-de-produto#video",
+      "name": "Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)",
+      "description": "Os quatro grandes riscos de produto de Marty Cagan (valor, usabilidade, viabilidade técnica e viabilidade de negócio), quem lidera cada um, como testá-los e o risco ético.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/QLYcXsNomYM/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/QLYcXsNomYM/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-31",
+      "duration": "PT9M31S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/QLYcXsNomYM",
+      "url": "https://www.youtube.com/watch?v=QLYcXsNomYM",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@id": "https://mauricio.issei.com.br/#author"
+      },
+      "isPartOf": {
+        "@id": "https://mauricio.issei.com.br/riscos-de-produto#webpage"
+      }
+    }
+  ]
+}
+</script>
+<!-- AEO:END -->
+</head>
+
+<body class="rp-body">
+  <a class="a11y-skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- SITE-HEADER:START -->
+<header class="sh" translate="no"><div class="sh-in">
+<a class="sh-marca" href="/">Maurício Yokoyama Issei</a>
+<a class="sh-busca" href="/busca">Buscar</a>
+<button class="sh-botao" type="button" aria-expanded="false" aria-controls="sh-lista">Menu</button>
+<nav class="sh-nav" aria-label="Navegação do site"><ul id="sh-lista" class="sh-lista"><li><a href="/">Início</a></li><li><a href="/curriculo.html">Carreira</a></li><li><a href="/catalogo.html" aria-current="true">Conteúdos</a></li><li><a href="/videos.html">Vídeos</a></li></ul></nav>
+</div></header>
+<script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
+<nav class="sh-trilha" translate="no" aria-label="Você está aqui"><ol><li><a href="/catalogo.html">Conteúdos</a></li><li><a href="/temas/gestao-e-estrategia">Gestão e estratégia</a></li><li aria-current="page">Riscos de produto</li><li class="sh-tambem"><span>Também em:</span> <a href="/temas/dados-e-decisao">Dados e decisão</a></li></ol></nav>
+<!-- SITE-HEADER:END -->
+  <main id="conteudo">
+
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="rp-hero" aria-labelledby="hero-titulo">
+      <div class="rp-wrap">
+        <p class="rp-eyebrow">Gestão de produto · Artigo</p>
+        <!-- NATUREZA:START --><p class="nat-rotulo" style="margin:0 0 .75rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:inherit">Natureza: Estudo</p><!-- NATUREZA:END -->
+        <h1 id="hero-titulo" class="rp-hero__title">Antes de construir, descubra: <span class="rp-grad">os riscos de produto de Marty Cagan</span> e o papel do Product Discovery</h1>
+        <p class="rp-hero__sub">Como transformar incertezas em evidências, evitar investimentos em soluções equivocadas e construir produtos que gerem valor real para clientes e negócios.</p>
+        <p class="rp-hero__meta">Maurício Yokoyama Issei · Dezembro de 2026 · Texto de cerca de 20 minutos e vídeo de 9 minutos · 8 fontes</p>
+        <div class="rp-ctas">
+          <a class="rp-btn rp-btn--primary" href="#artigo">Ler o artigo</a>
+          <a class="rp-btn rp-btn--ghost" href="#assistir">Assistir ao vídeo</a>
+          <a class="rp-btn rp-btn--ghost" href="#art-9-checklist-pratico-de-product-discovery">Ir para o checklist</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMATOS ================= -->
+    <section id="formatos" class="rp-section" aria-labelledby="formatos-titulo">
+      <div class="rp-wrap">
+        <p class="rp-eyebrow">Vídeo · Texto</p>
+        <h2 id="formatos-titulo" class="rp-h2">Duas formas de entrar no mesmo assunto</h2>
+        <p class="rp-lead">O vídeo apresenta os quatro riscos, quem lidera cada um, como testá-los e o quinto risco, a ética. O texto completo traz as tabelas, os exemplos, o recibo de risco, o checklist e as fontes.</p>
+        <div class="rp-formatos">
+          <section id="assistir" class="rp-midia" aria-labelledby="assistir-titulo">
+            <h3 id="assistir-titulo">Vídeo: Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)</h3>
+            <p class="rp-midia__meta">9 minutos e 31 segundos · canal do autor no YouTube</p>
+            <div class="rp-yt" data-yt="QLYcXsNomYM" data-title="Vídeo: Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)">
+              <img src="https://i.ytimg.com/vi/QLYcXsNomYM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <button type="button" class="rp-yt__play" hidden aria-describedby="assistir-titulo"><span aria-hidden="true">▶ </span>Assistir aqui</button>
+            </div>
+            <p class="rp-midia__links"><a href="https://www.youtube.com/watch?v=QLYcXsNomYM" rel="noopener">Abrir no YouTube</a></p>
+          </section>
+          <section class="rp-midia" aria-labelledby="ler-titulo">
+            <h3 id="ler-titulo">Texto completo</h3>
+            <p class="rp-midia__meta">10 seções · 8 fontes · recibo de risco e checklist para preencher</p>
+            <p>Cada número entre colchetes leva à fonte. Os exemplos do assistente comercial são hipotéticos.</p>
+            <p>O recibo de risco e o checklist funcionam nesta página. Nada do que você escreve ou marca sai do seu navegador, e nada fica gravado quando você fecha a página.</p>
+            <p class="rp-midia__links"><a href="#artigo">Ir para o artigo</a> <a href="#art-11-referencias">Ver as fontes</a></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SÍNTESE ================= -->
+    <section id="sintese" class="rp-section" aria-labelledby="sintese-titulo">
+      <div class="rp-wrap">
+        <p class="rp-eyebrow">Síntese</p>
+        <h2 id="sintese-titulo" class="rp-h2">Cinco riscos, cinco perguntas</h2>
+        <p class="rp-lead">Cada risco pede a sua própria evidência. Vencer um deles não vence os outros.</p>
+        <figure class="rp-fig" id="figura-riscos" aria-labelledby="figura-riscos-t">
+          <ol class="rp-riscos" role="list">
+            <li class="rp-risco rp-risco--valor"><p class="rp-risco__n">1 · Valor</p><p class="rp-risco__q">Os clientes comprarão ou utilizarão?</p><p class="rp-risco__d">Lidera: Product Manager</p><p class="rp-risco__e">Evidência mais forte: compromisso de adoção, investimento ou compra</p></li>
+            <li class="rp-risco rp-risco--uso"><p class="rp-risco__n">2 · Usabilidade</p><p class="rp-risco__q">Os usuários conseguirão utilizar?</p><p class="rp-risco__d">Lidera: Product Designer</p><p class="rp-risco__e">Evidência mais forte: execução autônoma de tarefas</p></li>
+            <li class="rp-risco rp-risco--tec"><p class="rp-risco__n">3 · Viabilidade técnica</p><p class="rp-risco__q">Conseguimos construir?</p><p class="rp-risco__d">Lidera: Lead Engineer</p><p class="rp-risco__e">Evidência mais forte: experimento representativo das condições reais</p></li>
+            <li class="rp-risco rp-risco--neg"><p class="rp-risco__n">4 · Viabilidade de negócio</p><p class="rp-risco__q">Funciona para a empresa?</p><p class="rp-risco__d">Lidera: Product Manager</p><p class="rp-risco__e">Evidência mais forte: custos calculados e condições operacionais verificadas</p></li>
+            <li class="rp-risco rp-risco--etica"><p class="rp-risco__n">5 · Ético</p><p class="rp-risco__q">Deveríamos construir?</p><p class="rp-risco__d">Todas as pessoas da empresa; o Product Manager tem responsabilidade especial</p><p class="rp-risco__e">Evidência mais forte: avaliação explícita dos potenciais impactos</p></li>
+          </ol>
+          <figcaption id="figura-riscos-t" class="rp-fig__t">Os quatro riscos de Cagan (2017) e o quinto, ético (2020), com a evidência mais forte de cada um. Fonte: seções 3 e 5.1 do artigo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= ARTIGO COMPLETO ================= -->
+    <article id="artigo" class="rp-artigo" aria-labelledby="artigo-titulo">
+      <div class="rp-wrap rp-prose">
+        <header class="rp-artigo__cab">
+          <p class="rp-eyebrow">Artigo completo</p>
+          <h2 id="artigo-titulo" class="rp-h2">Antes de construir, descubra</h2>
+          <p>Fontes consultadas em 30 de dezembro de 2026. As mesmas oito fontes estão na descrição do vídeo.</p>
+        </header>
+<nav class="rp-sumario" aria-labelledby="rp-sumario-t"><h2 id="rp-sumario-t" class="rp-sumario__t">Sumário do artigo</h2><ul role="list"><li><a href="#art-1-o-problema-de-construir-antes-de-validar">1. O problema de construir antes de validar</a></li><li><a href="#art-2-o-processo-de-product-discovery">2. O processo de Product Discovery</a></li><li><a href="#art-3-os-quatro-grandes-riscos-de-marty-cagan">3. Os quatro grandes riscos de Marty Cagan</a></li><li><a href="#art-4-a-independencia-entre-os-riscos">4. A independência entre os riscos</a></li><li><a href="#art-5-evidencias-de-produto-na-era-da-inteligencia-artificial">5. Evidências de produto na era da inteligência artificial</a></li><li><a href="#art-6-product-discovery-na-pratica-o-processo-em-cinco-passos">6. Product Discovery na prática: o processo em cinco passos</a></li><li><a href="#art-7-anatomia-de-uma-ideia-no-jira-product-discovery">7. Anatomia de uma ideia no Jira Product Discovery</a></li><li><a href="#art-8-problemas-comuns-na-gestao-de-produto">8. Problemas comuns na gestão de produto</a></li><li><a href="#art-9-checklist-pratico-de-product-discovery">9. Checklist prático de Product Discovery</a></li><li><a href="#art-10-conclusao-da-capacidade-de-construir-a-capacidade-de-decidir">10. Conclusão: da capacidade de construir à capacidade de decidir</a></li><li><a href="#art-11-referencias">11. Referências</a></li><li><a href="#art-nota-editorial">Nota editorial</a></li></ul></nav>
+<h2 id="art-1-o-problema-de-construir-antes-de-validar">1. O problema de construir antes de validar</h2>
+<p>Uma equipe pode desenvolver um software tecnicamente excelente, com uma interface intuitiva, arquitetura escalável e entrega dentro do prazo, e ainda assim fracassar como produto.</p>
+<p>Isso acontece porque a capacidade de construir uma solução não garante que ela resolva um problema relevante, seja desejada pelos clientes ou faça sentido para o negócio.</p>
+<p>O <strong>Product Discovery (descoberta de produto)</strong> é um processo de investigação, experimentação e aprendizado que busca reduzir essas incertezas antes e durante o investimento no desenvolvimento de uma solução.</p>
+<p>Seu propósito não é simplesmente descobrir o que construir, mas produzir evidências suficientes para fundamentar essa decisão.</p>
+<p>A pergunta deixa de ser apenas <em>"Como vamos construir isso?"</em> e passa a ser <em>"Por que deveríamos investir na construção disso?"</em>.</p>
+<p>Essa mudança de perspectiva está no centro da gestão moderna de produtos digitais.</p>
+<h2 id="art-2-o-processo-de-product-discovery">2. O processo de Product Discovery</h2>
+<h3 id="art-2-1-abordagem-e-objetivos">2.1. Abordagem e objetivos</h3>
+<p>Segundo a Productboard (2025), a descoberta de produto deve estabelecer um ambiente de aprendizado contínuo, orientado à compreensão das necessidades dos usuários e à redução das incertezas associadas às decisões de desenvolvimento. <a class="rp-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
+<p>Seus principais objetivos são:</p>
+<ul><li>Construir produtos valiosos, úteis e viáveis.</li><li>Identificar e mitigar riscos antecipadamente.</li><li>Desenvolver uma cultura de experimentação e aprendizado contínuo.</li><li>Direcionar investimentos para oportunidades relevantes.</li><li>Melhorar continuamente os resultados do produto.</li></ul>
+<p>A dti digital resume a mesma ideia com a definição de Marty Cagan: Product Discovery é um processo para definir um produto valioso, útil e viável. <a class="rp-cit" href="#ref-8" aria-label="Fonte 8">[8]</a></p>
+<h3 id="art-2-2-metodologia-double-diamond">2.2. Metodologia Double Diamond</h3>
+<p>O <em>Double Diamond</em> (Duplo Diamante) organiza a descoberta em dois grandes espaços: compreender o problema e encontrar uma solução adequada.</p>
+<p>Cada diamante possui um momento de divergência, no qual ampliamos as possibilidades, e outro de convergência, no qual selecionamos aquilo que merece aprofundamento.</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 1: Diamante e etapa, Propósito, Exemplo prático"><table><thead><tr><th scope="col">Diamante e etapa</th><th scope="col">Propósito</th><th scope="col">Exemplo prático</th></tr></thead><tbody><tr><th scope="row">1. Compreender</th><td>Investigar necessidades e problemas</td><td>Entrevistar clientes que abandonaram um cadastro</td></tr><tr><th scope="row">1. Definir</th><td>Delimitar o problema relevante</td><td>Identificar dificuldades no envio de documentos</td></tr><tr><th scope="row">2. Idear</th><td>Explorar alternativas de solução</td><td>Imaginar captura automática ou envio simplificado</td></tr><tr><th scope="row">2. Prototipar e testar</th><td>Testar, refinar e encaminhar a solução</td><td>Validar um protótipo com clientes reais</td></tr></tbody></table></div>
+<p>O primeiro diamante ajuda a identificar o problema certo. O segundo ajuda a encontrar uma maneira adequada de resolvê-lo.</p>
+<p>O processo não precisa ser linear: novas descobertas podem exigir que a equipe retorne às etapas anteriores. <a class="rp-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
+<h3 id="art-2-3-dual-track-agile-descoberta-e-entrega-em-paralelo">2.3. Dual Track Agile: descoberta e entrega em paralelo</h3>
+<p>O <em>Dual Track Agile</em> (Agilidade em Duas Trilhas) organiza o trabalho em duas atividades complementares.</p>
+<ul><li><strong>Discovery:</strong> reduzir incertezas sobre o que construir.</li><li><strong>Delivery:</strong> construir, disponibilizar e sustentar a solução.</li></ul>
+<p>Enquanto determinadas soluções estão sendo desenvolvidas, outras oportunidades podem estar sendo investigadas.</p>
+<p>A Productboard descreve a descoberta como uma segunda trilha, que complementa e antecede a entrega. <a class="rp-cit" href="#ref-5" aria-label="Fonte 5">[5]</a></p>
+<p>Isso não significa necessariamente criar duas equipes independentes. A descoberta e a entrega são atividades complementares do desenvolvimento de produto.</p>
+<h3 id="art-2-4-cadencia-e-dinamica-discovery-continuo">2.4. Cadência e dinâmica: Discovery contínuo</h3>
+<p>A descoberta não deve acontecer exclusivamente no início de um projeto.</p>
+<p>Conforme a abordagem de Teresa Torres, apresentada pelo portal Gestão de Produto (2026), o contato semanal com clientes permite incorporar aprendizado à rotina da equipe. <a class="rp-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
+<p>Essa atividade deve envolver o <em>Product Trio</em> (Trio de Produto):</p>
+<ul><li><strong>Product Manager (gerente de produto):</strong> valor e negócio.</li><li><strong>Product Designer (designer de produto):</strong> experiência e usabilidade.</li><li><strong>Lead Engineer (líder de engenharia):</strong> viabilidade técnica.</li></ul>
+<p>A colaboração entre essas três perspectivas permite que as decisões sejam avaliadas simultaneamente sob a ótica do cliente, do negócio e da tecnologia. <a class="rp-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="rp-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
+<h2 id="art-3-os-quatro-grandes-riscos-de-marty-cagan">3. Os quatro grandes riscos de Marty Cagan</h2>
+<p>Em dezembro de 2017, Marty Cagan publicou o artigo <em>The Four Big Risks</em>, no Silicon Valley Product Group (SVPG), estabelecendo quatro dimensões fundamentais de risco que devem ser consideradas pelas equipes de produto. Segundo ele, equipes fortes enfrentam os grandes riscos cedo, em especial o risco de valor e o risco de negócio. <a class="rp-cit" href="#ref-1" aria-label="Fonte 1">[1]</a></p>
+<p>Em 2020, no artigo <em>Coaching – Ethics</em>, defendeu a consideração explícita de uma quinta dimensão: o risco ético. <a class="rp-cit" href="#ref-3" aria-label="Fonte 3">[3]</a></p>
+<h3 id="art-visao-comparativa-dos-cinco-riscos">Visão comparativa dos cinco riscos</h3>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 2: Risco, Pergunta central, Principal responsável"><table><thead><tr><th scope="col">Risco</th><th scope="col">Pergunta central</th><th scope="col">Principal responsável</th></tr></thead><tbody><tr><th scope="row">Valor</th><td>Os clientes comprarão ou utilizarão?</td><td>Product Manager</td></tr><tr><th scope="row">Usabilidade</th><td>Os usuários conseguirão utilizar?</td><td>Product Designer</td></tr><tr><th scope="row">Viabilidade técnica</th><td>Conseguimos construir?</td><td>Lead Engineer</td></tr><tr><th scope="row">Viabilidade de negócio</th><td>Funciona para a empresa?</td><td>Product Manager</td></tr><tr><th scope="row">Ético</th><td>Deveríamos construir?</td><td>Todas as pessoas da empresa; o Product Manager tem responsabilidade especial</td></tr></tbody></table></div>
+<h3 id="art-3-1-risco-de-valor-value-risk">3.1. Risco de valor — Value Risk</h3>
+<p><strong>Os clientes realmente querem essa solução?</strong></p>
+<p>O risco de valor representa a possibilidade de construir algo que não desperte interesse suficiente para justificar sua adoção.</p>
+<p>Imagine uma instituição financeira que desenvolva um assistente inteligente para recomendar produtos aos seus executivos comerciais.</p>
+<p>Embora a ferramenta funcione perfeitamente, os executivos podem preferir seus métodos atuais de trabalho ou não perceber benefícios suficientes para modificar seus hábitos.</p>
+<p>Nesse caso, o problema não está na tecnologia, mas na percepção de valor.</p>
+<p><strong>Exemplos de evidências:</strong></p>
+<ul><li>Clientes aceitam participar de um piloto que exige dedicação de tempo.</li><li>Usuários substituem voluntariamente uma ferramenta existente.</li><li>Compradores realizam reservas ou pré-compras.</li><li>Clientes já investem recursos em soluções alternativas para o mesmo problema.</li></ul>
+<p>Demonstrar interesse verbal é diferente de assumir um compromisso concreto. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<h3 id="art-3-2-risco-de-usabilidade-usability-risk">3.2. Risco de usabilidade — Usability Risk</h3>
+<p><strong>Os usuários conseguem utilizar a solução?</strong></p>
+<p>Uma solução pode resolver um problema relevante, mas exigir tanto esforço para ser utilizada que acaba sendo abandonada.</p>
+<p>Imagine que o assistente comercial ofereça recomendações úteis, mas exija o preenchimento de numerosos campos, navegação entre diferentes telas e conhecimento de comandos específicos.</p>
+<p>Existe valor potencial, mas a experiência dificulta sua realização.</p>
+<p>Uma maneira de investigar esse risco é apresentar o protótipo a usuários representativos e observar se conseguem realizar tarefas sem auxílio da equipe. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<h3 id="art-3-3-risco-de-viabilidade-tecnica-feasibility-risk">3.3. Risco de viabilidade técnica — Feasibility Risk</h3>
+<p><strong>Conseguimos construir a solução com os recursos disponíveis?</strong></p>
+<p><em>Feasibility</em> significa exequibilidade: a capacidade de implementar uma solução considerando as tecnologias, competências, recursos e prazos disponíveis. A dti digital chama esse risco de risco de execução. <a class="rp-cit" href="#ref-1" aria-label="Fonte 1">[1]</a> <a class="rp-cit" href="#ref-8" aria-label="Fonte 8">[8]</a></p>
+<p>No exemplo do assistente comercial, podem existir dificuldades relacionadas à integração de sistemas, qualidade dos dados, permissões de acesso, desempenho e confiabilidade das recomendações.</p>
+<p>Uma demonstração utilizando dados fictícios não comprova que essas dificuldades foram superadas.</p>
+<p>Uma evidência mais consistente seria executar um fluxo representativo com dados realistas e restrições próximas às do ambiente operacional. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<h3 id="art-3-4-risco-de-viabilidade-de-negocio-business-viability-risk">3.4. Risco de viabilidade de negócio — Business Viability Risk</h3>
+<p><strong>A solução funciona para a empresa como um todo?</strong></p>
+<p>Uma solução desejada pelos clientes, fácil de utilizar e tecnicamente possível ainda pode ser incompatível com as condições necessárias para sua operação empresarial.</p>
+<p>O assistente comercial pode, por exemplo, apresentar custos operacionais superiores aos benefícios obtidos ou recomendar produtos em desacordo com políticas comerciais.</p>
+<p>A investigação precisa considerar aspectos como:</p>
+<ul><li>Sustentabilidade financeira.</li><li>Estratégia comercial e canais de distribuição.</li><li>Contratos e obrigações legais.</li><li>Capacidade de atendimento e suporte.</li><li>Privacidade, conformidade e posicionamento da marca.</li></ul>
+<p>A viabilidade de negócio exige que o produto funcione não apenas para quem o utiliza, mas também para a organização que o oferece. <a class="rp-cit" href="#ref-1" aria-label="Fonte 1">[1]</a></p>
+<h3 id="art-3-5-o-quinto-risco-ethical-risk">3.5. O quinto risco — Ethical Risk</h3>
+<p><strong>Deveríamos construir essa solução?</strong></p>
+<p>Cagan (2020) argumenta que, quando a ética é tratada exclusivamente dentro da viabilidade de negócio, pode acabar recebendo atenção insuficiente. A viabilidade de negócio já cobre muitas áreas, e raramente existe uma parte interessada responsável explicitamente pela ética. <a class="rp-cit" href="#ref-3" aria-label="Fonte 3">[3]</a></p>
+<p>Considere que o assistente comercial seja capaz de identificar clientes mais vulneráveis e recomendar abordagens que aumentem a conversão explorando essa vulnerabilidade.</p>
+<p>A solução poderia ser tecnicamente possível, comercialmente rentável e fácil de utilizar. Ainda assim, sua implementação poderia ser eticamente questionável.</p>
+<p>A avaliação deve considerar os efeitos sobre clientes, demais partes interessadas, sociedade e meio ambiente.</p>
+<p>A distinção é fundamental: <strong>poder construir não equivale a dever construir.</strong> <a class="rp-cit" href="#ref-3" aria-label="Fonte 3">[3]</a></p>
+<h2 id="art-4-a-independencia-entre-os-riscos">4. A independência entre os riscos</h2>
+<p>Uma das contribuições destacadas pela Specky (2026) é que cada dimensão de risco necessita de evidências próprias. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p>A validação de uma dimensão não implica automaticamente a validação das demais.</p>
+<h3 id="art-exemplo-de-avaliacao-de-um-produto">Exemplo de avaliação de um produto</h3>
+<p>Cenário hipotético de um assistente comercial digital.</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 3: Risco, Situação, Avaliação"><table><thead><tr><th scope="col">Risco</th><th scope="col">Situação</th><th scope="col">Avaliação</th></tr></thead><tbody><tr><th scope="row">Valor</th><td>Não houve compromisso de adoção.</td><td>Não validado</td></tr><tr><th scope="row">Usabilidade</th><td>Usuários concluíram as tarefas propostas.</td><td>Evidenciado</td></tr><tr><th scope="row">Viabilidade técnica</th><td>Fluxo funcional em ambiente representativo.</td><td>Evidenciado</td></tr><tr><th scope="row">Viabilidade de negócio</th><td>Custos operacionais ainda desconhecidos.</td><td>Não validado</td></tr><tr><th scope="row">Ética</th><td>Impactos sobre os clientes não avaliados.</td><td>Não examinado</td></tr></tbody></table></div>
+<p>Conclusão: as evidências existentes não são suficientes para justificar a aprovação integral do produto.</p>
+<p>Essa separação evita que o sucesso de uma demonstração técnica seja interpretado como confirmação de valor comercial.</p>
+<p>Os riscos podem interagir entre si, mas suas evidências não são intercambiáveis.</p>
+<h3 id="art-4-1-o-que-os-dados-sobre-fracasso-de-produtos-indicam">4.1. O que os dados sobre fracasso de produtos indicam?</h3>
+<p>A Specky (2026) apresenta dados de uma análise da CB Insights sobre 431 empresas financiadas por capital de risco que encerraram as atividades desde 2023. Em 385 delas, as causas puderam ser identificadas.</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 4: Causa de fracasso identificada, Percentual das 385 empresas"><table><thead><tr><th scope="col">Causa de fracasso identificada</th><th scope="col">Percentual das 385 empresas</th></tr></thead><tbody><tr><th scope="row">Falta de adequação produto-mercado</th><td>43%</td></tr><tr><th scope="row">Economia unitária insustentável</th><td>19%</td></tr></tbody></table></div>
+<p>Fonte secundária: Specky (2026), citando a CB Insights. As categorias apresentadas não representam a totalidade das causas. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p><em>Product-market fit</em> (adequação produto-mercado) representa o alinhamento entre o produto e as necessidades do mercado.</p>
+<p><em>Unit economics</em> (economia unitária) refere-se à relação econômica entre receitas e custos associados a uma unidade do negócio, como um cliente ou uma transação.</p>
+<p>Os dados ilustram a importância dos riscos de valor e de negócio, mas não devem ser generalizados como taxas universais de fracasso de produtos digitais.</p>
+<h2 id="art-5-evidencias-de-produto-na-era-da-inteligencia-artificial">5. Evidências de produto na era da inteligência artificial</h2>
+<p>A inteligência artificial generativa reduziu o esforço necessário para produzir protótipos, interfaces e demonstrações funcionais. Entretanto, acelerar a construção de uma solução não significa acelerar, na mesma proporção, a validação de seu valor.</p>
+<p>Segundo a Specky, a IA tornou barato provar a viabilidade técnica, mas os outros três riscos continuam a exigir evidências próprias. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p>Um protótipo impressionante pode gerar entusiasmo sem demonstrar que existe uma necessidade real.</p>
+<h3 id="art-5-1-evidencias-fortes-versus-evidencias-fracas">5.1. Evidências fortes versus evidências fracas</h3>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 5: Risco, Evidência fraca, Evidência mais forte"><table><thead><tr><th scope="col">Risco</th><th scope="col">Evidência fraca</th><th scope="col">Evidência mais forte</th></tr></thead><tbody><tr><th scope="row">Valor</th><td>Elogios durante uma apresentação</td><td>Compromisso de adoção, investimento ou compra</td></tr><tr><th scope="row">Usabilidade</th><td>Aprovação visual da interface</td><td>Execução autônoma de tarefas</td></tr><tr><th scope="row">Viabilidade técnica</th><td>Demonstração em condições ideais</td><td>Experimento representativo das condições reais</td></tr><tr><th scope="row">Viabilidade de negócio</th><td>Expectativa de retorno financeiro</td><td>Custos calculados e condições operacionais verificadas</td></tr><tr><th scope="row">Ético</th><td>Ausência de reclamações</td><td>Avaliação explícita dos potenciais impactos</td></tr></tbody></table></div>
+<p>A qualidade de uma evidência depende daquilo que ela efetivamente permite concluir. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p>Uma demonstração técnica pode contribuir para a avaliação da exequibilidade, mas não substitui a investigação do comportamento dos clientes.</p>
+<h3 id="art-5-2-risk-receipt-o-recibo-de-risco">5.2. Risk Receipt: o recibo de risco</h3>
+<p>A Specky (2026) propõe o <em>Risk Receipt</em> (Recibo de Risco), um instrumento para registrar afirmações, evidências e avaliações sobre cada dimensão de risco. <a class="rp-cit" href="#ref-4" aria-label="Fonte 4">[4]</a></p>
+<p>O objetivo é tornar explícita a fundamentação das decisões.</p>
+<p>O registro utiliza quatro classificações:</p>
+<ul><li><strong>Counts — Evidência válida:</strong> sustenta a afirmação examinada.</li><li><strong>Weak — Evidência fraca:</strong> oferece indícios insuficientes.</li><li><strong>Unverified — Não verificada:</strong> existe uma alegação ainda não confirmada.</li><li><strong>Unexamined — Não examinada:</strong> a questão ainda não foi investigada.</li></ul>
+<p>A seguir, um modelo adaptado da proposta original, incluindo o risco ético.</p>
+<div class="rp-tabela rp-recibo" role="region" tabindex="0" aria-label="Recibo de risco: Risco, Afirmação a validar, evidência e classificação" data-recibo><table><thead><tr><th scope="col">Risco</th><th scope="col">Afirmação a validar</th><th scope="col" data-ui>Evidência e referência</th><th scope="col" data-ui>Classificação</th></tr></thead><tbody><tr><th scope="row" id="rec-0">Valor</th><td>Os executivos comerciais adotarão o assistente.</td><td data-ui><label class="rp-recibo__rot" for="rec-ev-0">Evidência e referência: Valor</label><textarea id="rec-ev-0" rows="3" data-rec-ev></textarea></td><td data-ui><label class="rp-recibo__rot" for="rec-cl-0">Classificação: Valor</label><select id="rec-cl-0" data-rec-cl><option value="unexamined" selected>Não examinada</option><option value="unverified">Não verificada</option><option value="weak">Evidência fraca</option><option value="counts">Evidência válida</option></select></td></tr><tr><th scope="row" id="rec-1">Usabilidade</th><td>Os executivos conseguirão gerar recomendações autonomamente.</td><td data-ui><label class="rp-recibo__rot" for="rec-ev-1">Evidência e referência: Usabilidade</label><textarea id="rec-ev-1" rows="3" data-rec-ev></textarea></td><td data-ui><label class="rp-recibo__rot" for="rec-cl-1">Classificação: Usabilidade</label><select id="rec-cl-1" data-rec-cl><option value="unexamined" selected>Não examinada</option><option value="unverified">Não verificada</option><option value="weak">Evidência fraca</option><option value="counts">Evidência válida</option></select></td></tr><tr><th scope="row" id="rec-2">Viabilidade técnica</th><td>A solução consegue integrar os dados necessários.</td><td data-ui><label class="rp-recibo__rot" for="rec-ev-2">Evidência e referência: Viabilidade técnica</label><textarea id="rec-ev-2" rows="3" data-rec-ev></textarea></td><td data-ui><label class="rp-recibo__rot" for="rec-cl-2">Classificação: Viabilidade técnica</label><select id="rec-cl-2" data-rec-cl><option value="unexamined" selected>Não examinada</option><option value="unverified">Não verificada</option><option value="weak">Evidência fraca</option><option value="counts">Evidência válida</option></select></td></tr><tr><th scope="row" id="rec-3">Viabilidade de negócio</th><td>Os benefícios justificam os custos operacionais.</td><td data-ui><label class="rp-recibo__rot" for="rec-ev-3">Evidência e referência: Viabilidade de negócio</label><textarea id="rec-ev-3" rows="3" data-rec-ev></textarea></td><td data-ui><label class="rp-recibo__rot" for="rec-cl-3">Classificação: Viabilidade de negócio</label><select id="rec-cl-3" data-rec-cl><option value="unexamined" selected>Não examinada</option><option value="unverified">Não verificada</option><option value="weak">Evidência fraca</option><option value="counts">Evidência válida</option></select></td></tr><tr><th scope="row" id="rec-4">Ético</th><td>As recomendações respeitam os interesses dos clientes.</td><td data-ui><label class="rp-recibo__rot" for="rec-ev-4">Evidência e referência: Ético</label><textarea id="rec-ev-4" rows="3" data-rec-ev></textarea></td><td data-ui><label class="rp-recibo__rot" for="rec-cl-4">Classificação: Ético</label><select id="rec-cl-4" data-rec-cl><option value="unexamined" selected>Não examinada</option><option value="unverified">Não verificada</option><option value="weak">Evidência fraca</option><option value="counts">Evidência válida</option></select></td></tr></tbody></table></div><div class="rp-recibo__barra" data-ui hidden><p class="rp-recibo__conta" data-rec-conta role="status" aria-live="polite"></p><div class="rp-acoes"><button type="button" class="rp-btn rp-btn--ghost" data-rec-copiar>Copiar o registro de riscos</button></div></div>
+<p>O instrumento não deve ser interpretado como uma certificação de sucesso. Ele registra o conhecimento disponível no momento da decisão e facilita sua revisão posterior.</p>
+<h2 id="art-6-product-discovery-na-pratica-o-processo-em-cinco-passos">6. Product Discovery na prática: o processo em cinco passos</h2>
+<p>O portal Gestão de Produto (2026) apresenta um processo cíclico que conecta objetivos, oportunidades, hipóteses, experimentos e decisões. <a class="rp-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
+<p>O aprendizado de cada ciclo retroalimenta as próximas investigações.</p>
+<h3 id="art-passo-1-definir-o-resultado-desejado">Passo 1 — Definir o resultado desejado</h3>
+<p>O ponto de partida deve ser o resultado que se pretende alcançar, e não uma funcionalidade previamente escolhida.</p>
+<p>É importante distinguir:</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 7: Output — Entrega, Outcome — Resultado"><table><thead><tr><th scope="col">Output — Entrega</th><th scope="col">Outcome — Resultado</th></tr></thead><tbody><tr><th scope="row">Criar um assistente comercial</th><td>Reduzir o tempo de preparação de propostas</td></tr><tr><th scope="row">Desenvolver uma nova interface</th><td>Aumentar a conclusão de cadastros</td></tr><tr><th scope="row">Implementar notificações</th><td>Reduzir contatos desnecessários com o atendimento</td></tr></tbody></table></div>
+<p>A entrega é aquilo que a equipe produz. O resultado é a mudança que essa entrega pretende provocar.</p>
+<h3 id="art-passo-2-descobrir-oportunidades">Passo 2 — Descobrir oportunidades</h3>
+<p>Investigar dificuldades, necessidades e comportamentos dos usuários que possam estar relacionados ao resultado desejado.</p>
+<p>No exemplo comercial, possíveis oportunidades seriam:</p>
+<ul><li>Informações de clientes distribuídas entre diferentes sistemas.</li><li>Dificuldade para identificar produtos adequados.</li><li>Tempo excessivo na preparação de propostas.</li><li>Incerteza sobre regras e condições comerciais.</li></ul>
+<p>Essas oportunidades são hipóteses iniciais de problemas, não constatações. Precisam ser investigadas por entrevistas, observação e análise de dados.</p>
+<h3 id="art-passo-3-formular-hipoteses-de-solucao">Passo 3 — Formular hipóteses de solução</h3>
+<p>Para uma mesma oportunidade, podem existir diferentes alternativas. A <em>Opportunity Solution Tree</em> (Árvore de Oportunidades e Soluções), de Teresa Torres, organiza essas relações. <a class="rp-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
+<p>Uma hipótese precisa estabelecer uma relação verificável entre a solução proposta e o resultado esperado.</p>
+<p>Por exemplo:</p>
+<blockquote><p>Acreditamos que centralizar as informações necessárias à preparação de propostas reduzirá o tempo gasto pelos executivos comerciais. Avaliaremos essa hipótese comparando o tempo de execução das tarefas antes e durante um piloto.</p></blockquote>
+<h3 id="art-passo-4-testar-as-premissas-mais-arriscadas">Passo 4 — Testar as premissas mais arriscadas</h3>
+<p>Antes de desenvolver integralmente uma solução, deve-se investigar as condições das quais depende seu sucesso.</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 8: Risco, Técnicas de investigação"><table><thead><tr><th scope="col">Risco</th><th scope="col">Técnicas de investigação</th></tr></thead><tbody><tr><th scope="row">Valor</th><td>Entrevistas, pilotos, páginas de interesse e MVP concierge</td></tr><tr><th scope="row">Usabilidade</th><td>Protótipos navegáveis e observação de tarefas</td></tr><tr><th scope="row">Viabilidade técnica</th><td>Provas de conceito, experimentos técnicos e avaliação arquitetural</td></tr><tr><th scope="row">Viabilidade de negócio</th><td>Simulação financeira e consulta às áreas envolvidas</td></tr><tr><th scope="row">Ético</th><td>Análise de impactos e investigação de potenciais consequências prejudiciais</td></tr></tbody></table></div>
+<p>Uma <em>PoC — Proof of Concept</em> (Prova de Conceito) é um experimento destinado a verificar uma possibilidade técnica específica.</p>
+<p>Um <em>MVP — Minimum Viable Product</em> (Produto Mínimo Viável) é uma versão reduzida de uma solução utilizada para gerar aprendizado em condições reais.</p>
+<p>No <em>MVP concierge</em>, parte do serviço é executada manualmente pela equipe para investigar seu valor antes de investir na automação.</p>
+<h3 id="art-passo-5-tomar-uma-decisao-fundamentada">Passo 5 — Tomar uma decisão fundamentada</h3>
+<ul><li><strong>Seguir:</strong> as evidências justificam avançar com o investimento, considerando os riscos remanescentes.</li><li><strong>Ajustar:</strong> a oportunidade permanece relevante, mas a solução ou suas premissas precisam ser revistas.</li><li><strong>Abandonar:</strong> as evidências não justificam continuar investindo na alternativa investigada.</li></ul>
+<p>Abandonar uma hipótese durante a descoberta não representa necessariamente um fracasso. Pode representar um investimento desnecessário que foi evitado. <a class="rp-cit" href="#ref-7" aria-label="Fonte 7">[7]</a></p>
+<h2 id="art-7-anatomia-de-uma-ideia-no-jira-product-discovery">7. Anatomia de uma ideia no Jira Product Discovery</h2>
+<p>A Atlassian apresenta uma abordagem na qual a ideia é um objeto persistente de conhecimento, acompanhando a evolução do produto desde sua concepção até a avaliação dos resultados.</p>
+<p>A ideia não é apenas uma solicitação de desenvolvimento. Ela reúne informações que permitem compreender, discutir e fundamentar um investimento. <a class="rp-cit" href="#ref-6" aria-label="Fonte 6">[6]</a></p>
+<h3 id="art-7-1-granularidade-das-ideias">7.1. Granularidade das ideias</h3>
+<p>Nem todas as ideias possuem a mesma dimensão, complexidade ou nível de incerteza.</p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 9: Nível, Característica, Exemplo"><table><thead><tr><th scope="col">Nível</th><th scope="col">Característica</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><th scope="row">Pedregulhos</th><td>Grandes investimentos, com retorno potencial alto e incerteza elevada.</td><td>Desenvolver uma nova plataforma comercial.</td></tr><tr><th scope="row">Pedras</th><td>Investimentos médios, com menos riscos.</td><td>Implementar recomendações inteligentes.</td></tr><tr><th scope="row">Pedrinhas</th><td>Investimentos pequenos e, em geral, simples.</td><td>Simplificar um campo de pesquisa.</td></tr></tbody></table></div>
+<p>A classificação ajuda a evitar comparações inadequadas entre iniciativas de naturezas muito diferentes.</p>
+<h3 id="art-7-2-atributos-essenciais-de-uma-ideia">7.2. Atributos essenciais de uma ideia</h3>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 10: Atributo, Finalidade"><table><thead><tr><th scope="col">Atributo</th><th scope="col">Finalidade</th></tr></thead><tbody><tr><th scope="row">Resumo</th><td>Identificação objetiva da ideia</td></tr><tr><th scope="row">Descrição</th><td>Contextualização do problema, oportunidade e solução</td></tr><tr><th scope="row">Campos</th><td>Metas, prioridade, impacto e esforço</td></tr><tr><th scope="row">Insights — Aprendizados</th><td>Evidências, dados e retornos dos usuários</td></tr><tr><th scope="row">Entrega</th><td>Vinculação aos trabalhos de implementação no Jira</td></tr></tbody></table></div>
+<p>Essa organização permite preservar o contexto que fundamentou uma decisão, mesmo quando a ideia passa por alterações ou envolve diferentes equipes.</p>
+<h3 id="art-7-3-ciclo-de-vida-da-ideia">7.3. Ciclo de vida da ideia</h3>
+<ol><li><strong>Pensamento:</strong> investigar o problema e estabelecer o resultado esperado.</li><li><strong>Experimentação:</strong> avaliar alternativas e testar premissas.</li><li><strong>Criação:</strong> desenvolver e refinar o software funcional.</li><li><strong>Impacto:</strong> disponibilizar a solução, medir seus efeitos e promover melhorias.</li></ol>
+<p>O ciclo não representa um processo rígido em cascata. Novas evidências podem justificar o retorno a uma etapa anterior ou o encerramento da iniciativa. <a class="rp-cit" href="#ref-6" aria-label="Fonte 6">[6]</a></p>
+<h2 id="art-8-problemas-comuns-na-gestao-de-produto">8. Problemas comuns na gestão de produto</h2>
+<p>Em <em>More PM Problem Areas</em>, Marty Cagan (2019) discute comportamentos que comprometem a capacidade das equipes de descobrir novas oportunidades e gerar valor. <a class="rp-cit" href="#ref-2" aria-label="Fonte 2">[2]</a></p>
+<h3 id="art-8-1-jogar-na-defesa">8.1. Jogar na defesa</h3>
+<p>Equipes excessivamente preocupadas em evitar erros podem desenvolver uma postura conservadora, restringindo suas iniciativas às atividades consideradas mais seguras.</p>
+<p>O problema não é a prudência, mas a incapacidade de investigar oportunidades relevantes por receio de falhar.</p>
+<p>Por exemplo, uma equipe pode dedicar sucessivos ciclos de desenvolvimento a pequenas alterações em uma ferramenta comercial sem investigar se o próprio processo comercial deveria ser transformado.</p>
+<h3 id="art-8-2-confundir-otimizacao-com-discovery">8.2. Confundir otimização com Discovery</h3>
+<p>Otimizar uma solução existente é diferente de descobrir novas formas de gerar valor. Cagan chama esse trabalho de captura de valor, e não de criação de valor. <a class="rp-cit" href="#ref-2" aria-label="Fonte 2">[2]</a></p>
+<div class="rp-tabela" role="region" tabindex="0" aria-label="Tabela 11: Otimização, Descoberta de novas oportunidades"><table><thead><tr><th scope="col">Otimização</th><th scope="col">Descoberta de novas oportunidades</th></tr></thead><tbody><tr><th scope="row">Melhorar uma funcionalidade</th><td>Investigar necessidades ainda não atendidas</td></tr><tr><th scope="row">Reduzir atritos existentes</th><td>Questionar o processo atual</td></tr><tr><th scope="row">Aprimorar taxas de conversão</th><td>Explorar novas propostas de valor</td></tr><tr><th scope="row">Comparar pequenas alterações</th><td>Investigar alternativas substancialmente diferentes</td></tr></tbody></table></div>
+<p>O <em>A/B testing</em> (Teste A/B) compara versões de uma experiência para avaliar diferenças em seus resultados.</p>
+<p>É uma técnica útil, mas sua utilização exclusiva em pequenas melhorias pode limitar a capacidade de inovação.</p>
+<h3 id="art-8-3-negligenciar-o-aprendizado-qualitativo">8.3. Negligenciar o aprendizado qualitativo</h3>
+<p>Dados quantitativos e qualitativos desempenham papéis complementares.</p>
+<p>Imagine que os indicadores demonstrem uma elevada taxa de abandono de propostas comerciais.</p>
+<p>Os dados quantitativos permitem identificar onde o abandono acontece. A investigação qualitativa pode revelar que os executivos não compreendem determinadas regras ou não possuem as informações necessárias para continuar.</p>
+<p>Medir o comportamento não significa necessariamente compreender suas causas.</p>
+<h3 id="art-8-4-priorizar-os-riscos-mais-confortaveis">8.4. Priorizar os riscos mais confortáveis</h3>
+<p>Cagan também observa que profissionais de produto podem concentrar esforços naquilo sobre o qual possuem maior controle, deixando questões difíceis para depois.</p>
+<p>A consequência é o refinamento de interfaces e soluções técnicas antes de esclarecer se o produto será desejado ou sustentável.</p>
+<p>O esforço de investigação deve acompanhar a relevância e a incerteza do risco, e não apenas a facilidade de testá-lo. <a class="rp-cit" href="#ref-2" aria-label="Fonte 2">[2]</a></p>
+<h2 id="art-9-checklist-pratico-de-product-discovery">9. Checklist prático de Product Discovery</h2>
+<p>O checklist abaixo sintetiza os conceitos apresentados neste artigo. Ele pode ser utilizado pelo Trio de Produto antes de assumir um novo compromisso de desenvolvimento.</p>
+<div class="rp-check" data-checklist><div class="rp-check__grupos">
+<fieldset class="rp-check__grupo"><legend><strong>Problema e resultado</strong></legend><ul role="list">
+<li><input type="checkbox" id="chk-1" data-check /><label for="chk-1">O resultado desejado está claramente definido.</label></li>
+<li><input type="checkbox" id="chk-2" data-check /><label for="chk-2">Existe uma métrica para avaliar o resultado.</label></li>
+<li><input type="checkbox" id="chk-3" data-check /><label for="chk-3">O problema foi investigado com usuários reais.</label></li>
+<li><input type="checkbox" id="chk-4" data-check /><label for="chk-4">Diferentes oportunidades foram consideradas.</label></li>
+</ul></fieldset>
+<fieldset class="rp-check__grupo"><legend><strong>Hipóteses e experimentação</strong></legend><ul role="list">
+<li><input type="checkbox" id="chk-5" data-check /><label for="chk-5">Foram consideradas alternativas de solução.</label></li>
+<li><input type="checkbox" id="chk-6" data-check /><label for="chk-6">As premissas críticas estão explícitas.</label></li>
+<li><input type="checkbox" id="chk-7" data-check /><label for="chk-7">Os experimentos possuem critérios de sucesso prévios.</label></li>
+<li><input type="checkbox" id="chk-8" data-check /><label for="chk-8">Produto, design e engenharia participam da investigação.</label></li>
+</ul></fieldset>
+<fieldset class="rp-check__grupo"><legend><strong>Avaliação dos riscos</strong></legend><ul role="list">
+<li><input type="checkbox" id="chk-9" data-check /><label for="chk-9">Existem evidências de valor para o usuário.</label></li>
+<li><input type="checkbox" id="chk-10" data-check /><label for="chk-10">A usabilidade foi investigada.</label></li>
+<li><input type="checkbox" id="chk-11" data-check /><label for="chk-11">A viabilidade técnica foi avaliada.</label></li>
+<li><input type="checkbox" id="chk-12" data-check /><label for="chk-12">A viabilidade de negócio foi investigada.</label></li>
+<li><input type="checkbox" id="chk-13" data-check /><label for="chk-13">As implicações éticas foram consideradas.</label></li>
+</ul></fieldset>
+<fieldset class="rp-check__grupo"><legend><strong>Decisão e aprendizado contínuo</strong></legend><ul role="list">
+<li><input type="checkbox" id="chk-14" data-check /><label for="chk-14">As evidências estão documentadas.</label></li>
+<li><input type="checkbox" id="chk-15" data-check /><label for="chk-15">Os riscos remanescentes estão identificados.</label></li>
+<li><input type="checkbox" id="chk-16" data-check /><label for="chk-16">A decisão de seguir, ajustar ou abandonar foi registrada.</label></li>
+<li><input type="checkbox" id="chk-17" data-check /><label for="chk-17">Existe uma cadência de contato com clientes.</label></li>
+<li><input type="checkbox" id="chk-18" data-check /><label for="chk-18">O resultado será monitorado após a entrega.</label></li>
+</ul></fieldset>
+</div>
+<div class="rp-check__barra" data-ui hidden><p class="rp-check__conta" data-check-conta role="status" aria-live="polite"></p><div class="rp-acoes"><button type="button" class="rp-btn rp-btn--ghost" data-check-reiniciar>Reiniciar</button><button type="button" class="rp-btn rp-btn--ghost" data-check-copiar>Copiar o checklist</button></div></div>
+</div>
+<p>O preenchimento integral não garante a ausência de riscos. A qualidade das evidências continua sendo determinante.</p>
+<h2 id="art-10-conclusao-da-capacidade-de-construir-a-capacidade-de-decidir">10. Conclusão: da capacidade de construir à capacidade de decidir</h2>
+<p>O Product Discovery representa uma mudança na maneira de compreender o desenvolvimento de produtos digitais.</p>
+<p>Em vez de avaliar a competência de uma equipe exclusivamente pela sua capacidade de entregar funcionalidades, passa-se a considerar também sua capacidade de investigar problemas, formular hipóteses, produzir evidências e tomar decisões fundamentadas.</p>
+<p>Os riscos de Marty Cagan estabelecem cinco perspectivas complementares para essa investigação:</p>
+<ul><li><strong>Valor:</strong> vale a pena para o cliente?</li><li><strong>Usabilidade:</strong> o cliente consegue utilizar?</li><li><strong>Viabilidade técnica:</strong> conseguimos construir?</li><li><strong>Viabilidade de negócio:</strong> a empresa consegue oferecer e sustentar?</li><li><strong>Ética:</strong> é responsável construir?</li></ul>
+<p>Na era da inteligência artificial, em que a capacidade de produzir software se torna cada vez mais acessível, a competência de decidir o que merece ser construído assume importância ainda maior.</p>
+<p>O diferencial de uma equipe de produto não está somente na velocidade com que transforma ideias em software, mas na qualidade das decisões que antecedem, acompanham e sucedem essa transformação.</p>
+<p><strong>Construir é uma capacidade de execução. Descobrir é uma capacidade de aprendizado. Decidir com evidências é uma capacidade estratégica.</strong></p>
+<h2 id="art-11-referencias">11. Referências</h2>
+<ol class="rp-refs"><li id="ref-1">CAGAN, Marty. <strong>The Four Big Risks</strong>. Silicon Valley Product Group, 4 dez. 2017. <a href="https://www.svpg.com/four-big-risks/" rel="noopener">svpg.com</a></li><li id="ref-2">CAGAN, Marty. <strong>More PM Problem Areas</strong>. Silicon Valley Product Group, 16 jan. 2019. <a href="https://www.svpg.com/more-pm-problem-areas/" rel="noopener">svpg.com</a></li><li id="ref-3">CAGAN, Marty. <strong>Coaching – Ethics</strong>. Silicon Valley Product Group, 28 jan. 2020. <a href="https://www.svpg.com/coaching-ethics/" rel="noopener">svpg.com</a></li><li id="ref-4">SHALABY, Fathy. <strong>The Four Product Risks: What Counts as Evidence for Each</strong>. Specky, 16 out. 2026. Atualizado em 30 dez. 2026. <a href="https://www.specky.space/blog/what-counts-as-evidence-four-product-risks" rel="noopener">specky.space</a></li><li id="ref-5">PRODUCTBOARD. <strong>A Step-By-Step Guide for Conducting Better Product Discovery</strong>. 19 mar. 2025. <a href="https://www.productboard.com/blog/step-by-step-framework-for-better-product-discovery/" rel="noopener">productboard.com</a></li><li id="ref-6">ATLASSIAN. <strong>Compreensão da anatomia de uma ideia no Jira Product Discovery</strong>. Manual do Jira Product Discovery. Sem data de publicação. <a href="https://www.atlassian.com/br/software/jira/product-discovery/resources/handbook/ideas" rel="noopener">atlassian.com</a></li><li id="ref-7">TORRES, Sergio. <strong>Product discovery passo a passo: como descobrir o que construir</strong>. Gestão de Produto, revisado em 8 dez. 2026. <a href="https://gestaodeproduto.com.br/aprender/discovery/product-discovery-passo-a-passo" rel="noopener">gestaodeproduto.com.br</a></li><li id="ref-8">DTI DIGITAL. <strong>Product Discovery: Mitigando os riscos de produto</strong>. 5 jul. 2021. Atualizado em 16 set. 2025. <a href="https://www.dtidigital.com.br/blog/product-discovery-mitigando-os-riscos-de-produto" rel="noopener">dtidigital.com.br</a></li></ol>
+<h2 id="art-nota-editorial">Nota editorial</h2>
+<ul><li>As oito fontes foram consultadas em 30 de dezembro de 2026, sem acrescentar referências externas. Elas são as mesmas da descrição do vídeo.</li><li>Os exemplos relacionados ao assistente comercial são hipotéticos e foram elaborados para fins didáticos.</li><li>A inclusão do risco ético no Risk Receipt é uma adaptação editorial, combinando a proposta da Specky com a contribuição de Cagan de 2020.</li><li>Os dados estatísticos da CB Insights foram obtidos por meio da referência secundária da Specky, sem validação independente da pesquisa original.</li><li>O conteúdo da página da Atlassian foi conferido na versão em inglês do mesmo manual, porque a versão em português não abriu na consulta.</li><li>Os modelos preenchíveis e o checklist são sínteses didáticas elaboradas para este artigo, não reproduções dos instrumentos originais.</li></ul>
+        <section class="rp-citar" id="citar" aria-labelledby="citar-titulo" data-compartilhar>
+          <h2 id="citar-titulo">Como citar e compartilhar</h2>
+          <p id="citacao-apa">Issei, M. Y. (2026). <em>Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery</em>. https://mauricio.issei.com.br/riscos-de-produto</p>
+          <div class="rp-acoes">
+            <button type="button" class="rp-btn rp-btn--ghost" data-copiar="citacao" hidden>Copiar a citação</button>
+            <button type="button" class="rp-btn rp-btn--ghost" data-copiar="link" hidden>Copiar o link</button>
+            <button type="button" class="rp-btn rp-btn--ghost" data-partilhar hidden>Compartilhar…</button>
+            <a class="rp-btn rp-btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmauricio.issei.com.br%2Friscos-de-produto" rel="noopener">LinkedIn</a>
+            <a class="rp-btn rp-btn--ghost" href="https://wa.me/?text=Antes%20de%20construir%2C%20descubra%3A%20os%20riscos%20de%20produto%20de%20Marty%20Cagan%20https%3A%2F%2Fmauricio.issei.com.br%2Friscos-de-produto" rel="noopener">WhatsApp</a>
+            <a class="rp-btn rp-btn--ghost" href="mailto:?subject=Antes%20de%20construir%2C%20descubra%3A%20os%20riscos%20de%20produto%20de%20Marty%20Cagan&amp;body=https%3A%2F%2Fmauricio.issei.com.br%2Friscos-de-produto">E-mail</a>
+          </div>
+          <p class="rp-aviso-copia" data-aviso role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </article>
+    <a class="rp-ir-sumario" href="#rp-sumario-t" hidden data-ir-sumario><span aria-hidden="true">↑ </span>Sumário<span class="rp-ir-sumario__atual" data-secao-atual></span></a>
+
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">Se este tema interessa a você</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./formulacao-de-problemas.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Formulação de Problemas</a> <span style="display:block;font-size:.88rem">Também em Gestão e estratégia e Dados e decisão.</span></li><li><a href="./operacao-capital-cognitivo.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Operação Capital Cognitivo</a> <span style="display:block;font-size:.88rem">Também em Dados e decisão e Gestão e estratégia.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  </main>
+
+  <!-- AEO-BODY:START — gerado por scripts/seo/build-aeo.mjs -->
+<section class="aeo" aria-label="Resumo e perguntas frequentes">
+  <div class="aeo-tldr">
+    <p class="aeo-eyebrow">Em síntese</p>
+    <h2 class="aeo-tldr__title">Os riscos de produto em uma leitura</h2>
+    <p class="aeo-tldr__lede">O Product Discovery é um processo de investigação, experimentação e aprendizado que busca reduzir incertezas antes e durante o investimento no desenvolvimento de uma solução. <strong>Seu propósito não é simplesmente descobrir o que construir, mas produzir evidências suficientes para fundamentar essa decisão.</strong></p>
+    <ul class="aeo-tldr__points">
+      <li><strong>Quatro riscos e um quinto</strong> — valor, usabilidade, viabilidade técnica e viabilidade de negócio (Cagan, 2017), mais o risco ético (Cagan, 2020).</li>
+      <li><strong>Cada risco pede a sua evidência</strong> — a validação de uma dimensão não implica automaticamente a validação das demais.</li>
+      <li><strong>Protótipo não é prova de valor</strong> — um protótipo impressionante pode gerar entusiasmo sem demonstrar que existe uma necessidade real.</li>
+      <li><strong>Decisão registrada</strong> — seguir, ajustar ou abandonar, com as evidências e os riscos remanescentes documentados.</li>
+    </ul>
+    <p class="aeo-tldr__foot">O <a href="#assistir">vídeo sobre os riscos de produto</a>, o recibo de risco e o checklist estão nesta página.</p>
+  </div>
+  <div class="aeo-faq">
+    <p class="aeo-eyebrow">Perguntas frequentes</p>
+    <h2 class="aeo-faq__title">Perguntas frequentes</h2>
+    <details class="aeo-faq__item" open>
+      <summary class="aeo-faq__q">Quais são os quatro riscos de produto de Marty Cagan?</summary>
+      <div class="aeo-faq__a"><p>Risco de valor (os clientes comprarão ou utilizarão?), risco de usabilidade (os usuários conseguirão utilizar?), risco de viabilidade técnica (conseguimos construir?) e risco de viabilidade de negócio (funciona para a empresa?). Em 2020, Cagan defendeu a consideração explícita de uma quinta dimensão: o risco ético (deveríamos construir?).</p></div>
+    </details>
+    <details class="aeo-faq__item">
+      <summary class="aeo-faq__q">Quem é responsável por cada risco?</summary>
+      <div class="aeo-faq__a"><p>Segundo Cagan, o Product Manager responde pelos riscos de valor e de viabilidade de negócio, o Product Designer pelo risco de usabilidade e o Lead Engineer pelo risco de viabilidade técnica. A ética vale para todas as pessoas da empresa, e o Product Manager tem responsabilidade especial.</p></div>
+    </details>
+    <details class="aeo-faq__item">
+      <summary class="aeo-faq__q">O que é o Risk Receipt?</summary>
+      <div class="aeo-faq__a"><p>É um instrumento proposto pela Specky para registrar afirmações, evidências e avaliações sobre cada dimensão de risco. O registro usa quatro classificações: evidência válida, evidência fraca, não verificada e não examinada.</p></div>
+    </details>
+    <details class="aeo-faq__item">
+      <summary class="aeo-faq__q">Um protótipo feito com IA valida um produto?</summary>
+      <div class="aeo-faq__a"><p>Não sozinho. A inteligência artificial generativa reduziu o esforço necessário para produzir protótipos, mas acelerar a construção de uma solução não significa acelerar, na mesma proporção, a validação de seu valor. Uma demonstração técnica pode contribuir para a avaliação da exequibilidade, mas não substitui a investigação do comportamento dos clientes.</p></div>
+    </details>
+  </div>
+</section>
+<!-- AEO-BODY:END -->
+<footer class="rp-footer">
+    <div class="rp-wrap">
+      <p>© 2026 Maurício Yokoyama Issei. Texto original publicado neste site; a versão integral também está em <a href="/riscos-de-produto.md">formato Markdown</a>. Marty Cagan, SVPG, Specky, Productboard, Atlassian, Gestão de Produto e dti digital são citados pelas publicações públicas, para fins educacionais e de rastreabilidade, sem vínculo ou endosso. Jira Product Discovery é marca da Atlassian.</p>
+      <p><a href="./catalogo.html">Conteúdos</a> · <a href="#assistir">Vídeo sobre este artigo</a> · <a href="./formulacao-de-problemas.html">Formulação de problemas</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/riscos-de-produto.js"></script>
+  <script type="module" src="./js/cookie-consent.js"></script>
+</body>
+
+</html>

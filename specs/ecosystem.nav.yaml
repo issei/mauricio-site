@@ -33,10 +33,12 @@
 # =============================================================================
 
 meta:
-  version: "2.4.0"           # semver; bump obrigatório a cada alteração de grafo
+  version: "2.5.0"           # semver; bump obrigatório a cada alteração de grafo
   canonical_base: "./"        # decisão D-05 (revisada no HITL): URL relativa atual
   author: "Maurício Yokoyama Issei"
-  updated: "2026-12-24"
+  updated: "2026-12-30"
+  # 2.5.0 — entra `riscos-de-produto` em p1.
+  #         Spec: docs/specs/pages/riscos-de-produto/SPEC.md.
   # 2.4.0 — entram as `trilhas` (evolução v2.0, §7.2): percursos de leitura no catálogo.
   #         Não mudam pilar, tema nem menu. O início de cada tema fica em content/temas.yml.
   # 2.3.0 — entra `rattle-verificacao-formal` (Rattle: da especificação formal aos
@@ -179,7 +181,7 @@ pillars:
     subtitle: "Mentalidade"
     summary: "Princípios de pensamento sistêmico e gestão do conhecimento."
     resumo: "Princípios de pensamento sistêmico e gestão do conhecimento — o ponto de partida antes de qualquer ferramenta."
-    nodes: [know, devin, formulacao-de-problemas, capacidade-antes-do-acesso, artifice, curiosidade-e-investigacao, aprendizagem-autorregulada, aprendizagem-autorregulada-artigo, da-execucao-a-orquestracao, frustracao-diante-da-ia]
+    nodes: [know, devin, formulacao-de-problemas, capacidade-antes-do-acesso, artifice, curiosidade-e-investigacao, aprendizagem-autorregulada, aprendizagem-autorregulada-artigo, da-execucao-a-orquestracao, frustracao-diante-da-ia, riscos-de-produto]
 
   - id: p2
     order: 2
@@ -325,6 +327,17 @@ nodes:
     cartao_titulo: "Da execução à orquestração do trabalho"
     assunto: "Trabalho e IA"
     descricao: "Um áudio sobre IA e trabalho, com revisão de 56 afirmações: o que a evidência sustenta, o que corrigir enquanto ouve e três cenários."
+  riscos-de-produto:
+    file: "riscos-de-produto.html"
+    title: "Antes de construir, descubra: os riscos de produto de Marty Cagan e o papel do Product Discovery"
+    label: "Riscos de produto"
+    blurb: "Riscos de produto e Product Discovery"
+    pillar: p1
+    kind: "Artigo"
+    natureza: estudo
+    temas: [gestao-e-estrategia, dados-e-decisao]
+    assunto: "Gestão de produto"
+    descricao: "Valor, usabilidade, viabilidade técnica, viabilidade de negócio e ética: que evidência conta para cada risco, com vídeo, recibo de risco e checklist."
 
   # --- P2 ---
   apresentacao:
