@@ -4,17 +4,17 @@ slug: 08-trabalho-na-era-da-ia
 status: publicado
 temas:
   - gestao-e-estrategia
-resumo: "O vídeo defende que a inteligência artificial não elimina o trabalho humano, e sim muda onde ele cria valor. Fala da economia cognitiva, das organizações AI-native, do gap de agência e da inteligência híbrida, em que pessoas e máquinas dividem as decisões."
+resumo: O vídeo defende que a inteligência artificial não elimina o trabalho humano, e sim muda onde ele cria valor. Fala da economia cognitiva, das organizações AI-native, do gap de agência e da inteligência híbrida, em que pessoas e máquinas dividem as decisões.
 fontes:
   - url: https://www.ciodive.com/news/tech-talent-skills-gaps-cost-trillions-idc/716523/
-    titulo: "What's the cost of the IT skills gap? IDC says $5.5 trillion by 2026"
-    sustenta: "Notícia do CIO Dive. Sustenta que a IDC estimou em 5,5 trilhões de dólares, até 2026, o custo da falta de profissionais de tecnologia para as organizações."
+    titulo: What's the cost of the IT skills gap? IDC says $5.5 trillion by 2026
+    sustenta: Notícia do CIO Dive. Sustenta que a IDC estimou em 5,5 trilhões de dólares, até 2026, o custo da falta de profissionais de tecnologia para as organizações.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Reid_Hoffman
-    titulo: "Reid Hoffman"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que Reid Hoffman lançou em janeiro de 2025, com Greg Beato, o livro Superagency."
+    titulo: Reid Hoffman
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que Reid Hoffman lançou em janeiro de 2025, com Greg Beato, o livro Superagency.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: 08 - Trabalho na Era da IA
@@ -29,6 +29,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Onde o valor humano é criado
 
 A premissa do vídeo é que a inteligência artificial não elimina o ser humano: ela redefine onde e como o valor humano é criado [00:26]. As máquinas assumem tarefas rotineiras, e as pessoas passam a ocupar espaços de mais complexidade e impacto [00:40].

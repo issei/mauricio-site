@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo explica CQRS e Event Sourcing como uma máquina do tempo do software: separar comandos de consultas, guardar cada mudança como evento imutável, reconstruir estados passados, aplicar isso a auditoria e rastreabilidade, montar a arquitetura serverless na AWS e respeitar o alerta de Martin Fowler sobre complexidade."
 fontes:
   - url: https://www.martinfowler.com/bliki/CQRS.html
-    titulo: "CQRS"
-    sustenta: "Texto de Martin Fowler (bliki, 14/7/2011). Sustenta que o CQRS divide o modelo conceitual em modelos separados para atualizar e para exibir, que a abordagem dominante trata os dados como CRUD e que muitos sistemas cabem nesse modelo, que o CQRS é um salto mental significativo, que para a maioria dos sistemas ele traz complexidade arriscada, que deve ser usado só em partes do sistema (um bounded context) e que combina com Event Sourcing."
+    titulo: CQRS
+    sustenta: Texto de Martin Fowler (bliki, 14/7/2011). Sustenta que o CQRS divide o modelo conceitual em modelos separados para atualizar e para exibir, que a abordagem dominante trata os dados como CRUD e que muitos sistemas cabem nesse modelo, que o CQRS é um salto mental significativo, que para a maioria dos sistemas ele traz complexidade arriscada, que deve ser usado só em partes do sistema (um bounded context) e que combina com Event Sourcing.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Máquina do Tempo de Software: Dominando CQRS e Event Sourcing em Microsserviços"
@@ -41,6 +41,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Sistemas que esquecem
 
 A arquitetura de software está saindo de sistemas que perdem a memória e indo para sistemas que funcionam como máquinas do tempo [00:00]. O objetivo do vídeo é mostrar como garantir que a história dos dados nunca seja apagada [00:20].

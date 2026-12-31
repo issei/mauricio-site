@@ -375,3 +375,10 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Interface:** nenhuma mudança de estrutura, cor, foco, ordem ou componente. Nas listas geradas só muda o texto: as contagens por tema e quais vídeos aparecem entre os recentes.
   - **Gate:** `a11y-static` reprovava só pela atualidade deste relatório, porque a regra da Nota 47 ainda não cobre a lista "Recentes" do catálogo nem o bloco da página inicial (o PR 273 da evolução v2.0 cobre). Testes `videos.*` (45) e `npm run gen` em sincronia. Espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia).
   - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
+- **Nota 49 — Página `/riscos-de-produto` (30/12/2026).** Artigo novo, com vídeo em fachada (`QLYcXsNomYM`), recibo de risco e checklist preenchíveis. Spec: `docs/specs/pages/riscos-de-produto/SPEC.md`. Dark Tech, prefixo `.rp-`.
+  - **Campos:** recibo com `textarea` e `select` nativos, cada um com `<label>` ("Evidência e referência: Valor", "Classificação: Valor"). Na tabela larga o rótulo fica oculto e a coluna tem cabeçalho; abaixo de 760 px a tabela vira cartões e o rótulo aparece. Checklist com 18 caixas nativas em 4 `<fieldset>` com `<legend>`.
+  - **Sem JavaScript:** os campos funcionam; contadores e botões de copiar e reiniciar ficam ocultos. Contadores com `role="status"`. Nada do que a pessoa escreve é enviado ou gravado.
+  - **Celular:** a 320 px sem rolagem horizontal. O rótulo oculto da tabela tinha `position:absolute` sem ancestral posicionado e alargava a página para 660 px; a célula agora é `position:relative`.
+  - **Espelhos `/en/`:** gerados pelo Argos no GitHub Actions (31 arquivos, inclusive `src/en/riscos-de-produto.html`); `i18n:check` em dia.
+  - **Testes (Chromium):** `tests/riscos-de-produto.spec.js`, 11 passam (texto igual à fonte, citações, fachada do vídeo, checklist, recibo, sem JavaScript, 320 px, teclado, axe sem violação séria). Regras puras em `tests/riscos-de-produto.regras.test.mjs` (5).
+  - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.

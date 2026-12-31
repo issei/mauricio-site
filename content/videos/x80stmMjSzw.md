@@ -8,10 +8,10 @@ temas:
 resumo: "Retrospectiva do primeiro ano do canal @MauricioIssei: do Transformer aos agentes autônomos, a fadiga de decisão que a IA trouxe, a diferença entre processar dados e pensar, a orquestração em quatro camadas e as habilidades humanas que continuam no comando."
 fontes:
   - url: https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
-    titulo: "Attention Is All You Need"
-    sustenta: "Artigo de Vaswani et al. (NeurIPS 2017). Sustenta que a arquitetura Transformer foi apresentada em 2017."
+    titulo: Attention Is All You Need
+    sustenta: Artigo de Vaswani et al. (NeurIPS 2017). Sustenta que a arquitetura Transformer foi apresentada em 2017.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Primeiro ano do canal no Youtube @MauricioIssei
@@ -41,6 +41,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Um ano de canal
 
 O canal @MauricioIssei completa um ano. Segundo a descrição do vídeo, ele nasceu para organizar e guardar resumos de estudos feitos com o NotebookLM, que depois passaram a ser públicos [00:00].

@@ -6,7 +6,7 @@ temas:
   - gestao-e-estrategia
   - aprendizagem-e-mente
 resumo: "O vídeo lê o anime Blue Lock como método de carreira em cinco pontos: a ruptura com a harmonia a qualquer custo, o egoísmo positivo, a evolução contínua com flow e mentalidade de crescimento, a fórmula de ouro que transforma acertos em processo e a colaboração entre protagonistas."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Blue Lock: A Filosofia do Sucesso e Como Aplicá-la na Sua Carreira"
@@ -38,6 +38,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Do campo para o escritório
 
 O vídeo liga dois mundos: a pressão dos animes de esporte, em especial a série Blue Lock, e o mercado de trabalho corporativo, implacável e competitivo [00:00].

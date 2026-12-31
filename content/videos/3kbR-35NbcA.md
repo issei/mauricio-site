@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo mostra que o notebook Jupyter é mais que células de código: vem da programação literária de Donald Knuth, em que a narrativa explica o porquê. Discute os perigos do fluxo não linear e do JSON no Git, a ponte para produção com engenharia de software e MLOps, e o paralelo com o código gerado por IA sem contexto."
 fontes:
   - url: https://www.cs.tufts.edu/~nr/cs257/archive/don-knuth/web.pdf
-    titulo: "Literate Programming (Donald E. Knuth)"
-    sustenta: "Artigo de Donald E. Knuth, da Universidade Stanford, submetido ao The Computer Journal. Sustenta a proposta de, em vez de imaginar que a tarefa principal é instruir o computador sobre o que fazer, concentrar-se em explicar a seres humanos o que queremos que o computador faça, e o nome do sistema WEB, a linguagem e os programas que ele criou para isso."
+    titulo: Literate Programming (Donald E. Knuth)
+    sustenta: Artigo de Donald E. Knuth, da Universidade Stanford, submetido ao The Computer Journal. Sustenta a proposta de, em vez de imaginar que a tarefa principal é instruir o computador sobre o que fazer, concentrar-se em explicar a seres humanos o que queremos que o computador faça, e o nome do sistema WEB, a linguagem e os programas que ele criou para isso.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "Notebooks Além da Célula: O Poder, os Perigos e o Futuro do Desenvolvimento"
@@ -54,6 +54,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A ponta do iceberg
 
 Para quem trabalha com dados ou desenvolvimento, o notebook Jupyter é familiar. A provocação do vídeo: e se ele for muito mais do que parece [00:00]?

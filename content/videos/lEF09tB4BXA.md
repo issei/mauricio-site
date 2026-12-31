@@ -8,26 +8,26 @@ temas:
 resumo: "O vídeo apresenta seis protocolos para que agentes de IA comprem em nome das pessoas: MCP, A2A, UCP, AP2, A2UI e AG-UI. Mostra o problema que cada um resolve e como eles se encaixam em camadas."
 fontes:
   - url: https://www.anthropic.com/news/model-context-protocol
-    titulo: "Introducing the Model Context Protocol"
-    sustenta: "Anúncio da Anthropic. Sustenta que o MCP foi criado na empresa e é um padrão aberto para ligar sistemas de IA a fontes de dados."
+    titulo: Introducing the Model Context Protocol
+    sustenta: Anúncio da Anthropic. Sustenta que o MCP foi criado na empresa e é um padrão aberto para ligar sistemas de IA a fontes de dados.
     verificada: true
   - url: https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/
-    titulo: "Announcing the Agent2Agent Protocol (A2A)"
-    sustenta: "Anúncio do Google. Sustenta que o A2A foi lançado pelo Google como protocolo aberto, com mais de 50 parceiros."
+    titulo: Announcing the Agent2Agent Protocol (A2A)
+    sustenta: Anúncio do Google. Sustenta que o A2A foi lançado pelo Google como protocolo aberto, com mais de 50 parceiros.
     verificada: true
   - url: https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/
     titulo: "Under the Hood: Universal Commerce Protocol (UCP)"
-    sustenta: "Blog do Google para desenvolvedores. Sustenta que o UCP padroniza a jornada de compra, da descoberta à gestão do pedido, e reduz as integrações N x N a um único ponto."
+    sustenta: Blog do Google para desenvolvedores. Sustenta que o UCP padroniza a jornada de compra, da descoberta à gestão do pedido, e reduz as integrações N x N a um único ponto.
     verificada: true
   - url: https://ap2-protocol.org/
-    titulo: "Agent Payments Protocol (AP2)"
-    sustenta: "Site do protocolo. Sustenta as três questões (autorização, autenticidade e responsabilidade), a trilha de auditoria criptográfica e a versão 0.2, com doação à FIDO Alliance."
+    titulo: Agent Payments Protocol (AP2)
+    sustenta: Site do protocolo. Sustenta as três questões (autorização, autenticidade e responsabilidade), a trilha de auditoria criptográfica e a versão 0.2, com doação à FIDO Alliance.
     verificada: true
   - url: https://docs.ag-ui.com/introduction
-    titulo: "AG-UI Overview"
-    sustenta: "Documentação do AG-UI. Sustenta que o A2UI é uma especificação de interface gerada por agentes e que o AG-UI conecta agentes a aplicações por eventos."
+    titulo: AG-UI Overview
+    sustenta: Documentação do AG-UI. Sustenta que o A2UI é uma especificação de interface gerada por agentes e que o AG-UI conecta agentes a aplicações por eventos.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "O Futuro do E-commerce: A Nova Arquitetura do Comércio com Agentes de IA"

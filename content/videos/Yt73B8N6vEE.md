@@ -7,18 +7,18 @@ temas:
 resumo: "O vídeo apresenta a mente estratégica como uma arquitetura que se constrói: a metacognição como base, três disciplinas de percepção, três de conexão e três de coerência, com apoio do estoicismo e do taoismo."
 fontes:
   - url: https://en.wikipedia.org/wiki/Metacognition
-    titulo: "Metacognition"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que o psicólogo John H. Flavell deu nome à metacognição e que a regulação envolve planejar, monitorar e avaliar."
+    titulo: Metacognition
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que o psicólogo John H. Flavell deu nome à metacognição e que a regulação envolve planejar, monitorar e avaliar.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus
-    titulo: "Enchiridion of Epictetus"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que o manual de Epiteto abre com a divisão entre o que depende de nós e o que não depende, e que nele são os julgamentos, e não as coisas, que perturbam as pessoas."
+    titulo: Enchiridion of Epictetus
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que o manual de Epiteto abre com a divisão entre o que depende de nós e o que não depende, e que nele são os julgamentos, e não as coisas, que perturbam as pessoas.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Wu_wei
-    titulo: "Wu wei"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que wu wei é um conceito da filosofia chinesa antiga, traduzido como não agir ou ação sem esforço."
+    titulo: Wu wei
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que wu wei é um conceito da filosofia chinesa antiga, traduzido como não agir ou ação sem esforço.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: A Mente Estratégica
@@ -63,6 +63,7 @@ youtube:
     - http://googleusercontent.com/youtube_content/0
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Pensar melhor, e não saber mais
 
 Num mundo que nos bombardeia com informação, o vídeo defende que a vantagem não está em saber mais, e sim em pensar melhor [00:00]. O excesso de dados gera sobrecarga cognitiva, e a visão estratégica se torna rara e valiosa [00:33].

@@ -5,7 +5,7 @@ status: publicado
 temas:
   - aprendizagem-e-mente
 resumo: "O vídeo defende que a constância não depende só de força de vontade. Com o exemplo de um acorde novo no violão, ele explica o erro de predição: a diferença entre o som que o cérebro esperava e o som que saiu, usada para ajustar as conexões até o movimento ficar automático."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Como o Erro Constrói a Consistência
@@ -19,6 +19,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O erro de predição
 
 Para o vídeo, a constância não depende de pura força de vontade [00:00]. Ela nasce de um mecanismo biológico chamado erro de predição [00:02].

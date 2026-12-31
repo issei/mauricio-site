@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo apresenta a especificação Agentic Resource Discovery (ARD), que leva a escolha de ferramentas para uma camada de busca: o catálogo em JSON, os identificadores ligados a domínio, os endpoints de busca, o manifesto de confiança e a federação entre registros."
 fontes:
   - url: https://agenticresourcediscovery.org/
-    titulo: "Agentic Resource Discovery Specification"
-    sustenta: "Página inicial do projeto. Sustenta que a ARD é um protocolo aberto de descoberta, que atua antes da invocação, que não substitui MCP nem A2A, o que é um recurso agêntico e que o grupo de trabalho tem participantes de Microsoft, Google, Hugging Face e GoDaddy, entre outros."
+    titulo: Agentic Resource Discovery Specification
+    sustenta: Página inicial do projeto. Sustenta que a ARD é um protocolo aberto de descoberta, que atua antes da invocação, que não substitui MCP nem A2A, o que é um recurso agêntico e que o grupo de trabalho tem participantes de Microsoft, Google, Hugging Face e GoDaddy, entre outros.
     verificada: true
   - url: https://agenticresourcediscovery.org/spec/
     titulo: "Agentic Resource Discovery: especificação"
-    sustenta: "Texto da especificação. Sustenta a regra de conter url ou data, e nunca os dois; o formato urn:air:<publisher>:<name>[:<kind>]; que a chave de um filtro pode ser uma consulta JSONPath; que os tipos de mídia são padrões de fato da comunidade, a caminho do registro formal na IANA; que explore e a listagem de agentes são opcionais; os modos de federação auto, referrals e none; e que explore não é federado."
+    sustenta: Texto da especificação. Sustenta a regra de conter url ou data, e nunca os dois; o formato urn:air:<publisher>:<name>[:<kind>]; que a chave de um filtro pode ser uma consulta JSONPath; que os tipos de mídia são padrões de fato da comunidade, a caminho do registro formal na IANA; que explore e a listagem de agentes são opcionais; os modos de federação auto, referrals e none; e que explore não é federado.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "Agentic Resource Discovery (ARD): Como Agentes de IA Descobrem Ferramentas na Web"
@@ -62,6 +62,7 @@ youtube:
     - https://agenticresourcediscovery.org/
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O problema: contexto não escala
 
 Uma forma comum de dar ferramentas a um modelo de linguagem é colocar a descrição de todas elas na janela de contexto. Segundo o vídeo, isso gasta muitos tokens e falha quando o sistema cresce para milhares de agentes [00:45].

@@ -7,22 +7,22 @@ temas:
 resumo: "O vídeo explica a API do Notion para quem não programa: o que são blocos, páginas e fontes de dados, como a API liga o Notion a outros serviços e como funcionam as pré-visualizações de links."
 fontes:
   - url: https://developers.notion.com/reference/block
-    titulo: "Block"
-    sustenta: "Referência da API do Notion. Sustenta que um título de nível 2 é representado como um objeto do tipo bloco e lista os tipos de bloco."
+    titulo: Block
+    sustenta: Referência da API do Notion. Sustenta que um título de nível 2 é representado como um objeto do tipo bloco e lista os tipos de bloco.
     verificada: true
   - url: https://developers.notion.com/docs/working-with-databases
-    titulo: "Working with databases"
-    sustenta: "Documentação do Notion. Sustenta que um banco de dados contém fontes de dados e que cada fonte de dados define as propriedades das suas páginas."
+    titulo: Working with databases
+    sustenta: Documentação do Notion. Sustenta que um banco de dados contém fontes de dados e que cada fonte de dados define as propriedades das suas páginas.
     verificada: true
   - url: https://developers.notion.com/docs/link-previews
     titulo: "Link previews: Introduction"
-    sustenta: "Documentação do Notion. Sustenta que a pré-visualização usa OAuth 2.0, vale para serviços parceiros selecionados e se atualiza quando o pull request muda."
+    sustenta: Documentação do Notion. Sustenta que a pré-visualização usa OAuth 2.0, vale para serviços parceiros selecionados e se atualiza quando o pull request muda.
     verificada: true
   - url: https://developers.notion.com/page/changelog
-    titulo: "Changelog"
-    sustenta: "Registro de mudanças da API do Notion. Sustenta o novo prefixo dos tokens, a partir de 25 de setembro de 2024, e os bancos com múltiplas fontes, na versão 2025-09-03 da API."
+    titulo: Changelog
+    sustenta: Registro de mudanças da API do Notion. Sustenta o novo prefixo dos tokens, a partir de 25 de setembro de 2024, e os bancos com múltiplas fontes, na versão 2025-09-03 da API.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "DESMISTIFICANDO A API DO NOTION: O Guia Essencial para Automação e Integração"

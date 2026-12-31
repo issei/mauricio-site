@@ -7,22 +7,22 @@ temas:
 resumo: "O vídeo explica por que copiar as melhores práticas de outra empresa costuma falhar: copia-se a forma, e não a função. No lugar da cópia, propõe experimentos pequenos, comunidades de prática e design evolutivo."
 fontes:
   - url: https://www.hks.harvard.edu/publications/escaping-capability-traps-through-problem-driven-iterative-adaptation-pdia
-    titulo: "Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)"
-    sustenta: "Página da Harvard Kennedy School sobre o artigo. Sustenta o uso de mimetismo isomórfico e de armadilha de capacidade para reformas de governos que mudam a aparência sem melhorar o desempenho."
+    titulo: Escaping Capability Traps through Problem-Driven Iterative Adaptation (PDIA)
+    sustenta: Página da Harvard Kennedy School sobre o artigo. Sustenta o uso de mimetismo isomórfico e de armadilha de capacidade para reformas de governos que mudam a aparência sem melhorar o desempenho.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Tacit_knowledge
-    titulo: "Tacit knowledge"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que o termo é atribuído a Michael Polanyi e que é dele a frase segundo a qual sabemos mais do que conseguimos dizer."
+    titulo: Tacit knowledge
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que o termo é atribuído a Michael Polanyi e que é dele a frase segundo a qual sabemos mais do que conseguimos dizer.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Cynefin_framework
-    titulo: "Cynefin framework"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que o ciclo sondar, sentir e responder, com experimentos seguros para falhar, é a resposta do modelo Cynefin para problemas complexos."
+    titulo: Cynefin framework
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que o ciclo sondar, sentir e responder, com experimentos seguros para falhar, é a resposta do modelo Cynefin para problemas complexos.
     verificada: true
   - url: https://leancoffee.org/
-    titulo: "Lean Coffee"
-    sustenta: "Página do Lean Coffee. Sustenta que é uma reunião estruturada, mas sem pauta prévia, em que os participantes montam a pauta."
+    titulo: Lean Coffee
+    sustenta: Página do Lean Coffee. Sustenta que é uma reunião estruturada, mas sem pauta prévia, em que os participantes montam a pauta.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Por que copiar a "Fórmula do Sucesso" vai destruir sua empresa?
@@ -53,6 +53,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A armadilha da melhor prática
 
 Implementar as melhores práticas do mercado muitas vezes dá errado [00:10]. O vídeo usa um nome para isso: mimetismo isomórfico. É quando uma empresa copia a aparência de outra que faz sucesso, como organogramas, jargões e tecnologia, sem entender o que faz aquilo funcionar [01:08].

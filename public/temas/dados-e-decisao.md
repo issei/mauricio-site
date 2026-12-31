@@ -2,7 +2,7 @@
 
 Dados, métricas, aprendizado de máquina e modelos para transformar informação em decisão.
 
-2 páginas · 23 vídeos, 20 com artigo.
+3 páginas · 23 vídeos, 20 com artigo.
 
 ## Comece por aqui
 
@@ -10,6 +10,7 @@ Dados, métricas, aprendizado de máquina e modelos para transformar informaçã
 
 ## Páginas e artigos
 
+- [Riscos de produto](https://mauricio.issei.com.br/riscos-de-produto.html) — Estudo · Artigo. Valor, usabilidade, viabilidade técnica, viabilidade de negócio e ética: que evidência conta para cada risco, com vídeo, recibo de risco e checklist.
 - [Operação Capital Cognitivo](https://mauricio.issei.com.br/operacao-capital-cognitivo.html) — Experimento · Simulador. Simulador executivo de FinOps de IA: investigue a fatura oculta e deduza o framework Useful Intelligence per Dollar (UI/$) defendendo decisões perante um Conselho dinâmico.
 - [Formulação de Problemas](https://mauricio.issei.com.br/formulacao-de-problemas.html) — Estudo · Artigo. Formular é engenharia da redução de incerteza — e precisa parar: seis incertezas, seis estados de conhecimento, regra de parada e o penalizador de hiper-resolução.
 

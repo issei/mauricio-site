@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo explica o data mesh: em vez de uma equipe central dona de todos os dados, cada área de negócio cuida dos seus como um produto, com plataforma de autoatendimento e governança federada. A mudança é mais organizacional do que técnica."
 fontes:
   - url: https://martinfowler.com/articles/data-monolith-to-mesh.html
-    titulo: "How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh"
-    sustenta: "Artigo de Zhamak Dehghani, de 20 de maio de 2019. Sustenta que a proposta do data mesh foi apresentada nesse ano."
+    titulo: How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh
+    sustenta: Artigo de Zhamak Dehghani, de 20 de maio de 2019. Sustenta que a proposta do data mesh foi apresentada nesse ano.
     verificada: true
   - url: https://martinfowler.com/articles/data-mesh-principles.html
-    titulo: "Data Mesh Principles and Logical Architecture"
+    titulo: Data Mesh Principles and Logical Architecture
     sustenta: "Artigo de Zhamak Dehghani, de 3 de dezembro de 2020. Sustenta os quatro princípios: posse orientada a domínio, dados como produto, plataforma de autoatendimento e governança federada."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Data Mesh
@@ -80,6 +80,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O gargalo da plataforma central
 
 Muitas empresas percebem que a plataforma de dados que parecia ser a solução virou um gargalo que sufoca a inovação [00:14].

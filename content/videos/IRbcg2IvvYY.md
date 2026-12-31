@@ -7,22 +7,22 @@ temas:
 resumo: "O vídeo apresenta o Devin, agente de engenharia de software da Cognition, e a passagem da programação em pares para a programação em paralelo: uma pessoa delega tarefas a vários agentes. Mostra também como escrever um bom pedido."
 fontes:
   - url: https://cognition.com/blog/introducing-devin
-    titulo: "Introducing Devin, the first AI software engineer"
-    sustenta: "Anúncio da Cognition. Sustenta que a própria fabricante divulga o Devin como o primeiro engenheiro de software de IA."
+    titulo: Introducing Devin, the first AI software engineer
+    sustenta: Anúncio da Cognition. Sustenta que a própria fabricante divulga o Devin como o primeiro engenheiro de software de IA.
     verificada: true
   - url: https://cognition.com/blog/swe-bench-technical-report
-    titulo: "SWE-bench technical report"
-    sustenta: "Relatório da Cognition, empresa que faz o Devin. Sustenta que o Devin resolveu 13,86% de uma amostra de 570 problemas do SWE-bench, contra 4,80% do melhor modelo anterior com ajuda e 1,96% sem ajuda."
+    titulo: SWE-bench technical report
+    sustenta: Relatório da Cognition, empresa que faz o Devin. Sustenta que o Devin resolveu 13,86% de uma amostra de 570 problemas do SWE-bench, contra 4,80% do melhor modelo anterior com ajuda e 1,96% sem ajuda.
     verificada: true
   - url: https://devin.ai/customers/itau
-    titulo: "Itaú Case Study"
-    sustenta: "Estudo de caso publicado pela própria fabricante do Devin. Sustenta que o Itaú viu, no banco inteiro, aumento de 20% a 30% no volume de entregas."
+    titulo: Itaú Case Study
+    sustenta: Estudo de caso publicado pela própria fabricante do Devin. Sustenta que o Itaú viu, no banco inteiro, aumento de 20% a 30% no volume de entregas.
     verificada: true
   - url: https://docs.devin.ai/essential-guidelines/instructing-devin-effectively
-    titulo: "Instructing Devin Effectively"
-    sustenta: "Documentação do Devin. Sustenta a recomendação de definir escopo, contexto e critérios de sucesso claros."
+    titulo: Instructing Devin Effectively
+    sustenta: Documentação do Devin. Sustenta a recomendação de definir escopo, contexto e critérios de sucesso claros.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "Devin: De Pares a Paralelo | A Revolução da Engenharia de Software com IA"
@@ -68,6 +68,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O gargalo
 
 O vídeo diz que menos de 20% do tempo de um engenheiro vai para escrever código novo. Ele não indica a pesquisa [00:52].

@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo celebra os 9 anos do Movimento Web para Todos: a Liga Voluntária, o propósito de uma web acessível, os pilares de mobilização, educação e transformação, os textos do portal sobre IA e design universal e sobre recrutamento acessível, e como pedir uma avaliação básica de acessibilidade de uma página."
 fontes:
   - url: https://mwpt.com.br/9-anos-wpt/
-    titulo: "9 anos de Web para Todos"
-    sustenta: "Publicação do Movimento Web para Todos (Natalia Alcantara, 20/9/2026). Sustenta que há nove anos o movimento trabalha para conscientizar, mobilizar e educar, que ele surgiu em 2017, o mosaico com 35 fotos de pessoas da Liga Voluntária e a rede de cerca de 220 pessoas com e sem deficiência."
+    titulo: 9 anos de Web para Todos
+    sustenta: Publicação do Movimento Web para Todos (Natalia Alcantara, 20/9/2026). Sustenta que há nove anos o movimento trabalha para conscientizar, mobilizar e educar, que ele surgiu em 2017, o mosaico com 35 fotos de pessoas da Liga Voluntária e a rede de cerca de 220 pessoas com e sem deficiência.
     verificada: true
   - url: https://mwpt.com.br/movimento/manifesto/
-    titulo: "Manifesto"
-    sustenta: "Manifesto do Movimento Web para Todos. Sustenta o objetivo de uma web acessível para todas e todos, o convite a mobilizar e educar pessoas para transformar, e que sites acessíveis tornam a web mais funcional e fácil para todas as pessoas."
+    titulo: Manifesto
+    sustenta: Manifesto do Movimento Web para Todos. Sustenta o objetivo de uma web acessível para todas e todos, o convite a mobilizar e educar pessoas para transformar, e que sites acessíveis tornam a web mais funcional e fácil para todas as pessoas.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: 25 de setembro de 2026
@@ -51,6 +51,7 @@ youtube:
     - https://www.youtube.com/channel/UCu4iH_egWWP_I4cQ3wXMJwg
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Nove anos de Web para Todos
 
 O vídeo é uma homenagem aos 9 anos do Movimento Web para Todos (WPT) e diz que os dados vêm do portal oficial do movimento [00:00]. A internet transformou o mundo, mas a pergunta esquecida é se ela transformou o mundo para todo mundo [00:21].

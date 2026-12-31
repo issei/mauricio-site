@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo mostra como sair de conversas soltas com a IA e montar um fluxo reutilizável no Microsoft Copilot: a estrutura de um bom prompt, o uso do Copilot Notebook, o refinamento em etapas, os prompts salvos e os relatórios para executivos."
 fontes:
   - url: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot
-    titulo: "Get started writing prompts in Microsoft Copilot"
-    sustenta: "Suporte da Microsoft. Sustenta as quatro partes de um prompt (objetivo, contexto, fonte e expectativas), que só o objetivo é obrigatório e que as respostas podem conter erros e devem ser revisadas."
+    titulo: Get started writing prompts in Microsoft Copilot
+    sustenta: Suporte da Microsoft. Sustenta as quatro partes de um prompt (objetivo, contexto, fonte e expectativas), que só o objetivo é obrigatório e que as respostas podem conter erros e devem ser revisadas.
     verificada: true
   - url: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-microsoft-365-copilot-notebooks
-    titulo: "Get started with Microsoft Copilot Notebooks"
-    sustenta: "Suporte da Microsoft. Sustenta que o Copilot Notebooks passou a se chamar Copilot Workspaces, que reúne arquivos, páginas, notas de reunião e links num só lugar e que aceita sites como referência."
+    titulo: Get started with Microsoft Copilot Notebooks
+    sustenta: Suporte da Microsoft. Sustenta que o Copilot Notebooks passou a se chamar Copilot Workspaces, que reúne arquivos, páginas, notas de reunião e links num só lugar e que aceita sites como referência.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Prompts e Notebooks
@@ -28,6 +28,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A estrutura do prompt
 
 Para a IA entregar um bom trabalho, primeiro é preciso dominar a estrutura do comando [00:58]. O vídeo usa o modelo da Microsoft, com quatro partes [01:08]:

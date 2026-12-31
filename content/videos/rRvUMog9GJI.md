@@ -4,8 +4,8 @@ slug: a-busca-por-uma-regua-melhor-por-que-nossas-metricas-falham
 status: publicado
 temas:
   - dados-e-decisao
-resumo: "O vídeo critica os story points porque misturam tamanho, esforço, risco e experiência numa medida só. A proposta é separar o tamanho do esforço, com uma unidade chamada ponto de complexidade, e o vídeo relata um projeto em que as horas gastas por ponto caíram de 10,34 para 3,59."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+resumo: O vídeo critica os story points porque misturam tamanho, esforço, risco e experiência numa medida só. A proposta é separar o tamanho do esforço, com uma unidade chamada ponto de complexidade, e o vídeo relata um projeto em que as horas gastas por ponto caíram de 10,34 para 3,59.
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "A busca por uma régua melhor: por que nossas métricas falham?"
@@ -44,6 +44,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O problema da régua de borracha
 
 O vídeo trata de como medir software de forma clara e objetiva [00:04]. Para ele, os métodos usados há anos muitas vezes geram mais discussão do que clareza [00:17].

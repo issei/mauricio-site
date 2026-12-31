@@ -7,26 +7,26 @@ temas:
 resumo: "O vídeo mostra o que muda quando o Terraform passa a atender muitas equipes: a escolha entre monorepo e multi-repo, a proteção do arquivo de estado, os testes em camadas, as políticas como código e o workspace gerenciado como unidade de governança."
 fontes:
   - url: https://developer.hashicorp.com/terraform/language/state
-    titulo: "State"
-    sustenta: "Documentação da HashiCorp. Sustenta que o estado liga os recursos reais à configuração, que por padrão ele fica no arquivo local terraform.tfstate, com cópia do estado anterior em terraform.tfstate.backup, e que o arquivo JSON não deve ser editado diretamente."
+    titulo: State
+    sustenta: Documentação da HashiCorp. Sustenta que o estado liga os recursos reais à configuração, que por padrão ele fica no arquivo local terraform.tfstate, com cópia do estado anterior em terraform.tfstate.backup, e que o arquivo JSON não deve ser editado diretamente.
     verificada: true
   - url: https://developer.hashicorp.com/terraform/language/state/locking
     titulo: "State: Locking"
-    sustenta: "Documentação da HashiCorp. Sustenta que o bloqueio do estado depende de o backend oferecer suporte e que ele acontece automaticamente nas operações que podem gravar o estado."
+    sustenta: Documentação da HashiCorp. Sustenta que o bloqueio do estado depende de o backend oferecer suporte e que ele acontece automaticamente nas operações que podem gravar o estado.
     verificada: true
   - url: https://developer.hashicorp.com/terraform/cli/workspaces
-    titulo: "Manage workspaces"
-    sustenta: "Documentação da HashiCorp. Sustenta que os workspaces da CLI são instâncias separadas de estado no mesmo diretório de trabalho e que são diferentes dos workspaces do HCP Terraform."
+    titulo: Manage workspaces
+    sustenta: Documentação da HashiCorp. Sustenta que os workspaces da CLI são instâncias separadas de estado no mesmo diretório de trabalho e que são diferentes dos workspaces do HCP Terraform.
     verificada: true
   - url: https://developer.hashicorp.com/terraform/cloud-docs/workspaces
-    titulo: "HCP Terraform workspaces"
-    sustenta: "Documentação da HashiCorp. Sustenta que os workspaces do HCP Terraform guardam credenciais e segredos como variáveis sensíveis e mantêm cópias das versões anteriores do estado."
+    titulo: HCP Terraform workspaces
+    sustenta: Documentação da HashiCorp. Sustenta que os workspaces do HCP Terraform guardam credenciais e segredos como variáveis sensíveis e mantêm cópias das versões anteriores do estado.
     verificada: true
   - url: https://developer.hashicorp.com/terraform/cloud-docs
-    titulo: "What is HCP Terraform?"
-    sustenta: "Documentação da HashiCorp. Sustenta que o Terraform Cloud passou a se chamar HCP Terraform em 22 de abril de 2024."
+    titulo: What is HCP Terraform?
+    sustenta: Documentação da HashiCorp. Sustenta que o Terraform Cloud passou a se chamar HCP Terraform em 22 de abril de 2024.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "TERRAFORM: De Código a Plataforma (Escala, Segurança e Policy as Code)"
@@ -50,6 +50,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## De ferramenta a plataforma
 
 O vídeo fala com quem já passou do básico do Terraform e agora gerencia infraestrutura para muitas equipes. O problema deixa de ser a sintaxe e passa a ser escala, segurança e governança [00:00].

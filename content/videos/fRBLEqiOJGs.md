@@ -6,7 +6,7 @@ temas:
   - cloud-e-confiabilidade
   - dados-e-decisao
 resumo: "O vídeo mostra como IA e machine learning levam a engenharia de confiabilidade (SRE) do reativo ao proativo: os pilares técnicos, um caso de mineração em que um alerta de vibração evitou uma falha cara, a inconsistência entre modelos de visão e a governança com explicabilidade para uma IA confiável."
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "IA E CONFIABILIDADE DE SISTEMAS: De Reativo a Proativo (SRE, Machine Learning e XAI)"
@@ -30,6 +30,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Agir antes da falha
 
 O vídeo trata de como a IA e o machine learning viraram a nova fronteira da engenharia de confiabilidade de sistemas (SRE), a disciplina que mantém o mundo digital funcionando [00:00]. A promessa é agir antes da falha: sistemas que se consertam antes de apresentar problema [00:22].

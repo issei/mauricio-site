@@ -8,14 +8,14 @@ temas:
 resumo: "O vídeo apresenta o Model Context Protocol (MCP), padrão aberto que liga aplicações de IA a dados e ferramentas externas, como um USB-C para a IA: o problema N por M, a arquitetura de host, cliente e servidor, exemplos na AWS e na Salesforce, segurança e adoção."
 fontes:
   - url: https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
-    titulo: "What is the Model Context Protocol (MCP)?"
-    sustenta: "Documentação oficial do MCP. Sustenta a definição do MCP como padrão de código aberto para ligar aplicações de IA a sistemas externos, a comparação com uma porta USB-C para aplicações de IA e o suporte em assistentes como Claude e ChatGPT e em ferramentas de desenvolvimento como Visual Studio Code e Cursor."
+    titulo: What is the Model Context Protocol (MCP)?
+    sustenta: Documentação oficial do MCP. Sustenta a definição do MCP como padrão de código aberto para ligar aplicações de IA a sistemas externos, a comparação com uma porta USB-C para aplicações de IA e o suporte em assistentes como Claude e ChatGPT e em ferramentas de desenvolvimento como Visual Studio Code e Cursor.
     verificada: true
   - url: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture
-    titulo: "Architecture overview — Model Context Protocol"
-    sustenta: "Documentação oficial do MCP. Sustenta os três papéis (o host é a aplicação de IA, que cria um cliente para cada servidor; o servidor é o programa que fornece contexto), o exemplo do VS Code como host, o transporte stdio entre processos locais na mesma máquina e o HTTP para servidores remotos, com recomendação de OAuth para os tokens."
+    titulo: Architecture overview — Model Context Protocol
+    sustenta: Documentação oficial do MCP. Sustenta os três papéis (o host é a aplicação de IA, que cria um cliente para cada servidor; o servidor é o programa que fornece contexto), o exemplo do VS Code como host, o transporte stdio entre processos locais na mesma máquina e o HTTP para servidores remotos, com recomendação de OAuth para os tokens.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Desbloqueando a IA com MCP
@@ -55,6 +55,7 @@ youtube:
     - http://googleusercontent.com/youtube_content/0
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A IA que trabalha no escuro
 
 As empresas investem muito em inteligência artificial, mas os modelos mais capazes ainda trabalham no escuro, como um gênio numa garrafa, cego para o que acontece fora [00:00]. O vídeo apresenta o padrão que liga a IA às ferramentas e aos dados do dia a dia [00:22].

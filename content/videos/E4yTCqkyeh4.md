@@ -4,17 +4,17 @@ slug: a-confiabilidade-do-sistema
 status: publicado
 temas:
   - cloud-e-confiabilidade
-resumo: "O vídeo explica o que é confiabilidade em hardware e em software, como medi-la com MTBF, MTTD e MTTR, como projetar sistemas que toleram falhas, como responder a um incidente grave e como transformar cada falha em melhoria, com postmortem sem culpa e DMAIC."
+resumo: O vídeo explica o que é confiabilidade em hardware e em software, como medi-la com MTBF, MTTD e MTTR, como projetar sistemas que toleram falhas, como responder a um incidente grave e como transformar cada falha em melhoria, com postmortem sem culpa e DMAIC.
 fontes:
   - url: https://sre.google/sre-book/postmortem-culture/
     titulo: "Postmortem Culture: Learning from Failure"
-    sustenta: "Capítulo 15 do livro de SRE do Google. Sustenta que o postmortem sem culpa busca as causas do incidente sem acusar pessoas ou times e que ele registra o impacto, as ações tomadas, as causas e as ações para evitar a repetição."
+    sustenta: Capítulo 15 do livro de SRE do Google. Sustenta que o postmortem sem culpa busca as causas do incidente sem acusar pessoas ou times e que ele registra o impacto, as ações tomadas, as causas e as ações para evitar a repetição.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Heisenbug
-    titulo: "Heisenbug"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que bohrbug também designa um bug de software, de comportamento constante e relativamente fácil de detectar."
+    titulo: Heisenbug
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que bohrbug também designa um bug de software, de comportamento constante e relativamente fácil de detectar.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: A Confiabilidade do Sistema
@@ -117,6 +117,7 @@ youtube:
     - https://cloud.google.com/blog/products/devops-sre/shrinking-the-impact-of-produ
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O que é confiabilidade
 
 A vida hoje depende de sistemas que simplesmente funcionam, das máquinas de uma fábrica aos aplicativos do celular [00:00]. O vídeo pergunta o que faz um sistema ser confiável [00:09].

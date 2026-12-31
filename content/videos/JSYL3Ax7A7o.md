@@ -4,21 +4,21 @@ slug: a-maquina-da-confianca-estudo-de-caso-em-desenvolvimento
 status: publicado
 temas:
   - engenharia-agentica
-resumo: "Estudo de caso simulado sobre o roteamento de um agente de atendimento de um banco fictício. Em vez de mandar tudo ao modelo de linguagem, camadas determinísticas filtram a pergunta, reduzem o catálogo a duas ferramentas e bloqueiam a operação quando há dúvida."
+resumo: Estudo de caso simulado sobre o roteamento de um agente de atendimento de um banco fictício. Em vez de mandar tudo ao modelo de linguagem, camadas determinísticas filtram a pergunta, reduzem o catálogo a duas ferramentas e bloqueiam a operação quando há dúvida.
 fontes:
   - url: https://github.com/issei/case-agents
-    titulo: "issei/case-agents"
-    sustenta: "Repositório do estudo de caso, do mesmo autor do vídeo. Sustenta o catálogo de 285 ferramentas, as 30 consultas do benchmark, os limites de 0,75 e 0,25, as reduções de 92,6% na latência e 77,8% no custo e o rótulo de aprovação restrita ao benchmark do MVP."
+    titulo: issei/case-agents
+    sustenta: Repositório do estudo de caso, do mesmo autor do vídeo. Sustenta o catálogo de 285 ferramentas, as 30 consultas do benchmark, os limites de 0,75 e 0,25, as reduções de 92,6% na latência e 77,8% no custo e o rótulo de aprovação restrita ao benchmark do MVP.
     verificada: true
   - url: https://github.com/issei/case-agents/blob/main/reports/candidate_report.json
-    titulo: "reports/candidate_report.json"
-    sustenta: "Relatório de uma execução do benchmark. Sustenta que os cerca de 2,7 segundos são o total das 30 consultas e que, nessa execução, a redução de latência foi de 89,6%."
+    titulo: reports/candidate_report.json
+    sustenta: Relatório de uma execução do benchmark. Sustenta que os cerca de 2,7 segundos são o total das 30 consultas e que, nessa execução, a redução de latência foi de 89,6%.
     verificada: true
   - url: https://github.com/issei/case-agents/blob/main/common/mock_llm.py
-    titulo: "common/mock_llm.py"
-    sustenta: "Código do mesmo repositório. Sustenta que as chamadas ao modelo de linguagem são simuladas e que os valores de custo e latência são ilustrativos."
+    titulo: common/mock_llm.py
+    sustenta: Código do mesmo repositório. Sustenta que as chamadas ao modelo de linguagem são simuladas e que os valores de custo e latência são ilustrativos.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: "A Máquina da Confiança: Estudo de Caso em Desenvolvimento Agêntico Bancário"
@@ -106,6 +106,7 @@ youtube:
     - https://github.com/issei/case-agents/blob/main/docs/knowledge/kb-token-efficiency.md
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O problema
 
 O caso é o roteamento de um agente de atendimento de um banco digital fictício. É uma demonstração simulada, uma validação de conceito [00:02].

@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo é um guia para quando a produção cai: as fases do ciclo de vida de um incidente, a fadiga de alertas e o alerta pela dor do usuário, a matriz de severidade, o relato do usuário como sinal, o raio de explosão, a correlação com mudanças, os papéis de comando, a comunicação, a remediação sem atalhos e o postmortem sem culpa."
 fontes:
   - url: https://sre.google/sre-book/managing-incidents/
-    titulo: "Chapter 14 - Managing Incidents (Site Reliability Engineering)"
-    sustenta: "Capítulo do livro de SRE do Google (Andrew Stribblehill, 2017). Sustenta a separação recursiva de responsabilidades num incidente, com os papéis de comando do incidente, trabalho operacional, comunicação e planejamento, que o comandante mantém a visão geral e distribui as responsabilidades, que só a equipe de operações deve mudar o sistema durante o incidente, a passagem de comando explícita e o documento vivo do estado do incidente."
+    titulo: Chapter 14 - Managing Incidents (Site Reliability Engineering)
+    sustenta: Capítulo do livro de SRE do Google (Andrew Stribblehill, 2017). Sustenta a separação recursiva de responsabilidades num incidente, com os papéis de comando do incidente, trabalho operacional, comunicação e planejamento, que o comandante mantém a visão geral e distribui as responsabilidades, que só a equipe de operações deve mudar o sistema durante o incidente, a passagem de comando explícita e o documento vivo do estado do incidente.
     verificada: true
   - url: https://sre.google/sre-book/postmortem-culture/
     titulo: "Chapter 15 - Postmortem Culture: Learning from Failure (Site Reliability Engineering)"
-    sustenta: "Capítulo do livro de SRE do Google (John Lunney e Sue Lueder, 2017). Sustenta que o postmortem sem culpa foca nas causas que contribuíram para o incidente sem acusar pessoa ou equipe, e a ideia de que não se consertam pessoas, mas se consertam sistemas e processos para apoiar as pessoas a fazer as escolhas certas."
+    sustenta: Capítulo do livro de SRE do Google (John Lunney e Sue Lueder, 2017). Sustenta que o postmortem sem culpa foca nas causas que contribuíram para o incidente sem acusar pessoa ou equipe, e a ideia de que não se consertam pessoas, mas se consertam sistemas e processos para apoiar as pessoas a fazer as escolhas certas.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: Produção Fora do Ar
@@ -51,6 +51,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Quando o sistema crítico para
 
 Quando um sistema crítico para, o tempo vira o inimigo: cada segundo fora do ar afeta clientes, receita e reputação [00:00]. O vídeo não é só sobre apagar incêndios. É um guia para transformar uma queda em produção numa chance de fortalecer o sistema, para equipes de engenharia e lideranças de negócio [00:00].

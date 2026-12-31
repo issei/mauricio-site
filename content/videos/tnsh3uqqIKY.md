@@ -7,14 +7,14 @@ temas:
 resumo: "O vídeo explica a economia da atenção: por que a atenção ficou escassa num mundo com excesso de informação, como o ambiente digital explora atalhos mentais com nudges, dark nudges e sludge, e três práticas para retomar o controle sobre onde investir a atenção."
 fontes:
   - url: https://pt.wikipedia.org/wiki/Economia_da_aten%C3%A7%C3%A3o
-    titulo: "Economia da atenção"
-    sustenta: "Verbete da Wikipédia. Sustenta que Herbert A. Simon formulou em 1971 a ideia de que a abundância de informações torna a atenção escassa e que ele via nos filtros uma resposta melhor do que oferecer mais dados."
+    titulo: Economia da atenção
+    sustenta: Verbete da Wikipédia. Sustenta que Herbert A. Simon formulou em 1971 a ideia de que a abundância de informações torna a atenção escassa e que ele via nos filtros uma resposta melhor do que oferecer mais dados.
     verificada: true
   - url: https://en.wikipedia.org/wiki/Nudge_theory
-    titulo: "Nudge theory"
-    sustenta: "Verbete da Wikipédia em inglês. Sustenta que o conceito de nudge ficou conhecido com o livro de Richard Thaler e Cass Sunstein, de 2008, e a descrição dos sistemas 1 e 2 de Daniel Kahneman."
+    titulo: Nudge theory
+    sustenta: Verbete da Wikipédia em inglês. Sustenta que o conceito de nudge ficou conhecido com o livro de Richard Thaler e Cass Sunstein, de 2008, e a descrição dos sistemas 1 e 2 de Daniel Kahneman.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Ganhando a Guerra pela Atenção
@@ -75,6 +75,7 @@ youtube:
     - https://en.wikipedia.org/wiki/The_Black_Box_Society`
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Atenção como recurso escasso
 
 Para o vídeo, o recurso mais valioso de hoje não é dinheiro nem petróleo: é a nossa atenção [00:00]. Há um oceano de informações à disposição, mas a sensação é de só conseguir dar um gole de foco [00:23].

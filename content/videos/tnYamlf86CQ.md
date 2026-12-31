@@ -8,34 +8,34 @@ temas:
 resumo: "O vídeo conta a origem da arquitetura Transformer: o gargalo das redes sequenciais, a autoatenção de 2017, as leis de escala, o LLaMA-13B que supera o GPT-3, os limites da força bruta em matemática, a cadeia de pensamento e o estudo que remove até metade das camadas de um modelo com pouca perda."
 fontes:
   - url: https://arxiv.org/abs/1409.0473
-    titulo: "Neural Machine Translation by Jointly Learning to Align and Translate"
-    sustenta: "Artigo de Bahdanau, Cho e Bengio (2014). Sustenta a hipótese de que comprimir a frase num vetor de tamanho fixo é um gargalo para o modelo codificador-decodificador."
+    titulo: Neural Machine Translation by Jointly Learning to Align and Translate
+    sustenta: Artigo de Bahdanau, Cho e Bengio (2014). Sustenta a hipótese de que comprimir a frase num vetor de tamanho fixo é um gargalo para o modelo codificador-decodificador.
     verificada: true
   - url: https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
-    titulo: "Attention Is All You Need"
-    sustenta: "Artigo de Vaswani et al. (NeurIPS 2017). Sustenta a arquitetura baseada só em atenção, sem recorrência nem convolução, com codificador e decodificador, e a tabela em que a autoatenção liga quaisquer posições com um número constante de operações, contra O(n) da camada recorrente."
+    titulo: Attention Is All You Need
+    sustenta: Artigo de Vaswani et al. (NeurIPS 2017). Sustenta a arquitetura baseada só em atenção, sem recorrência nem convolução, com codificador e decodificador, e a tabela em que a autoatenção liga quaisquer posições com um número constante de operações, contra O(n) da camada recorrente.
     verificada: true
   - url: https://arxiv.org/abs/2001.08361
-    titulo: "Scaling Laws for Neural Language Models"
-    sustenta: "Artigo de Kaplan et al. (2020). Sustenta que a perda cai como lei de potência com o tamanho do modelo, o tamanho dos dados e a computação usada no treino."
+    titulo: Scaling Laws for Neural Language Models
+    sustenta: Artigo de Kaplan et al. (2020). Sustenta que a perda cai como lei de potência com o tamanho do modelo, o tamanho dos dados e a computação usada no treino.
     verificada: true
   - url: https://arxiv.org/abs/2302.13971
     titulo: "LLaMA: Open and Efficient Foundation Language Models"
-    sustenta: "Artigo de Touvron et al. (2023). Sustenta o treino com trilhões de tokens e que o LLaMA-13B supera o GPT-3 (175B) na maioria dos benchmarks."
+    sustenta: Artigo de Touvron et al. (2023). Sustenta o treino com trilhões de tokens e que o LLaMA-13B supera o GPT-3 (175B) na maioria dos benchmarks.
     verificada: true
   - url: https://arxiv.org/abs/2103.03874
-    titulo: "Measuring Mathematical Problem Solving With the MATH Dataset"
-    sustenta: "Artigo de Hendrycks et al. (2021). Sustenta que, mantidas as tendências de escala, aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático e que a escala não está resolvendo o MATH."
+    titulo: Measuring Mathematical Problem Solving With the MATH Dataset
+    sustenta: Artigo de Hendrycks et al. (2021). Sustenta que, mantidas as tendências de escala, aumentar orçamento e parâmetros seria impraticável para um bom raciocínio matemático e que a escala não está resolvendo o MATH.
     verificada: true
   - url: https://arxiv.org/abs/2210.03057
-    titulo: "Language Models are Multilingual Chain-of-Thought Reasoners"
-    sustenta: "Artigo de Shi et al. (2022). Sustenta que, com cadeia de pensamento, os modelos raciocinam bem em vários idiomas, inclusive em idiomas com poucos recursos, como bengali e suaíli."
+    titulo: Language Models are Multilingual Chain-of-Thought Reasoners
+    sustenta: Artigo de Shi et al. (2022). Sustenta que, com cadeia de pensamento, os modelos raciocinam bem em vários idiomas, inclusive em idiomas com poucos recursos, como bengali e suaíli.
     verificada: true
   - url: https://arxiv.org/abs/2403.17887
-    titulo: "The Unreasonable Ineffectiveness of the Deeper Layers"
+    titulo: The Unreasonable Ineffectiveness of the Deeper Layers
     sustenta: "Artigo de Gromov et al. (2024). Sustenta a remoção de até metade das camadas, em alguns modelos, com pouca perda em benchmarks de perguntas e respostas, depois de um ajuste fino pequeno (QLoRA); a piora das tarefas de raciocínio com qualquer remoção; e as duas explicações que o resumo deixa em aberto: o pré-treino não aproveita bem as camadas profundas, ou as camadas rasas guardam o conhecimento."
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: "A Origem do Transformer: A Revolução que Criou a IA Moderna"
@@ -183,6 +183,7 @@ youtube:
     - https://doi.org/10.1162/neco.1991.3.1.79
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma ideia que mudou tudo
 
 Modelos como o ChatGPT não surgiram do nada: são resultado de uma mudança de arquitetura, o Transformer, e o vídeo conta a origem dessa ideia [00:00].

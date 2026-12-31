@@ -9,9 +9,9 @@ resumo: "O vídeo separa a promessa da realidade da IA no design de UX e UI: o f
 fontes:
   - url: https://developers.googleblog.com/en/stitch-a-new-way-to-design-uis/
     titulo: "From idea to app: Introducing Stitch, a new way to design UIs"
-    sustenta: "Post do Google for Developers (20/5/2025). Sustenta que o Stitch transforma prompts e imagens, como esboços, capturas de tela e wireframes, em designs de interface e código de front-end, que o resultado pode ser colado no Figma, que o código de front-end pode ser exportado e que a ferramenta usa o Gemini 2.5 Pro."
+    sustenta: Post do Google for Developers (20/5/2025). Sustenta que o Stitch transforma prompts e imagens, como esboços, capturas de tela e wireframes, em designs de interface e código de front-end, que o resultado pode ser colado no Figma, que o código de front-end pode ser exportado e que a ferramenta usa o Gemini 2.5 Pro.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: O papel da Inteligência Artificial no UX/UI Design
@@ -46,6 +46,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## A promessa e a realidade
 
 Existe um hype gigantesco em torno da inteligência artificial no design. O vídeo propõe separar a promessa da realidade e descobrir o que a IA significa hoje para quem trabalha com UX e UI [00:00].

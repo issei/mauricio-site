@@ -7,22 +7,22 @@ temas:
 resumo: "O vídeo organiza a arquitetura de integrações em três pilares: escalabilidade, com unidades pequenas e sem estado; governança, para controlar custos; e segurança em camadas. O que os une é tratar tudo como código, com automação e uma cultura de colaboração."
 fontes:
   - url: https://github.com/renatogroffe/arquitetura-integracoes-2025-11
-    titulo: "arquitetura-integracoes-2025-11"
-    sustenta: "Repositório indicado na descrição do vídeo. Sustenta que o material acompanha uma apresentação sobre arquitetura de integrações, de 4 de novembro de 2025, e que ela aborda tecnologias como Kubernetes, Docker e Azure."
+    titulo: arquitetura-integracoes-2025-11
+    sustenta: Repositório indicado na descrição do vídeo. Sustenta que o material acompanha uma apresentação sobre arquitetura de integrações, de 4 de novembro de 2025, e que ela aborda tecnologias como Kubernetes, Docker e Azure.
     verificada: true
   - url: https://keda.sh/
     titulo: "KEDA: Kubernetes Event-driven Autoscaling"
-    sustenta: "Página do projeto. Sustenta que o KEDA escala contêineres no Kubernetes com base no número de eventos a processar."
+    sustenta: Página do projeto. Sustenta que o KEDA escala contêineres no Kubernetes com base no número de eventos a processar.
     verificada: true
   - url: https://learn.microsoft.com/en-us/azure/well-architected/pillars
-    titulo: "Microsoft Azure Well-Architected Framework pillars"
+    titulo: Microsoft Azure Well-Architected Framework pillars
     sustenta: "Documentação da Microsoft. Sustenta os cinco pilares: confiabilidade, segurança, otimização de custos, excelência operacional e eficiência de performance."
     verificada: true
   - url: https://api-security.owasp.org/editions/2023/en/0x11-t10/
-    titulo: "OWASP Top 10 API Security Risks – 2023"
-    sustenta: "Página da OWASP. Sustenta que o primeiro item da lista de riscos de segurança em APIs é a falha de autorização em nível de objeto."
+    titulo: OWASP Top 10 API Security Risks – 2023
+    sustenta: Página da OWASP. Sustenta que o primeiro item da lista de riscos de segurança em APIs é a falha de autorização em nível de objeto.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: Arquitetura de Integrações
@@ -103,6 +103,7 @@ youtube:
     - https://github.com/renatogroffe/arquitetura-integracoes-2025-11
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## Uma teia de sistemas
 
 De um pedido de café no aplicativo a uma transação bancária, tudo depende de integrações [00:04]. Serviços, APIs e fluxos de dados formam uma teia, e um único ponto que falha pode derrubar outros em cascata [00:37].

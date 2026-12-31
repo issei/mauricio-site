@@ -4,13 +4,13 @@ slug: o-teatro-da-virtude
 status: publicado
 temas:
   - gestao-e-estrategia
-resumo: "Com a ajuda de Blaise Pascal, o vídeo pergunta se fazemos o bem por impulso genuíno ou pelo aplauso. Passa pelo amor-próprio, pela vida imaginária que mantemos na mente dos outros, pela distração como fuga e pelas boas ações que ficam ocultas."
+resumo: Com a ajuda de Blaise Pascal, o vídeo pergunta se fazemos o bem por impulso genuíno ou pelo aplauso. Passa pelo amor-próprio, pela vida imaginária que mantemos na mente dos outros, pela distração como fuga e pelas boas ações que ficam ocultas.
 fontes:
   - url: https://www.earlymoderntexts.com/assets/pdfs/pascal1660.pdf
-    titulo: "Pensées"
-    sustenta: "Tradução em inglês dos Pensamentos de Pascal, adaptada para leitores atuais. Sustenta os fragmentos 147 (a vida imaginária na mente dos outros), 150 (a vaidade), 159 (as belas ações ocultas), 171 (a distração) e 397 (a grandeza de se saber miserável)."
+    titulo: Pensées
+    sustenta: Tradução em inglês dos Pensamentos de Pascal, adaptada para leitores atuais. Sustenta os fragmentos 147 (a vida imaginária na mente dos outros), 150 (a vaidade), 159 (as belas ações ocultas), 171 (a distração) e 397 (a grandeza de se saber miserável).
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-28
 youtube:
   titulo: O Teatro da Virtude
@@ -39,6 +39,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O palco da virtude
 
 Fazemos o bem por um impulso genuíno ou pelo espetáculo? O vídeo leva a pergunta ao filósofo Blaise Pascal [00:00].

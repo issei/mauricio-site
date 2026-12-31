@@ -8,10 +8,10 @@ temas:
 resumo: "O vídeo compara três formas de integrar dados do Salesforce com a AWS usando o AWS Glue: o conector nativo, a Bulk API e a integração zero-copy. Mostra quando cada uma se encaixa, como a escolha se liga a uma arquitetura de data mesh e que cuidados tomar com segurança e custo."
 fontes:
   - url: https://docs.aws.amazon.com/glue/latest/dg/connecting-to-data-salesforce.html
-    titulo: "Connecting to Salesforce"
-    sustenta: "Guia do usuário do AWS Glue. Sustenta que o Glue se conecta a uma conta do Salesforce e pode usá-lo como origem ou como destino em jobs de ETL."
+    titulo: Connecting to Salesforce
+    sustenta: Guia do usuário do AWS Glue. Sustenta que o Glue se conecta a uma conta do Salesforce e pode usá-lo como origem ou como destino em jobs de ETL.
     verificada: true
-revisado_por: "processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei"
+revisado_por: processo automatizado com IA, sob responsabilidade de Maurício Yokoyama Issei
 revisado_em: 2026-12-25
 youtube:
   titulo: AWS Glue & Salesforce  Guia de Dados
@@ -36,6 +36,7 @@ youtube:
   links_descricao: []
   coletado_em: 2026-11-07T22:16:07Z
 ---
+
 ## O problema: dados em ilhas
 
 Quando os dados de clientes ficam no Salesforce e as ferramentas de análise ficam na AWS, boas ideias e decisões rápidas se perdem no caminho [00:21].
