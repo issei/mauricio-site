@@ -2,7 +2,7 @@
 
 Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha um artigo curto, com links para as fontes e o conteúdo original.
 
-153 de 192 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
+153 de 193 vídeos já têm artigo. Os outros têm, por enquanto, a descrição e a transcrição.
 
 ## Em destaque
 
@@ -150,6 +150,7 @@ Os vídeos do canal de Maurício Yokoyama Issei, por assunto. Cada vídeo ganha 
 
 ## Todos os vídeos
 
+- [Os 4 Riscos de Produto de Marty Cagan (e como validá-los no Product Discovery)](https://mauricio.issei.com.br/videos/os-4-riscos-de-produto-de-marty-cagan-e-como-valida-los-no) — 31 de dezembro de 2026
 - [Rattle, uma linguagem de programação experimental da Anthropic](https://mauricio.issei.com.br/rattle-verificacao-formal) — 19 de dezembro de 2026
 - [O Método BMad V7: Desenvolvimento Ágil Guiado por IA sem Perder o Controle](https://mauricio.issei.com.br/videos/o-metodo-bmad-v7-desenvolvimento-agil-guiado-por-ia-sem) — 17 de dezembro de 2026
 - [Archify: Diagramas Interativos, Diagnóstico de Código e Documentação Viva com IA](https://mauricio.issei.com.br/videos/archify-diagramas-interativos-diagnostico-de-codigo-e) — 17 de dezembro de 2026
