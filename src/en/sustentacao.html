@@ -33,7 +33,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>From Chaos to Resilience: System Support in Production</title>
+    <title>From Chaos to Resilience: Supporting Systems in Production</title>
     <meta name="description" content="Practical day on incidents, reliability, communication and decision making in critical production environments">
 
     <!-- Open Graph / Meta -->
@@ -147,7 +147,7 @@
 <meta name="keywords" content="system support, SRE, incident management, reliability, production, crisis communication, decision making" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://mauricio.issei.com.br/en/sustentacao" />
-<link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/sustentacao.md" title="From Chaos to Resilience — Production Systems Support — Markdown for AI" />
+<link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/sustentacao.md" title="From Chaos to Resilience — Production Systems Support — Markdown to AI" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Maurício Yokoyama Issei" />
 <meta property="og:locale" content="en_US" />
@@ -305,7 +305,7 @@
           "name": "What is support of production systems?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the discipline to keep critical systems reliable in operation: prevent, detect and respond to incidents, measure reliability (SLIs/SLOs) and learn from each failure to strengthen the system. It goes beyond reactive support — it's reliability engineering."
+            "text": "It is the discipline to keep critical systems reliable in operation: prevent, detect and respond to incidents, measure reliability (SLIs/SLOs) and learn from each failure to strengthen the system. It goes beyond reactive support — it is reliability engineering."
           }
         },
         {
@@ -313,7 +313,7 @@
           "name": "How to get out of reactive chaos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Changing individual heroism by method: instrument reliability with metrics, define decision criteria before the incident, standardize crisis communication and treat each incident as a learning that corrects the root cause."
+            "text": "Changing individual heroism by method: instrument reliability with metrics, define decision criteria before the incident, standardize crisis communication and treat each incident as learning that corrects the root cause."
           }
         },
         {
@@ -361,7 +361,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
 <nav class="sh-nav" aria-label="Site navigation"><ul id="sh-lista" class="sh-lista"><li><a href="/en/">Home</a></li><li><a href="/en/curriculo.html">Career</a></li><li><a href="/en/catalogo.html" aria-current="true">Content</a></li><li><a href="/videos.html">Videos</a></li></ul></nav>
 </div></header>
 <script>(function(){var h=document.querySelector(".sh");if(!h)return;var q=h.querySelector(".sh-busca");if(q){var qb=document.createElement("button");qb.type="button";qb.className="sh-busca";qb.textContent=q.textContent;qb.setAttribute("aria-haspopup","dialog");q.replaceWith(qb);qb.addEventListener("click",function(){import("/js/busca.js").then(function(m){m.abrir(qb);});});document.addEventListener("keydown",function(e){var t=e.target;if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;e.preventDefault();qb.click();});}var b=h.querySelector(".sh-botao"),l=h.querySelector(".sh-lista");if(!b||!l)return;h.classList.add("sh-js");function abre(v,foco){h.classList.toggle("sh-aberto",v);b.setAttribute("aria-expanded",v?"true":"false");if(!v&&foco)b.focus();}b.addEventListener("click",function(){abre(b.getAttribute("aria-expanded")!=="true");});h.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("sh-aberto")){e.preventDefault();abre(false,true);}});h.addEventListener("focusout",function(e){if(!h.contains(e.relatedTarget))abre(false);});l.addEventListener("click",function(e){if(e.target.closest("a"))abre(false);});})();</script>
-<nav class="sh-trilha" translate="no" aria-label="You are here"><ol><li><a href="/en/catalogo.html">Content</a></li><li><a href="/en/catalogo.html#tema-cloud-e-confiabilidade">Cloud and reliability</a></li><li aria-current="page">From Chaos to Resilience: System Support in Production</li></ol></nav>
+<nav class="sh-trilha" translate="no" aria-label="You are here"><ol><li><a href="/en/catalogo.html">Content</a></li><li><a href="/en/catalogo.html#tema-cloud-e-confiabilidade">Cloud and reliability</a></li><li aria-current="page">From Chaos to Resilience: Supporting Systems in Production</li></ol></nav>
 <!-- SITE-HEADER:END -->
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQ9R3GV3" height="0" width="0"
@@ -392,7 +392,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
             <div class="hidden lg:flex items-center space-x-8 text-sm font-medium">
                 <a href="#aprender"
                     class="text-gray-300 relative hover:text-neon-400 transition-colors duration-200 group">
-                    What to learn
+                    What to Learn
                     <span class="absolute -bottom-0.5 left-0 w-0 h-px bg-neon-400 group-hover:w-full transition-all duration-300"></span>
                 </a>
                 <a href="#video"
@@ -407,7 +407,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                 </a>
                 <a href="#material"
                     class="text-gray-300 relative hover:text-neon-400 transition-colors duration-200 group">
-                    Support Material
+                    Support material
                     <span class="absolute -bottom-0.5 left-0 w-0 h-px bg-neon-400 group-hover:w-full transition-all duration-300"></span>
                 </a>
             </div>
@@ -438,12 +438,12 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                 </h1>
 
                 <p class="text-xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
-                    A practical journey on incidents, reliability, communication and decision-making in critical environments. Learn to <strong class="text-white">turn crises into growth opportunities</strong>.
+                    A practical journey on incidents, reliability, communication and decision making in critical environments. Learn to <strong class="text-white">turn crises into growth opportunities</strong>.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <a href="#video" class="inline-flex items-center justify-center px-8 py-4 text-sm font-bold text-white transition-all duration-200 bg-gradient-to-r from-blue-600 to-indigo-600 border border-transparent rounded-xl hover:from-blue-500 hover:to-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-900 focus:ring-indigo-500 shadow-[0_0_20px_rgba(79,70,229,0.3)] hover:shadow-[0_0_30px_rgba(79,70,229,0.5)]">
-                        <i class="fa-solid fa-play mr-2"></i> Watch the Home Video
+                        <i class="fa-solid fa-play mr-2"></i> Watch Main Video
                     </a>
                 </div>
             </div>
@@ -582,7 +582,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                     A complete guide for developers and engineers working with production systems. 
                 </p>
                 <p class="text-gray-400 text-base">
-                    It addresses from key concepts to advanced reliability engineering strategies.
+                    It covers from fundamental concepts to advanced reliability engineering strategies.
                 </p>
             </div>
 
@@ -595,7 +595,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                     <div class="absolute inset-0 bg-neon-400/20 blur-2xl -z-10 group-hover:bg-neon-400/40 transition-colors duration-500"></div>
                     <div class="relative w-full" style="padding-bottom: 56.25%;">
                         <iframe class="absolute top-0 left-0 w-full h-full"
-                            src="https://www.youtube.com/embed/-t8RfEvirds" title="From Chaos to Resilience: System Support in Production" frameborder="0"
+                            src="https://www.youtube.com/embed/-t8RfEvirds" title="From Chaos to Resilience: Supporting Systems in Production" frameborder="0"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             allowfullscreen></iframe>
                     </div>
@@ -610,7 +610,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                     
                     <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
                         <i class="fa-solid fa-bullseye text-neon-400"></i>
-                        Target Public
+                        Target audience
                     </h3>
                     
                     <div class="grid sm:grid-cols-2 gap-4">
@@ -628,7 +628,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                         </div>
                         <div class="flex items-start gap-4 p-4 rounded-xl bg-navy-800/50 border border-white/5">
                             <i class="fa-solid fa-check-circle text-neon-400 mt-1"></i>
-                            <span class="text-gray-300 text-sm leading-relaxed">IT Operation Times implementing reliability practices</span>
+                            <span class="text-gray-300 text-sm leading-relaxed">IT operation times implementing reliability practices</span>
                         </div>
                     </div>
                 </div>
@@ -699,7 +699,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                     </div>
                     
                     <div class="flex-1 mb-6">
-                        <h4 class="text-white font-bold text-xl mb-3">Fix System or Manage Crisis?</h4>
+                        <h4 class="text-white font-bold text-xl mb-3">Fix the System or Manage the Crisis?</h4>
                         <p class="text-sm text-gray-400 leading-relaxed">
                             Deep analysis of the central dilemma of incidents: when to prioritize technical correction versus business impact management. Trade-offs and tough decisions.
                         </p>
@@ -734,7 +734,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
                             <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Official Documentation</span>
                         </div>
                         
-                        <h2 class="text-3xl lg:text-4xl font-black text-white mb-4">Production Reliability Engineering</h2>
+                        <h2 class="text-3xl lg:text-4xl font-black text-white mb-4">Reliability Engineering in Production</h2>
                         <p class="text-gray-400 mb-8 leading-relaxed text-lg">
                             Full presentation covering SRE, ITIL, Incident Management, playbooks, postmortems and blameless culture. Reference material for practical implementation.
                         </p>
@@ -768,12 +768,12 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
   <div class="aeo-tldr">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">From chaos to resilience in production</h2>
-    <p class="aeo-tldr__lede">Supporting critical systems is more than putting out fires: it is a discipline of <strong>reliability, communication and decision under pressure</strong>. The journey goes from reactive chaos to resilience, where incidents have become learning and the system becomes stronger with each failure.</p>
+    <p class="aeo-tldr__lede">Holding critical systems is more than putting out fires: it is a discipline of <strong>reliability, communication and decision under pressure</strong>. The journey goes from reactive chaos to resilience, where incidents have seen learning and the system becomes stronger with each failure.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Incidents as a sign</strong> — each failure reveals a weakness to be corrected at the root.</li>
       <li><strong>Measurable reliability</strong> — SLIs/SLOs instead of &quot; appears stable&quot;.</li>
       <li><strong>Crisis communication</strong> — clarity and cadence reduce collateral damage.</li>
-      <li><strong>Decision under pressure</strong> — previously defined criteria avoid panic in the incident.</li>
+      <li><strong>Decision under pressure</strong> — criteria defined above avoid panic in the incident.</li>
     </ul>
   </div>
   <div class="aeo-faq">
@@ -781,11 +781,11 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
     <h2 class="aeo-faq__title">Frequently Asked Questions</h2>
     <details class="aeo-faq__item" open>
       <summary class="aeo-faq__q">What is support of production systems?</summary>
-      <div class="aeo-faq__a"><p>It is the discipline to keep critical systems reliable in operation: prevent, detect and respond to incidents, measure reliability (SLIs/SLOs) and learn from each failure to strengthen the system. It goes beyond reactive support — it's reliability engineering.</p></div>
+      <div class="aeo-faq__a"><p>It is the discipline to keep critical systems reliable in operation: prevent, detect and respond to incidents, measure reliability (SLIs/SLOs) and learn from each failure to strengthen the system. It goes beyond reactive support — it is reliability engineering.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">How to get out of reactive chaos?</summary>
-      <div class="aeo-faq__a"><p>Changing individual heroism by method: instrument reliability with metrics, define decision criteria before the incident, standardize crisis communication and treat each incident as a learning that corrects the root cause.</p></div>
+      <div class="aeo-faq__a"><p>Changing individual heroism by method: instrument reliability with metrics, define decision criteria before the incident, standardize crisis communication and treat each incident as learning that corrects the root cause.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">Why does communication matter so much in an incident?</summary>
@@ -794,7 +794,7 @@ html:root { scroll-padding-top: calc(var(--sh-altura, 0px) + 6rem); }
   </div>
 </section>
 <!-- AEO-BODY:END -->
-  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./proposta-observabilidade-mobile.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">RES Observation for Mobility</a> <span style="display:block;font-size:.88rem">Also in Cloud and reliability.</span></li><li><a href="./service-operations-2-0.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Service Operations 2.0</a> <span style="display:block;font-size:.88rem">Also in Cloud and reliability.</span></li></ul></nav><!-- CONTINUACAO:END -->
+  <!-- CONTINUACAO:START --><nav class="cont" aria-labelledby="cont-label" style="max-width:72rem;margin:3rem auto;padding:0 1.25rem;text-align:left"><p id="cont-label" style="margin:0 0 .5rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase">If this theme interests you</p><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.6"><li><a href="./service-operations-2-0.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Service Operations 2.0</a> <span style="display:block;font-size:.88rem">Also in Cloud and reliability.</span></li><li><a href="./proposta-observabilidade-mobile.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">RES Observation for Mobility</a> <span style="display:block;font-size:.88rem">Also in Cloud and reliability.</span></li></ul></nav><!-- CONTINUACAO:END -->
 </main>
 <footer class="bg-[#0a0f1e] py-16 border-t border-white/5 relative z-10">
         <div class="max-w-7xl mx-auto px-6">

@@ -5,9 +5,16 @@
     <link>https://mauricio.issei.com.br/en/</link>
     <description>Articles, videos, and pages by Maurício Yokoyama Issei — software engineering, AI agents, and learning.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://mauricio.issei.com.br/en/feed.xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Marty Cagan and Product Discovery Product Risks</title>
+      <link>https://mauricio.issei.com.br/en/riscos-de-produto</link>
+      <guid isPermaLink="true">https://mauricio.issei.com.br/en/riscos-de-produto</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0300</pubDate>
+      <description>Marty Cagan&apos;s four product risks, the fifth ethical risk and how Product Discovery transforms uncertainty into evidence before building.</description>
+    </item>
     <item>
       <title>08 - Work in the Age of AI  Maurício Yokoyama Issei</title>
       <link>https://mauricio.issei.com.br/en/videos/08-trabalho-na-era-da-ia</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/descubra-a-anatomia-de-uma-ia-moderna-baseada-em-skills-e</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
       <description>The video mounts, piece by piece, the architecture of a modern AI: the error of the unique agent, the skills as blocks of knowledge with progressive revelation,...</description>
-    </item>
-    <item>
-      <title>Discovering Machine Learning: concepts, applications and real impacts  Maurício Yokoyama Issei</title>
-      <link>https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</link>
-      <guid isPermaLink="true">https://mauricio.issei.com.br/en/videos/desvendando-machine-learning-conceitos-aplicacoes-e</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0300</pubDate>
-      <description>The video explains what machine learning is and how it differs from traditional programming, supervised and unsupervised learning with regression.</description>
     </item>
   </channel>
 </rss>
