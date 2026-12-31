@@ -249,7 +249,7 @@ function inlineArtigo(texto, id) {
   return esc(texto)
     .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, t, u) => `<a href="${u}" rel="noopener">${t}</a>`)
     .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*\*(?=\S)(.+?)\*\*(?!\*)/g, '<strong>$1</strong>')
     .replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>')
     .replace(ANCORA, (_, a) => {
       const s = segundosDaAncora(a);
@@ -283,6 +283,11 @@ export function artigoHtml(body, id) {
     if (/^[-*]\s/.test(bloco)) {
       const itens = bloco.split('\n').filter((l) => /^[-*]\s/.test(l)).map((l) => l.replace(/^[-*]\s+/, ''));
       html.push(`<ul>${itens.map((i) => `<li>${inlineArtigo(i, id)}</li>`).join('')}</ul>`);
+      if (pergunta) pergunta.r.push(...itens.map(semAncora));
+    } else if (bloco.split('\n').every((l) => /^\d+\.\s/.test(l))) {
+      const inicio = parseInt(bloco, 10);
+      const itens = bloco.split('\n').map((l) => l.replace(/^\d+\.\s+/, ''));
+      html.push(`<ol${inicio === 1 ? '' : ` start="${inicio}"`}>${itens.map((i) => `<li>${inlineArtigo(i, id)}</li>`).join('')}</ol>`);
       if (pergunta) pergunta.r.push(...itens.map(semAncora));
     } else {
       const t = bloco.replace(/\n/g, ' ');
@@ -677,7 +682,7 @@ ${chipsTemas(v, temas)}
 </div>
 <p class="yt-link"><a href="https://www.youtube.com/watch?v=${esc(v.id)}" rel="noopener">Abrir no YouTube</a></p>
 ${publicado ? blocoArtigo(v, artigo, fontes) : ''}<section aria-labelledby="h-descricao"><h2 id="h-descricao">Sobre o vídeo</h2>
-${descricaoHtml(y.descricao) || '<p>Sem descrição.</p>'}</section>
+${y.descricao?.trim() ? descricaoHtml(y.descricao) : '<p>Sem descrição.</p>'}</section>
 ${transcricao}
 ${prateleira({ id: 'mais-do-assunto', titulo: 'Mais deste assunto', lista: relacionados, temas, todos: v.temas?.length ? { href: rotaTema(v.temas[0]), rotulo: `Ver todos de ${temas[v.temas[0]].nome}` } : null })}`;
   const html = pagina({ titulo: y.titulo, descricao, rota, robots, jsonld: grafo, corpo, script: SCRIPT_FACHADA + (relacionados.length ? SCRIPT_PRATELEIRA : '') });
