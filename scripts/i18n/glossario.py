@@ -105,6 +105,8 @@ REGRAS: list[tuple[re.Pattern[str], object]] = [
 #: Expressão dentro da frase → inglês. A chave é casada sem diferenciar
 #: maiúscula; a primeira letra do inglês segue a da ocorrência.
 TERMOS: dict[str, str] = {
+    # Cargo atual (cv.json, 2027-01): dentro da frase saía "Architect of Solutions".
+    "Arquiteto de Soluções": "Solutions Architect",
     "engenharia agêntica": "agentic engineering",
     "IA agêntica": "agentic AI",
     "desenvolvimento agêntico": "agentic development",
