@@ -382,3 +382,8 @@ Registro versionado da conformidade do site contra **WCAG 2.2 AA, perfil Standar
   - **Espelhos `/en/`:** gerados pelo Argos no GitHub Actions (31 arquivos, inclusive `src/en/riscos-de-produto.html`); `i18n:check` em dia.
   - **Testes (Chromium):** `tests/riscos-de-produto.spec.js`, 11 passam (texto igual à fonte, citações, fachada do vídeo, checklist, recibo, sem JavaScript, 320 px, teclado, axe sem violação séria). Regras puras em `tests/riscos-de-produto.regras.test.mjs` (5).
   - **Não verificado:** leitor de tela, Firefox e WebKit (ficam para o CI). Independência: self-reported ⚠️.
+- **Nota 50 — Cargo atual: Arquiteto de Soluções (01/01/2027).** Home, `/curriculo` e `/apresentacao` mudam só texto, com os mesmos componentes. Spec: `docs/specs/posicionamento/ANALISE-arquitetura-de-solucoes.md` §7.
+  - **Linha do tempo da Carreira:** um item a mais na lista (`ol`, agora 5 itens) e um bloco a mais na faixa decorativa (`aria-hidden`). O bloco novo é estreito e esconde a sigla pela consulta de contêiner que já existia. A regra de destaque por hover e foco cobre até 8 itens. O rótulo "emprego atual" virou "cargo atual".
+  - **Home, sessão 02:** um marco a mais na lista. O contexto da sessão 01 não ganhou frase, porque uma frase a mais tirava os três caminhos da primeira dobra em 1280×800 (`tests/index.spec.js`).
+  - **Gate:** `tests/index.spec.js` e `tests/curriculo.spec.js` passam no chromium e no `mobile`; `npm run gen` em sincronia; espelhos /en/ pelo Argos no GitHub Actions (`i18n:check` em dia). O PR #292 entrou na `main` antes desta nota; o `a11y-static` da `main` reprovou só pela atualidade deste relatório.
+  - **Não verificado:** leitor de tela. Independência: self-reported ⚠️.
