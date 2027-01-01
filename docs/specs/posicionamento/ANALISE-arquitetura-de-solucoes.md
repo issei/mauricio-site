@@ -2,6 +2,7 @@
 id: POS-001
 titulo: Posicionamento orientado à arquitetura de soluções
 data: 2026-12-09
+atualizado: 2027-01-01
 leitor: Issei e agentes que editam o perfil público
 padrao_de_redacao: ptbr-controlado
 ---
@@ -12,6 +13,8 @@ padrao_de_redacao: ptbr-controlado
 
 Levar a identidade pública de "Tech Lead" para "atuação orientada à arquitetura de soluções", com mínima intervenção.
 Regra fixa: o site não apresenta como atual um cargo que o autor ainda não assumiu. O cargo atual continua "Tech Lead".
+
+> Revisão de 2027-01-01: o Issei anunciou o cargo de Arquiteto de Soluções no Itaú Unibanco, a partir de janeiro de 2027. A regra acima continua; o cargo atual agora é esse. Veja a seção 7.
 
 ## 2. O que já sustenta o posicionamento e fica como está
 
@@ -68,3 +71,51 @@ O resto é consequência dos geradores: `jobTitle` nas páginas, `curriculo.md`,
 - `tests/identidade.test.mjs`: um só `jobTitle`, igual ao `cv.json`.
 - Geradores com `--check` em dia; `audit-site --strict` sem erro.
 - Espelhos `/en/` gerados por `npm run i18n:sync` na máquina local.
+
+## 7. Revisão de 2027-01-01: Arquiteto de Soluções no Itaú Unibanco
+
+Pedido do Issei (2027-01-01): atualizar o site para a transição de Tech Lead na Rede para Arquiteto de Soluções no Itaú Unibanco, a partir de janeiro de 2027.
+
+### 7.1 Fatos e inferências
+
+| Item | Situação | Fonte |
+| :-- | :-- | :-- |
+| Cargo novo: Arquiteto de Soluções | Confirmado | Pedido do Issei |
+| Empresa: Itaú Unibanco | Confirmado | Pedido do Issei |
+| Início em janeiro de 2027 | Confirmado (mês) | Pedido do Issei |
+| Tech Lead na Rede desde fevereiro de 2018 | Confirmado | `cv.json` |
+| Fim do período na Rede em dezembro de 2026 | Inferência | Deduzido do início em janeiro de 2027 |
+| Local "São Paulo, SP, Brasil" do cargo novo | Inferência | Igual ao da Rede; modelo de trabalho omitido |
+| Atribuições, time, senioridade e resultados do cargo novo | Não informado | Nada foi escrito |
+| Forma do vínculo (transferência, nova contratação) | Não informado | O site não diz nada sobre isso |
+
+### 7.2 Regras
+
+1. O site diz o cargo, a empresa e o mês de início. Não diz atribuições, conquistas nem senioridade do cargo novo.
+2. O site não diz "saí", "fui contratado" nem "fui transferido". A Rede aparece como período encerrado em 2026, sem motivo.
+3. A página do estudo Digital Workplace continua sem citar Itaú (`tests/digital-workplace.legal.test.mjs`). O `jobTitle` de todas as páginas não leva o nome da empresa. O `worksFor` só existe na ProfilePage (home e Carreira).
+4. O texto da home continua sem "soluções" na narração (`tests/home.fatos.test.mjs`). O cargo aparece no marco da sessão 02 e na descrição da página.
+
+### 7.3 Alterações
+
+| Onde | Depois |
+| :-- | :-- |
+| `cv.json` Titulo (propaga ao `jobTitle`) | Arquiteto de Soluções \| Engenharia de Software, Integração e IA |
+| `cv.json` ResumoHero e Resumo | Cargo atual, período na Rede e foco em visão sistêmica, decisões técnicas e alinhamento entre negócio e tecnologia |
+| `cv.json` Habilidades | Grupo novo "Arquitetura" (Arquitetura de Soluções, Arquitetura de Integração, Visão Sistêmica, Decisões de Arquitetura, API First) |
+| `cv.json` Experiencia | Item novo Itaú Unibanco, "jan de 2027 – o momento"; Rede "fev de 2018 – dez de 2026 (8 anos e 11 meses)" |
+| Home (`home.data.mjs`) | Subtítulo, frase da história e marcos 2018–2026 e 2027–hoje |
+| Linha do tempo (`gen-portfolio.mjs`) | `FIM_DA_ESCALA` 2028; rótulo "cargo atual" |
+| `pages.mjs` | Descrição e palavras-chave da home e da Carreira |
+| `cv-for-ai.md`, `llms.txt` (`gen-llms.mjs`) | Cargo atual e período na Rede |
+| Rodapé de `/apresentacao`, `agent-card.json`, `server-card.json`, `agent-catalog` | Arquiteto de Soluções |
+| `scripts/i18n/glossario.py` | Título e cargo em inglês fixos, para o Argos não cortar o "\|" |
+
+### 7.4 O que ficou como está
+
+| Item | Motivo |
+| :-- | :-- |
+| Resultados, projetos STAR, recomendações e certificações | Registro histórico |
+| "Tech Lead" no encerramento de `/devin` e em `/knowledge-os-presentation` | Apresentações datadas |
+| Páginas que citam "Tech Leads" como público | Falam do leitor |
+| Resumo da linha do tempo "em N empresas" | Exigido por RF-F9 e pelo teste; conta os itens de `Experiencia` |

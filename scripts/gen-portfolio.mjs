@@ -199,7 +199,7 @@ function starCard(p) {
 // a faixa é decorativa (aria-hidden) e só desenha o que a lista já diz.
 // ---------------------------------------------------------------------------
 /** Fim da escala da faixa (RF-F9-07): fixo, para a saída não depender da data do build. */
-const FIM_DA_ESCALA = 2027; // a faixa vai até o fim de 2026; o emprego atual termina em "hoje"
+const FIM_DA_ESCALA = 2028; // a faixa vai até o fim de 2027; o cargo atual termina em "hoje"
 const MESES = { jan: 0, fev: 1, mar: 2, abr: 3, mai: 4, jun: 5, jul: 6, ago: 7, set: 8, out: 9, nov: 10, dez: 11 };
 const MES_LONGO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 /** "fev de 2018 – o momento (…)" → { ini, fim, atual, dur, anoIni, anoFim, mesIni }. */
@@ -226,7 +226,7 @@ function linhaDoTempo() {
     fimDaFaixa[f] = it.fim;
     it.faixa = f;
   }
-  const atual = itens.find((it) => it.atual) ?? fail('linha do tempo: nenhum emprego atual');
+  const atual = itens.find((it) => it.atual) ?? fail('linha do tempo: nenhum cargo atual');
   const resumo = `Carreira desde ${inicio}, em ${itens.length} empresas. Hoje: ${esc(atual.j.Cargo)} · ${esc(atual.j.Empresa)}, desde ${MES_LONGO[atual.mesIni]} de ${atual.anoIni}.`;
   const marcas = [];
   for (let a = Math.ceil(inicio / 5) * 5; a < FIM_DA_ESCALA; a += 5) marcas.push(a);
@@ -235,7 +235,7 @@ ${itens.map((it, n) => `  <span class="pf-tl-bloco${it.atual ? ' pf-tl-bloco--at
 ${marcas.map((a) => `  <span class="pf-tl-marca" style="--x:${pct((a - inicio) / span)}">${a}</span>`).join('\n')}
 </div>`;
   const lista = `<ol class="pf-tl-lista">
-${itens.map((it) => `  <li data-tl="${it.j.id}"><a href="#${it.j.id}"><span class="pf-tl-quando">${it.anoIni} – ${it.atual ? 'hoje' : it.anoFim}</span> <strong class="pf-tl-cargo">${esc(it.j.Cargo)}</strong> <span class="pf-tl-org">${esc(it.j.Empresa)}</span> <span class="pf-tl-dur">${it.atual ? 'emprego atual' : esc(it.dur ?? '')}</span></a></li>`).join('\n')}
+${itens.map((it) => `  <li data-tl="${it.j.id}"><a href="#${it.j.id}"><span class="pf-tl-quando">${it.anoIni} – ${it.atual ? 'hoje' : it.anoFim}</span> <strong class="pf-tl-cargo">${esc(it.j.Cargo)}</strong> <span class="pf-tl-org">${esc(it.j.Empresa)}</span> <span class="pf-tl-dur">${it.atual ? 'cargo atual' : esc(it.dur ?? '')}</span></a></li>`).join('\n')}
 </ol>`;
   // RF-F9-04: o script só arma e dispara a animação (classes); não insere texto. Sem JS, ou com
   // movimento reduzido, a faixa aparece pronta.

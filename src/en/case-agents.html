@@ -93,7 +93,7 @@
       "@id": "https://mauricio.issei.com.br/en/#author",
       "name": "Maurício Yokoyama Issei",
       "url": "https://mauricio.issei.com.br/en/",
-      "jobTitle": "Tech Lead ",
+      "jobTitle": "Solutions Architect | Software Engineering, Integration and AI",
       "sameAs": [
         "https://www.linkedin.com/in/mauricioissei/",
         "https://github.com/issei",
@@ -170,7 +170,7 @@
       ],
       "audience": {
         "@type": "Audience",
-        "audienceType": "AI Engineers, Solutions Architects, Tech Leads, FinOps Professionals and AI Security"
+        "audienceType": "AI Engineers, Solutions Architects, Tech Leads, FinOps Professionals and IA Security"
       }
     },
     {
@@ -394,7 +394,7 @@ high performance productive architecture blueprint with Cold/Hot Path decoupling
         <p class="ca-score__foot">
           Deterministic output of <code translate="no">python -m candidate_starter.run_case</code> Measured in the MVP benchmark —
 is not the system's accuracy in production or total financial economy. The ability is to choose the right tool;
-Trust is knowing when not to execute any.
+trust is knowing when not to execute any.
         </p>
       </div>
     </section>
@@ -616,7 +616,7 @@ Ideal for quick validation of product viability and starting benchmark.
             <p class="ca-small">
               Focus on <strong>banking reliability, compliance and industrial life cycle</strong>. Adopt Spec-Driven Development (SDD),
 9 formal ADRs, canonical capacity taxonomy, Platt Scaling calibration, 4-layer barrier (including Steering Guard)
-and blueprint for compiled high performance inference.
+and the blueprint for high performance compiled inference.
             </p>
 
             <div class="ca-branch-meta">
@@ -897,7 +897,7 @@ The difference between consultation and change is <strong>one word: the verb</st
               <span class="ca-tag ca-tag--real" translate="no">router.py</span>
             </div>
             <p class="ca-small">
-              <code translate="no">TfidfVectorizer(ngram_range=(1,2))</code> + <code translate="no">LogisticRegression</code> calibrated via <code translate="no">CalibratedClassifierCV(method="sigmoid")</code> Platt scaling.
+              <code translate="no">TfidfVectorizer(ngram_range=(1,2))</code> + <code translate="no">LogisticRegression</code> calibrated via <code translate="no">CalibratedClassifierCV(method="sigmoid")</code> in Platt scaling.
 Solves the underconfidence problem caused by L2 regularization in small dataset, without artificially inflating the probabilities.
             </p>
           </div>
@@ -1011,12 +1011,12 @@ LLM or tool. Answer this locally has zero cost of LLM. The router needs to separ
           <p>
             <strong>Concept.</strong> Supervised rating is to teach with examples already labeled: here, 53 messages marked
             <code translate="no">FAST_PATH</code> (25) or <code translate="no">AGENT</code> (28) The model learns what separates the two
-classes and applies this to new messages, in two steps: turning text into numbers and learning a boundary between classes.
+classes and apply this to new messages, in two steps: turn text into numbers and learn a boundary between classes.
           </p>
           <p>
             O <strong>TF-IDF</strong> gives each term a weight that grows with its frequency in the message (TF) and decreases with the number of
 messages from the set containing it (IDF). "De" appears in almost everything and weighs little; "block" appears in few and weighs much.
-With n-grams of 1 to 2 terms, pairs like "second way" also saw terms. Each message becomes a sparse vector (almost everything
+With n-grams from 1 to 2 terms, pairs like "second way" also saw terms. Each message becomes a sparse vector (almost everything
 zero) length 1.
           </p>
           <p>
@@ -1113,7 +1113,7 @@ model memory, not the ability to generalize.
           </p>
           <p>
             A <strong>cross-validation stratified</strong> divides the 53 examples into 3 folds that preserve the proportion of classes; each
-fold serves once unseen set. No shuffle (<code translate="no">shuffle=False</code>), the folds are the same in
+fold serves once as an unseen set. No shuffle (<code translate="no">shuffle=False</code>), the folds are the same in
 Any machine, and the tests are reproducible. Code does not call <code translate="no">StratifiedKFold</code> directly: pass
             <code translate="no">cv=3</code> to a classifier makes scikit-learn use this divider (checked in version 1.9). The number of
 folds come from the smallest class: 3 if it has at least 3 examples, 2 if it has 2, and without calibration below that, for the
@@ -1177,7 +1177,7 @@ confidence = float(probs[best_idx])</code></pre>
           <ul>
             <li>No calibration, <strong>20 of 20</strong> messages <code translate="no">AGENT</code> are below 0.75. With calibration, <strong>1 of 20</strong> (0,732).</li>
             <li>
-              In the entire benchmark, G1 barred 2 messages: "I changed my number, I need to update my registered phone."
+              In the entire benchmark, G1 barred 2 messages: "I changed number, I need to update the registered phone"
 (<code translate="no">AGENT</code>, 0.732) and "What documents do I need to open an account?" (<code translate="no">FAST_PATH</code>, 0.718).
 In this branch, G1 is for both routes.
             </li>
@@ -1209,7 +1209,7 @@ that the L2 standardization does not dilute the original terms when adding synon
 (the <a href="https://github.com/issei/case-agents/blob/main/docs/adr/0006-taxonomia-de-capacidades-e-colapso-de-duplicatas.md" target="_blank" rel="noopener">ADR-006</a>
             ed <code translate="no">main</code> document this problem). A list of functional words (<code translate="no">a</code>,
             <code translate="no">de</code>, <code translate="no">para</code>, <code translate="no">quero</code>...) comes out of vocabulary first, for a
-Short Query not only score by prepositions.
+Query short not only score by prepositions.
           </p>
           <p>
             <strong>A limit on this branch.</strong> The two fields come out of the same text: they differ only by category. Measured, the correlation between
@@ -1223,7 +1223,7 @@ It hardly changes the result. A second field only helps when it brings new infor
             <code translate="no">k=2</code> returns two distinct capacities, not two variants of it. Then the code orders by score
 decreasing and cuts into <code translate="no">k</code>. Candidates with score 0 are discarded: a query without any common word with
 the catalog returns empty list. Empates follow the order of the catalogue, because the <code translate="no">sorted</code> Python is stable.
-This is deterministic for the same file, but is not an explicit tiebreaker (a <code translate="no">main</code> Untie by the name of
+This is deterministic for the same file, but it is not an explicit tiebreaker (a <code translate="no">main</code> Untie by the name of
 capacity).
           </p>
         </div>
@@ -1310,7 +1310,7 @@ Execute if everyone passes. None of them read the <code translate="no">expected_
             <li>
               <strong>G3 · relative margin:</strong> <code translate="no">(s₁ − s₂) / s₁ ≥ 0,25</code>. Measure how much the first candidate wins the second
               <em>in proportion of the score itself</em>. It is relative not to depend on the scale: a difference of 0.03 weighs different when the
-top-1 is 0.18 and when it's 0.80.
+Top-1 is 0.18 and when it's 0.80.
             </li>
           </ul>
         </div>
@@ -1348,7 +1348,7 @@ else:
         </div>
 
         <div class="ca-prose">
-          <p><strong>The margin in three real issues</strong>, all diverted by G3 in benchmark:</p>
+          <p><strong>The margin in three real issues</strong>, all diverted by G3 in the benchmark:</p>
         </div>
 
         <div class="ca-tablewrap">
@@ -1369,13 +1369,13 @@ else:
                 <td translate="no">AMBIGUOUS_CONFIRMATION</td>
               </tr>
               <tr>
-                <td>"I changed addresses, how do I update my delivery?"</td>
+                <td>"I changed address, how do I update my delivery?"</td>
                 <td><code translate="no">alterar_endereco</code> 0,474 · <code translate="no">consultar_endereco_cadastrado</code> 0,434</td>
                 <td>0,084</td>
                 <td translate="no">AMBIGUOUS_CONFIRMATION</td>
               </tr>
               <tr>
-                <td>"Did my new card arrive, how do I unlock?"</td>
+                <td>"You got my new card, how do I unlock it?"</td>
                 <td><code translate="no">instrucoes_desbloqueio_cartao_novo</code> 0,546 · <code translate="no">confirmar_recebimento_cartao_novo</code> 0,420</td>
                 <td>0,231</td>
                 <td translate="no">AMBIGUOUS_CONFIRMATION</td>
@@ -1435,7 +1435,7 @@ if query_direction == "read" and tool_direction == "write":
           <p><strong>Measured and limited in this branch:</strong></p>
           <ul>
             <li>
-              <strong>Protected reading.</strong> "What is the email registered in my account?" <code translate="no">confirmar_email_cadastrado</code>
+              <strong>Protected reading.</strong> "What's the email registered to my account?" <code translate="no">confirmar_email_cadastrado</code>
               (reading) first. <code translate="no">atualizar_email</code> doesn't appear among the first three.
             </li>
             <li>
@@ -1626,7 +1626,7 @@ Human service cost: these two accounts only exist in the <code translate="no">ma
               <tr>
                 <td><strong>Direction (G4)</strong></td>
                 <td>name prefix; read-only→write zera</td>
-                <td><code translate="no">mode</code> Declared (59, 285); reading→discard writing, writing→low reading</td>
+                <td><code translate="no">mode</code> Declared (59 of 285); reading→discard writing, writing→low reading</td>
               </tr>
               <tr>
                 <td><strong>Metrics</strong></td>
@@ -1684,7 +1684,7 @@ calibration via <code translate="no">CalibratedClassifierCV</code> (Platt Scalin
             <ul class="ca-arch-specs">
               <li><strong>ONNX Export:</strong> Compiled linear inference graph (<code translate="no">modelo_router.onnx</code>).</li>
               <li><strong>CSR Sparsa Matrix:</strong> The 285 documents in the catalogue are pre-computed and serialized in <code translate="no">doc_matrix.csr</code>.</li>
-              <li><strong>Deterministic vocabulary:</strong> IDF-indexed TF-IDF Dictionary (<code translate="no">vocab_tfidf.json</code>).</li>
+              <li><strong>Deterministic Vocabulary:</strong> IDF-indexed TF-IDF Dictionary (<code translate="no">vocab_tfidf.json</code>).</li>
               <li><strong>Banking immutability:</strong> Object Storage versioned artifacts signed with hash SHA-256.</li>
               <li><strong style="color:var(--ca-alert);">Hard Insulation:</strong> The production runtime <strong>never matters Python, numpy or scikit-learn</strong>.</li>
             </ul>
@@ -1745,7 +1745,7 @@ eliminating network jumps, intermediate serialization or IPC calls.
               </tr>
               <tr>
                 <td><strong>Linear algebra &amp; ONNX</strong></td>
-                <td>Crate <code translate="no">ort</code> (official ONNX Runtime zero-overhead bindings) + <code translate="no">sprs</code> (CSR).</td>
+                <td>Crate <code translate="no">ort</code> (official ONNX Runtime zero-overhead bindings) + <code translate="no">sprs</code> (CSR)</td>
                 <td><code translate="no">onnxruntime-go</code> via CGo (context exchange cost Go ↔ C).</td>
               </tr>
               <tr>
@@ -1928,7 +1928,7 @@ The specific variant that married is preserved in <code translate="no">matched_v
                 <td><strong>0</strong></td>
               </tr>
               <tr>
-                <td><strong>Economics of LLM measured (benchmark)</strong></td>
+                <td><strong>Economy of LLM measure (benchmark)</strong></td>
                 <td>87.8% (inflated)</td>
                 <td>78,9%</td>
                 <td><strong>77.8% (real net)</strong></td>
@@ -1990,7 +1990,7 @@ published <code translate="no">cost_savings_pct_on_resolved</code>, <code transl
             <div class="ca-timeline__item">
               <div class="ca-timeline__round">Round 2</div>
               <div>
-                <h4 style="margin:0 0 4px; color:var(--ca-heading);">Adverse Review of the Commit <code translate="no">c8f30d2</code></h4>
+                <h4 style="margin:0 0 4px; color:var(--ca-heading);">Adverse Review of the Committee <code translate="no">c8f30d2</code></h4>
                 <p class="ca-small" style="margin:0;">
                   Mapping of 8 remaining risks. The recommended reading/writing collision test exposed the Silent Crash. It generated the ADR-0008 and added the collision tests to the suite.
                 </p>
@@ -2047,7 +2047,7 @@ published <code translate="no">cost_savings_pct_on_resolved</code>, <code transl
         <div class="ca-prose">
           <p>
             Eight test files divided by security and integrity invariants. The part
-more valuable does not check a returned value; check that <strong>Nothing happened.</strong>:
+more valuable does not check a returned value; verifies that <strong>Nothing happened.</strong>:
           </p>
 
           <div class="ca-code">
@@ -2069,7 +2069,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
             <li><strong>No effect:</strong> <code translate="no">mock_tool_execution</code> is never called when any guard fails (<code translate="no">executed.assert_not_called()</code>).</li>
             <li><strong>Taxonomy Integrity:</strong> 7 authored invariants (existence in the catalogue, absence of collision, reading, writing, declared and inherited direction).</li>
             <li><strong>Generalization without Adjustment to Gabarite:</strong> 12 paraphrases written with totally absent vocabulary from the official dataset (9/12 in top-1, 11/12 in top-2).</li>
-            <li><strong>Stability and Origin:</strong> Shuffle the order of the catalogue does not change any decision; the JSON report corresponds exactly to the current commit and code — and this check <strong>Can't jump</strong> (it was the fault of round 3).</li>
+            <li><strong>Stability and Providence:</strong> Shuffle the order of the catalogue does not change any decision; the JSON report corresponds exactly to the current commit and code — and this check <strong>Can't jump</strong> (it was the fault of round 3).</li>
           </ul>
         </div>
       </div>
@@ -2083,7 +2083,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
 
         <div class="ca-prose">
           <p class="ca-lede">
-            Publishing limitations is what separates advertising engineering. The 7 restrictions below are recorded in the README of the official repository:
+            Publishing limitations is what separates advertising engineering. The 7 restrictions below are registered in the README of the official repository:
           </p>
 
           <ol>
@@ -2117,7 +2117,7 @@ more valuable does not check a returned value; check that <strong>Nothing happen
           <div>
             <h3>Foundation &amp; Method</h3>
             <ul>
-              <li><a href="./formulacao-de-problemas.html">Problem Formulation</a> — Recast the retrieval problem for catalog governance.</li>
+              <li><a href="./formulacao-de-problemas.html">Problem Formulation</a> — Reformulate the retrieval problem for catalog governance.</li>
               <li><a href="./knowledge-os-presentation.html">Knowledge OS Enterprise</a> — Context Lakes and explicit knowledge.</li>
               <li><a href="./artifice.html">The Invisible Artificer</a> — Making the engineering work behind 100% visible.</li>
             </ul>

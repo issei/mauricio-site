@@ -2,7 +2,7 @@
 
 **Da incerteza à especificação. Da especificação à produção.**
 
-Engenharia de software, arquitetura em produção e agentes de IA.
+Arquitetura, engenharia de software e agentes de IA, do desenho à produção.
 
 > Página inicial, gerada por scripts/home/gen-home.mjs. HTML: https://mauricio.issei.com.br/
 
@@ -18,13 +18,14 @@ Há mais de vinte anos levo o que foi desenhado até a produção e cuido para q
 
 ## Minha história
 
-Comecei escrevendo código. Com o tempo, passei a responder também por times, contratos e sistemas em produção.
+Comecei escrevendo código. Com o tempo, passei a responder também por times, contratos e sistemas em produção. Agora, como arquiteto, olho o sistema inteiro e as decisões que ligam o negócio à tecnologia.
 
 - **1997:** Curso técnico em processamento de dados
 - **2003–2012:** 9 anos como Analista de Desenvolvimento na Sysgen
 - **2012–2017:** 6 anos em Sustentação e Inovação na Indra
-- **2018–hoje:** 8 anos em Sustentação e como Tech Lead na Rede
+- **2018–2026:** 9 anos em Sustentação e como Tech Lead na Rede
 - **2024–hoje:** Arquitetura, IA aplicada, engenharia de agentes e ensino
+- **2027–hoje:** Arquiteto de Soluções no Itaú Unibanco
 
 Carreira completa: https://mauricio.issei.com.br/curriculo
 

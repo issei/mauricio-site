@@ -47,13 +47,13 @@
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Maurício Yokoyama Issei" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:title" content="AI Agent Engineering — The 10 Principles of determinism" />
+<meta property="og:title" content="AI Agent Engineering — The 10 Principles of Determinism" />
 <meta property="og:description" content="The ten engineering principles that make AI agents reliable: deterministic-first, Brain × Vitrine, rigid contracts, Insurance Threshold, FinOps per ledger and MCP as border." />
 <meta property="og:url" content="https://mauricio.issei.com.br/en/engenharia-agentes-ia" />
 <meta property="og:image" content="https://mauricio.issei.com.br/og-engenharia-agentes-ia.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="AI Agent Engineering — The 10 Principles of determinism" />
+<meta property="og:image:alt" content="AI Agent Engineering — The 10 Principles of Determinism" />
 <meta property="article:published_time" content="2026-06-10T08:00:00-03:00" />
 <meta property="article:modified_time" content="2026-06-21T10:00:00-03:00" />
 <meta property="article:author" content="Maurício Yokoyama Issei" />
@@ -64,7 +64,7 @@
 <meta property="article:tag" content="FinOps de IA" />
 <meta property="article:tag" content="Governança de IA" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="AI Agent Engineering — The 10 Principles of determinism" />
+<meta name="twitter:title" content="AI Agent Engineering — The 10 Principles of Determinism" />
 <meta name="twitter:description" content="The ten engineering principles that make AI agents reliable: deterministic-first, Brain × Vitrine, rigid contracts, Insurance Threshold, FinOps per ledger and MCP as border." />
 <meta name="twitter:image" content="https://mauricio.issei.com.br/og-engenharia-agentes-ia.png" />
 <meta name="twitter:creator" content="@mauricioissei" />
@@ -89,7 +89,7 @@
       "@id": "https://mauricio.issei.com.br/en/#author",
       "name": "Maurício Yokoyama Issei",
       "url": "https://mauricio.issei.com.br/en/",
-      "jobTitle": "Tech Lead ",
+      "jobTitle": "Solutions Architect | Software Engineering, Integration and AI",
       "sameAs": [
         "https://www.linkedin.com/in/mauricioissei/",
         "https://github.com/issei",
@@ -100,7 +100,7 @@
       "@type": "WebPage",
       "@id": "https://mauricio.issei.com.br/en/engenharia-agentes-ia#webpage",
       "url": "https://mauricio.issei.com.br/en/engenharia-agentes-ia",
-      "name": "AI Agent Engineering — The 10 Principles of determinism",
+      "name": "AI Agent Engineering — The 10 Principles of Determinism",
       "isPartOf": {
         "@id": "https://mauricio.issei.com.br/en/#website"
       },
@@ -130,7 +130,7 @@
       "mainEntityOfPage": {
         "@id": "https://mauricio.issei.com.br/en/engenharia-agentes-ia#webpage"
       },
-      "headline": "AI Agent Engineering: ten principles for trusted systems",
+      "headline": "AI Agent Engineering: Ten Principles for Reliable Systems",
       "description": "The ten engineering principles that make AI agents reliable: deterministic-first, Brain × Vitrine, rigid contracts, Insurance Threshold, FinOps per ledger and MCP as border.",
       "author": {
         "@id": "https://mauricio.issei.com.br/en/#author"
@@ -197,7 +197,7 @@
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "AI Agent Engineering — The 10 Principles of determinism"
+          "name": "AI Agent Engineering — The 10 Principles of Determinism"
         }
       ]
     },
@@ -226,7 +226,7 @@
           "name": "What is Brain Separation × Vitrine?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The cognitive motor (heavy, with access to sensitive data) and the exposed interface are separate systems, linked by a narrow contract. The display never touches the bank directly; the brain never blindly trusts what comes from outside — reduces the surface of attack and failure."
+            "text": "The cognitive motor (heavy, with access to sensitive data) and the exposed interface are separate systems, connected by a narrow contract. The display never touches the bank directly; the brain never blindly trusts what comes from outside — reduces the surface of attack and failure."
           }
         },
         {
@@ -554,7 +554,7 @@ output returns validated and explained.
           <li><strong>Sanitization + contracts</strong> (deterministic): validates input and neutralizes injection <em>before</em> The Brain.</li>
           <li><strong>LLM</strong> solves only the interpretive residue — the only stage of AI on the way.</li>
           <li><strong>Validation + XAI</strong>: strict schema bar invalid output; the explanation becomes drivers, gaps and provenance.</li>
-          <li><strong>Validated response</strong> back to user — playable and auditable.</li>
+          <li><strong>Validated response</strong> back to user — reproducible and auditable.</li>
         </ol>
       </div>
     </section>
@@ -689,8 +689,8 @@ Use <a href="#simulador">Autonomy Calibrator</a> to position a task in the matri
             <div class="eai-pilar__body">
               <p class="eai-pilar__def">Well placed restrictions do not slow down the system — they <strong>increase maximum safe speed</strong>Because they reduce the space of states the agent needs to reason on. Three instruments form the <strong>sandbox</strong>:</p>
               <ul class="eai-pilar__just">
-                <li><strong>DoR</strong> — contract <em>entry</em>: what needs to be true before it begins.</li>
-                <li><strong>DoD</strong> — contract <em>output</em>: makes "ready" a predicate verifiable by machine (the oracle that allows delegating).</li>
+                <li><strong>DoR</strong> — contract of <em>entry</em>: what needs to be true before it begins.</li>
+                <li><strong>DoD</strong> — contract of <em>output</em>: makes "ready" a predicate verifiable by machine (the oracle that allows delegating).</li>
                 <li><strong>ADR</strong> — immutable decision-making memory: avoid reopening what has already been closed; it becomes an injectable context for the agent.</li>
               </ul>
               <p class="eai-pilar__analogy"><span class="eai-pilar__analogy-tag">Analogy</span> An F1 is not fast <em>though</em> carbon brakes — is fast <strong>because of them</strong>: the confidence in braking is what allows to attack the curve later. Remove the brakes does not accelerate the car; prevents it from completing a turn.</p>
@@ -711,7 +711,7 @@ Use <a href="#simulador">Autonomy Calibrator</a> to position a task in the matri
             <div class="eai-pilar__body">
               <p class="eai-pilar__def">Reasoning components, tools and interface communicate by <strong>explicit and versatile contracts</strong>Never by direct coupling. Two borders matter:</p>
               <ul class="eai-pilar__just">
-                <li><strong>MCP (Model Context Protocol)</strong> — the border between the agents and data. The agent's action set is exactly what an MCP server <em>exposes</em>: is the natural point of authorization, scope of permission, rate limiting and audit. The agent has no access to the environment — has access <em>listed</em>. That's why MCP is a <strong>safety border</strong> (less privilege).</li>
+                <li><strong>MCP (Model Context Protocol)</strong> — the frontier between the agents and data. The agent's action set is exactly what an MCP server <em>exposes</em>: is the natural point of authorization, scope of permission, rate limiting and audit. The agent has no access to the environment — has access <em>listed</em>. That's why MCP is a <strong>safety border</strong> (less privilege).</li>
                 <li><strong>A2UI (Agent-to-User Interface)</strong> — the border agent↔interface. Open Google protocol where the agent describes the declarative JSON interface (<em>What?</em>) and the customer renders it with native components of a pre-approved catalogue (<em>how</em>). The template never produces HTML or executable code.</li>
               </ul>
 
@@ -738,7 +738,7 @@ Each <em>[Contract]</em> is a point of validation, safety and testing — the su
               <p class="eai-pilar__links">Connect with
                 <a href="#principio-3">P3 · Brain × display</a>,
                 <a href="#principio-5">P5 · contracts</a>,
-                <a href="./agent-ready.html">Agent Ready · publish the MCP border on the Web</a>.</p>
+                <a href="./agent-ready.html">Agent Ready · publish MCP border on the Web</a>.</p>
             </div>
           </details></li>
 
@@ -913,7 +913,7 @@ What you come out with.
               <span class="eai-chap__meta">Beginner · 6 min</span></summary>
             <div class="eai-chap__body">
               <p>No one builds a banking system by letting the database "decide freely" what to do with each transaction. The bank is powerful, but it operates <em>inside</em> of transactions, constraints and rigid contracts — it is powerful <strong>Because</strong> It's contained. An LLM deserves the same architectural respect.</p>
-              <p><strong>The problem:</strong> the most seductive way to build with AI is to chain prompts and give total autonomy to the model. It works in a demo; in production, it generates defects that classical software rarely faces — infinite loops (one agent returns the task to the other and each lap costs money), unpredictable cost, hallucinations that spread when the invented output of one turns into the other, and unreproducibility (the same input produces different outputs, impossible to debug).</p>
+              <p><strong>The problem:</strong> the most seductive way to build with AI is to chain prompts and give total autonomy to the model. It works in a demo; in production, it generates defects that classic software rarely faces — infinite loops (one agent returns the task to the other and each lap costs money), unpredictable cost, hallucinations that propagate when the invented output of one turns into the other, and unreproducibility (the same input produces different outputs, impossible to debug).</p>
               <p><strong>The solution</strong> is cultural before technique: stop treating the model as magic and treat it as engineering. It applies to the probabilistic component everything we already know about reliable software — interface contracts, deterministic tests, budget control, isolation of responsibilities.</p>
               <p><strong>In practice, this means that</strong> the ability comes from the model, but trust comes from engineering around it.</p>
               <p><a class="eai-chap__link" href="#principio-1">Principle 1 →</a></p>
@@ -925,8 +925,8 @@ What you come out with.
               <span class="eai-chap__t">deterministic orchestration</span>
               <span class="eai-chap__meta">Beginner · 8 min</span></summary>
             <div class="eai-chap__body">
-              <p>Think of a fixed flowchart of a factory: each station does a specific thing and passes the result on. Compare it to a room where several people talk trying to decide what to do next. The first is a DAG — a graph of fixed steps; the second is an open conversation between models.</p>
-              <p><strong>The problem:</strong> giving LLM authority over the flow of control ("agents decide everything from end to end") is flexible and impressive — and impossible to guarantee. You can't promise a deadline, estimate cost, or audit.</p>
+              <p>Think of a fixed flowchart of a factory: each station does a specific thing and passes on the result. Compare it to a room where several people talk trying to decide what to do next. The first is a DAG — a graph of fixed steps; the second is an open conversation between models.</p>
+              <p><strong>The problem:</strong> giving LLM authority over the flow of control ("agents decide everything from end to end") is flexible and impressive — and impossible to guarantee. You can't promise deadline, estimate cost, or audit.</p>
               <p><strong>The solution</strong> is to separate two layers that are usually confused. A <strong>orchestration layer/I-O</strong> can be asynchronous and fault tolerant — it is the edge of the system. A <strong>decision/calculation layer</strong> It must be pure and deterministic — that is where the result is computed, without randomness. The model is called <em>inside</em> One step to do one thing; he never decides which one will be next.</p>
               <p><strong>In practice, this means that</strong> The LLM answers questions — it does not decide which questions to ask next.</p>
               <p><a class="eai-chap__link" href="#principio-1">Principles 1 and 2 →</a></p>
@@ -940,7 +940,7 @@ What you come out with.
             <div class="eai-chap__body">
               <p>It's the difference between <strong>kitchen</strong> from a restaurant and the <strong>lounge</strong>. The kitchen is hot, dangerous and does not change every week — it is where hard work happens. The salon is the part that the customer sees and that you redecorate frequently. You don't put the stove in the middle of the tables, and you don't give the customer the key to the stock.</p>
               <p><strong>The problem:</strong> cognitive systems have two opposite load profiles. The "brain" (cognitive motor) is heavy, asynchronous, sensitive (keys, data, proprietary logic) and rarely changes. The "Vitrine" (interface) is light, synchronous, exposed to the public internet and changes all the time. Attending them in the same application is a classic trap: a failure in the exposed window compromises the engine, and each interface change risks logic.</p>
-              <p><strong>The solution</strong> is to separate them <em>physically</em> and connect them by a narrow contract — typically an API with very few endpoints — never by a shared database. The brain processes in the background and <strong>published</strong> a snapshot ready; a display only <strong>read</strong> the result and collect feedback, returned in a controlled manner.</p>
+              <p><strong>The solution</strong> is to separate them <em>physically</em> and connect them by a narrow contract — typically an API with very few endpoints — never by a shared database. The brain processes in the background and <strong>published</strong> a snapshot ready; a display only <strong>read</strong> the result and collect feedback, returned in a controlled way.</p>
               <p><strong>In practice, this means that</strong> the itera team in the interface every day without ever risking the sensitive motor.</p>
               <p><a class="eai-chap__link" href="#principio-3">Principle 3 →</a></p>
             </div>
@@ -977,9 +977,9 @@ What you come out with.
               <span class="eai-chap__t">Open-World</span>
               <span class="eai-chap__meta">Intermediate · 7 min</span></summary>
             <div class="eai-chap__body">
-              <p>Imagine registering a whole new client with no bank history. The classic software operates under "closed world": what is not in the bank is fake. Intelligence systems need the opposite — the <strong>Open World</strong>: the absence of evidence is <em>uncertainty</em>, not denial.</p>
-              <p><strong>The problem:</strong> "we have found no sign that the client is dissatisfied" <strong>no</strong> It's the same as "the customer is satisfied" -- it's "unknown." Treating the gap as a "false" invents a conclusion where there is no evidence: the worst category of failure, a wrong business decision made with false confidence.</p>
-              <p><strong>The solution</strong> It has two faces. First, isolate the <strong>epistemic layers</strong>: observed evidence  Second, make uncertainty a first-class state: what was not observed is valuable information ("cannot confirm X"), and sensor failures degrade to uncertainty, never to an invented value.</p>
+              <p>Imagine registering a whole new client with no bank history. The classic software operates under "closed world": what is not in the bank is false. Intelligence systems need the opposite — the <strong>Open World</strong>: the absence of evidence is <em>uncertainty</em>, not denial.</p>
+              <p><strong>The problem:</strong> "we found no sign that the client is dissatisfied" <strong>no</strong> It's the same as "the customer is satisfied" -- it's "unknown." Treating the gap as a "false" invents a conclusion where there is no evidence: the worst category of failure, a wrong business decision made with false confidence.</p>
+              <p><strong>The solution</strong> It has two faces. First, isolate the <strong>epistemic layers</strong>: observed evidence  Second, make uncertainty a first class state: what has not been observed is valuable information ("cannot confirm X"), and sensor failures degrade to uncertainty, never to an invented value.</p>
               <p><strong>In practice, this means that</strong> teaching the system to say "I don't know" makes it more reliable and safer.</p>
               <p><a class="eai-chap__link" href="#principio-6">Principles 6 and 7 →</a></p>
             </div>
@@ -992,7 +992,7 @@ What you come out with.
             <div class="eai-chap__body">
               <p>You already master <strong>pagetion</strong> and <strong>job queues</strong> to process large volumes without overthrowing the bank, and <strong>cache</strong> Not to repeat expensive work. AI FinOps is to apply these same standards to a resource whose "miss" costs a model call, not a <code>SELECT</code>.</p>
               <p><strong>The problem:</strong> treat token limits and credit with <code>try/except</code> on top of the limit rate error is fragile and amateur. A free flow turns the budget into a random variable — the same order can cost pennies or dozens of reais.</p>
-              <p><strong>The solution:</strong> model the budget as <strong>persistent domain status</strong> — one <em>ledger</em> who survives between executions, knows how much he has spent, resets in the period and <strong>refuses spending</strong> as you approach the ceiling, before the provider refuses for you. Combine with three habits: <strong>early pruning</strong> (the cheapest filter first — garbage never reaches the LLM); <strong>resumable wave processing</strong> (each wave saves progress and to clean; the next pick-up from where it left off); and a <strong>cumulative corpus</strong> with idempotent key — if you have already been processed, do not sue again.</p>
+              <p><strong>The solution:</strong> model the budget as <strong>persistent domain status</strong> — one <em>ledger</em> who survives between executions, knows how much he has spent, resets in the period and <strong>refuses spending</strong> as you approach the ceiling, before the provider refuses for you. Combine with three habits: <strong>early pruning</strong> (the cheapest filter first — garbage never reaches the LLM); <strong>resumable wave processing</strong> (each wave saves progress and to clean; the next pick-up from where it left off); and a <strong>cumulative corpus</strong> with idempotent key — if you have already been sued, do not sue again.</p>
               <p><strong>In practice, this means that</strong> The system gets cheaper per item as it grows.</p>
               <p><a class="eai-chap__link" href="#principio-8">Principle 8 →</a></p>
             </div>
@@ -1005,7 +1005,7 @@ What you come out with.
             <div class="eai-chap__body">
               <p>How to test a system whose central component is stochastic — which can respond differently to each execution? The answer is <strong>isolating the stochasticity in the tests</strong>: you don't test if the model is "intelligent"; you test if the <em>system around him</em> remains correct when the model, network or data fail.</p>
               <p><strong>The problem:</strong> without objective criteria of "ready", "functioned" is a perception, not a verification — and elegant hallucinations go unnoticed. Even worse by delegating to autonomous code agents, who have no common sense to fill gaps: ambiguity given to an agent becomes a hallucination of scope.</p>
-              <p><strong>The solution:</strong> write scenarios in Gherkin (Data/When/So) <strong>before</strong> code with external calls replaced by <em>fixtures</em> recorded — zero API deterministic and cost test. Every scenario covers three axes: <strong>Happy path</strong>, <strong>degraded mode</strong> (an API drops, breaks limit or gives timeout — the system degrades gracefully) and <strong>open-world</strong> (an expected signal is missing). Reinforce with gates: <strong>DoR</strong> prevents a task of entering open decisions; <strong>DoD</strong> Yeah. <em>fail-closed</em> — if it was not possible to conclude, the blockade is recorded and stopped at a safe place.</p>
+              <p><strong>The solution:</strong> write scenarios in Gherkin (Data/When/So) <strong>before</strong> code with external calls replaced by <em>fixtures</em> recorded — zero API deterministic and cost test. Every scenario covers three axes: <strong>Happy path</strong>, <strong>degraded mode</strong> (an API drops, breaks limit or gives timeout — the system degrades gracefully) and <strong>open-world</strong> (an expected signal is missing). Reinforce with gates: a <strong>DoR</strong> prevents a task of entering open decisions; <strong>DoD</strong> Yeah. <em>fail-closed</em> — if it was not possible to conclude, the blockade is recorded and stopped at a safe place.</p>
               <p><strong>In practice, this means that</strong> an honest "BLOKE" is the success of the process; a "completed" false is debt that wins with interest.</p>
               <p><a class="eai-chap__link" href="#principio-9">Principle 9 →</a></p>
             </div>
@@ -1048,7 +1048,7 @@ What you come out with.
               <p class="eai-quiz__ctx">You're building a legal contract analysis system. The system needs: receiving the PDF, extracting clauses, classifying the risk and generating a report.</p>
               <p class="eai-quiz__prompt">1. Which architecture is correct?</p>
               <div class="eai-quiz__opts">
-                <button type="button">An agent receives the PDF and decides on its own which steps to run and in what order</button>
+                <button type="button">An agent receives the PDF and decides on its own what steps to run and in what order</button>
                 <button type="button">A fixed pipeline calls the LLM only in the risk classification step; extraction and formatting are deterministic code</button>
                 <button type="button">LLM controls the entire flow and delegates sub-tasks to other specialized models</button>
               </div>
@@ -1078,7 +1078,7 @@ What you come out with.
               <p class="eai-quiz__prompt">4. What should the system do?</p>
               <div class="eai-quiz__opts">
                 <button type="button">Keep processing — the work is almost done and stopping in the middle is worse</button>
-                <button type="button">Stop immediately without registering status, to avoid inconsistencies</button>
+                <button type="button">Stop immediately without registering status, to avoid inconsistency</button>
                 <button type="button">Stop at a safe place, save progress and resume tomorrow from post 140,001</button>
               </div>
               <p class="eai-quiz__fb" data-quiz-fb aria-live="polite"></p>
@@ -1117,7 +1117,7 @@ What you come out with.
               <p class="eai-quiz__ctx">The consultations that a free agent discovered during an exploration became a report that the sales team began to consume every Monday.</p>
               <p class="eai-quiz__prompt">8. What does the transitional rule now require?</p>
               <div class="eai-quiz__opts">
-                <button type="button">Nothing — Since it worked on exploration, it can follow exactly how it is</button>
+                <button type="button">Nothing — since it worked on exploration, it can follow exactly how it is</button>
                 <button type="button">Promote artifact to permanent structure: versioned consultations, schema contract and regression test, because someone already depends on it as production</button>
                 <button type="button">Rewriting from scratch giving the agent more autonomy, so he can keep the report alone.</button>
               </div>
@@ -1256,7 +1256,7 @@ The calculation is deterministic (without AI).
         <p class="eai-evals__note">
           O <strong>LLM-as-a-judge wheel offline</strong>, out of the critical way — scores samples
 against a fixed item and aggregate metric (rate of <em>drift</em>), never decided on
-Runtime. Keep the IA zero on the critical track. The lesson: <strong>It's right.</strong>
+Runtime. Keep the IA zero on the critical track. The lesson: <strong>"passed the contract." "That's correct."</strong>
         </p>
 
         <h3 class="eai-sub">Pipeline &amp; resilience</h3>
@@ -1537,7 +1537,7 @@ architecture remains.
   <div class="aeo-tldr" id="em-sintese">
     <p class="aeo-eyebrow">In short</p>
     <h2 class="aeo-tldr__title">What is AI Agent Engineering</h2>
-    <p class="aeo-tldr__lede"><strong>AI Agent Engineering</strong> is the discipline of building reliable agentic systems treating the output of the model as <strong>unreliable input</strong> governed by architecture. The central rule: a reliable AI system has <strong>Very little AI on the critical path</strong> — rules and data solve the deterministic and the model only acts on the interpretive residue.</p>
+    <p class="aeo-tldr__lede"><strong>AI Agent Engineering</strong> is the discipline of building reliable agentic systems treating the output of the model as <strong>unreliable input</strong> governed by architecture. The central rule: a reliable AI system has <strong>Very little AI on the critical path</strong> — rules and data solve the deterministic and the model acts only on the interpretative residue.</p>
     <ul class="aeo-tldr__points">
       <li><strong>Deterministic-first</strong> — settle with rules and data; spend AI only where the model is irreplaceable.</li>
       <li><strong>Brain × display</strong> — separate cognitive (sensitive) motor from the interface (exposed) by a narrow contract.</li>
@@ -1559,7 +1559,7 @@ architecture remains.
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What is Brain Separation × Vitrine?</summary>
-      <div class="aeo-faq__a"><p>The cognitive motor (heavy, with access to sensitive data) and the exposed interface are separate systems, linked by a narrow contract. The display never touches the bank directly; the brain never blindly trusts what comes from outside — reduces the surface of attack and failure.</p></div>
+      <div class="aeo-faq__a"><p>The cognitive motor (heavy, with access to sensitive data) and the exposed interface are separate systems, connected by a narrow contract. The display never touches the bank directly; the brain never blindly trusts what comes from outside — reduces the surface of attack and failure.</p></div>
     </details>
     <details class="aeo-faq__item">
       <summary class="aeo-faq__q">What's the surety threshold and fail-closed?</summary>
