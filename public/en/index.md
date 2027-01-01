@@ -26,7 +26,7 @@ I started writing code. Over time, I began to answer also for teams, contracts a
 - **2012–2017:** 6 years in Support and Innovation in Indra
 - **2018–2026:** 9 years in Support and as Tech Lead on Rede
 - **2024–today:** Architecture, applied AI, agent engineering and teaching
-- **2027–today:** Architect of Solutions at Itaú Unibanco
+- **2027–today:** Solutions Architect no Itaú Unibanco
 
 Full career: https://mauricio.issei.com.br/en/curriculo
 
