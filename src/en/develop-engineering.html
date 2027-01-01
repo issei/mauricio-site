@@ -523,7 +523,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GEKLHZYVYX');</script>
 <meta name="author" content="Maurício Yokoyama Issei" />
 <meta name="theme-color" content="#0d1117" />
-<meta name="keywords" content="deterministic grounding, agent engineering, agent-repository gap, snapshot capsule, action gateway, oracles, evidence record, reconciliation" />
+<meta name="keywords" content="deterministic grounding, agency engineering, agent-repository gap, snapshot capsule, action gateway, oracles, evidence record, reconciliation" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://mauricio.issei.com.br/en/develop-engineering" />
 <link rel="alternate" type="text/markdown" href="https://mauricio.issei.com.br/en/develop-engineering.md" title="Deterministic Grounding for SoftwareAgentic engineering — Markdown for AI" />
@@ -572,7 +572,7 @@
       "@id": "https://mauricio.issei.com.br/en/#author",
       "name": "Maurício Yokoyama Issei",
       "url": "https://mauricio.issei.com.br/en/",
-      "jobTitle": "Tech Lead ",
+      "jobTitle": "Solutions Architect | Software Engineering, Integration and AI",
       "sameAs": [
         "https://www.linkedin.com/in/mauricioissei/",
         "https://github.com/issei",
@@ -626,7 +626,7 @@
       "inLanguage": "en-US",
       "image": "https://mauricio.issei.com.br/og-develop-engineering.png",
       "isAccessibleForFree": true,
-      "keywords": "deterministic grounding, agent engineering, agent-repository gap, snapshot capsule, action gateway, oracles, evidence record, reconciliation",
+      "keywords": "deterministic grounding, agency engineering, agent-repository gap, snapshot capsule, action gateway, oracles, evidence record, reconciliation",
       "about": [
         {
           "@type": "Thing",
@@ -870,7 +870,7 @@
         </div>
 
         <p style="max-width: 850px; margin: 1.5rem auto 0; text-align: center;">
-          It's like opening a Pull Request from a copy of the project made a week ago: on its own, the code is correct; against what the team has changed since then, it's been born broken.
+          It's like opening a Pull Request from a copy of the project made a week ago: alone, the code is correct; against what the team has changed since then, it's been born broken.
         </p>
 
         <p style="font-size: 0.85rem; color: var(--dg-gray); max-width: 850px; margin: 2rem auto 0; text-align: center;">
@@ -1010,7 +1010,7 @@
         </p>
         <h2 class="dg-title">Snapshot Capsule: prove where the agent is looking</h2>
         <p style="margin-bottom: 1.5rem; max-width: 850px;">
-          Think of a festival bracelet: it's for one night and a gate, you can't re-use it another day, and without it security won't let you in. Snapshot Capsule (a sealed envelope with the exact identity of the repository) does the same with the context of the agent: no recovered context reaches it without being sealed with the 7 attributes below. If one of them is missing, the whole context will be treated as unreliable.
+          Think of a festival bracelet: it's for one night and a gate, you can't re-use it another day, and without it security won't let you in. Snapshot Capsule (a sealed envelope with the exact identity of the repository) does the same with the agent context: no recovered context reaches it without being sealed with the 7 attributes below. If one of them is missing, the whole context will be treated as unreliable.
         </p>
 
         <!-- Container da Cápsula Empilhada -->
@@ -1063,11 +1063,11 @@
         </div>
 
         <div class="dg-boundary-marker">
-          <strong>What the digest proves, and what does not prove:</strong> it allows to verify the identity of the set of artifacts included in the capsule. This does not prove that the capsule contains all relevant reality (external dependencies, runtime, data), nor that the interpretation of the agent is correct, nor that the action is safe.
+          <strong>What the digest proves, and what does not prove:</strong> it allows verifying the identity of the set of artifacts included in the capsule. This does not prove that the capsule contains all relevant reality (external dependencies, runtime, data), nor that the interpretation of the agent is correct, nor that the action is safe.
         </div>
 
         <div class="dg-boundary-marker" id="dg-determinismo">
-          <strong>What "deterministic" means in this article:</strong> the same input, with the same version of the validator, the same configuration, the same dependencies and the same controlled environment, produces the same verification result. That goes for the verifiable part of the process. The entire process still combines observed facts, approximate inferences, probabilistic model decisions and unknown states (UNKNOWN).
+          <strong>What "deterministic" means in this article:</strong> the same input, with the same version of the validator, the same configuration, the same dependencies and the same controlled environment, produces the same verification result. That goes for the verifiable part of the process. The whole process still combines observed facts, approximate inferences, probabilistic model decisions and unknown states (UNKNOWN).
         </div>
       </div>
     </section>
@@ -1147,10 +1147,10 @@
           <span class="dg-pipeline-step">Evidence</span>
         </div>
         <ul style="padding-left: 1.2rem; font-size: 0.95rem; max-width: 850px;">
-          <li><strong>Constraint:</strong> Which must be true, or what limits the solution.</li>
+          <li><strong>Constraint:</strong> which must be true, or which limits the solution.</li>
           <li><strong>Policy:</strong> which is authorized or prohibited.</li>
           <li><strong>Enforcement:</strong> the mechanism that prevents rape. Declaring a policy does not prevent anything on its own.</li>
-          <li><strong>Validation:</strong> how a property is valued.</li>
+          <li><strong>Validation:</strong> as a property is evaluated.</li>
           <li><strong>Evidence:</strong> what result was produced.</li>
         </ul>
 
@@ -1182,7 +1182,7 @@
         </p>
         <h2 class="dg-title">Static analysis sees what is written, not what happens in execution</h2>
         <p style="margin-bottom: 1.5rem; max-width: 850px;">
-          Static analysis (read the code without executing it) and code graphs (AST/CST, the code syntactic tree, plus symbols and relationships between them) form a reliable map of everything that is written. But the map does not show what only happens during execution: no static analysis captures runtime altogether.
+          Static analysis (read the code without executing it) and code graphs (AST/CST, the syntactic tree of the code, plus symbols and relationships between them) form a reliable map of everything that is written. But the map does not show what only happens during execution: no static analysis captures runtime altogether.
         </p>
 
         <!-- Grafo em SVG Inline -->
@@ -1240,7 +1240,7 @@
         </p>
         <h2 class="dg-title">Autonomy is not authority: Action Gateway</h2>
         <p style="margin-bottom: 1rem; max-width: 850px;">
-          An advanced model can assemble complex plans on its own. That's... <strong>autonomy</strong>: how much he plans and chain actions. <strong>Authority</strong> is another thing: the permission to actually change the repository, shoot a deploy or call a privileged tool. In the design proposed here, who decides that is the <strong>Action Gateway</strong>And just him.
+          An advanced model can assemble complex plans on its own. That's... <strong>autonomy</strong>: how much he plans and chains actions. <strong>Authority</strong> is another thing: the permission to actually change the repository, shoot a deploy or call a privileged tool. In the design proposed here, who decides that is the <strong>Action Gateway</strong>And just him.
         </p>
         <p style="margin-bottom: 1.5rem; max-width: 850px;">
           Think of it as an automatic and inflexible Pull Request reviewer: if the change touches a file outside the allowed list, it blocks, no matter how good the code is.
@@ -1275,7 +1275,7 @@
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">01.</span> Receive proposal (treated as unreliable)</div>
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">02.</span> Normalize tool and version</div>
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">03.</span> Validate the input format (scheme)</div>
-          <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">04.</span> Solve the resources cited for their canonical names</div>
+          <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">04.</span> Solve the cited resources for their canonical names</div>
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">05.</span> Identify who is acting and in which environment</div>
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">06.</span> Check scope against allowed list (allowlist)</div>
           <div class="dg-gateway-step"><span class="dg-mono" style="color: var(--dg-blue)">07.</span> Calculate blast radius: how much can spread if it goes wrong</div>
@@ -1471,7 +1471,7 @@
             <div>
               <p>Executor (validator): <span class="dg-mono">Node-test-runner:v22.22.1</span></p>
               <p>Implementation environment: <span class="dg-mono">Docker Sandbox / isolated network</span></p>
-              <p style="color: var(--dg-amber);">What was out: <span class="dg-mono">88% of EXIF covered lines / logging NOT covered</span></p>
+              <p style="color: var(--dg-amber);">What was out: <span class="dg-mono">88% of the covered lines / EXIF logging NOT covered</span></p>
               <p>Limitations declared: <span class="dg-mono">does not cover competition or malformed entries</span></p>
               <p>Origin Signature (Provinance): <span class="dg-mono">sig: sha256:990a1f...</span></p>
             </div>
@@ -1499,7 +1499,7 @@
         <div class="dg-grid dg-grid--4" style="margin-bottom: 2rem;">
           <div class="dg-card">
             <p class="dg-eyebrow" style="color: var(--dg-purple)">01. Desired State</p>
-            <p style="font-size: 0.85rem;">Acceptance requirements and rules that can never be broken.</p>
+            <p style="font-size: 0.85rem;">The acceptance requirements and the rules that can never be broken.</p>
           </div>
           <div class="dg-card">
             <p class="dg-eyebrow" style="color: var(--dg-blue)">02. Current State</p>
@@ -1542,7 +1542,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Background</th><td>It associates the recovered context with current facts and entities.</td><td>Snapshot Capsule (Cena 02)</td></tr>
+              <tr><th scope="row">Background</th><td>Associates the recovered context with current facts and entities.</td><td>Snapshot Capsule (Cena 02)</td></tr>
               <tr><th scope="row">Planning</th><td>Face the plan with the current state and specification.</td><td>Contract and Desired State (Cena 03)</td></tr>
               <tr><th scope="row">Implementation</th><td>Restricts authorized actions.</td><td>Action Gateway (Cena 05)</td></tr>
               <tr><th scope="row">Validation</th><td>Evaluate action against defined properties.</td><td>Oracles (Scene 06)</td></tr>
@@ -1596,9 +1596,9 @@
           This text describes an architecture proposal, not a measured result. Before adopting any part of it, consider:
         </p>
         <ul style="padding-left: 1.2rem; max-width: 850px; line-height: 1.8;">
-          <li><strong>It's a proposition.</strong> Snapshot Capsule, Action Gateway (with 12 steps and Diff Lens) and Evidence Record are drawings of this article. There is no measurement of their effectiveness so far.</li>
+          <li><strong>It's a proposition.</strong> Snapshot Capsule, Action Gateway (with 12 steps and Diff Lens) and Evidence Record are drawings of this article. There is no measure of their effectiveness so far.</li>
           <li><strong>The name is provisional.</strong> "Deterministic Grounding" is not standardized terminology.</li>
-          <li><strong>Scene 08's experiment is a simulation.</strong> It shows that control covers what class of deviation, not how much each reduces errors in practice.</li>
+          <li><strong>Scene 08 experiment is a simulation.</strong> It shows that control covers what class of deviation, not how much each reduces errors in practice.</li>
           <li><strong>Gateway only blocks what he knows.</strong> Tool effects without rule, permission or corresponding schema escape from it.</li>
           <li><strong>Digest proves identity, not completeness.</strong> It covers the artifacts included in the capsule, and only them.</li>
           <li><strong>Static analysis does not see dynamic code</strong> (Cena 04), and a PASS is only valid for the property and environment in which it was obtained (Cena 06).</li>
@@ -1628,7 +1628,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Agent–Repository Gap</th><td>Misalignment</td><td>The difference between what the agent believes to know about the repository and what's really there now. In academic texts appears as <span class="dg-mono">G t = A t − S t</span>, where A t is what the agent assumes in instant t and S t is the actual state of the repository at this instant.</td></tr>
+              <tr><th scope="row">Agent–Repository Gap</th><td>Misalignment</td><td>The difference between what the agent believes to know about the repository and what's really there now. In academic texts appears as <span class="dg-mono">G t = A t − S t</span>, where A t is what the agent assumes in the instant t and S t is the actual state of the repository at that instant.</td></tr>
               <tr><th scope="row">Snapshot Capsule</th><td>The context seal</td><td>Sealed envelope that proves which commit and what environment the agent is viewing.</td></tr>
               <tr><th scope="row">Action Gateway</th><td>The Pull Request inflexible reviewer</td><td>The barrier that decides what the agent can actually execute.</td></tr>
               <tr><th scope="row">Allowlist</th><td>List of permissions</td><td>Only what's on the list can be touched. The rest is blocked.</td></tr>
@@ -1646,7 +1646,7 @@
               <tr><th scope="row">Determinism (in this article)</th><td>Same input, same result</td><td>Same input, same version of the validator, same configuration, same dependencies and even controlled environment produce the same verification result.</td></tr>
               <tr><th scope="row">Constraint / Policy / Enforcement</th><td>Restriction / rule / imposition</td><td>The restriction says what must be true, the policy says what is authorized and the imposition is the mechanism that prevents the violation.</td></tr>
               <tr><th scope="row">Grounding lifecycle</th><td>The Grounding Cycle</td><td>The five moments when the agent is anchored in reality: context, planning, execution, validation and reconciliation.</td></tr>
-              <tr><th scope="row">MVA (Minimum Viable Architecture)</th><td>The least that's worth spinning</td><td>The smallest version of the governance pipeline that already brings benefits.</td></tr>
+              <tr><th scope="row">MVA (Minimum Viable Architecture)</th><td>The least it's worth spinning</td><td>The smallest version of the governance pipeline that already brings benefits.</td></tr>
             </tbody>
           </table>
         </div>
@@ -1804,7 +1804,7 @@
     <ul class="aeo-tldr__points">
       <li><strong>Agent–Repository Gap</strong> — the difference between what the agent believes to know about the repository and what is really there now.</li>
       <li><strong>Snapshot Capsule</strong> (proposal) — immutable envelope that seals commit, tree, lockfile and environment before action.</li>
-      <li><strong>Action Gateway</strong> (proposed) — component that mediates agent actions by allowlist, Diff Lens and policy-as-code and can block those that come out of defined scope; their coverage and effectiveness need to be demonstrated.</li>
+      <li><strong>Action Gateway</strong> (proposed) — component that mediates agent actions by allowlist, Diff Lens and policy-as-code and can block those that leave the defined scope; their coverage and effectiveness need to be demonstrated.</li>
       <li><strong>Evidence Record</strong> — registration with bounded verdicts (PASS, FAIL, UNKNOWN, CONFLICT) and observation borders.</li>
     </ul>
     <p class="aeo-tldr__foot">Integrates the journey of <a href="/en/engenharia-confianca">Trust Engineering</a> and <a href="/en/engenharia-agentes-ia">AI Agent Engineering</a>.</p>
