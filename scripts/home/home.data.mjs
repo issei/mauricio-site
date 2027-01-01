@@ -5,7 +5,7 @@
 
 export const ABERTURA = {
   mensagem: ['Da incerteza à especificação.', 'Da especificação à produção.'],
-  sub: 'Engenharia de software, arquitetura em produção e agentes de IA.',
+  sub: 'Arquitetura, engenharia de software e agentes de IA, do desenho à produção.',
   contexto: 'Há mais de vinte anos levo o que foi desenhado até a produção e cuido para que continue rodando.',
 };
 
@@ -43,13 +43,14 @@ export const NARRACAO = {
  * `texto` é a redação aprovada pelo Issei na revisão 5 (durações arredondadas).
  */
 export const HISTORIA = {
-  frase: 'Comecei escrevendo código. Com o tempo, passei a responder também por times, contratos e sistemas em produção.',
+  frase: 'Comecei escrevendo código. Com o tempo, passei a responder também por times, contratos e sistemas em produção. Agora, como arquiteto, olho o sistema inteiro e as decisões que ligam o negócio à tecnologia.',
   marcos: [
     { anos: '1997', texto: 'Curso técnico em processamento de dados', fonte: { formacao: 'Colégio Guarani' } },
     { anos: '2003–2012', texto: '9 anos como Analista de Desenvolvimento na Sysgen', fonte: { empresa: 'Sysgen' } },
     { anos: '2012–2017', texto: '6 anos em Sustentação e Inovação na Indra', fonte: { empresa: 'Indra' } },
-    { anos: '2018–hoje', texto: '8 anos em Sustentação e como Tech Lead na Rede', fonte: { empresa: 'Rede' } },
-    { anos: '2024–hoje', texto: 'Arquitetura, IA aplicada, engenharia de agentes e ensino', atual: true },
+    { anos: '2018–2026', texto: '9 anos em Sustentação e como Tech Lead na Rede', fonte: { empresa: 'Rede' } },
+    { anos: '2024–hoje', texto: 'Arquitetura, IA aplicada, engenharia de agentes e ensino' },
+    { anos: '2027–hoje', texto: 'Arquiteto de Soluções no Itaú Unibanco', fonte: { empresa: 'Itaú Unibanco' }, atual: true },
   ],
 };
 

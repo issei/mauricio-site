@@ -1,12 +1,14 @@
 # Maurício Yokoyama Issei
 
-**Tech Lead | Arquitetura de Soluções, Engenharia de Software e IA**
+**Arquiteto de Soluções | Engenharia de Software, Integração e IA**
 
 > Currículo completo, gerado de public/cv.json. HTML: https://mauricio.issei.com.br/curriculo
 
 ## Resumo
 
-Atuo em arquitetura de soluções, engenharia de software e liderança técnica, com mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e resolução de problemas. Desde 2024, aplico essa base à IA e à engenharia de agentes.
+Sou Arquiteto de Soluções no Itaú Unibanco desde janeiro de 2027. Antes, fui Tech Lead na Rede, de 2018 a 2026. São mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplico essa base à IA e à engenharia de agentes.
+
+Na arquitetura, parto do sistema inteiro: o objetivo do negócio, as integrações, a operação e os riscos. Comparo alternativas, registro o motivo de cada decisão técnica e desenho para que outra pessoa consiga operar e evoluir o que foi construído.
 
 Minha expertise inclui habilidades de observabilidade e sustentação, AWS, APIs REST/SOAP, Salesforce e Desenvolvimento de Sistemas (Java, Node.js, Python, Go e .NET).
 
@@ -16,6 +18,7 @@ Além disso, me destaco pela criação de ambientes colaborativos e pelo impacto
 
 ## Habilidades
 
+- **Arquitetura:** Arquitetura de Soluções, Arquitetura de Integração, Visão Sistêmica, Decisões de Arquitetura (ADR), API First
 - **Desenvolvimento:** Java, Node.js, Python, Go, .NET, SOLID, JavaScript, Spring Boot, MLOps, Segurança Web, Git, Github, Vue3, Machine Learning
 - **Cloud & DevOps:** AWS (S3, Lambda, DynamoDB, API Gateway, EKS, EC2, ECS, Code Deploy, Code Pipeline, Cloudwatch, IAM, SNS, SQS), Linux, Jenkins, CI/CD, Datadog, Splunk, SRE
 - **Plataformas & APIs:** Salesforce, APIs REST/SOAP, OAuth 2, Swagger, Apigee
@@ -26,11 +29,19 @@ Além disso, me destaco pela criação de ambientes colaborativos e pelo impacto
 
 ## Experiência
 
+### Arquiteto de Soluções — Itaú Unibanco
+
+jan de 2027 – o momento · São Paulo, SP, Brasil
+
+Função de Arquiteto de Soluções a partir de janeiro de 2027. Dá sequência à trajetória como Tech Lead na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
+
+- Competências: Arquitetura de Soluções
+
 ### Tech Lead — Rede
 
-fev de 2018 – o momento · São Paulo, SP, Brasil · Híbrida
+fev de 2018 – dez de 2026 (8 anos e 11 meses) · São Paulo, SP, Brasil · Híbrida
 
-Líder Técnico responsável por soluções na plataforma Salesforce, com arquiteturas de integração on-premise e AWS. Atuo na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa, com foco nas necessidades dos clientes.
+Líder Técnico responsável por soluções na plataforma Salesforce, com arquiteturas de integração on-premise e AWS. Atuei na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa, com foco nas necessidades dos clientes.
 
 - Redução e estabilidade do ambiente Salesforce (2018)
 - Ampliação do número de executivos e técnicos utilizando as ferramentas (2018)

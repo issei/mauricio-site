@@ -29,6 +29,11 @@ import re
 #: Segmento inteiro → tradução fixa.
 SEGMENTOS: dict[str, str] = {
     "Tech Lead | Especialista em Análise de Sistemas": "Tech Lead | Systems Analysis Specialist",
+    # Título e cargo atuais (cv.json, 2027-01): o "|" some e "Soluções" vira "Solutions" solto.
+    "Arquiteto de Soluções | Engenharia de Software, Integração e IA": "Solutions Architect | Software Engineering, Integration and AI",
+    "Arquiteto de Soluções · Itaú Unibanco": "Solutions Architect · Itaú Unibanco",
+    "Arquiteto de Soluções": "Solutions Architect",
+    "cargo atual": "current role",
     "O que publico, por assunto. Cada tema leva aos seus conteúdos.":
         "What I publish, by subject. Each theme leads to its content.",
     "Explorar os conteúdos": "Explore the content",

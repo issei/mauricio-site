@@ -253,13 +253,13 @@ por posição, sem dissolve.
 - O texto entra linha a linha (opacidade 0 → 1, deslocamento 12 px), escalonado
   em 6 % da faixa.
 - Parallax discreto: a foto anda 4 % mais devagar que a rolagem.
-- **Cinco marcos** no traço vertical, de 1997 até hoje: 1997 curso técnico em
+- **Seis marcos** no traço vertical, de 1997 até hoje: 1997 curso técnico em
   processamento de dados · 2003–2012, 9 anos como Analista de Desenvolvimento na
-  Sysgen · 2012–2017, 6 anos em Sustentação e Inovação na Indra · 2018–hoje,
-  8 anos em Sustentação e como Tech Lead na Rede · **2024–hoje** arquitetura, IA aplicada,
-  engenharia de agentes e ensino. O último marco é aberto ("hoje") e liga a
-  liderança e a operação à fase atual de estudos e projetos. Fontes: `cv.json`
-  (`Experiencia`; Rede "fev de 2018 – o momento") e o texto do marco
+  Sysgen · 2012–2017, 6 anos em Sustentação e Inovação na Indra · 2018–2026,
+  9 anos em Sustentação e como Tech Lead na Rede · 2024–hoje arquitetura, IA aplicada,
+  engenharia de agentes e ensino · **2027–hoje** Arquiteto de Soluções no Itaú Unibanco.
+  O último marco é aberto ("hoje") e é o cargo atual (revisão de 2027-01-01, POS-001 §7). Fontes: `cv.json`
+  (`Experiencia`; Rede "fev de 2018 – dez de 2026", Itaú Unibanco "jan de 2027 – o momento") e o texto do marco
   2024–hoje definido pelo Issei. O texto de cada marco fica em `home.data.mjs`.
 - **Saída para 03:** a moldura do retrato reduz para 1/3 da altura e desliza
   para a direita; duas novas molduras entram por trás, deslocadas (sobreposição).
@@ -842,7 +842,7 @@ anteriores, vale esta seção.
 | Cena 05 | Na crise, o tempo conta. Com o time, primeiro estabilizo; depois investigo a causa raiz. / A causa vira a próxima pergunta. |
 | Cena 06 | O que consigo explicar, publico. Ensinar consolida o que aprendi. |
 | Dimensões | 02 Escutar · Investigar · Estudar; 03 Sintetizar · Aprender; 04 Projetar · Construir · Validar; 05 Sustentar · Orquestrar · Evoluir; 06 Integrar · Ensinar · Compartilhar |
-| Marcos da sessão 02 | 1997 curso técnico · 2003–2012, 9 anos como Analista de Desenvolvimento na Sysgen · 2012–2017, 6 anos em Sustentação e Inovação na Indra · 2018–hoje, 8 anos em Sustentação e como Tech Lead na Rede · 2024–hoje |
+| Marcos da sessão 02 | 1997 curso técnico · 2003–2012, 9 anos como Analista de Desenvolvimento na Sysgen · 2012–2017, 6 anos em Sustentação e Inovação na Indra · 2018–2026, 9 anos em Sustentação e como Tech Lead na Rede · 2024–hoje · 2027–hoje, Arquiteto de Soluções no Itaú Unibanco (revisão de 2027-01-01) |
 
 - A faixa "Por que falhou?" saiu da imagem da cena 05 (o Issei a achou
   desconexa).
@@ -976,8 +976,8 @@ e não leu este SDD. A intenção do autor e o que a tela mostra não batiam:
 | Elemento | Texto |
 | :-- | :-- |
 | Frase-mestra (Shippori Mincho) | Da incerteza à especificação. Da especificação à produção. |
-| Subtítulo | Engenharia de software, arquitetura em produção e agentes de IA. |
-| Contexto (não muda) | Há mais de vinte anos levo o que foi desenhado até a produção e cuido para que continue rodando. |
+| Subtítulo | Arquitetura, engenharia de software e agentes de IA, do desenho à produção. (revisão de 2027-01-01; antes: "Engenharia de software, arquitetura em produção e agentes de IA.") |
+| Contexto (não muda; uma frase a mais tira da primeira dobra os três caminhos em 1280×800) | Há mais de vinte anos levo o que foi desenhado até a produção e cuido para que continue rodando. |
 
 O retrato real 4:5 fica à direita e só aparece na cena 01 dentro da S01. Os três
 caminhos continuam como âncoras.
@@ -1182,9 +1182,9 @@ a camada de transições que o build já injeta.
 
 ### 14.6 SEO
 
-- Descrição nova (≤ 160 caracteres): "Maurício Yokoyama Issei: engenharia de
-  software, arquitetura em produção e agentes de IA. Trajetória, ideias e
-  projetos."
+- Descrição (≤ 160 caracteres, revisão de 2027-01-01): "Maurício Yokoyama Issei,
+  Arquiteto de Soluções: arquitetura, engenharia de software e agentes de IA, do
+  desenho à produção. Trajetória, ideias e projetos."
 - `<title>`, OG, canonical, hreflang e `Person` JSON-LD continuam. A imagem do
   `Person` já é o retrato real.
 - `og-index.png` refeito no visual novo.

@@ -74,6 +74,7 @@
     }
   ],
   "capabilities": [
+    "Solution Architecture & Architecture Decisions",
     "Salesforce Administration & Development",
     "AWS Cloud Architecture (S3, EC2, Lambda, CloudFront)",
     "APIs REST/SOAP & Integration Patterns",
@@ -81,6 +82,6 @@
     "Observability (Datadog, Splunk)",
     "AI Agentic Design Patterns",
     "Data Science & Analytics",
-    "Technical Leadership (Tech Lead)"
+    "Technical Leadership"
   ]
 }

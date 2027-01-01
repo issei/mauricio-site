@@ -822,8 +822,8 @@ Vídeos. Todo o conteúdo que sai da home já está em `/curriculo` desde a F2.
   sem mudar o layout.
 - **RF-F9-06.** No celular (< 640 px), a faixa fica sobre a lista, sem rolagem horizontal a 320 px.
   Cores só de `src/index.css` (exceção `pf-`, ADR-pf-001); contraste do texto ≥ 4.5:1.
-- **RF-F9-07.** O fim da escala é `FIM_DA_ESCALA` no gerador (início de 2027), para a saída não
-  depender da data do build. O bloco do emprego atual vai até o fim da escala e se apaga na ponta
+- **RF-F9-07.** O fim da escala é `FIM_DA_ESCALA` no gerador (início de 2028; era 2027 até o cargo
+  iniciado em janeiro de 2027), para a saída não depender da data do build. O bloco do cargo atual vai até o fim da escala e se apaga na ponta
   direita, sinal de que continua; o texto diz "até hoje".
 
 ## F9.2 Testes

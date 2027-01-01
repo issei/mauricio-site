@@ -1,12 +1,14 @@
 # Maurício Yokoyama Issei
 
-**Tech Lead | Arquitetura de Soluções, Engenharia de Software e IA**
+**Arquiteto de Soluções | Engenharia de Software, Integração e IA**
 
 ---
 
 ## Resumo Profissional
 
-Atuação em arquitetura de soluções, engenharia de software e liderança técnica, com **mais de 20 anos** de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e resolução de problemas complexos. Desde 2024, aplica essa base à IA e à engenharia de agentes.
+**Arquiteto de Soluções no Itaú Unibanco desde janeiro de 2027.** Antes, Tech Lead na Rede, de 2018 a 2026. São **mais de 20 anos** de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplica essa base à IA e à engenharia de agentes.
+
+**Foco:** visão sistêmica, decisões técnicas e alinhamento entre negócio e tecnologia. Parte do sistema inteiro (objetivo do negócio, integrações, operação e riscos), compara alternativas, registra o motivo de cada decisão técnica e desenha para que outra pessoa consiga operar e evoluir o que foi construído.
 
 **Expertise principal:** Salesforce, AWS, APIs REST/SOAP, Observabilidade (Datadog, Splunk), SRE, e desenvolvimento em Java, Node.js, Python, Go e .NET.
 
@@ -27,6 +29,9 @@ Reconhecido por criar ambientes colaborativos, entregar soluções robustas e ge
 ---
 
 ## Stack Tecnológica
+
+### Arquitetura
+Arquitetura de Soluções | Arquitetura de Integração | Visão Sistêmica | Decisões de Arquitetura (ADR) | API First
 
 ### Desenvolvimento
 Java | Node.js | Python | Go | .NET | SOLID | Docker | HTTP | JavaScript | Spring Boot | MLOps | Segurança Web | Git | GitHub | Vue3 | Machine Learning
@@ -53,8 +58,17 @@ Design Thinking | UX Strategy
 
 ## Experiência Profissional
 
+### Arquiteto de Soluções | **Itaú Unibanco**
+**Janeiro 2027 – Presente** | São Paulo, SP
+
+Função de Arquiteto de Soluções a partir de janeiro de 2027. Dá sequência à trajetória como Tech Lead na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
+
+**Competências-chave:** Arquitetura de Soluções
+
+---
+
 ### Tech Lead | **Rede**
-**Fevereiro 2018 – Presente** | São Paulo, SP | Híbrida
+**Fevereiro 2018 – Dezembro 2026** | São Paulo, SP | Híbrida
 
 Líder Técnico responsável por soluções na plataforma **Salesforce**, com arquiteturas de integração **on-premise** e **AWS**. Atuação na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa com foco nas necessidades dos clientes.
 
