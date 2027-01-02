@@ -118,7 +118,7 @@ ${secaoConteudos()}
 
 ## About This Profile
 
-**Maurício Yokoyama Issei** é Arquiteto de Soluções no Itaú Unibanco desde janeiro de 2027, com mais de 20 anos de experiência em desenvolvimento de software, integração de plataformas, liderança técnica e arquitetura de soluções. De 2018 a 2026, foi Tech Lead na Rede.
+**Maurício Yokoyama Issei** é Arquiteto de Soluções Sênior no Itaú Unibanco desde janeiro de 2027, com mais de 20 anos de experiência em desenvolvimento de software, integração de plataformas, liderança técnica e arquitetura de soluções. Na Rede, foi Tech Lead de 2018 a agosto de 2026 e Desenvolvedor de setembro a dezembro de 2026.
 
 **Principais áreas de expertise:**
 - Solution Architecture & Architecture Decisions (ADR)

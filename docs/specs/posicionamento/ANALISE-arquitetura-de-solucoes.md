@@ -2,7 +2,7 @@
 id: POS-001
 titulo: Posicionamento orientado à arquitetura de soluções
 data: 2026-12-09
-atualizado: 2027-01-01
+atualizado: 2027-01-02
 leitor: Issei e agentes que editam o perfil público
 padrao_de_redacao: ptbr-controlado
 ---
@@ -119,3 +119,21 @@ Pedido do Issei (2027-01-01): atualizar o site para a transição de Tech Lead n
 | "Tech Lead" no encerramento de `/devin` e em `/knowledge-os-presentation` | Apresentações datadas |
 | Páginas que citam "Tech Leads" como público | Falam do leitor |
 | Resumo da linha do tempo "em N empresas" | Exigido por RF-F9 e pelo teste; conta os itens de `Experiencia` |
+
+## 8. Revisão de 2027-01-02: Arquiteto de Soluções Sênior
+
+Pedido do Issei (2027-01-02): a identidade profissional é "Arquiteto de
+Soluções Sênior". O propósito do site é educação e compartilhamento de
+conhecimento. Esta seção substitui a regra 7.2.1 só no item senioridade.
+
+| Item | Situação | Fonte |
+| :-- | :-- | :-- |
+| Cargo: Arquiteto de Soluções Sênior | Confirmado | Diretrizes do Issei, 2027-01-02 |
+| Empresa na abertura da home | Não. Só na história e no currículo | Diretrizes do Issei |
+| Rede: Tech Lead de fev/2018 a ago/2026; Desenvolvedor de set/2026 a dez/2026 | Confirmado | Respostas do Issei, 2027-01-02 |
+| Motivo da mudança para Desenvolvedor | Informado, não publicado | O Issei decide se entra no texto |
+
+Alterações: `cv.json` (`Titulo`, `Resumo`, cargo e descrição dos itens Itaú
+Unibanco e Rede), `cv-for-ai.md`, abertura da home (SDD-nova-home §15), `gen-llms.mjs`,
+`agent-card.json`, `server-card.json`, rodapé de `/apresentacao`, descrições
+em `pages.mjs` e glossário do Argos ("Senior Solutions Architect").

@@ -387,8 +387,12 @@ testDoGate(test, 'index', 'acessibilidade')('início → projeto e volta: avanç
   await semBanner(page);
   await page.goto('/');
   await irPara(page, '.hm-s04');
+  // Revisão 8: a S04 rola com a página. O clique rolaria até o link; a posição de saída é medida com ele já na tela.
+  const projeto = page.locator('.projetos a', { hasText: 'Acessibilidade' });
+  await projeto.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(200);
   const antes = await page.evaluate(() => Math.round(scrollY));
-  await page.locator('.projetos a', { hasText: 'Acessibilidade' }).click();
+  await projeto.click();
   await page.waitForURL(/\/acessibilidade/);
   await esperar(page, 2);
   const [saida, entrada] = await nomes(page);

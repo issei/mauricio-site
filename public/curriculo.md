@@ -1,12 +1,12 @@
 # Maurício Yokoyama Issei
 
-**Arquiteto de Soluções | Engenharia de Software, Integração e IA**
+**Arquiteto de Soluções Sênior | Engenharia de Software, Integração e IA**
 
 > Currículo completo, gerado de public/cv.json. HTML: https://mauricio.issei.com.br/curriculo
 
 ## Resumo
 
-Sou Arquiteto de Soluções no Itaú Unibanco desde janeiro de 2027. Antes, fui Tech Lead na Rede, de 2018 a 2026. São mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplico essa base à IA e à engenharia de agentes.
+Sou Arquiteto de Soluções Sênior no Itaú Unibanco desde janeiro de 2027. Antes, na Rede, fui Tech Lead de 2018 a agosto de 2026 e Desenvolvedor de setembro a dezembro de 2026. São mais de 20 anos de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplico essa base à IA e à engenharia de agentes.
 
 Na arquitetura, parto do sistema inteiro: o objetivo do negócio, as integrações, a operação e os riscos. Comparo alternativas, registro o motivo de cada decisão técnica e desenho para que outra pessoa consiga operar e evoluir o que foi construído.
 
@@ -29,19 +29,19 @@ Além disso, me destaco pela criação de ambientes colaborativos e pelo impacto
 
 ## Experiência
 
-### Arquiteto de Soluções — Itaú Unibanco
+### Arquiteto de Soluções Sênior — Itaú Unibanco
 
 jan de 2027 – o momento · São Paulo, SP, Brasil
 
-Função de Arquiteto de Soluções a partir de janeiro de 2027. Dá sequência à trajetória como Tech Lead na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
+Função de Arquiteto de Soluções Sênior a partir de janeiro de 2027. Dá sequência à trajetória na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
 
 - Competências: Arquitetura de Soluções
 
-### Tech Lead — Rede
+### Tech Lead e Desenvolvedor — Rede
 
 fev de 2018 – dez de 2026 (8 anos e 11 meses) · São Paulo, SP, Brasil · Híbrida
 
-Líder Técnico responsável por soluções na plataforma Salesforce, com arquiteturas de integração on-premise e AWS. Atuei na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa, com foco nas necessidades dos clientes.
+Líder Técnico responsável por soluções na plataforma Salesforce, com arquiteturas de integração on-premise e AWS. Atuei na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa, com foco nas necessidades dos clientes. Tech Lead de fevereiro de 2018 a agosto de 2026; Desenvolvedor de setembro a dezembro de 2026.
 
 - Redução e estabilidade do ambiente Salesforce (2018)
 - Ampliação do número de executivos e técnicos utilizando as ferramentas (2018)

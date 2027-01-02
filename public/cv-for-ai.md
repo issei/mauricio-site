@@ -1,12 +1,12 @@
 # Maurício Yokoyama Issei
 
-**Arquiteto de Soluções | Engenharia de Software, Integração e IA**
+**Arquiteto de Soluções Sênior | Engenharia de Software, Integração e IA**
 
 ---
 
 ## Resumo Profissional
 
-**Arquiteto de Soluções no Itaú Unibanco desde janeiro de 2027.** Antes, Tech Lead na Rede, de 2018 a 2026. São **mais de 20 anos** de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplica essa base à IA e à engenharia de agentes.
+**Arquiteto de Soluções Sênior no Itaú Unibanco desde janeiro de 2027.** Antes, na Rede, Tech Lead de 2018 a agosto de 2026 e Desenvolvedor de setembro a dezembro de 2026. São **mais de 20 anos** de experiência em desenvolvimento de software, análise de sistemas, integração de plataformas e liderança técnica. Desde 2024, aplica essa base à IA e à engenharia de agentes.
 
 **Foco:** visão sistêmica, decisões técnicas e alinhamento entre negócio e tecnologia. Parte do sistema inteiro (objetivo do negócio, integrações, operação e riscos), compara alternativas, registra o motivo de cada decisão técnica e desenha para que outra pessoa consiga operar e evoluir o que foi construído.
 
@@ -58,17 +58,19 @@ Design Thinking | UX Strategy
 
 ## Experiência Profissional
 
-### Arquiteto de Soluções | **Itaú Unibanco**
+### Arquiteto de Soluções Sênior | **Itaú Unibanco**
 **Janeiro 2027 – Presente** | São Paulo, SP
 
-Função de Arquiteto de Soluções a partir de janeiro de 2027. Dá sequência à trajetória como Tech Lead na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
+Função de Arquiteto de Soluções Sênior a partir de janeiro de 2027. Dá sequência à trajetória na Rede (2018–2026), em que a arquitetura de integração on-premise e AWS já fazia parte do trabalho.
 
 **Competências-chave:** Arquitetura de Soluções
 
 ---
 
-### Tech Lead | **Rede**
+### Tech Lead e Desenvolvedor | **Rede**
 **Fevereiro 2018 – Dezembro 2026** | São Paulo, SP | Híbrida
+
+Tech Lead de fevereiro de 2018 a agosto de 2026; Desenvolvedor de setembro a dezembro de 2026.
 
 Líder Técnico responsável por soluções na plataforma **Salesforce**, com arquiteturas de integração **on-premise** e **AWS**. Atuação na definição e desenvolvimento de melhores práticas, fortalecendo a base de conhecimento corporativa com foco nas necessidades dos clientes.
 

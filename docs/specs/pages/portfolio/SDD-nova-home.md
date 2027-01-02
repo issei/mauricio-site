@@ -6,12 +6,13 @@ status: versão final aprovada pelo Issei (2026-11-26); especificação de publi
 leitor: Issei (decisões) e quem implementar a home
 padrao_de_redacao: ptbr-controlado (perfil Técnico)
 pedido: Issei, 2026-11-24 (thread "Planejar página cinematográfica da trajetória")
-revisao: 2026-11-26, versão final para publicação (§14; destinos em SDD-destinos-da-home.md). Antes: revisão 7 (clareza para a primeira visita; §13). Antes: revisões 5 e 6 (símbolos, navegação, ritmo da rolagem; §12). Antes: 2026-11-25, arco digital da Sessão 01 (D-H8)
+revisao: 2027-01-02, revisão 8 (diretrizes de posicionamento; §15). Antes: 2026-11-26, versão final para publicação (§14; destinos em SDD-destinos-da-home.md). Antes: revisão 7 (clareza para a primeira visita; §13). Antes: revisões 5 e 6 (símbolos, navegação, ritmo da rolagem; §12). Antes: 2026-11-25, arco digital da Sessão 01 (D-H8)
 ---
 
 # SDD — Nova página inicial: "O pensamento em prática"
 
-> **Estado:** versão final aprovada pelo Issei em 2026-11-26. Nada foi
+> **Estado:** versão final aprovada pelo Issei em 2026-11-26, publicada. A revisão 8
+> (§15, 2027-01-02) prevalece sobre o §13 e o §14 onde houver diferença. Nada foi
 > publicado. O §14 é a especificação de implementação e prevalece sobre o §6
 > e o §11. A revisão 7 (§13) prevalece sobre todas as seções anteriores,
 > inclusive o §12, onde houver diferença. A chegada aos destinos da home está
@@ -1232,3 +1233,106 @@ A catraca de acessibilidade (`tests/a11y/baseline.json`) não sobe.
    fluidez da home e das idas para Carreira, Conteúdos e um projeto, e a
    volta.
 5. Conferência do *bfcache* num Chrome comum (SDD-destinos-da-home, RF-DH-04).
+
+## 15. Revisão 8 (Issei, 2027-01-02): identidade e propósito educacional
+
+Pedido do Issei (2027-01-02), depois de uma reavaliação da home: ajustes
+incrementais, sem redesign. Preserva a estrutura visual, a navegação e a
+narrativa por rolagem.
+
+### 15.1 Decisões
+
+| Dimensão | Decisão |
+| :-- | :-- |
+| Identidade profissional | Arquiteto de Soluções Sênior |
+| Propósito | Educação e compartilhamento de conhecimento |
+| Empregador | Itaú Unibanco, citado na história e no currículo. Não aparece na abertura |
+| Projetos na home | Só autorais |
+| Experiência corporativa e formação | No currículo |
+| Dado histórico | Cargos e períodos mudam só depois de confirmados pelo Issei |
+
+### 15.2 Abertura (cena 01)
+
+| Elemento | Texto |
+| :-- | :-- |
+| Nome (h1) | `cv.json` `Nome` |
+| Cargo (novo) | `cv.json` `Experiencia[0].Cargo`: "Arquiteto de Soluções Sênior". Sem empresa |
+| Descrição (`<meta name="description">` e `pages.mjs`) | Maurício Yokoyama Issei, Arquiteto de Soluções Sênior: engenharia de software, integração de sistemas, arquitetura e IA. Trajetória, ideias e projetos autorais. |
+| Frase-mestra | Da incerteza à especificação. Da especificação à produção. (sem mudança) |
+| Subtítulo | Mais de 20 anos de experiência em engenharia de software, integração de sistemas e liderança técnica. |
+| Contexto | Investigo, construo e compartilho conhecimento sobre arquitetura, tecnologia e inteligência artificial. |
+
+O cargo fica na primeira dobra em 1280 × 800 e 390 × 844, com os três caminhos.
+Para caber, o bloco da abertura sobe (topo em 9svh) e os espaços entre as linhas diminuem.
+
+### 15.3 Cenas do método
+
+- Um título de seção, "Meu método de trabalho", visível só para tecnologia
+  assistiva (`h2` com classe `sr-only`). O visual das cenas não muda.
+- As tríades de verbos e os artefatos reais continuam.
+- O terminal do gate ganha uma legenda curta: "Execução real do gate deste site".
+
+### 15.4 Minha história
+
+- A frase da sessão cita os segmentos em que o autor trabalhou: meios de
+  pagamento, serviços financeiros e seguros (Rede, Itaú Unibanco, Serasa
+  Experian e Indra no `cv.json`).
+- O marco atual é "Arquiteto de Soluções Sênior no Itaú Unibanco".
+- O marco de estudo (antes "2024–hoje") vira "desde 2024" com o prefixo "Em
+  paralelo:" e estilo próprio (`hm-marco--tema`). Assim ele não se lê como um
+  vínculo. A distinção está no texto, não só na cor.
+- Rede (confirmado pelo Issei em 2027-01-02): Tech Lead de fevereiro de 2018 a
+  agosto de 2026 e Desenvolvedor de setembro a dezembro de 2026. No `cv.json`, o
+  cargo vira "Tech Lead e Desenvolvedor" e a descrição traz os dois períodos. O
+  marco fica "9 anos em Sustentação, como Tech Lead e, no fim, Desenvolvedor na
+  Rede". O motivo da mudança não é publicado sem pedido do Issei.
+- No celular, a sessão ficou mais alta que a tela. Como a S03, o conteúdo sobe
+  com a rolagem (`hm-sobe`) até o CTA aparecer inteiro.
+
+### 15.5 Meus projetos
+
+Cada cartão mostra quatro dimensões, numa lista de definição (`dl`):
+Problema, Decisão, Evidência e Aprendizado. A Decisão é a tese do §13.5. Cada
+linha tem uma frase de origem na página do projeto, e o teste confere isso.
+Os números saem da imagem e vão para o texto, com a data ou a condição da
+medida. A Boutique Empresarial não publica número; a linha de Evidência dela
+descreve a verificação, sem número.
+
+| Projeto | Evidência em texto | Fonte |
+| :-- | :-- | :-- |
+| Agent Ready | 16 checks aprovados, 0 reprovados e 6 neutros no IsItAgentReady (7 de setembro de 2026) | `src/agent-ready.html`, placar |
+| Case Agents | Execuções incorretas de 7 para 0 no benchmark do MVP; 72 testes, nenhum pulado; não é medida de produção | `src/case-agents.html`, lide e placar |
+| Acessibilidade | 207 ocorrências na primeira medição (3 de outubro de 2026) e 0 no gate (5 de outubro), fora de 7 páginas utilitárias; 0 testes com leitor de tela real | `src/acessibilidade.html`, placar |
+| Boutique Empresarial | O deploy só sai com o gate verde: build, Playwright em três navegadores e axe | `src/boutique-empresarial-showcase.html`, pilar 03 |
+
+Os cartões ficam mais altos que uma tela. O palco da S04 deixa de ser fixo
+(`position: relative`, altura do conteúdo) e rola com a página; a dissolução de
+entrada continua. O deslocamento lateral dos cartões (`hm-divide`) sai, para o
+texto não se sobrepor. A grade passa a ter colunas de pelo menos 20rem (duas no
+computador, uma no celular).
+
+O texto da sessão passa a dizer o que os cartões fazem: "Projetos autorais,
+da concepção à operação. Em cada um: o problema, a decisão, a evidência e o que
+aprendi."
+
+### 15.6 Contato
+
+Convite: "Se algum destes temas despertou sua curiosidade, vamos trocar
+conhecimentos e experiências."
+
+### 15.7 Testes
+
+- `tests/home.fatos.test.mjs`: o cargo da abertura é o `Experiencia[0].Cargo`
+  do `cv.json`; cada linha das quatro dimensões tem a frase de origem na página
+  do projeto. A narração continua sem "soluções" e "resultados". A palavra
+  "experiência" sai da lista proibida, porque o Issei a escolheu no subtítulo e
+  no convite.
+- `tests/index.spec.js`: o cargo entra na primeira dobra; os títulos `h2` do
+  `main` incluem "Meu método de trabalho".
+
+### 15.8 Fora desta revisão
+
+- O texto de "Minhas ideias" continua. Ele já fala de estudo e de publicar o
+  que ainda se está aprendendo. Mudança nele fica para o Issei propor.
+- O marco de 1997 (curso técnico) continua. A formação completa está no
+  currículo.

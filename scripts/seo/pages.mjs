@@ -1085,8 +1085,8 @@ export const PAGES = [
     // do <body> vem de scripts/home/gen-home.mjs.
     slug: 'index', type: 'ProfilePage', tier: 'B', hasMd: false, ogType: 'profile',
     title: 'Maurício Yokoyama Issei — Arquitetura de soluções, engenharia e IA',
-    description: 'Maurício Yokoyama Issei, Arquiteto de Soluções: arquitetura, engenharia de software e agentes de IA, do desenho à produção. Trajetória, ideias e projetos.',
-    datePublished: '2026-01-10', dateModified: '2027-01-01',
+    description: 'Maurício Yokoyama Issei, Arquiteto de Soluções Sênior: engenharia de software, integração de sistemas, arquitetura e IA. Trajetória, ideias e projetos autorais.',
+    datePublished: '2026-01-10', dateModified: '2027-01-02',
     keywords: ['Maurício Yokoyama Issei', 'Arquiteto de Soluções', 'arquitetura de soluções', 'engenharia de software', 'agentes de IA', 'Salesforce', 'AWS', 'APIs', 'SRE'],
     extraGraph: [CERTIFICATIONS],
     og: { eyebrow: 'Engenharia de software · Arquitetura em produção · Agentes de IA', title: 'Maurício {Yokoyama Issei}', subtitle: 'Da incerteza à especificação. Da especificação à produção.' },
@@ -1096,8 +1096,8 @@ export const PAGES = [
     // gravado no HTML por scripts/gen-portfolio.mjs, sem fetch.
     slug: 'curriculo', type: 'ProfilePage', tier: 'B', hasMd: false, ogType: 'profile',
     title: 'Carreira — Maurício Yokoyama Issei',
-    description: 'Currículo de Maurício Yokoyama Issei, Arquiteto de Soluções: mais de 20 anos em software, integração de plataformas e liderança técnica, com Salesforce, AWS, APIs e IA.',
-    datePublished: '2026-09-22', dateModified: '2027-01-01',
+    description: 'Currículo de Maurício Yokoyama Issei, Arquiteto de Soluções Sênior: mais de 20 anos em software, integração de plataformas e liderança técnica, com Salesforce, AWS, APIs e IA.',
+    datePublished: '2026-09-22', dateModified: '2027-01-02',
     keywords: ['Maurício Yokoyama Issei', 'currículo', 'Arquiteto de Soluções', 'arquitetura de soluções', 'Salesforce', 'AWS', 'APIs'],
     extraGraph: [CERTIFICATIONS],
     og: { eyebrow: 'Carreira', title: 'Maurício {Yokoyama Issei}', subtitle: 'Experiência, projetos, formação e recomendações' },
