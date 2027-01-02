@@ -2,10 +2,10 @@
   "versao": 1,
   "ativos": {
     "src/case-agents.html": {
-      "sha": "1bfb9fe05d00e89f39c6d9cd6ef142d4790c5cd5a3df1102f387077a8aeefc3a",
+      "sha": "ee6ff9ae8a633b40ec54c029bcadc20a5a03fe3478423dc62d529d538ac24c6a",
       "target": "src/en/case-agents.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.812Z"
+      "at": "2027-01-02T09:12:53.497Z"
     },
     "public/case-agents.md": {
       "sha": "3aef86664f601f9987d1e8d06c630e7f7db6d6bd58ef10da44aedc54d09b55fe",
@@ -14,28 +14,28 @@
       "at": "2026-11-13T12:28:58.566Z"
     },
     "src/agent-ready.html": {
-      "sha": "a2358509160e4f6ae68642970459eb909cc7298d3c0d931eaa4168803a2c16c2",
+      "sha": "cde2e7f284c6dffc56614d192242f02b667a2b2dc5f1fcf51f9fc6ec3a558b96",
       "target": "src/en/agent-ready.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.809Z"
+      "at": "2027-01-02T09:12:53.492Z"
     },
     "src/apresentacao.html": {
-      "sha": "e31c3a619c5e36aaf8bc901e36a7dd776bf0b204e1dab481edf376053a1fe8c2",
+      "sha": "e06cbcf24516ceee6356981159c15d785a2280d6b1b6c84040b96206492c0262",
       "target": "src/en/apresentacao.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.810Z"
+      "at": "2027-01-02T09:12:53.493Z"
     },
     "src/artifice.html": {
-      "sha": "c679348ffe4f61500a5997d43b994f94841937f9f7486f0a987d47b09e27dd33",
+      "sha": "13f39e128ef151e259148358e8a45b971da0713f44977f6cf7b9ce3c2ceb379f",
       "target": "src/en/artifice.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.810Z"
+      "at": "2027-01-02T09:12:53.494Z"
     },
     "src/capacidade-antes-do-acesso.html": {
-      "sha": "194cdf0cfc1791662e227d968215c607344f7f174f6ecc3e57c39180baea1ed7",
+      "sha": "0bd0d54209eed0e9b28f43845a42203bf8cfa09543b45f165ef4d22d3f4f1738",
       "target": "src/en/capacidade-antes-do-acesso.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.811Z"
+      "at": "2027-01-02T09:12:53.494Z"
     },
     "src/cookies.html": {
       "sha": "a117658a40eb2a71be20e869c1154814fb47917803f381de456c6585a42bbd11",
@@ -44,64 +44,64 @@
       "at": "2026-12-24T18:34:43.943Z"
     },
     "src/devin.html": {
-      "sha": "21ae60da7365ca8a38ce9672e100e2a939398f0a3626f66edaba13792cd290a5",
+      "sha": "efb66883f70b3a98fc0f5ffd5084cea0ba59bf8e5e9b41c1df99a0697225ccb9",
       "target": "src/en/devin.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.815Z"
+      "at": "2027-01-02T09:12:53.501Z"
     },
     "src/devops-salesforce.html": {
-      "sha": "b9960ebac2a5b0a1e460c34e4f92fc583067ac6877b0e7c947228638343ce180",
+      "sha": "43e84daa28ae053e4fd97be6187db3af2f2409b8ed3c0cda08994058bf9b7d89",
       "target": "src/en/devops-salesforce.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.816Z"
+      "at": "2027-01-02T09:12:53.502Z"
     },
     "src/engenharia-agentes-ia.html": {
-      "sha": "2c51fbee223411ced91ab9c26e050155b099cf54f32265d37349bc0863e37543",
+      "sha": "7f37142f091a15f9d38fb463005b3ad81ab3978838f0f13127f1adc5752ea80f",
       "target": "src/en/engenharia-agentes-ia.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.818Z"
+      "at": "2027-01-02T09:12:53.504Z"
     },
     "src/engenharia-confianca.html": {
-      "sha": "c4ef276350624bba6f2b258189c021e9af549cc0f3518626e4b548a568c98614",
+      "sha": "d218cd64525aa727b0a80401600031daeb9c1226fb4b807766f3d479f5f77bff",
       "target": "src/en/engenharia-confianca.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.819Z"
+      "at": "2027-01-02T09:12:53.505Z"
     },
     "src/formulacao-de-problemas.html": {
-      "sha": "3bc4a37ed22b5205de5be1fe59055e791beb6fc403d3ac10d2a162872b634aa7",
+      "sha": "be0c29ddae1859cd883821425da64b9a25ba5288501e7dfbff67aac1df72b8c6",
       "target": "src/en/formulacao-de-problemas.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.820Z"
+      "at": "2027-01-02T09:12:53.507Z"
     },
     "src/index.html": {
-      "sha": "ad4bd713344384128ee6a0ed59c4470f5c79ecc068e68efcbbe1abef7e112053",
+      "sha": "85bc074456f328f763b8168ebfdf75057613bfcf8788ee882353ea025184d13b",
       "target": "src/en/index.html",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.346Z"
+      "at": "2027-01-02T09:12:53.508Z"
     },
     "src/know.html": {
-      "sha": "73d93d104628d5efa93075162f592c093989d9a775ed0668fc817f2107f6b262",
+      "sha": "d8d4f97cf4b9518021df86b27fb62a6f35c23bb4c7f722aff7a1fed9a13f815d",
       "target": "src/en/know.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.821Z"
+      "at": "2027-01-02T09:12:53.509Z"
     },
     "src/knowledge-os-presentation.html": {
-      "sha": "4d419e3a5ad9dd0d1071409d310d4b9ac791d266a688a1b41fe060bf678ffd0e",
+      "sha": "00d02b7bd9eafdf043c1f646f2982b49485a0e0b05dca9b41a9bace960003d3d",
       "target": "src/en/knowledge-os-presentation.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.822Z"
+      "at": "2027-01-02T09:12:53.510Z"
     },
     "src/life.html": {
-      "sha": "5efc839f4a75848c0a48b9f657ee79402f9665625dba6c327ae9e221457e3238",
+      "sha": "5cc3914e6bce3d0f5b11d4d89102b3737d10bc063fcfeeeb18989a99d740e24a",
       "target": "src/en/life.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.823Z"
+      "at": "2027-01-02T09:12:53.511Z"
     },
     "src/life3d.html": {
-      "sha": "f1cee4e6ae9e2eef77c294b0f6fcf79d4fe76024b3418dab9f5c0d88ab03af6c",
+      "sha": "b6580b6cca69a4dd8630c7dd5c061c0426f813343abf808dba8b4391c9a243ac",
       "target": "src/en/life3d.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.824Z"
+      "at": "2027-01-02T09:12:53.512Z"
     },
     "src/operacao-capital-cognitivo.html": {
       "sha": "a2df2b4b122b577795159309c00e0b145617306aa973cf036641e734bab18baf",
@@ -116,52 +116,52 @@
       "at": "2026-12-24T18:34:43.954Z"
     },
     "src/proposta-engenharia-reversa.html": {
-      "sha": "0171c9cc1cf1a817d8d3c4c4324bbcdb6b5ff60d060646e4c2f4fdc5e2864d3a",
+      "sha": "bebb666d83ec57942363b20aa5daa0b2361808b17360cd89f739afb4f6fe1ccd",
       "target": "src/en/proposta-engenharia-reversa.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.824Z"
+      "at": "2027-01-02T09:12:53.513Z"
     },
     "src/proposta-observabilidade-mobile.html": {
-      "sha": "3306d6fb69ecae4fd414fb3d7893b1ef2df9565504c064dd0fb7c1a94f82f1eb",
+      "sha": "68dd3bba5c2eadcffa06b5488f9346ab3087098c2be9c5835d200bf8febf4eea",
       "target": "src/en/proposta-observabilidade-mobile.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.825Z"
+      "at": "2027-01-02T09:12:53.514Z"
     },
     "src/salesforce-agentic-dev.html": {
-      "sha": "7be9266e0c89ff79f82ac74f246c7bb234712b4d056f12b0cbe81fcb4be3388f",
+      "sha": "fd1ef56d696b81755083c9aedf8c79a7c9d5153aae67b2b79fc68fe945f397c8",
       "target": "src/en/salesforce-agentic-dev.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.827Z"
+      "at": "2027-01-02T09:12:53.516Z"
     },
     "src/salesforce-agentic-quickstart.html": {
-      "sha": "946443f7c17b7527d8bc1af906ce1c384c06996a7b2e3db538ffed79cf33872e",
+      "sha": "741317f71aa42a1cfd3752fedd99ddf5f8cfbe75fd03cae72f5b0cc88c4234c6",
       "target": "src/en/salesforce-agentic-quickstart.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.828Z"
+      "at": "2027-01-02T09:12:53.517Z"
     },
     "src/service-operations-2-0.html": {
-      "sha": "4e35046b32d069ffac69d17223e5244c5f77be0826408c564310ce0364e8767e",
+      "sha": "b45508c68f36ba13bb35427946d43016de883ff4b523fd8aac59270a11357b3d",
       "target": "src/en/service-operations-2-0.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.829Z"
+      "at": "2027-01-02T09:12:53.518Z"
     },
     "src/socialselling.html": {
-      "sha": "724e37ed7df00aae85cc80f3ecc9e00fc708366fa1fba839f4361e41865c970b",
+      "sha": "a57d0d00742c70dc2effd8ac92715028f9218ba9ff251696073789fbb8f60a6e",
       "target": "src/en/socialselling.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.831Z"
+      "at": "2027-01-02T09:12:53.519Z"
     },
     "src/sustentacao.html": {
-      "sha": "09a1af2e6fe4bd3a092bed5ae03c80bf2bab315c6ee9610e2d7cef4ce5719994",
+      "sha": "354d9d3faa6533833e63b3ba238817310a7077bf2d19f642120797f51b668503",
       "target": "src/en/sustentacao.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.831Z"
+      "at": "2027-01-02T09:12:53.519Z"
     },
     "src/terminal-evolutivo.html": {
-      "sha": "0ed7a1ca1164bf5c28dcefb008bf18e2397e55fa79a073846d6a94cb311af8d2",
+      "sha": "267305bddbc9517224228e4624f06d0b3ad165ed2888bd2d041e13057fe9841a",
       "target": "src/en/terminal-evolutivo.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.832Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "src/termos.html": {
       "sha": "e10ac7b3f3e80e8f117170206ec235e0af3055a6e35973145713b5f085b1bd29",
@@ -206,10 +206,10 @@
       "at": "2026-11-13T12:28:58.565Z"
     },
     "public/cv-for-ai.md": {
-      "sha": "40809d018a6899d2e17c38b7e68be080a3c442994d1358dbfcfe260a17b95ef3",
+      "sha": "045ecbd8c5ecedb2c5c40167e0704e480b12d50b7fbe86be87e499c42663adef",
       "target": "public/en/cv-for-ai.md",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.346Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "public/devin.md": {
       "sha": "419994dfc4d77c154ae636286196aa09a7aff72ba8a748db2623e149a322ff0c",
@@ -242,10 +242,10 @@
       "at": "2026-11-13T12:28:58.569Z"
     },
     "public/index.md": {
-      "sha": "bf55510d3729e97b6ed1b9378b0e3a4148851479906ff18992f9f1506989adfd",
+      "sha": "eb49c8d56e737b45fbb35e8c72d3084ac38cebf3da77acb6cf42cdefa6c1a647",
       "target": "public/en/index.md",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.346Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "public/knowledge-os-presentation.md": {
       "sha": "4e031ea63bbc7addab26e2cc9edbe8f4cb9a03802e3a8de1734934a2956ee8c7",
@@ -302,16 +302,16 @@
       "at": "2026-11-13T12:28:58.571Z"
     },
     "public/llms.txt": {
-      "sha": "118d020df48f11575cbae96a6405cf08b3690add1015d9c5651ba9962556d487",
+      "sha": "bc72c79e65de3a2666cb5ee3d52ce17bd484068c37b4bd36e7b43c129f1cb106",
       "target": "public/en/llms.txt",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.346Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "public/cv.json": {
-      "sha": "9171951253ba797a4e2571f481926d32c2538b08ac77c2403d50161bf06c3702",
+      "sha": "e5fd0a707bc83c42b221472663a285fccb2019b737a32cc9007359cd133ce0e1",
       "target": "public/en/cv.json",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.833Z"
+      "at": "2027-01-02T09:12:53.521Z"
     },
     "public/star.json": {
       "sha": "58d4a7734400472ddf68523c4dc2d150844e05fe4501f219ee399aeaf5ae06fa",
@@ -320,10 +320,10 @@
       "at": "2026-11-13T12:28:58.573Z"
     },
     "src/curiosidade-e-investigacao.html": {
-      "sha": "805ea2036d4312790e09ac42a27276171dd196a5a0e567c64359d0e2814a1f09",
+      "sha": "4d528a8e9b15353019724aedc0e1e15e3d1e3afa4615ae8850b27ddef505046a",
       "target": "src/en/curiosidade-e-investigacao.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.812Z"
+      "at": "2027-01-02T09:12:53.497Z"
     },
     "public/curiosidade-e-investigacao.md": {
       "sha": "f14b2f759ccdb60517463d0c7584257f8d65b67a64e78db821243dca2e75c2ea",
@@ -386,28 +386,28 @@
       "at": "2026-11-13T12:28:58.567Z"
     },
     "src/develop-engineering.html": {
-      "sha": "5bdbd568af1c9364a934f37e1c0e1dd8615679260de54e83ac4494aa76325911",
+      "sha": "38ea1133df8aa0730f3234613b3e9fa58d250071e1e37394fd8f950a46c8ffe1",
       "target": "src/en/develop-engineering.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.814Z"
+      "at": "2027-01-02T09:12:53.499Z"
     },
     "src/curriculo.html": {
-      "sha": "c62b3554b72a49b4f11cc80ea94ce8c6515bc1a8390ef26c5191f500076f759a",
+      "sha": "ff55907ca5eb9876170643d7abd52562a37c058aa584aee50f207753bc5929d8",
       "target": "src/en/curriculo.html",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.346Z"
+      "at": "2027-01-02T09:12:53.498Z"
     },
     "public/curriculo.md": {
-      "sha": "03a015e379348a070dd499fb580807699f14729f163954514da4ac9af9e20421",
+      "sha": "77502c8645a61f723e423228e24428cf75e3a6375d5d4b832b129eaf535ff241",
       "target": "public/en/curriculo.md",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.832Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "src/digital-workplace-agentico.html": {
-      "sha": "a8d93140c693c8c6fa406cce7d60bf725aeb274c1558fba3b89314b6c3d7b613",
+      "sha": "90ae2c349a8d0cb9efe8202b768205ca6d6175c13e64eec19e4d3571c601c4ee",
       "target": "src/en/digital-workplace-agentico.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.817Z"
+      "at": "2027-01-02T09:12:53.503Z"
     },
     "public/digital-workplace-agentico.md": {
       "sha": "cdd9386f1cb3e0a601ba587a5d61f6a618a1d984fcba208fc6a9a000fb2b6eae",
@@ -416,10 +416,10 @@
       "at": "2026-12-24T13:52:31.326Z"
     },
     "src/acessibilidade.html": {
-      "sha": "de931ce47925b8a9142231fbaa6940c857f08378d694b0bbe1096ecbcb296a67",
+      "sha": "c314480f7c1c97860f0a32492bac4b8726818c7a3e9622f83b3b29eddc0a1366",
       "target": "src/en/acessibilidade.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.808Z"
+      "at": "2027-01-02T09:12:53.491Z"
     },
     "public/acessibilidade.md": {
       "sha": "1552c0caa60a37fd39e0a21e2921a1607669e84ee5bb7213eba2d75c8d7d9c89",
@@ -428,16 +428,16 @@
       "at": "2026-12-24T13:52:31.325Z"
     },
     "src/aprendizagem-autorregulada-artigo.html": {
-      "sha": "b52d27b9204ffc6031e46308b2e6ca90cd980193094c3fafa4ccd03a9616307e",
+      "sha": "88c0baa173954e2909957b96695c77f9314c98204ff593fd1800804671e6d3f0",
       "target": "src/en/aprendizagem-autorregulada-artigo.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.810Z"
+      "at": "2027-01-02T09:12:53.493Z"
     },
     "src/aprendizagem-autorregulada.html": {
-      "sha": "712e2e418119acb43235492252fa4689f47f57bffbb2736f0e37c935a75cf56b",
+      "sha": "460d5eee26baff96b8a76cdf548a14a656cf75df5fa64c2f19d09e582c9e689d",
       "target": "src/en/aprendizagem-autorregulada.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.810Z"
+      "at": "2027-01-02T09:12:53.493Z"
     },
     "public/aprendizagem-autorregulada-artigo.md": {
       "sha": "1b3b99bca49dc955db719a1b014282439db3060c8c43910264fde832149800a6",
@@ -452,10 +452,10 @@
       "at": "2026-12-24T16:34:33.239Z"
     },
     "src/especificacao-conversacional.html": {
-      "sha": "1ecbfa988e4b6bc60b46bc82f5d92cb77b11e24d116847604eea6b9cd369b2f1",
+      "sha": "9b925fcacef241b3a40cafc95d5c804592a3b16873810b6cf554df5164b2fa36",
       "target": "src/en/especificacao-conversacional.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.819Z"
+      "at": "2027-01-02T09:12:53.506Z"
     },
     "public/especificacao-conversacional.md": {
       "sha": "49132322e9edb5627229eda1b604a0b35b0103664ed9f6a032337ea745bf3f9f",
@@ -464,10 +464,10 @@
       "at": "2026-11-13T12:28:58.569Z"
     },
     "src/da-execucao-a-orquestracao.html": {
-      "sha": "9941681519d70b848587f8b234965f0c3f66c87a8fdfe0cf52c09dd5431e9bb4",
+      "sha": "88ed00568831e092f4c425caabddeeb5af43d47ffb863cca20080f79aaea47d4",
       "target": "src/en/da-execucao-a-orquestracao.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.814Z"
+      "at": "2027-01-02T09:12:53.499Z"
     },
     "public/da-execucao-a-orquestracao.md": {
       "sha": "f08d270b6213f5b7f62b1be0f02cc734e2905e60e5a8bc4031b1f3af42d11312",
@@ -890,10 +890,10 @@
       "at": "2026-11-20T13:33:17.077Z"
     },
     "src/a-quem-a-empresa-delega.html": {
-      "sha": "32682bedc994a52282eb7eb5e8c86969187fd513edde8819dd136d35097ed0ab",
+      "sha": "9c049f5251ad8c92048c35553e78216f422c038e71abf471f10b0c2f36929482",
       "target": "src/en/a-quem-a-empresa-delega.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.808Z"
+      "at": "2027-01-02T09:12:53.490Z"
     },
     "public/a-quem-a-empresa-delega.md": {
       "sha": "2139b05ffae376e74e8e78cf13c46be28c6d9398c262723965e717ef63935a47",
@@ -926,10 +926,10 @@
       "at": "2026-11-25T02:52:33.646Z"
     },
     "src/frustracao-diante-da-ia.html": {
-      "sha": "64713de261829b48f28cc5636766054c8144d6a24f13577838a3a6ddf4498377",
+      "sha": "cc0e12584354c5a9fba91009773108888f5601c2388d4b414595fed184825a06",
       "target": "src/en/frustracao-diante-da-ia.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.821Z"
+      "at": "2027-01-02T09:12:53.508Z"
     },
     "public/frustracao-diante-da-ia.md": {
       "sha": "e40aebfe890819cbe96b31514e3c0f435b549064d6b2a74f554e285b0b32e0d2",
@@ -962,10 +962,10 @@
       "at": "2026-12-17T12:31:52.190Z"
     },
     "src/rattle-verificacao-formal.html": {
-      "sha": "2697fc3a58e679bbbbcf1129db4c5aa227d522ed6dc5179a11b0acf347aef8f1",
+      "sha": "7775ae5c2f2c42863f2fbb9843f03dd3af40f590e60068bfcbd0351f314d9cdd",
       "target": "src/en/rattle-verificacao-formal.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.825Z"
+      "at": "2027-01-02T09:12:53.514Z"
     },
     "public/rattle-verificacao-formal.md": {
       "sha": "cc7005e44f876d73ec04f2916c00a2b4276f49fc4bdde568e98ae80c455eddbc",
@@ -1616,10 +1616,10 @@
       "at": "2026-12-29T09:07:40.581Z"
     },
     "src/catalogo.html": {
-      "sha": "e479c004c2b0a419deeaf7be40ebdf7eaaae652ea39592ad5017f59051ff51fb",
+      "sha": "356c9a728f6bdcc982b0da414156e3e661bfa3227769f0cc39f67e18640dd541",
       "target": "src/en/catalogo.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.812Z"
+      "at": "2027-01-02T09:12:53.497Z"
     },
     "public/catalogo.md": {
       "sha": "eb2fa3e0474d0eb7d7fcf4c2c9cfa14d88c2bfe170560e8106037e7a2c81d004",
@@ -1628,10 +1628,10 @@
       "at": "2026-12-31T02:16:11.310Z"
     },
     "public/llms-full.txt": {
-      "sha": "3d62dc7efebf9d33aa86e2ad98ed81d21fc1f6ff35c3f35f607df899f4e6c575",
+      "sha": "2cea121bd75a199c44352756b47f08b01848fd8b857cafe9951f2c1acc95d3f8",
       "target": "public/en/llms-full.txt",
       "engine": "argos",
-      "at": "2027-01-01T19:02:50.347Z"
+      "at": "2027-01-02T09:12:53.520Z"
     },
     "src/videos/como-o-reef-treina-agentes-de-ia-autonomos-em-tempo-real.html": {
       "sha": "c3cfd11c06c313644d7899a83c3a2be4e5370de08f61625c1c2d7bb4425493ef",
@@ -2342,10 +2342,10 @@
       "at": "2026-12-28T13:11:59.125Z"
     },
     "src/riscos-de-produto.html": {
-      "sha": "e5f7d9b934927e9eaf1e3f9c1e2122bbc8ada6798010b6ec629e51244efe0223",
+      "sha": "ecde8922fb1f2b19e1091f8baaa4a23bde8dd5d0f2ac702437ea9b84d57be7ca",
       "target": "src/en/riscos-de-produto.html",
       "engine": "argos",
-      "at": "2027-01-01T18:55:35.826Z"
+      "at": "2027-01-02T09:12:53.515Z"
     },
     "public/riscos-de-produto.md": {
       "sha": "183e21de279e7c24a7a3f20fd8f6bfc41528e6fa89c80d97853dbb05fcf89922",
