@@ -12,7 +12,9 @@ const ISO_DATETIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$
 
 // Home nova "O pensamento em prática" (SDD-nova-home §13 e §14.8).
 const SECOES = ['Minha história', 'Minhas ideias', 'Meus projetos'];
-const DESCRICAO = 'Maurício Yokoyama Issei: engenharia de software, arquitetura em produção e agentes de IA. Trajetória, ideias e projetos.';
+const DESCRICAO = 'Maurício Yokoyama Issei, Arquiteto de Soluções Sênior: engenharia de software, integração de sistemas, arquitetura e IA. Trajetória, ideias e projetos autorais.';
+// Revisão 8 (SDD-nova-home §15.3): o método tem um h2 só para tecnologia assistiva, antes das sessões.
+const TITULOS_H2 = ['Meu método de trabalho', ...SECOES];
 
 test.describe('Home nova (SDD-nova-home §14.8)', () => {
   test('carrega, SEO e um único h1 com o nome do cv.json', async ({ page }) => {
@@ -27,10 +29,11 @@ test.describe('Home nova (SDD-nova-home §14.8)', () => {
   });
 
   for (const [w, h] of [[1280, 800], [390, 844]]) {
-    test(`primeira dobra em ${w}×${h}: nome, mensagem, subtítulo e os três caminhos`, async ({ page }) => {
+    test(`primeira dobra em ${w}×${h}: nome, cargo, mensagem, subtítulo e os três caminhos`, async ({ page }) => {
       await page.setViewportSize({ width: w, height: h });
       await page.goto(PATH);
-      for (const sel of ['#hm-nome', '.hm-mensagem', '.hm-sub']) await expect(page.locator(sel)).toBeInViewport();
+      await expect(page.locator('.hm-cargo')).toHaveText(cv.Experiencia[0].Cargo);
+      for (const sel of ['#hm-nome', '.hm-cargo', '.hm-mensagem', '.hm-sub']) await expect(page.locator(sel)).toBeInViewport();
       await expect(page.locator('.hm-caminhos a')).toHaveText(SECOES);
       for (const a of await page.locator('.hm-caminhos a').all()) await expect(a).toBeInViewport();
     });
@@ -39,7 +42,7 @@ test.describe('Home nova (SDD-nova-home §14.8)', () => {
   test('quatro sessões, cada uma com o seu título', async ({ page }) => {
     await page.goto(PATH);
     await expect(page.locator('section.hm-s')).toHaveCount(4);
-    await expect(page.locator('main h2')).toHaveText(SECOES);
+    await expect(page.locator('main h2')).toHaveText(TITULOS_H2);
   });
 
   test('os links da home funcionam: âncoras existem e as páginas respondem 200', async ({ page, request }) => {
