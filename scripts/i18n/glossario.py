@@ -31,6 +31,8 @@ SEGMENTOS: dict[str, str] = {
     "Tech Lead | Especialista em Análise de Sistemas": "Tech Lead | Systems Analysis Specialist",
     # Título e cargo atuais (cv.json, 2027-01): o "|" some e "Soluções" vira "Solutions" solto.
     "Tech Lead e Desenvolvedor": "Tech Lead and Developer",
+    # Home, revisão 8 (2027-01-02): o Argos devolvia "the arbitrator gate".
+    "Modelo caro decide, modelo barato executa, o gate arbitra.": "Expensive model decides, cheap model executes, the gate arbitrates.",
     "Arquiteto de Soluções Sênior | Engenharia de Software, Integração e IA": "Senior Solutions Architect | Software Engineering, Integration and AI",
     "Arquiteto de Soluções Sênior · Itaú Unibanco": "Senior Solutions Architect · Itaú Unibanco",
     "Arquiteto de Soluções Sênior": "Senior Solutions Architect",
@@ -112,6 +114,10 @@ TERMOS: dict[str, str] = {
     # Cargo atual (cv.json, 2027-01): dentro da frase saía "Architect of Solutions".
     "Arquiteto de Soluções Sênior": "Senior Solutions Architect",
     "Arquiteto de Soluções": "Solutions Architect",
+    # Home, revisão 8: saíam "Copyright projects", "screen player" e "no jumps".
+    "projetos autorais": "authored projects",
+    "leitor de tela": "screen reader",
+    "nenhum pulado": "none skipped",
     "engenharia agêntica": "agentic engineering",
     "IA agêntica": "agentic AI",
     "desenvolvimento agêntico": "agentic development",
