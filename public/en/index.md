@@ -46,7 +46,7 @@ All contents: https://mauricio.issei.com.br/en/catalogo · Channel videos: https
 
 ## My projects
 
-Copyright projects, from design to operation. In each: the problem, the decision, the evidence and what I learned.
+Authored projects from design to operation. In each: the problem, the decision, the evidence and what I learned.
 
 ### [Agent Ready](https://mauricio.issei.com.br/en/agent-ready)
 
@@ -61,7 +61,7 @@ Copyright projects, from design to operation. In each: the problem, the decision
 
 - **Problem:** A bank agent needs to choose 2 tools from 285. The wrong tool can alter the record of those who only asked one question.
 - **Decision:** A four-layer barrier before execution, because the wrong tool is not an acceptable approach.
-- **Evidence:** In the MVP benchmark, incorrect executions fell from 7 to 0, with 72 tests and no jumps. It's not a production measure.
+- **Evidence:** In the MVP benchmark, incorrect executions fell from 7 to 0, with 72 tests and none skipped. It's not a production measure.
 - **Learning:** The problem was the catalog, not the vectorization. Reading and writing on the same object only separate by a stated restriction.
 
 *investigate · design*
@@ -70,7 +70,7 @@ Copyright projects, from design to operation. In each: the problem, the decision
 
 - **Problem:** An interface can pass the test and still block who uses keyboard, screen reader or zoom.
 - **Decision:** A ratchet in the gate prevents the detectable accessibility debt from rising again.
-- **Evidence:** 207 occurrences at the first automatic measurement, on October 3, 2026, and 0 at the gate on October 5, out of 7 utilitarian pages. No actual screen player tests so far.
+- **Evidence:** 207 occurrences at the first automatic measurement, on October 3, 2026, and 0 at the gate on October 5, out of 7 utilitarian pages. No actual screen reader tests so far.
 - **Learning:** Zero automated gate doesn't mean no barriers. Human verification remains pending.
 
 *validate · sustain*
@@ -80,7 +80,7 @@ Copyright projects, from design to operation. In each: the problem, the decision
 - **Problem:** A free diagnostic funnel, with 7 steps form, without dedicated server to maintain.
 - **Decision:** Static site, specification before code and a deterministic gate agentic pipeline.
 - **Evidence:** Deploy only goes out with the green gate: build, Playwright tests on Chromium, Firefox and WebKit and Axe accessibility audit.
-- **Learning:** Expensive model decides, cheap model executes, the arbitrator gate.
+- **Learning:** Expensive model decides, cheap model executes, the gate arbitrates.
 
 *design · orchestrate*
 
